@@ -22,8 +22,10 @@ buradaki desene uyar. Desen tartışılacaksa önce bu dosya güncellenir, sonra
 | react-native-purchases | 10.x | RevenueCat — yalnız `services/PurchasesService` |
 | expo-notifications | SDK | günlük YEREL hatırlatıcı — yalnız `services/NotificationsService` |
 | expo-apple-authentication | SDK | Sign in with Apple — yalnız `services/AppleAuthService` |
+| @react-native-google-signin/google-signin | 17.x | Google ile giriş — yalnız `services/GoogleAuthService` (26 Kas 2026, kullanıcı isteği; sürüm 1.0.2'ye çıktı) |
 | expo-tracking-transparency | SDK | iOS izleme izni (ATT) — yalnız `services/TrackingService` |
 | react-native-appsflyer | **6.x** | kurulum ölçümü — yalnız `services/AttributionService`; 7.x tamamen yeni API, GlotCast 6.18'de |
+| expo-video | SDK | açılış videosu — modül `services/VideoService`'ten korumalı yüklenir (17 Kas 2026, onayla; 1.0.1 build'ine girer) |
 
 **Native bağımlılık = yeni build.** Ekleme/çıkarma kullanıcıya SORULMADAN
 yapılmaz (12 Eki 2026'da dördü onayla eklendi).
@@ -48,9 +50,19 @@ açılış kapısından ÖNCE, splash ekrandayken koşar — güncelleme varsa i
 başlatır (kontrol 2,5 sn, indirme 8 sn ile sınırlı; aşılırsa mevcut bundle'la açılır, güncelleme
 arka planda iner ve sekme kabuğunda kart çıkar). Eskiden güncelleme ancak ikinci açılışta görünüyordu.
 
+**YAPAY ZEKÂ ONAYI** (26 Kas 2026, App Store 5.1.2(i)): ders/rol yapma "Başla"sı
+`AiConsentController.ensure(...)` ile sarılır — onay yoksa `/ai-consent` sheet'i açılır
+(mikrofon + "verilerin yapay zekâ ortaklarına iletilir", ortak adları gizlilik politikasında),
+"Kabul et ve başla" onayı cihaza yazar (`settings.aiConsentAt`), mikrofon iznini o an sorar ve
+eylemi sürdürür. `VoiceService.init()` mikrofon izni SORMAZ. Yeni bir yapay zekâ giriş noktası
+(sesli/yazılı) eklenirse o da `ensure` ile sarılır.
+
 **Marka varlıkları** `assets/brand/` (GlotCast deseni): `icon.png` (kaynak),
 `icon-dark`/`icon-tinted` (iOS), `splash-mark.png` (gradyan, şeffaf), `adaptive-*`
-(Android). Hepsi tek kaynak görselden türetilir.
+(Android). Hepsi tek kaynak görselden türetilir. **Native splash LOGOSUZDUR** (26 Kas 2026):
+`app.json` `splash-blank.png` (tam şeffaf) + zemin rengi gösterir; logo ilk kez JS açılış
+animasyonunda (`screens/root/LaunchSplash`) parça parça kurulur. Native splash'e logo konursa
+geçişte logo kaybolup yeniden kuruluyordu. İki zemin rengi `launchSplashArt.SPLASH_BG` ile aynı kalmalı.
 
 Kurulum kuralı: Expo'ya bağlı her paket **`npx expo install`** ile eklenir —
 sürüm uyumunu Expo çözer, elle sürüm sabitlenmez. Expo dışı paketler (zustand,
@@ -226,7 +238,7 @@ src/config/       # yasal URL'ler (EXPO_PUBLIC_* ile ezilir)
 
 Rotalar: `onboarding` (fade) · `paywall` (fullScreenModal) · `(tabs)/{lessons,roleplay,profile}`
 · `lesson/[id]` · `checkpoint/[level]/[unit]` · `roleplay/[slug]` (brief) ·
-`roleplay/[slug]/play` · `auth/{login,save-progress}` ve `settings/*` (native formSheet).
+`roleplay/[slug]/play` · `auth/login` ve `settings/*` (native formSheet).
 Yığının seçenekleri `screens/root/RootStack.tsx`'te; `_layout.tsx` yalnız `<AppRoot/>`.
 
 **Renk ve tema kuralı (açık + koyu, GlotCast token sistemi — 12 Eki 2026):** her
@@ -300,15 +312,70 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
 - İzin metinleri `app.json` (İngilizce) + `locales/tr.json` (Türkçe): mikrofon ve izleme.
 - Bu iki paket native → sürüm 1.0.1'e çıktı; 1.0.0 derlemeleri bu koddan OTA ALAMAZ.
 
-## Auth — MİSAFİR ÖNCE (12 Eki 2026 kararı)
+## Açılış videosu (17 Kas 2026, kullanıcı kararı)
+
+- Onboarding'in İLK adımı `welcome` (açılış animasyonu `LaunchSplash` söndükten SONRA başlar —
+  `useAuthStore.splashDone`; eskiden örtünün altında başlayıp ilk cümle kaçıyordu): Kai ve Lena
+  kendilerini İngilizce tanıtır. **İki sürüm** (26 Kas 2026, kullanıcı üretti, Veo): açık zeminli
+  `assets/onboarding/welcome_light.mp4` ve koyu zeminli `welcome_dark.mp4` (720×1280, 7,1 sn,
+  ~1 MB; baştaki 0,25 sn kesildi + 1,1× hızlandırıldı, ilk kare `welcome_{light,dark}_poster.jpg`).
+  Ekran UYGULAMANIN temasını izler (`useScheme`) ve o sürümü oynatır; video zemini ekranın
+  `canvas`'ına erir. Replikler: Kai "Hi, I'm Kai!" → Lena "And I'm Lena!" → Kai "Welcome to
+  GlotMate!" → Lena "Let's learn English together!". Sesli, tek sefer, konuşanın hizasında altyazı
+  (`WelcomeCaption`); selamlama bitince ya da dokununca başlık + "Başlayalım" (`enter(i)`), buton
+  tanıtım sayfalarına çapraz sönerek geçer. Video ekran GENİŞLİĞİNE oturur, üstten başlar
+  (doldur-kırp Lena'nın kolunu kesiyordu).
+- Altyazı zamanları `screens/onboarding/welcomeCues.ts`'te (`WELCOME_VIDEO`, sürüm başına ayrı), sesten
+  ölçüldü (silencedetect) ve cümleler yazıya dökülerek doğrulandı — video değişirse tablo yeniden ölçülür. Altyazı metni
+  videoda SÖYLENENİN birebiridir (`tr.onboarding.welcome.lines`).
+- expo-video bu derlemede yoksa (eski build'e OTA) poster karesi gösterilir, eylem hemen gelir.
+
+## Tanıtım sayfaları: TEK KAMERA + sahne pozları (17 Kas 2026, kullanıcı fikri)
+
+- **Sayfalar birbirinin yerine kaymaz** — Instagram'ın kesintisiz kaydırmalı gönderileri gibi hepsi
+  TEK TUVALİN duraklarıdır ve "Devam" kamerayı bir sonrakine götürür: konuş (0,0) → SAĞA rol yap
+  (1,0) → SOL ALTA yolculuk (0,1). `screens/onboarding/CameraStage` (genel: `points` kadraj
+  biriminde, `index` değişince tuval tek parça kayar, 560 ms ease-in-out, yay yok; yalnız o anki +
+  ayrılınan durak ağaçta; her durak kendi kadrajına kırpılır). İlerleme çizgisi, ışık ve buton
+  kameraya bağlıdır (yerinde durur). Dikişlerde gradyan küreler (`IntroWorldDecor`). Hareketi Azalt:
+  yolculuk yok, durak yerinde belirir. Açılış videosu (`welcome`) bu tuvalin DIŞINDA, dokunulmadı.
+- **Varış ayrı saatten okunur** (`arrival`): ekseni değişmeyen yolculukta o eksenin `withTiming`'i
+  anında biter — ayrılınan sayfa yolculuğun başında kayboluyordu (simülatör kaydında yakalandı).
+- **Her durakta o sayfayı anlatan pozuyla öğretmenler** (`ScenePose` + `domain/tutorPoses`; kullanıcı
+  kararları 17 Kas 2026): konuş = Kai + Lena belden yukarı yan yana, sohbet kartı önlerinde bellerini
+  örter · rol yap = her kartın rolünü oynayan öğretmen ROL KIYAFETİYLE (kafe: barista Lena, otel:
+  yelekli resepsiyonist Kai, ofis: blazer + yaka kartlı Lena), karusel kaymaya başlarken karakter
+  çapraz söner, kartın üstündeki ad da o öğretmen; eşyalar göğüs hizasında olduğu için kartlar
+  yalnız alt %10'u örter; kart başına ~3,3 sn · plan = Kai + Lena planı yazıyor (Lena panoya,
+  Kai gösteriyor), önlerinde DOLU "plan kâğıdı" (başlık "Sana özel yol haritası"), içinde hap
+  kartlar sırayla belirir ve yol çiziliyor gibi uzar (`RoadSegment`), sonra "Sıradaki" rozeti.
+  "Kai ve Lena planını yazıyor…" yazıyor-animasyonu denendi, kullanıcı BEĞENMEDİ — geri koyma.
+  Kâğıt cam değil: içindeki cam kartlar cam-üstünde-camda tutarsız çiziliyordu → `JourneyCard solid`.
+  Sunucular SABİT (açılış videosunun iki öğretmeni; öğretmen henüz seçilmedi) — sahnedeki adlar
+  `tr.onboarding.welcome.speakers`'tan, taslak öğretmenden gelmez.
+- Pozlar Gemini'nin UCUZ görsel modeliyle (Pro değil) portre + açılış karesinden üretilir, düz zemin
+  rembg ile şeffaflaşır: `scripts/sprite-avatars/pipeline/scene_pose.py` + `scene_cutout.py`, tarif
+  `characters/onboarding/poses.sh`. Yeni durak pozu = tarife prompt + `tutorPoses.ts`'e satır.
+- Sorular (ad, seviye…) henüz bu tuvalde DEĞİL — eski kayan sayfa geçişiyle sürüyor.
+
+## Auth — MİSAFİR ÖNCE (12 Eki 2026) + GlotCast girişi (26 Kas 2026)
 
 - İlk açılışta Supabase **anonim** oturum açılır (`AuthController.boot`):
-  onboarding ve dersler hesapsız çalışır. Login ekranı YOK.
-- "İlerlemeni kaydet" AYNI kullanıcıyı kalıcı yapar: e-posta+şifre
-  `updateUser({email,password})` (tek çağrı), Apple `linkIdentity` — kimlik
-  değişmediği için ilerleme, hafıza ve satın alma (RevenueCat müşteri kimliği =
-  Supabase kimliği) taşınır. Mevcut hesaba GİRMEK kimliği değiştirir; misafir
-  ilerlemesi varsa ekran önce uyarır.
+  onboarding ve dersler hesapsız çalışır. Ayrı login EKRANI yok.
+- **Giriş TEK sheet'tir** (`auth/login`, GlotCast deseni, içeriğe oturan formSheet):
+  öğretmen yelpazesi + sebep rozeti, sebebin başlığı (`?reason=profile` Profil kartından
+  "İlerlemeni kaydet", `returning` onboarding'de "Hesabım var"), **Apple (iOS) + Google +
+  "Şimdi değil"**, yasal satır. **E-posta/şifre YOK** (kaldırıldı; canlıda 2 test hesabıydı).
+- Mekanizma `AuthController.signInWith(provider)`: sağlayıcı belirteci önce misafire
+  BAĞLANIR (`linkIdentity`) → AYNI kullanıcı kalıcı olur, ilerleme, hafıza ve satın alma
+  (RevenueCat müşteri kimliği = Supabase kimliği) taşınır. Kimlik zaten bir hesabınsa
+  (`identity_already_exists` / `email_exists`) o hesaba GİRİLİR (`signInWithIdToken`);
+  misafirin profili varsa önce sorulur (ilerlemesi taşınmaz). GlotCast'in sunucu
+  "claim-guest" taşıması bilinçli ALINMADI: bağlama yeni hesapta onu gereksiz kılıyor.
+- Google: `EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID` (Supabase Google sağlayıcısındaki Client ID,
+  belirtecin `aud`'u) + `EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID`; `app.json` eklentisinde
+  `iosUrlScheme` (ters iOS client id). Web id yoksa düğme gizlenir. Supabase'de "Manual
+  linking" açık olmalı; Google'da iOS belirteci nonce taşıdığı için "Skip nonce check".
 - Token'ı **interceptor** ekler; 401'de `AuthController.recover()` önce
   belirteci tazeler, olmazsa yeni misafirle kapıdan geçer.
 - Kapı: `/` → `me.profile` yoksa `/onboarding`, varsa `/lessons`. Kök, açılış
@@ -316,13 +383,24 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
 
 ## Abonelik
 
-- **HER ŞEY ÜCRETSİZ (5 Kas 2026, kullanıcı kararı):** günlük kota tamamen kalktı —
-  sunucu 402 dönmez, `/me` kota taşımaz, ekranda kota bandı / Pro tacı / Pro afişi yok,
-  onboarding'de paywall adımı yok. Abonelik kurgusu ileride tasarlanacak.
-- Altyapı dokunulmadan duruyor ama HİÇBİR YERDEN AÇILMIYOR: `PaywallController` /
-  `PaywallScreen` (rota `paywall`), RevenueCat (`PurchasesService`, `ProController`),
-  `usePro()`. Admin'in tanıdığı Pro profilde yalnız gösterilir (`ProActiveCard`,
-  abonelik ayarları yalnız Pro'da).
+- **PRO = DERSLER (26 Kas 2026, kullanıcı kararı; 5 Kas'taki "her şey ücretsiz" bitti):**
+  her seviyenin İLK dersi ücretsiz, geri kalan dersler Pro. Kural TEK yerde: contracts
+  `isFreeLesson(position)`; kilit YALNIZ istemcide (kullanıcı kararı — sunucu denetlemez):
+  derse girişin TEK kapısı `CurriculumController.openLesson` (yol, bugünkü ders kartı,
+  ünite testi sonucu). Ekranda kilit/"Pro" İŞARETİ YOK — kilitli derse dokununca paywall
+  açılır. Rol yapma ve ünite testi ücretsiz.
+- Onboarding: plan → **paywall** (`openUntilClosed("onboarding")`, GlotCast birebir düzen:
+  kapat 1,2 sn sonra, kart yelpazesi + seviye hapları + PRO) → **giriş sheet'i**
+  (`AuthController.openLoginUntilClosed`, misafire, "Şimdi değil" ile geçilir) → dersler.
+- **İlk giriş turu** (`TourController` + `components/shared/coach/CoachMarks`, GlotCast
+  deseni): onboarding'den sonra ana ekranda bugünkü ders kartı aydınlanır, "Derse başla"
+  seçilen seviyenin ilk dersini açar. Kurulum başına bir kez (`settings.journeyTourSeen`).
+- **Bildirim izni sayfası YOK:** ön soru sheet'i (`notify-prompt`, GlotCast deseni) izin
+  verilene kadar her ders bitişinde ve her soğuk açılışta (`NotificationController.maybeAsk`;
+  turun bekleyişinde açılışta sorulmaz). Reddedilmişse "Aç" Ayarlar'ı açar. Hatırlatma saati
+  onboarding'in hedef adımından (`settings.reminderTime`).
+- Altyapı: `PaywallController` / `PaywallScreen` (rota `paywall`), RevenueCat
+  (`PurchasesService`, `ProController`), `usePro()`. Admin'in tanıdığı Pro da sayılır.
 
 ## API yüzeyi (backend'den doğrulandı — hepsi `/v1` öneki + JWT)
 
@@ -547,6 +625,18 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   yalnız ötelenir/döner; sallama eski kaymanın kısılmışı, vurgunun bir kısmını gövde taşır.
   Gövde öteleme genlikleri kutu ölçeğiyle büyür (`motionGain`: kart ×2, büyük sahne ×1);
   AÇIYA kazanç uygulanmaz. Yeni beden hareketi `LifePose` + `bodyPose`'a eklenir, bileşene değil.
+  **HAT REPODA** (17 Kas 2026): sprite betikleri `~/Desktop/imtiyaz/sprite-avatar`'daydı ve klasör
+  kayboldu — artık `apps/mobile/scripts/sprite-avatars/pipeline/` (align, mouth_atlas, eyes_base,
+  mouth_grid, expr_atlas, gemini_pose, layers_split) + `characters/<id>/` (tarif `build.sh`,
+  üretilmiş pozlar, kişi maskesi, dikiş). İris betikleri (irisfind/irislayers) ve Kai'nin katman
+  betiği kurtarılamadı; mevcut göz katmanları ve Kai katmanları repodaki ÇIKTILARDAN yaşar.
+  **LENA = KAI DÜZEYİ** (17 Kas 2026): (1) ağız ızgarası; kapalı ucu nötr poz — taban gülümsediği
+  için her hece kapanışında ağız gülümseme genişliğine sıçrıyordu; gülümseme konuşmazken
+  `expr.smile` (nötr → taban kareleri) ile döner ve `rig.smileBase`'in altına inmez. (2) kaş +
+  kapak ara kareleri (Gemini ile tabandan). (3) katmanlı beden, **BAŞ ÜSTTE** düzeni
+  (`rig.layers.headOnTop`): yaka açık ve saç omzun önünde olduğu için Kai'nin "gövde üstte"
+  düzeni tutmaz — dikiş çene hattını izler, yanlarda saçın içinden geçer; gövde katmanı başın
+  altında boyun teniyle doldurulmuştur, `neck` yoktur.
   Yeni 2.5D avatar: web'e varlık + contracts `rigs.ts`'e geometri, sonra betik.
 - **3D avatar WebView ile** (kök CLAUDE.md kararı; native Three.js ayrı faz —
   expo-gl'de draco/postprocessing/52-morph desteği güvenilmez). Kurulum:

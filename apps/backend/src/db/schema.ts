@@ -735,3 +735,25 @@ export const savedWords = pgTable(
   },
   (t) => [uniqueIndex("saved_words_user_word_idx").on(t.userId, t.word)],
 );
+
+/**
+ * Expo push token'ları (25 Kas 2026). Token CİHAZINDIR: aynı cihazda hesap değişince
+ * satır yeni kullanıcıya geçer (token benzersiz). Expo "DeviceNotRegistered" derse
+ * satır silinmez, `disabled_at` alır — uygulama yeniden yazarsa tekrar etkinleşir.
+ */
+export const pushTokens = pgTable(
+  "push_tokens",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id").notNull(),
+    token: text("token").notNull(),
+    platform: text("platform").notNull(), // ios | android
+    appVersion: text("app_version"),
+    disabledAt: timestamp("disabled_at", { withTimezone: true }),
+    disabledReason: text("disabled_reason"),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    /** Son kayıt (her açılışta) — eski cihazları ayıklamak için */
+    lastSeenAt: timestamp("last_seen_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [uniqueIndex("push_tokens_token_idx").on(t.token), index("push_tokens_user_idx").on(t.userId)],
+);

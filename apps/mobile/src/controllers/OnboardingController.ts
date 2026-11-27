@@ -4,11 +4,18 @@ import { api } from "../api";
 import { DEFAULT_NATIVE_LANGUAGE, deviceTimezone } from "../domain/language";
 import { HapticsService } from "../services/HapticsService";
 import { useCurriculumStore } from "../stores/useCurriculumStore";
+import { useMeStore } from "../stores/useMeStore";
+import { useAuthStore } from "../stores/useAuthStore";
 import { useOnboardingStore, type OnboardingStep } from "../stores/useOnboardingStore";
 import { useTutorsStore } from "../stores/useTutorsStore";
 import { AttributionController } from "./AttributionController";
 import { MeController } from "./MeController";
+import { AuthController } from "./AuthController";
+import { PaywallController } from "./PaywallController";
 import { NotificationController } from "./NotificationController";
+
+/** Plan eylemi sürüyor (paywall/giriş açıkken ikinci dokunuş yeni zincir başlatmasın) */
+let planRunning = false;
 
 type Answers = Parameters<ReturnType<typeof useOnboardingStore.getState>["set"]>[0];
 
@@ -18,7 +25,7 @@ type Answers = Parameters<ReturnType<typeof useOnboardingStore.getState>["set"]>
  * Öğretmen kaydı yoksa (GET /v1/tutors boş) adım hiç görünmez — eski davranış.
  */
 const ALL_QUESTION_STEPS: OnboardingStep[] = ["name", "track", "level", "teacher", "tutor", "interests", "occupation", "goal"];
-const ORDER: OnboardingStep[] = ["intro", ...ALL_QUESTION_STEPS, "building", "plan", "notify"];
+const ORDER: OnboardingStep[] = ["welcome", "intro", ...ALL_QUESTION_STEPS, "building", "plan"];
 
 /** Görünen soru adımları — `hasTutors`: seçilebilir öğretmen var mı (store'dan) */
 export function questionSteps(hasTutors: boolean): OnboardingStep[] {
@@ -31,7 +38,10 @@ function hasTutors(): boolean {
 
 /**
  * İLK AÇILIŞ — tanıtım → 7–8 soru → plan hazırlanıyor (POST /v1/onboarding) →
- * plan → hatırlatıcı izni → dersler. LLM çağrısı YOK (katalog sabit).
+ * plan → paywall → giriş → dersler (GlotCast deseni, 26 Kas 2026). Paywall ve giriş
+ * SAYFA değil, planın üstünde açılır; ikisi de geçilebilir. Bildirim izni burada
+ * sorulmaz: ders bitince ve her açılışta ön soruyla (NotificationController.maybeAsk).
+ * LLM çağrısı YOK (katalog sabit).
  * Taslak cihazda kalıcı: uygulama kapanırsa kaldığı adımdan döner.
  */
 export class OnboardingController {
@@ -55,7 +65,7 @@ export class OnboardingController {
    */
   static repair(hasProfile: boolean): void {
     const { step } = this.store();
-    if (!hasProfile && (step === "plan" || step === "notify")) this.store().set({ step: "building", backwards: false });
+    if (!hasProfile && step === "plan") this.store().set({ step: "building", backwards: false });
   }
 
   static next(): void {
@@ -94,6 +104,9 @@ export class OnboardingController {
   static async submit(): Promise<boolean> {
     const o = this.store();
     if (!o.track || !o.level || !o.dailyGoal) return false;
+    // "Her açılışta tanıtım" ile tekrar oynanan onboarding profili günceller (sunucu upsert);
+    // ölçüm olayı yalnız İLK profilde gider
+    const hadProfile = !!useMeStore.getState().me?.profile;
     try {
       const res = await api.post("/v1/onboarding", {
         displayName: o.displayName.trim() || "Learner",
@@ -110,7 +123,7 @@ export class OnboardingController {
       });
       useCurriculumStore.getState().setCurriculum(curriculumResponseSchema.parse(res.data));
       await MeController.load();
-      if (!o.submitted) AttributionController.onboardingCompleted();
+      if (!o.submitted && !hadProfile) AttributionController.onboardingCompleted();
       this.store().set({ submitted: true });
       return true;
     } catch {
@@ -119,22 +132,29 @@ export class OnboardingController {
   }
 
   /**
-   * Plan ekranının eylemi: hatırlatıcıya ya da derslere. Eskiden arada paywall bir
-   * ADIMDI — 5 Kas 2026'da kota/Pro kalktı (her şey ücretsiz), adım da kalktı.
+   * Plan ekranının eylemi: paywall (Pro'da atlanır) → giriş sheet'i (yalnız misafire)
+   * → dersler. Girişte MEVCUT bir hesaba geçilirse açılış kapısı yeniden koşar
+   * (AuthController.restart) — o zaman burada bitirilmez.
    */
   static async afterPlan(): Promise<void> {
-    if (this.store().reminderTime) this.store().set({ step: "notify", backwards: false });
-    else this.finish();
-  }
-
-  static async enableReminder(): Promise<void> {
-    const time = this.store().reminderTime;
-    if (time) await NotificationController.enable(time);
-    this.finish();
+    if (planRunning) return;
+    planRunning = true;
+    try {
+      await PaywallController.openUntilClosed("onboarding");
+      const before = useAuthStore.getState().session?.user.id;
+      if (useAuthStore.getState().isAnonymous) await AuthController.openLoginUntilClosed("onboarding");
+      if (useAuthStore.getState().session?.user.id !== before) return;
+      this.finish();
+    } finally {
+      planRunning = false;
+    }
   }
 
   static finish(): void {
     HapticsService.success();
+    // Hedef adımında seçilen hatırlatma saati — bildirim izni sonradan verilince bu saate kurulur
+    const reminder = this.store().reminderTime;
+    if (reminder) void NotificationController.setTime(reminder);
     router.replace("/lessons");
     // Taslak sayfa GİTTİKTEN sonra sıfırlanır: önce sıfırlansaydı ayrılan ekran
     // bir kare için tanıtımı (kendi StatusBar'ıyla) yeniden çizip donmuş kalıyordu.
@@ -143,6 +163,6 @@ export class OnboardingController {
 
   /** "Hesabım var" — mevcut hesaba giriş sheet'i */
   static haveAccount(): void {
-    router.push("/auth/login");
+    router.push({ pathname: "/auth/login", params: { reason: "returning" } });
   }
 }

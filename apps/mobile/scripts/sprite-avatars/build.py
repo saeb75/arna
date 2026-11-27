@@ -29,7 +29,9 @@ RIG_DATA = ROOT / "packages/contracts/src/avatar/rigData.ts"
 RIGS = ROOT / "packages/contracts/src/avatar/rigs.ts"
 # İris kayma payı (tuval pikseli): bakış ±5 px × gazeScale, + kenar yumuşatma
 MARGIN = 8
-LAYER_FILES = ["layer_bg.jpg", "layer_neck.webp", "layer_head.webp", "layer_body.webp"]
+LAYER_FILES = ["layer_bg.jpg", "layer_head.webp", "layer_body.webp"]
+# boyun altlığı yalnız "gövde üstte" düzeninde var (baş üstte düzeninde gövde katmanı o işi görür)
+NECK_FILE = "layer_neck.webp"
 # İfade yamaları (ops.): rig'de `expr` varsa ve dosya web'de duruyorsa aynen kopyalanır
 EXPR_KINDS = ["brow", "lids", "smile"]
 
@@ -93,8 +95,9 @@ for rid in ["raven", "kai", "lena", "theo"]:
         frames[side] = [fx0, fy0, fx1 - fx0, fy1 - fy0]
     # 4) katmanlı beden (varsa): arka plan + boyun altlığı + baş + gövde — aynen
     layered = all((src / f).exists() for f in LAYER_FILES)
+    neck = layered and (src / NECK_FILE).exists()
     if layered:
-        for f in LAYER_FILES:
+        for f in LAYER_FILES + ([NECK_FILE] if neck else []):
             shutil.copy(src / f, dst / f)
     # 5) ifade yamaları (varsa): kaş / göz kapağı / gülümseme atlasları — aynen
     expr = [k for k in EXPR_KINDS if (src / f"expr_{k}.webp").exists()]
@@ -104,7 +107,7 @@ for rid in ["raven", "kai", "lena", "theo"]:
     grid = (src / "mouth_grid.webp").exists()
     if grid:
         shutil.copy(src / "mouth_grid.webp", dst / "mouth_grid.webp")
-    entries.append((rid, atlas, frames, layered, expr, grid))
+    entries.append((rid, atlas, frames, layered, expr, grid, neck))
 
 lines = [
     "// ÜRETİLMİŞ — elle düzenleme: scripts/sprite-avatars/build.py yeniden üretir.",
@@ -118,7 +121,7 @@ lines = [
     "  eyesOpen: number;",
     "  eyes: Record<\"L\" | \"R\", { iris: number; shadow: number; frame: number; /** [x, y, w, h] tuval pikseli */ frameRect: [number, number, number, number] }>;",
     "  /** katmanlı beden (rig.layers kutularıyla) — yoksa portre bütün salınır */",
-    "  layers?: { bg: number; neck: number; head: number; body: number };",
+    "  layers?: { bg: number; neck?: number; head: number; body: number };",
     "  /** ağız şekil ızgarası (rig.mouth.grid) — varsa ağız yığını bundan çizilir */",
     "  grid?: number;",
     "  /** ifade yamaları (rig.expr kutularıyla) — yoksa o ifade çizilmez */",
@@ -127,7 +130,7 @@ lines = [
     "",
     "export const SPRITE_ASSETS: Partial<Record<AvatarId, SpriteAssetSet>> = {",
 ]
-for rid, atlas, frames, layered, expr, grid in entries:
+for rid, atlas, frames, layered, expr, grid, neck in entries:
     p = f"../../assets/avatars/{rid}"
     lines += [
         f"  {rid}: {{",
@@ -143,8 +146,9 @@ for rid, atlas, frames, layered, expr, grid in entries:
         )
     lines.append("    },")
     if layered:
+        neck_part = f'neck: require("{p}/layer_neck.webp"), ' if neck else ""
         lines.append(
-            f'    layers: {{ bg: require("{p}/layer_bg.jpg"), neck: require("{p}/layer_neck.webp"), '
+            f'    layers: {{ bg: require("{p}/layer_bg.jpg"), {neck_part}'
             f'head: require("{p}/layer_head.webp"), body: require("{p}/layer_body.webp") }},'
         )
     if grid:

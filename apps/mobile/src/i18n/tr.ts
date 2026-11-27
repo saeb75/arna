@@ -31,6 +31,9 @@ export const tr = {
     unitNotReady: "Bu ünitenin dersleri henüz hazır değil.",
   },
 
+  /** Açılış animasyonunun yazısı: iki parça, ikincisi marka renginde */
+  splash: { wordmark: ["Glot", "Mate"] as const, label: "GlotMate" },
+
   tabs: { lessons: "Dersler", roleplay: "Rol Yap", notebook: "İlerleme", profile: "Profil" },
 
   notebook: {
@@ -134,6 +137,14 @@ export const tr = {
     haveAccount: "Hesabım var",
     finish: "Başla",
     questionCount: (n: number, total: number) => `${n}/${total}`,
+    /** Açılış videosu (splash'tan sonra) — altyazılar videoda söylenen İngilizce cümlelerin BİREBİRİ */
+    welcome: {
+      speakers: { kai: "Kai", lena: "Lena" },
+      lines: ["Hi, I'm Kai!", "And I'm Lena!", "Welcome to GlotMate!", "Let's learn English together!"] as const,
+      title: "Hoş geldin!",
+      body: "Öğretmenlerinle her gün birkaç dakika İngilizce konuş, kendi hızında.",
+      cta: "Başlayalım",
+    },
     intro: {
       eyebrow: "GLOTMATE",
       talk: {
@@ -168,6 +179,8 @@ export const tr = {
       ],
       /** Mini yol — A1'in ilk üç dersinin kanonik İngilizce adı (sıra `PathScene`deki kimliklerle birebir) */
       pathTitles: ["Hello, I'm…", "Am, Is, Are", "Are You a Student?"],
+      /** Plan sayfası: plan kâğıdının başlığı */
+      planTitle: "Sana özel yol haritası",
     },
     name: {
       title: "Sana nasıl hitap edelim?",
@@ -237,14 +250,28 @@ export const tr = {
       projection: "ders ve sohbetle İngilizce konuşmaya alışırsın.",
       cta: "Hadi başlayalım",
     },
-    notify: {
-      title: "Serini koru",
-      body: "Her gün seçtiğin saatte nazik bir hatırlatma gönderelim.",
-      previewTitle: (min: number) => `Bugünkü ${min} dakikan seni bekliyor`,
-      previewBody: (name: string) => `${name} kaldığın yerden devam etmeye hazır.`,
-      cta: "Hatırlatmaları aç",
-      skip: "Şimdi değil",
+  },
+
+  tour: {
+    title: "İngilizce yolculuğun burada başlıyor",
+    body: (level: string) => `${level} seviyende ilk dersin hazır. Dokun ve hocanla hemen konuşmaya başla.`,
+    cta: "Derse başla",
+    skip: "Geç",
+    next: "İleri",
+    gotIt: "Anladım",
+  },
+
+  notifyPrompt: {
+    lesson: {
+      title: "Harika ders! Yarın da gel",
+      body: (time: string, name: string) => `Her gün ${time} saatinde kısa bir hatırlatma gönderelim — ${name} kaldığın yerden devam etmeye hazır olacak.`,
     },
+    launch: {
+      title: "Serini koru",
+      body: (time: string, _name: string) => `Her gün ${time} saatinde nazik bir hatırlatma gönderelim. Saati istediğin zaman profilinden değiştirebilirsin.`,
+    },
+    turnOn: "Hatırlatmaları aç",
+    notNow: "Şimdi değil",
   },
 
   reminder: {
@@ -255,15 +282,15 @@ export const tr = {
   paywall: {
     restore: "Geri yükle",
     pro: "PRO",
-    title: "İngilizceyi sınırsız konuş",
-    subtitle: "Her gün istediğin kadar ders ve rol yapma.",
+    title: "Tüm derslerin kilidini aç",
+    subtitle: "A1'den C2'ye her seviyede, istediğin derse atla.",
     features: [
-      "Sınırsız ders, her seviyede",
-      "Sınırsız rol yapma sahnesi",
-      "Seni hatırlayan kişisel hoca",
-      "Her sohbetten sonra kişisel geri bildirim",
+      "6 seviyede 395 dersin tamamı",
+      "Her derste hocanla birebir sesli pratik",
+      "Her derste rol yapma ve alıştırma oyunları",
+      "Sırayı sen seç, istediğin derse geç",
     ],
-    heroCards: { lesson: "Ders", roleplay: "Rol yap", memory: "Hafıza" },
+    heroCards: { lesson: "Ders", roleplay: "Rol yap", drills: "Alıştırma" },
     package: {
       annual: "Yıllık",
       monthly: "Aylık",
@@ -537,6 +564,8 @@ export const tr = {
       reminderBody: (time: string) => `Her gün ${time}`,
       reminderOff: "Kapalı",
       reminderTime: "Hatırlatma saati",
+      alwaysOnboarding: "Her açılışta tanıtım",
+      alwaysOnboardingBody: "Uygulama her açıldığında tanıtım ve soruları baştan gösterir",
       restore: "Satın alımı geri yükle",
       manage: "Aboneliği yönet",
       contact: "Bize yaz",
@@ -572,31 +601,48 @@ export const tr = {
     reminderDenied: "Bildirim izni kapalı. Ayarlar'dan açabilirsin.",
   },
 
+  aiConsent: {
+    title: "Konuşmaya hazır mısın?",
+    mic: "Konuşarak öğrenmek için mikrofonuna ihtiyacımız var. Yalnızca butona basılı tuttuğunda dinleriz.",
+    ai: (name: string) =>
+      `${name} bir yapay zekâ öğretmen. Sana cevap verebilmesi için söylediklerin ve yazdıkların güvendiğimiz yapay zekâ ortaklarına iletilir. Ses kayıtların saklanmaz, verilerin reklam için kullanılmaz ve satılmaz.`,
+    more: "Ayrıntılı bilgi için gizlilik politikası",
+    accept: "Kabul et ve başla",
+    later: "Şimdi değil",
+  },
+
   auth: {
-    loginTitle: "Tekrar hoş geldin",
-    loginBody: "Hesabınla giriş yap, ilerlemen geri gelsin.",
-    saveTitle: "İlerlemeni kaydet",
-    saveBody: (name: string) => `Hesap oluştur — dersler, serin ve ${name} ile sohbetlerin her cihazda seninle.`,
+    eyebrow: "GLOTMATE",
+    reasons: {
+      profile: {
+        title: "İlerlemeni güvende tut",
+        body: (name: string) => `Derslerin, serin ve ${name} ile sohbetlerin her cihazda seninle olsun diye giriş yap.`,
+      },
+      returning: {
+        title: "Seni yeniden görmek güzel",
+        body: (_name: string) => "Kaldığın yerden devam etmek için GlotMate hesabınla giriş yap.",
+      },
+      onboarding: {
+        title: "Planını kaydet",
+        body: (name: string) => `Planın, derslerin ve ${name} ile sohbetlerin her cihazda seninle olsun diye giriş yap.`,
+      },
+    },
     apple: "Apple ile devam et",
-    or: "ya da e-posta ile",
-    email: "E-posta",
-    password: "Şifre",
-    passwordHint: "En az 8 karakter",
-    signIn: "Giriş yap",
-    create: "Hesap oluştur",
+    google: "Google ile devam et",
+    notNow: "Şimdi değil",
+    legal: {
+      before: "Devam ederek ",
+      terms: "Kullanım Koşullarımızı",
+      middle: " ve ",
+      privacy: "Gizlilik Politikamızı",
+      after: " kabul etmiş olursun.",
+    },
+    unavailable: "Bu sürümde giriş ayarlanmamış.",
     linked: "Hesabın oluşturuldu — ilerlemen kaydediliyor.",
-    checkEmail: "E-postana bir doğrulama bağlantısı gönderdik. Onayladıktan sonra hesabın hazır.",
     signedIn: "Giriş yapıldı.",
-    loseGuestTitle: "Misafir ilerlemen kaybolacak",
-    loseGuestBody: "Başka bir hesaba geçersen bu cihazdaki misafir ilerlemen silinir.",
-    loseGuestConfirm: "Yine de giriş yap",
-    errors: {
-      invalid_credentials: "E-posta ya da şifre hatalı.",
-      email_exists: "Bu e-postayla zaten bir hesap var. Giriş yapmayı dene.",
-      identity_already_exists: "Bu Apple hesabı başka bir GlotMate hesabına bağlı. Giriş yapmayı dene.",
-      weak_password: "Şifre çok zayıf — en az 8 karakter kullan.",
-      invalid_email: "Geçerli bir e-posta adresi yaz.",
-      generic: "İşlem tamamlanamadı. Tekrar dener misin?",
-    } as Record<string, string>,
+    failed: (provider: string) => `${provider} ile giriş tamamlanamadı. Tekrar dener misin?`,
+    loseGuestTitle: "Bu hesap zaten var",
+    loseGuestBody: "Bu hesaba geçersen bu cihazdaki misafir ilerlemen taşınmaz.",
+    loseGuestConfirm: "Hesaba geç",
   },
 };

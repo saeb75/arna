@@ -1,3 +1,4 @@
+import type { RefObject } from "react";
 import { Text, View } from "react-native";
 import { MapPin } from "lucide-react-native";
 import { HeroCard } from "../../../components/shared/HeroCard";
@@ -21,6 +22,7 @@ export function JourneyHero({
   onPress,
   portrait,
   hero,
+  cardRef,
 }: {
   name: string;
   streak: number;
@@ -33,6 +35,8 @@ export function JourneyHero({
   portrait: number | null;
   /** Şeffaf zeminli süzülen figür — yoksa portre */
   hero: number | null;
+  /** Kartın kutusu — ilk giriş turu bunu ölçüp aydınlatır */
+  cardRef?: RefObject<View | null>;
 }) {
   return (
     // Sabit yükseklik lib'den — gerekçeli inline stil
@@ -43,7 +47,7 @@ export function JourneyHero({
         </Text>
         <StreakPill streak={streak} />
       </View>
-      <View className="mt-3">
+      <View ref={cardRef} collapsable={false} className="mt-3">
         <HeroCard
           chipIcon={MapPin}
           chip={tr.journey.todayLesson}

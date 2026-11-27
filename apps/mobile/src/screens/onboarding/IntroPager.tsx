@@ -1,15 +1,5 @@
 import { useCallback, useMemo, useState } from "react";
 import { PanResponder, Pressable, Text, View } from "react-native";
-import Animated, {
-  Easing,
-  FadeIn,
-  FadeOut,
-  SlideInLeft,
-  SlideInRight,
-  SlideOutLeft,
-  SlideOutRight,
-  useReducedMotion,
-} from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
 import { CtaButton } from "../../components/ui/CtaButton";
@@ -17,14 +7,19 @@ import { ScreenGlow } from "../../components/ui/ScreenGlow";
 import { tr } from "../../i18n/tr";
 import { useScheme } from "../../theme/useScheme";
 import { useThemeColors } from "../../theme/useThemeColors";
-import { PathScene } from "./PathScene";
+import { CameraStage, type CameraPoint } from "./CameraStage";
+import { IntroPage, type IntroPageId } from "./IntroPage";
+import { IntroWorldDecor } from "./IntroWorldDecor";
 import { ProgressSegments } from "./ProgressSegments";
-import { RoleplayScene } from "./RoleplayScene";
-import { SlideText } from "./SlideText";
-import { TalkScene } from "./TalkScene";
 
-const PAGES = ["talk", "roleplay", "path"] as const;
+const PAGES: readonly IntroPageId[] = ["talk", "roleplay", "path"];
 const COUNT = PAGES.length;
+/** Sayfaların tuvaldeki yeri (kadraj birimi): kamera önce SAĞA, sonra SOL ALTA gider */
+const ROUTE: readonly CameraPoint[] = [
+  { x: 0, y: 0 },
+  { x: 1, y: 0 },
+  { x: 0, y: 1 },
+];
 
 /**
  * İlk sayfalar: GlotMate'in üç vaadi, her biri UYGULAMANIN KENDİ parçalarıyla canlı bir sahne
@@ -32,14 +27,25 @@ const COUNT = PAGES.length;
  * öğretmen figürü + sohbet, Rol Yap kartları karuseli, yolculuğun cam hap kartları. Zemin ana
  * sayfanınki (canvas + marka ışığı). İlerleme her sayfada altta "Devam" butonuyla (eski etiketsiz
  * dönen nokta emekli — soru sayfalarıyla aynı eylem); sola kaydırmak ileri, sağa geri götürür.
+ *
+ * TEK KAMERA (17 Kas 2026, kullanıcı fikri): sayfalar birbirinin yerine kaymaz — üçü de aynı
+ * tuvalin duraklarıdır (`ROUTE`) ve "Devam" kamerayı bir sonrakine götürür (`CameraStage`).
+ * İlerleme çizgisi, ışık ve buton kameraya bağlıdır (yerinde durur); kayan yalnız tuvaldir.
  */
-export function IntroPager({ onDone, onHaveAccount }: { onDone: () => void; onHaveAccount: () => void }) {
+export function IntroPager({
+  onDone,
+  onHaveAccount,
+  startAt = 0,
+}: {
+  onDone: () => void;
+  onHaveAccount: () => void;
+  /** Başlangıç durağı (yalnız geliştirme önizlemesi kullanır; akış her zaman 0'dan başlar) */
+  startAt?: number;
+}) {
   const colors = useThemeColors();
   const scheme = useScheme();
   const insets = useSafeAreaInsets();
-  const reduceMotion = useReducedMotion();
-  const [index, setIndex] = useState(0);
-  const [backwards, setBackwards] = useState(false);
+  const [index, setIndex] = useState(Math.min(Math.max(startAt, 0), COUNT - 1));
 
   const go = useCallback(
     (to: number) => {
@@ -48,10 +54,9 @@ export function IntroPager({ onDone, onHaveAccount }: { onDone: () => void; onHa
         onDone();
         return;
       }
-      setBackwards(to < index);
       setIndex(to);
     },
-    [index, onDone],
+    [onDone],
   );
 
   // Sayfa değişince yeniden kurulur (güncel sayfayı kapanıştan okur)
@@ -67,22 +72,12 @@ export function IntroPager({ onDone, onHaveAccount }: { onDone: () => void; onHa
     [go, index],
   );
 
-  const page = PAGES[index]!;
-  const copy = tr.onboarding.intro[page];
-  const ease = Easing.out(Easing.cubic);
-  const entering = reduceMotion
-    ? FadeIn.duration(260)
-    : (backwards ? SlideInLeft : SlideInRight).duration(400).easing(ease);
-  const exiting = reduceMotion
-    ? FadeOut.duration(180)
-    : (backwards ? SlideOutRight : SlideOutLeft).duration(340).easing(Easing.in(Easing.cubic));
-
   return (
     <View className="flex-1 bg-canvas" {...swipe.panHandlers}>
       <StatusBar style={scheme === "dark" ? "light" : "dark"} animated />
       <ScreenGlow height={520} />
-      {/* Güvenli alan ÇALIŞMA ZAMANI değeri — gerekçeli inline stil */}
-      <View style={{ paddingTop: insets.top + 10 }}>
+      {/* Kamera dikey giderken tuval bu satırın ALTINDAN geçer (z-10). Güvenli alan ÇALIŞMA ZAMANI değeri — gerekçeli inline stil */}
+      <View className="z-10" style={{ paddingTop: insets.top + 10 }}>
         <View className="h-9 flex-row items-center gap-4 px-6">
           <ProgressSegments count={COUNT} index={index} color={colors.foreground} />
           {index === 0 ? (
@@ -92,23 +87,7 @@ export function IntroPager({ onDone, onHaveAccount }: { onDone: () => void; onHa
           ) : null}
         </View>
       </View>
-      <View className="flex-1">
-        <Animated.View key={page} entering={entering} exiting={exiting} className="absolute inset-0 px-6 pt-4">
-          <View className="flex-1 justify-center">
-            {page === "talk" ? <TalkScene /> : page === "roleplay" ? <RoleplayScene /> : <PathScene />}
-          </View>
-          <View className="gap-2 pt-5">
-            {page === "talk" ? <Text className="text-xs font-bold tracking-widest text-brand">{tr.onboarding.intro.eyebrow}</Text> : null}
-            <SlideText
-              title={copy.title}
-              body={copy.body}
-              color={colors.foreground}
-              muted={colors["muted-foreground"]}
-              delay={page === "talk" ? 200 : 300}
-            />
-          </View>
-        </Animated.View>
-      </View>
+      <CameraStage index={index} points={ROUTE} decor={<IntroWorldDecor />} renderStation={(i) => <IntroPage page={PAGES[i]!} />} />
       <View className="px-6 pt-5" style={{ paddingBottom: insets.bottom + 12 }}>
         <CtaButton label={index === COUNT - 1 ? tr.onboarding.finish : tr.common.continue} onPress={() => go(index + 1)} />
       </View>

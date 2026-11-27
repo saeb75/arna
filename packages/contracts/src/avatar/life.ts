@@ -89,7 +89,13 @@ const GAZE_DOWN = 2;
 type Pulse = { at: number; amp: number; roll: number; tau: number };
 type Episode = { at: number; rise: number; hold: number; fall: number; roll: number; nod: number; yaw: number; brow: number; breath: number; gx: number; gy: number };
 
-export function createLife(rand: () => number = Math.random): Life {
+export interface LifeOptions {
+  /** Dinlenme gülümsemesinin tabanı (0..1): tabanı gülümseyen karakter konuşmazken bunun altına inmez */
+  smileBase?: number;
+}
+
+export function createLife(rand: () => number = Math.random, options: LifeOptions = {}): Life {
+  const smileBase = Math.max(0, Math.min(1, options.smileBase ?? 0));
   let t = 0;
   const pick = (lo: number, hi: number) => lo + (hi - lo) * rand();
   const side = () => (rand() < 0.5 ? -1 : 1);
@@ -264,8 +270,8 @@ export function createLife(rand: () => number = Math.random): Life {
       if (wasSpeaking && !speaking) glow = 0.8;
       quiet = speaking ? 0 : quiet + dt;
       glow *= Math.exp(-dt / 2.4);
-      const rest = thinking ? 0 : listening ? 0.45 : 0.2;
-      const smileTo = speaking || quiet < 0.35 ? 0 : Math.min(1, rest + (thinking ? 0 : 0.6 * glow));
+      const rest = smileBase + (1 - smileBase) * (thinking ? 0 : listening ? 0.45 : 0.2);
+      const smileTo = speaking || quiet < 0.35 ? 0 : Math.min(1, rest + (thinking ? 0 : 0.6 * (1 - smileBase) * glow));
       smile = approach(smile, smileTo, smileTo > smile ? 2.4 : speaking ? 18 : 3, dt);
       wasSpeaking = speaking;
 

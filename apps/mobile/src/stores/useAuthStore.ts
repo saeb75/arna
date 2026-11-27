@@ -16,12 +16,12 @@ interface AuthState {
   ready: boolean;
   /** Açılış başarısız (ağ yok, anonim giriş reddedildi) — kök "tekrar dene" gösterir */
   bootError: string | null;
-  /** Giriş/bağlama sürüyor */
+  /** Açılış animasyonu (LaunchSplash) bitti ve söndü — açılış videosu ancak bundan sonra oynar */
+  splashDone: boolean;
+  /** Hesap silme sürüyor */
   busy: boolean;
-  /** Son auth hatasının kodu (tr.auth.errors anahtarı) */
-  error: string | null;
-  /** E-posta bağlandı ama doğrulama bekleniyor */
-  pendingEmail: string | null;
+  /** Süren giriş (Apple / Google) — o düğme spinner, diğeri bekler */
+  signingIn: "apple" | "google" | null;
   set: (p: Partial<Omit<AuthState, "set" | "setSession" | "clear">>) => void;
   setSession: (s: Session | null) => void;
   clear: () => void;
@@ -32,9 +32,9 @@ export const useAuthStore = create<AuthState>((set) => ({
   isAnonymous: false,
   ready: false,
   bootError: null,
+  splashDone: false,
   busy: false,
-  error: null,
-  pendingEmail: null,
+  signingIn: null,
   set: (p) => set(p),
   setSession: (session) => set({ session, isAnonymous: session?.user.is_anonymous === true }),
   clear: () => set({ session: null, isAnonymous: false, ready: false }),

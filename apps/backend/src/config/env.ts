@@ -53,6 +53,12 @@ const envSchema = z.object({
   /** Webhook'un Authorization başlığına yazılan değer (RevenueCat panelinde aynısı) */
   REVENUECAT_WEBHOOK_SECRET: z.string().optional(),
 
+  /**
+   * Expo push erişim belirteci (expo.dev → Access tokens). Yalnız projede "Enhanced
+   * Security for Push Notifications" açıksa ŞART; değilse boş kalabilir.
+   */
+  EXPO_ACCESS_TOKEN: z.string().optional(),
+
   /** Virgülle ayrılmış izinli origin listesi */
   CORS_ORIGINS: z.string().default("http://localhost:6567"),
 

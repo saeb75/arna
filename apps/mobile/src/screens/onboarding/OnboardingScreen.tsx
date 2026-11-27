@@ -12,15 +12,15 @@ import { InterestsStep } from "./InterestsStep";
 import { IntroPager } from "./IntroPager";
 import { LevelStep } from "./LevelStep";
 import { NameStep } from "./NameStep";
-import { NotifyStep } from "./NotifyStep";
 import { OccupationStep } from "./OccupationStep";
 import { PlanStep } from "./PlanStep";
 import { TeacherStep } from "./TeacherStep";
 import { TrackStep } from "./TrackStep";
 import { TutorStep } from "./TutorStep";
+import { WelcomeScreen } from "./WelcomeScreen";
 
 /**
- * İLK AÇILIŞ, baştan sona: tanıtım sayfaları ("Devam" ile) → sorular
+ * İLK AÇILIŞ, baştan sona: açılış videosu (Kai + Lena) → tanıtım sayfaları ("Devam" ile) → sorular
  * (kayan sayfalar + ilerleme) → plan hazırlanıyor → plan →
  * hatırlatıcı → dersler. Adım store'da, cihazda kalıcı.
  */
@@ -48,12 +48,23 @@ export function OnboardingScreen() {
     return () => sub.remove();
   }, [step]);
 
-  if (step === "intro") {
+  if (step === "welcome" || step === "intro") {
+    // Açılış videosu tanıtım sayfalarına çapraz sönerek geçer (koyu → kullanıcının teması)
     return (
-      <IntroPager
-        onDone={() => OnboardingController.next()}
-        onHaveAccount={() => OnboardingController.haveAccount()}
-      />
+      <View className="flex-1 bg-canvas">
+        {step === "welcome" ? (
+          <Animated.View key="welcome" exiting={FadeOut.duration(380)} className="absolute inset-0">
+            <WelcomeScreen onDone={() => OnboardingController.next()} onHaveAccount={() => OnboardingController.haveAccount()} />
+          </Animated.View>
+        ) : (
+          <Animated.View key="intro" entering={FadeIn.duration(420)} className="absolute inset-0">
+            <IntroPager
+              onDone={() => OnboardingController.next()}
+              onHaveAccount={() => OnboardingController.haveAccount()}
+            />
+          </Animated.View>
+        )}
+      </View>
     );
   }
 
@@ -92,10 +103,9 @@ export function OnboardingScreen() {
           <GoalStep shell={shell} />
         ) : step === "building" ? (
           <BuildingStep />
-        ) : step === "plan" ? (
-          <PlanStep />
         ) : (
-          <NotifyStep />
+          // "plan" — eski sürümden kalıcı taslakta "notify" adımı kalmışsa da plan gösterilir
+          <PlanStep />
         )}
       </Animated.View>
     </View>

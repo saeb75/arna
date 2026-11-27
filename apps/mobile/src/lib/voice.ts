@@ -279,7 +279,14 @@ export const VoiceService = {
       playsInSilentMode: true, // iOS sessiz anahtarında da ders sesi çalsın
       allowsRecording: false,
     });
-    await AudioModule.requestRecordingPermissionsAsync();
+    // Mikrofon izni BURADA SORULMAZ: önce yapay zekâ onay sheet'i (AiConsentController)
+    // açıklar ve izni o sorar; ders ekranı açılır açılmaz iOS penceresi çıkmasın.
+    // İzin yine yoksa ilk kayıtta startRecording sorar.
+  },
+
+  /** Mikrofon iznini sor (onay sheet'inin "Kabul et" adımı); reddedilse de akış sürer. */
+  async requestMicPermission(): Promise<void> {
+    await AudioModule.requestRecordingPermissionsAsync().catch(() => undefined);
   },
 
   /**

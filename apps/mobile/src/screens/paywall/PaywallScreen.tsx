@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Pressable, ScrollView, Text, useWindowDimensions, View } from "react-native";
 import Animated, { FadeIn } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Brain, Infinity as InfinityIcon, MessageSquareQuote, Drama, X } from "lucide-react-native";
+import { Drama, Layers, Mic, Route, X } from "lucide-react-native";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { RoundIconButton } from "../../components/ui/RoundIconButton";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
@@ -19,12 +19,13 @@ import { PaywallHero } from "./PaywallHero";
 import { ctaLabel, planNote, planTitle, termsLine } from "./planText";
 import { PlanRow } from "./PlanRow";
 
-const FEATURE_ICONS = [InfinityIcon, Drama, Brain, MessageSquareQuote];
+const FEATURE_ICONS = [Layers, Mic, Drama, Route];
 
 /**
- * GlotMate Pro: kart yelpazesi, Pro'nun açtıkları, offering planları (mağaza
- * fiyatlarıyla; deneme yalnız bu Apple ID'ye vaat edilebiliyorsa), nefes alan
- * tek eylem, mağaza şartları ve bağlantılar. Kotadan açıldıysa başlık bunu söyler.
+ * GlotMate Pro (GlotCast paywall'ının birebir düzeni): kart yelpazesi + seviye hapları,
+ * Pro'nun açtıkları (her seviyenin ilk dersi dışındaki TÜM dersler — 26 Kas 2026),
+ * offering planları (mağaza fiyatlarıyla; deneme yalnız bu Apple ID'ye vaat
+ * edilebiliyorsa), nefes alan tek eylem, mağaza şartları ve bağlantılar.
  */
 export function PaywallScreen({ source }: { source: PaywallSource }) {
   const colors = useThemeColors();

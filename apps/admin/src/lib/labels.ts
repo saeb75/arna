@@ -154,6 +154,7 @@ const ERROR_LABEL: Record<string, string> = {
   locale_failed: "Language pack generation failed (lint failed on both attempts).",
   generation_failed: "Generation failed — see the layer card for the report.",
   http_429: "Too many requests — wait a minute.",
+  expo_unavailable: "Could not reach the Expo push service.",
   http_502: "The generation service returned an error.",
 };
 

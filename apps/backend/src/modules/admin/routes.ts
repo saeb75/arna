@@ -7,6 +7,7 @@ import {
   adminOverviewQuerySchema,
   adminPageQuerySchema,
   adminProGrantBodySchema,
+  adminPushSendBodySchema,
   adminRoleplayCreateBodySchema,
   adminRoleplaySpecBodySchema,
   adminSessionsQuerySchema,
@@ -46,6 +47,7 @@ import {
 import { getAdminSessionDetail, getAdminSessions } from "./sessions.js";
 import { createTutor, listAdminTutors, TutorAdminError, updateTutor } from "./tutors.js";
 import { sampleLine } from "../tutor/routes.js";
+import { PushError, pushStats, sendPush } from "../push/service.js";
 import {
   AdminActionError,
   generateLocale,
@@ -335,6 +337,24 @@ export default async function adminRoutes(app: FastifyInstance) {
       return sendActionError(reply, err);
     }
   });
+
+  // --- Push bildirimleri (elle duyuru) --------------------------------------
+  app.get("/admin/push/stats", { preHandler: app.requireAdmin }, async () => await pushStats());
+
+  app.post(
+    "/admin/push/send",
+    { preHandler: app.requireAdmin, config: perUser(10) },
+    async (request, reply) => {
+      const body = adminPushSendBodySchema.safeParse(request.body);
+      if (!body.success) return reply.code(400).send({ error: "invalid_input" });
+      try {
+        return await sendPush(body.data.target, { title: body.data.title, body: body.data.body });
+      } catch (err) {
+        if (err instanceof PushError) return reply.code(502).send({ error: err.code });
+        throw err;
+      }
+    },
+  );
 
   // --- Oturumlar (salt okunur; bug avı) --------------------------------------
   app.get("/admin/sessions", { preHandler: app.requireAdmin }, async (request, reply) => {

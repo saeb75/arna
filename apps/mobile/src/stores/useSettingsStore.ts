@@ -17,6 +17,17 @@ interface SettingsState {
   reminderOn: boolean;
   /** "HH:MM", yerel saat */
   reminderTime: string;
+  /** Test/demo: profil olsa da her açılışta onboarding gösterilir (bitince profil güncellenir) */
+  alwaysOnboarding: boolean;
+  /**
+   * Yapay zekâ veri paylaşımı onayının zamanı (ISO) — App Store 5.1.2(i): ses ve
+   * metin üçüncü taraf yapay zekâya gitmeden ÖNCE açık izin. null = henüz yok.
+   */
+  aiConsentAt: string | null;
+  /** İlk giriş turu (ana ekranda bugünkü ders kartı) görüldü — kurulum başına bir kez */
+  journeyTourSeen: boolean;
+  /** Onay sheet'i kabul edilince sürecek eylem (ders/rol yapma başlat) — KALICI DEĞİL */
+  afterConsent: (() => void) | null;
   hydrated: boolean;
   set: (p: Partial<Omit<SettingsState, "set" | "hydrated">>) => void;
 }
@@ -27,13 +38,24 @@ export const useSettingsStore = create<SettingsState>()(
       scheme: "system",
       reminderOn: false,
       reminderTime: "20:00",
+      alwaysOnboarding: false,
+      aiConsentAt: null,
+      journeyTourSeen: false,
+      afterConsent: null,
       hydrated: false,
       set: (p) => set(p),
     }),
     {
       name: "settings",
       storage: createJSONStorage(() => AsyncStorage),
-      partialize: ({ scheme, reminderOn, reminderTime }) => ({ scheme, reminderOn, reminderTime }),
+      partialize: ({ scheme, reminderOn, reminderTime, alwaysOnboarding, aiConsentAt, journeyTourSeen }) => ({
+        scheme,
+        reminderOn,
+        reminderTime,
+        alwaysOnboarding,
+        aiConsentAt,
+        journeyTourSeen,
+      }),
       onRehydrateStorage: () => () => useSettingsStore.setState({ hydrated: true }),
     },
   ),

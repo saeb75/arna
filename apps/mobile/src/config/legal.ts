@@ -3,8 +3,8 @@
  * ikisini de ister. Alan adı henüz kesinleşmediyse EAS env ile ezilir.
  */
 export const LEGAL = {
-  terms: process.env.EXPO_PUBLIC_TERMS_URL ?? "https://glotmate.com/terms",
-  privacy: process.env.EXPO_PUBLIC_PRIVACY_URL ?? "https://glotmate.com/privacy",
+  terms: process.env.EXPO_PUBLIC_TERMS_URL ?? "https://glotmate.imtiyaz.io/terms",
+  privacy: process.env.EXPO_PUBLIC_PRIVACY_URL ?? "https://glotmate.imtiyaz.io/privacy",
 } as const;
 
 /** Destek adresi */

@@ -184,6 +184,14 @@ paths:
       responses:
         "200": { description: "MeStats (contracts `meStatsSchema`)" }
 
+  /v1/me/push-token:
+    put:
+      tags: [Hesap]
+      summary: Expo push token'ını kaydet (bildirim izni varsa her açılışta)
+      description: "Gövde `{ token, platform, appVersion? }` (contracts `pushTokenBodySchema`). Token cihazındır; başka hesaptaysa bu kullanıcıya geçer. 30/saat."
+      responses:
+        "200": { description: "{ ok: true }" }
+
   /v1/me/entitlement/refresh:
     post:
       tags: [Abonelik]
@@ -311,6 +319,21 @@ paths:
         - { name: days, in: query, schema: { type: integer, enum: [7, 30, 90], default: 30 } }
       responses:
         "200": { description: "contracts `adminOverviewSchema`" }
+
+  /v1/admin/push/stats:
+    get:
+      tags: [Admin]
+      summary: Etkin push cihazı / kullanıcı sayısı
+      responses:
+        "200": { description: "contracts `adminPushStatsSchema`" }
+
+  /v1/admin/push/send:
+    post:
+      tags: [Admin]
+      summary: Elle push duyurusu (herkese ya da tek kullanıcıya)
+      description: "Gövde contracts `adminPushSendBodySchema`. 502 expo_unavailable. 10/dk."
+      responses:
+        "200": { description: "contracts `adminPushSendResponseSchema`" }
 
   /v1/admin/roleplays:
     get:

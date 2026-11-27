@@ -13,7 +13,7 @@ import { ProController } from "./ProController";
 import { ToastController } from "./ToastController";
 
 /** Paywall'ın açıldığı yer — ekran başlığı ve analitik için */
-export type PaywallSource = "onboarding" | "home" | "profile";
+export type PaywallSource = "onboarding" | "home" | "profile" | "lesson";
 
 /** Gösterilen planların mağaza nesneleri (satın alma bunları ister) */
 let offered: PurchasesPackage[] = [];
@@ -50,6 +50,11 @@ export class PaywallController {
       closedWaiters.push(resolve);
       this.open(source);
     });
+  }
+
+  /** Paywall ekranda (üstüne başka sheet açılmasın) */
+  static get showing(): boolean {
+    return open;
   }
 
   /** Ekran takıldı/söküldü — üst üste açılma koruması gerçek ekranı izler */

@@ -9,7 +9,7 @@ export interface SpriteAssetSet {
   eyesOpen: number;
   eyes: Record<"L" | "R", { iris: number; shadow: number; frame: number; /** [x, y, w, h] tuval pikseli */ frameRect: [number, number, number, number] }>;
   /** katmanlı beden (rig.layers kutularıyla) — yoksa portre bütün salınır */
-  layers?: { bg: number; neck: number; head: number; body: number };
+  layers?: { bg: number; neck?: number; head: number; body: number };
   /** ağız şekil ızgarası (rig.mouth.grid) — varsa ağız yığını bundan çizilir */
   grid?: number;
   /** ifade yamaları (rig.expr kutularıyla) — yoksa o ifade çizilmez */
@@ -46,6 +46,9 @@ export const SPRITE_ASSETS: Partial<Record<AvatarId, SpriteAssetSet>> = {
       L: { iris: require("../../assets/avatars/lena/iris_L.png"), shadow: require("../../assets/avatars/lena/lidshadow_L.png"), frame: require("../../assets/avatars/lena/eyeframe_L.png"), frameRect: [381, 310, 110, 75] },
       R: { iris: require("../../assets/avatars/lena/iris_R.png"), shadow: require("../../assets/avatars/lena/lidshadow_R.png"), frame: require("../../assets/avatars/lena/eyeframe_R.png"), frameRect: [557, 308, 104, 75] },
     },
+    layers: { bg: require("../../assets/avatars/lena/layer_bg.jpg"), head: require("../../assets/avatars/lena/layer_head.webp"), body: require("../../assets/avatars/lena/layer_body.webp") },
+    grid: require("../../assets/avatars/lena/mouth_grid.webp"),
+    expr: { brow: require("../../assets/avatars/lena/expr_brow.webp"), lids: require("../../assets/avatars/lena/expr_lids.webp"), smile: require("../../assets/avatars/lena/expr_smile.webp") },
   },
   theo: {
     base: require("../../assets/avatars/theo/portrait_base.jpg"),

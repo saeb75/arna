@@ -1,9 +1,11 @@
 import type { AuthError, Session } from "@supabase/supabase-js";
+import { Alert } from "react-native";
 import { router } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { tr } from "../i18n/tr";
 import { supabase } from "../lib/supabase";
 import { AppleAuthService } from "../services/AppleAuthService";
+import { GoogleAuthService } from "../services/GoogleAuthService";
 import { HapticsService } from "../services/HapticsService";
 import { useAuthStore } from "../stores/useAuthStore";
 import { useCurriculumStore } from "../stores/useCurriculumStore";
@@ -13,6 +15,7 @@ import { useRoleplayStore } from "../stores/useRoleplayStore";
 import { AttributionController } from "./AttributionController";
 import { MeController } from "./MeController";
 import { NotificationController } from "./NotificationController";
+import { PushController } from "./PushController";
 import { ProController } from "./ProController";
 import { ToastController } from "./ToastController";
 
@@ -20,24 +23,41 @@ import { ToastController } from "./ToastController";
  * AUTH + AÇILIŞ — stateless class, tüm durum useAuthStore'da.
  *
  * MİSAFİR ÖNCE (12 Eki 2026 kararı): ilk açılışta Supabase ANONİM oturumu
- * açılır; onboarding, paywall ve dersler hesapsız çalışır. "İlerlemeni kaydet"
- * AYNI kullanıcıyı kalıcı yapar (e-posta: `updateUser`, Apple: `linkIdentity`)
- * — kimlik değişmediği için ilerleme ve satın alma (RevenueCat müşteri kimliği
- * = Supabase kimliği) olduğu gibi taşınır. Mevcut hesaba GİRMEK ise kimliği
- * değiştirir: misafir ilerlemesi geride kalır (ekran önce uyarır).
+ * açılır; onboarding ve dersler hesapsız çalışır.
+ *
+ * GİRİŞ = GlotCast deseni (26 Kas 2026, kullanıcı kararı): tek sheet, Apple
+ * (iOS) + Google + "Şimdi değil"; e-posta/şifre YOK. Sağlayıcının ID belirteci
+ * önce misafire BAĞLANIR (`linkIdentity`) — yeni hesapta kimlik değişmez,
+ * ilerleme, hafıza ve satın alma (RevenueCat müşteri kimliği = Supabase kimliği)
+ * olduğu gibi kalır. Bu Apple/Google hesabı zaten bir GlotMate hesabıysa bağlama
+ * reddedilir ve o hesaba GİRİLİR (`signInWithIdToken`): kimlik değişir, misafir
+ * ilerlemesi varsa önce sorulur. (GlotCast her girişte yeni kullanıcı açıp
+ * misafir verisini sunucuda taşıyor; bizde bağlama bunu gereksiz kılıyor.)
  */
 
-let listening = false;
+export type SignInProvider = "apple" | "google";
 
-/** Supabase hata kodu → tr.auth.errors anahtarı */
-function codeOf(error: AuthError | Error | null | undefined): string {
+/** Sağlayıcı adları (marka — çevrilmez) */
+const PROVIDER_NAME: Record<SignInProvider, string> = { apple: "Apple", google: "Google" };
+
+let listening = false;
+/** Giriş sheet'inin kapanmasını bekleyenler (`openLoginUntilClosed` — onboarding adımı) */
+let loginWaiters: (() => void)[] = [];
+
+/** Bağlama "bu kimlik zaten bir hesabın" diye reddedildi → o hesaba giriş yapılır */
+function belongsToAnotherAccount(error: AuthError | Error | null | undefined): boolean {
   const code = (error as AuthError | undefined)?.code ?? "";
-  if (code === "invalid_credentials") return "invalid_credentials";
-  if (code === "email_exists" || code === "user_already_exists") return "email_exists";
-  if (code === "identity_already_exists") return "identity_already_exists";
-  if (code === "weak_password") return "weak_password";
-  if (code === "email_address_invalid" || code === "validation_failed") return "invalid_email";
-  return "generic";
+  return code === "identity_already_exists" || code === "email_exists" || code === "user_already_exists";
+}
+
+/** "Misafir ilerlemen bu cihazda kalacak, yine de hesaba geç?" — true = geç */
+function confirmSwitch(): Promise<boolean> {
+  return new Promise((resolve) => {
+    Alert.alert(tr.auth.loseGuestTitle, tr.auth.loseGuestBody, [
+      { text: tr.common.cancel, style: "cancel", onPress: () => resolve(false) },
+      { text: tr.auth.loseGuestConfirm, style: "destructive", onPress: () => resolve(true) },
+    ], { cancelable: true, onDismiss: () => resolve(false) });
+  });
 }
 
 export class AuthController {
@@ -67,12 +87,19 @@ export class AuthController {
         void MeController.syncTimezone();
         void NotificationController.resync();
       }
+      // Bildirim izni varsa push token'ı bu kullanıcıya yazılır (izin sormaz)
+      void PushController.register();
       this.store().set({ ready: true });
     } catch (err) {
       this.store().set({ bootError: (err as Error).message || "boot_failed" });
     } finally {
       void SplashScreen.hideAsync().catch(() => undefined);
     }
+  }
+
+  /** Açılış animasyonu söndü: altındaki ekran (açılış videosu) artık başlayabilir */
+  static splashFinished(): void {
+    this.store().set({ splashDone: true });
   }
 
   private static listen(): void {
@@ -93,6 +120,7 @@ export class AuthController {
       await ProController.identify(session.user.id);
       await MeController.load();
       if (useMeStore.getState().me?.profile) useOnboardingStore.getState().reset();
+      void PushController.register();
       this.store().set({ ready: true });
     } else {
       await this.boot();
@@ -101,77 +129,68 @@ export class AuthController {
     router.replace("/");
   }
 
-  // --- mevcut hesaba giriş ----------------------------------------------------
+  // --- giriş (Apple / Google) ------------------------------------------------
 
-  static async signInEmail(email: string, password: string): Promise<void> {
-    this.store().set({ busy: true, error: null });
-    try {
-      const { data, error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
-      if (error || !data.session) return this.store().set({ error: codeOf(error) });
-      AttributionController.signedIn("email", false);
-      HapticsService.success();
-      await this.restart(data.session);
-      ToastController.success(tr.auth.signedIn);
-    } finally {
-      this.store().set({ busy: false });
-    }
+  /** Giriş sheet'i bir ADIM olarak (onboarding, paywall'dan sonra): kapanınca çözülür */
+  static openLoginUntilClosed(reason: "onboarding"): Promise<void> {
+    return new Promise((resolve) => {
+      loginWaiters.push(resolve);
+      // Paywall'ın (tam ekran modal) kapanış geçişi bitsin — üst üste geçiş sheet'i yutabiliyor
+      setTimeout(() => router.push({ pathname: "/auth/login", params: { reason } }), 450);
+    });
   }
 
-  static async signInApple(): Promise<void> {
-    this.store().set({ busy: true, error: null });
-    try {
-      const apple = await AppleAuthService.signIn();
-      if (!apple) return;
-      const { data, error } = await supabase.auth.signInWithIdToken({ provider: "apple", token: apple.token });
-      if (error || !data.session) return this.store().set({ error: codeOf(error) });
-      AttributionController.signedIn("apple", false);
-      HapticsService.success();
-      await this.restart(data.session);
-      ToastController.success(tr.auth.signedIn);
-    } catch {
-      this.store().set({ error: "generic" });
-    } finally {
-      this.store().set({ busy: false });
-    }
+  /** Giriş sheet'i söküldü (girildi, "Şimdi değil" ya da kaydırıp kapatıldı) */
+  static loginClosed(): void {
+    const waiters = loginWaiters;
+    loginWaiters = [];
+    waiters.forEach((w) => w());
   }
 
-  // --- misafiri kalıcı yapma (AYNI kullanıcı) ----------------------------------
+  /** Bu cihazda Apple girişi var mı (iOS) */
+  static appleAvailable(): Promise<boolean> {
+    return AppleAuthService.available();
+  }
+
+  /** Bu build'de Google girişi ayarlı mı (client id'ler env'de) */
+  static get googleAvailable(): boolean {
+    return GoogleAuthService.available;
+  }
 
   /**
-   * E-posta + şifre bağla. Anonim kullanıcıda ikisi TEK çağrıda gider (Supabase
-   * şifreyi ancak e-postayla birlikte kabul eder). "Confirm email" açıksa e-posta
-   * doğrulanana kadar `new_email` bekler — ekran "e-postanı kontrol et" der.
+   * Apple ya da Google: telefonun kendi sheet'i → ID belirteci → misafire bağla;
+   * kimlik başka hesabınsa o hesaba gir. Vazgeçmek sessizdir, hata toast'tır.
    */
-  static async linkEmail(email: string, password: string): Promise<void> {
-    this.store().set({ busy: true, error: null, pendingEmail: null });
+  static async signInWith(provider: SignInProvider): Promise<void> {
+    if (this.store().signingIn) return;
+    this.store().set({ signingIn: provider });
     try {
-      const { data, error } = await supabase.auth.updateUser({ email: email.trim(), password });
-      if (error) return this.store().set({ error: codeOf(error) });
-      if (data.user?.email && !data.user.is_anonymous) {
-        AttributionController.signedIn("email", true);
-        await this.afterLink();
-      } else {
-        this.store().set({ pendingEmail: email.trim() });
-      }
-    } finally {
-      this.store().set({ busy: false });
-    }
-  }
+      const credential = provider === "google" ? await GoogleAuthService.signIn() : await AppleAuthService.signIn();
+      if (!credential) return;
 
-  /** Apple kimliğini bu misafire bağla (Supabase "Manual linking" açık olmalı) */
-  static async linkApple(): Promise<void> {
-    this.store().set({ busy: true, error: null });
-    try {
-      const apple = await AppleAuthService.signIn();
-      if (!apple) return;
-      const { error } = await supabase.auth.linkIdentity({ provider: "apple", token: apple.token });
-      if (error) return this.store().set({ error: codeOf(error) });
-      AttributionController.signedIn("apple", true);
-      await this.afterLink();
-    } catch {
-      this.store().set({ error: "generic" });
+      if (this.store().isAnonymous) {
+        const { error } = await supabase.auth.linkIdentity({ provider, token: credential.token });
+        if (!error) {
+          AttributionController.signedIn(provider, true);
+          await this.afterLink();
+          return;
+        }
+        if (!belongsToAnotherAccount(error)) throw error;
+        // Hesap zaten var: misafirin ilerlemesi varsa geride kalacağı sorulur
+        if (useMeStore.getState().me?.profile && !(await confirmSwitch())) return;
+      }
+
+      const { data, error } = await supabase.auth.signInWithIdToken({ provider, token: credential.token });
+      if (error || !data.session) throw error ?? new Error("no_session");
+      AttributionController.signedIn(provider, false);
+      HapticsService.success();
+      await this.restart(data.session);
+      ToastController.success(tr.auth.signedIn);
+    } catch (err) {
+      if (__DEV__) console.warn(`[auth] ${provider} sign-in failed`, err);
+      ToastController.error(tr.auth.failed(PROVIDER_NAME[provider]));
     } finally {
-      this.store().set({ busy: false });
+      this.store().set({ signingIn: null });
     }
   }
 
@@ -183,15 +202,6 @@ export class AuthController {
     HapticsService.success();
     if (router.canGoBack()) router.back();
     ToastController.success(tr.auth.linked);
-  }
-
-  /** Doğrulama bağlantısına tıklandıktan sonra: oturumu tazele, kalıcı mı bak */
-  static async checkVerified(): Promise<void> {
-    const { data } = await supabase.auth.refreshSession();
-    if (data.session && !data.session.user.is_anonymous) {
-      this.store().set({ pendingEmail: null });
-      await this.afterLink();
-    }
   }
 
   /**
@@ -218,15 +228,12 @@ export class AuthController {
     return this.recovering;
   }
 
-  static clearError(): void {
-    this.store().set({ error: null });
-  }
-
   // --- çıkış ve silme ----------------------------------------------------------
 
   /** Çıkış: kalıcı hesap kapanır; uygulama yeni bir misafirle onboarding'e döner */
   static async signOut(): Promise<void> {
     await supabase.auth.signOut().catch(() => undefined);
+    await GoogleAuthService.signOut();
     await ProController.forget();
     useOnboardingStore.getState().reset();
     this.store().clear();

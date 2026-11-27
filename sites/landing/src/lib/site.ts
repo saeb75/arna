@@ -6,11 +6,11 @@ export const siteConfig = {
   description:
     "Learn English by talking with an AI tutor: short daily lessons at your level, real-life role plays, and feedback on what you say.",
   /** Set NEXT_PUBLIC_SITE_URL where the site is served from another address. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://glotmate.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://glotmate.imtiyaz.io",
   contactEmail: "saeb@imtiyaz.io",
   supportEmail: "saeb@imtiyaz.io",
   copyrightHolder: "GlotMate",
-  effectiveDate: "November 14, 2026",
+  effectiveDate: "November 26, 2026",
 };
 
 export type SiteConfig = typeof siteConfig;

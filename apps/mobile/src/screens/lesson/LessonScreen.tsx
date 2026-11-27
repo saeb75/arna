@@ -10,6 +10,7 @@ import { WordCard } from "../../components/shared/WordCard";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { LoadFailed } from "../../components/ui/LoadFailed";
 import { Skeleton } from "../../components/ui/Skeleton";
+import { AiConsentController } from "../../controllers/AiConsentController";
 import { LessonSessionController } from "../../controllers/LessonSessionController";
 import { NotebookController } from "../../controllers/NotebookController";
 import { tr } from "../../i18n/tr";
@@ -109,9 +110,10 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
         tutorName={tutorName}
         hasResume={!!resume}
         busy={busy}
-        onStart={() => void LessonSessionController.start()}
-        onResume={() => LessonSessionController.resume()}
-        onRestart={() => void LessonSessionController.restart()}
+        // İlk başlangıçta yapay zekâ + mikrofon onayı (bir kez) — AiConsentController
+        onStart={() => AiConsentController.ensure(() => void LessonSessionController.start())}
+        onResume={() => AiConsentController.ensure(() => LessonSessionController.resume())}
+        onRestart={() => AiConsentController.ensure(() => void LessonSessionController.restart())}
       />
     );
   }

@@ -29,8 +29,9 @@ export function RootStack() {
       <Stack.Screen name="notebook/mistakes" />
       <Stack.Screen name="notebook/words" />
       <Stack.Screen name="roleplay/[slug]/play" options={{ gestureEnabled: false, animation: "fade" }} />
-      <Stack.Screen name="auth/login" options={{ ...sheet([0.75, 0.95]), contentStyle: { backgroundColor: colors.canvas } }} />
-      <Stack.Screen name="auth/save-progress" options={{ ...sheet([0.8, 0.95]), contentStyle: { backgroundColor: colors.canvas } }} />
+      <Stack.Screen name="ai-consent" options={{ ...sheet(), contentStyle: { backgroundColor: colors.canvas } }} />
+      <Stack.Screen name="auth/login" options={{ ...sheet(), contentStyle: { backgroundColor: colors.canvas } }} />
+      <Stack.Screen name="notify-prompt" options={{ ...sheet(), contentStyle: { backgroundColor: colors.canvas } }} />
       <Stack.Screen name="settings/level" options={{ ...sheet([0.85]), contentStyle: { backgroundColor: colors.canvas } }} />
       <Stack.Screen name="settings/track" options={{ ...sheet([0.75]), contentStyle: { backgroundColor: colors.canvas } }} />
       <Stack.Screen name="settings/teacher" options={{ ...sheet([0.85]), contentStyle: { backgroundColor: colors.canvas } }} />

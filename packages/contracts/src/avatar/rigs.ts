@@ -13,7 +13,7 @@
 // görselinden türetildi: ~/Desktop/imtiyaz/raven-avatar/scripts; Kai/Lena/Theo hattı
 // ~/Desktop/imtiyaz/sprite-avatar/scripts.
 import type { AvatarId } from "../avatars.js";
-import { KAI_ATLAS, KAI_EXPR, KAI_EYES, KAI_GRID, LENA_ATLAS, LENA_EYES, RAVEN_ATLAS, RAVEN_EYES, THEO_ATLAS, THEO_EYES } from "./rigData.js";
+import { KAI_ATLAS, KAI_EXPR, KAI_EYES, KAI_GRID, LENA_ATLAS, LENA_EXPR, LENA_EYES, LENA_GRID, LENA_LAYERS, RAVEN_ATLAS, RAVEN_EYES, THEO_ATLAS, THEO_EYES } from "./rigData.js";
 
 /** Timeline şekil ailesi — "F" (f/v: üst dişler alt dudakta) atlasında FV pozu olmayan rig'de yayvana düşer */
 export type MouthShape = "REST" | "M" | "A" | "E" | "O" | "talk" | "smile" | "F";
@@ -90,8 +90,18 @@ export interface SpriteRigGeometry {
    * baş + gövde olarak ayrılmış. Varsa native çizici bunları AYRI oynatır — baş boyundan döner,
    * gövde nefesle kalkar, arka plan yerinde kalır (yüz ağı olmadan derinlik). Yoksa portre bütün
    * olarak salınır. Dosyalar: layer_bg.jpg, layer_neck/head/body.webp.
+   * İki düzen: (vars.) gövde başın ÜSTÜNDE — ek yeri yakanın arkasında, baş ile arka plan arasını
+   * `neck` altlığı doldurur (Kai). `headOnTop`: baş ÜSTTE — yakası açık, saçı omuza inen karakter
+   * (Lena): dikiş çene hattını izler ve yanlarda saçın içinden geçer, gövde katmanı başın altında
+   * boyun teniyle doldurulmuştur, `neck` yoktur. Hat: sprite-avatars/pipeline/layers_split.py.
    */
-  layers?: { head: number[]; body: number[]; neck: number[] };
+  layers?: { head: number[]; body: number[]; neck?: number[]; headOnTop?: boolean };
+  /**
+   * Dinlenme gülümsemesinin tabanı (0..1, vars. 0): taban görseli gülümseyen karakterde konuşmazken
+   * gülümseme bu değerin altına düşmez (life.ts `smileBase`). Ağız ızgarasının kapalı ucu nötr poz
+   * olduğunda (mouth_grid `closed`) gülümseme `expr.smile` yamasıyla tabana geri döner.
+   */
+  smileBase?: number;
   /**
    * İfade yamaları (ops.): `brow` kaş kaldırma (taban görselin akışla bükülmüş kareleri —
    * göz katmanına dokunmaz), `lids` göz kırpmanın ara kareleri (açık → yarı → kapalı; yoksa
@@ -251,8 +261,17 @@ const LENA: SpriteRigGeometry = {
   height: 1024,
   scleraRect: [349, 294, 339, 118],
   eyes: eyesOf(LENA_EYES),
-  mouth: { file: "mouth_atlas.webp", ...LENA_ATLAS },
+  mouth: { file: "mouth_atlas.webp", ...LENA_ATLAS, grid: LENA_GRID },
   focus: { x: 0.5, y: 0.4 },
+  // Kai düzeyine getirme (17 Kas 2026): (1) AĞIZ — taban gülümsüyor ama konuşma pozları nötr dar
+  // ağız: her hece kapanışında ağız gülümseme genişliğine sıçrıyordu. Izgaranın kapalı ucu nötr
+  // kapalı poz (M); gülümseme konuşmazken `expr.smile` ile döner (M → taban kareleri), en az
+  // `smileBase` kadar. (2) İFADE — kaş ve yarı kapalı göz Gemini ile tabandan üretildi.
+  // (3) KATMAN — baş üstte: saç omzun önünde ve yaka açık olduğu için Kai'nin "gövde üstte" düzeni
+  // tutmaz; dikiş çene hattı + saçın içi (characters/lena/layers.json).
+  expr: LENA_EXPR,
+  smileBase: 0.4,
+  layers: { ...LENA_LAYERS, headOnTop: true },
   // o50/o75 Kai'ninkinden çok daha açık (çene iner, dil görünür): Praktika ölçüsünde o50 öncesinde kalır
   mouthAmplitude: 0.7,
   // O pozu belirgin öne büzülmüş: eksenin yarısında durur. Kısmi saydamlık çift dudak izi bıraktığı

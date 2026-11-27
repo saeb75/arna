@@ -1,6 +1,7 @@
 import { Pressable, Text, View } from "react-native";
 import Animated, { ZoomIn } from "react-native-reanimated";
 import { router } from "expo-router";
+import { CurriculumController } from "../../controllers/CurriculumController";
 import { ChevronRight, HeartCrack, Trophy } from "lucide-react-native";
 import { Button } from "../../components/ui/Button";
 import { CountUp } from "../../components/ui/CountUp";
@@ -59,7 +60,7 @@ export function CheckpointResult({ unitIndex, passed, score, total, weakLessonId
         <Animated.View entering={enter(4)} className="gap-1 rounded-3xl border border-border bg-card p-2">
           <Text className="px-2 pb-1 pt-2 text-sm font-semibold text-muted-foreground">{tr.checkpoint.review}</Text>
           {weakLessonIds.map((id) => (
-            <Pressable key={id} onPress={() => router.replace(`/lesson/${id}`)} className="flex-row items-center gap-2 rounded-2xl px-2 py-3 active:bg-muted">
+            <Pressable key={id} onPress={() => CurriculumController.openLesson(id, { replace: true })} className="flex-row items-center gap-2 rounded-2xl px-2 py-3 active:bg-muted">
               <Text className="flex-1 text-base font-medium text-foreground">{readable(id)}</Text>
               <ChevronRight color={colors["muted-foreground"]} size={18} />
             </Pressable>

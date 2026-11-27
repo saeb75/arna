@@ -4,6 +4,7 @@ import { db, sql } from "../../db/client.js";
 import {
   answerReviews,
   lessonCores,
+  pushTokens,
   savedWords,
   lessonLocales,
   lessonProgress,
@@ -148,6 +149,7 @@ export async function deleteAccount(userId: string): Promise<void> {
     await tx.delete(sessions).where(eq(sessions.userId, userId));
     await tx.delete(answerReviews).where(eq(answerReviews.userId, userId));
     await tx.delete(savedWords).where(eq(savedWords.userId, userId));
+    await tx.delete(pushTokens).where(eq(pushTokens.userId, userId));
     await tx.delete(sessionSummaries).where(eq(sessionSummaries.userId, userId));
     await tx.delete(memories).where(eq(memories.userId, userId));
     await tx.delete(lessonProgress).where(eq(lessonProgress.userId, userId));

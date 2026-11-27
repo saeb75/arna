@@ -2,7 +2,7 @@
   "expo": {
     "name": "GlotMate",
     "slug": "glotmate",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "orientation": "portrait",
     "icon": "./assets/brand/icon.png",
     "scheme": "glotmate",
@@ -48,13 +48,13 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/brand/splash-mark.png",
+          "image": "./assets/brand/splash-blank.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#f8f6f4",
           "dark": {
             "backgroundColor": "#140e0b",
-            "image": "./assets/brand/splash-mark.png"
+            "image": "./assets/brand/splash-blank.png"
           }
         }
       ],
@@ -77,7 +77,14 @@
           "userTrackingPermission": "This lets us measure which ads bring people to GlotMate. Your lessons work the same either way."
         }
       ],
-      "react-native-appsflyer"
+      "react-native-appsflyer",
+      "expo-video",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.636138271972-1jhskqs14l0frsnd1s934i6cpenvv4hs"
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

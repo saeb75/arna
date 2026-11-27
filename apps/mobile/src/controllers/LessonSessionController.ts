@@ -23,6 +23,7 @@ import { useMeStore } from "../stores/useMeStore";
 import { VoiceService } from "../lib/voice";
 import { LessonDrillController } from "./LessonDrillController";
 import { LessonSync } from "./LessonSync";
+import { NotificationController } from "./NotificationController";
 import {
   useLessonSessionStore,
   type Awaiting,
@@ -522,6 +523,8 @@ export class LessonSessionController {
     if (sessionId) await api.post(`/v1/sessions/${sessionId}/end`, {}).catch(() => undefined);
     if (catalogLessonId) AttributionController.lessonCompleted(catalogLessonId);
     router.back();
+    // Ders bitti: bildirim izni yoksa ön soru (ders ekranı kapandıktan sonra açılır)
+    void NotificationController.maybeAsk("lesson");
   }
 
   // --- beat makinesi ----------------------------------------------------------

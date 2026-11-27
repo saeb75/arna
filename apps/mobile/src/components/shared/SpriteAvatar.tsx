@@ -59,6 +59,8 @@ import { SpriteTile } from "./SpriteTile";
  * aktarma), baş boyun noktasıyla taşınır. BAŞIN BOYUTU DEĞİŞMEZ (ölçekle baş eğimi denendi:
  * "kafası küçülüp büyüyor" — reddedildi). Gövde genliği kutu ölçeğiyle büyür (`motionGain`):
  * ders kartında eski 1 px'lik nefes ekranda yarım pikselin altındaydı ("resim gibi duruyor").
+ * İki katman düzeni: gövde üstte (Kai — ek yeri yakanın arkasında) ya da baş üstte
+ * (`rig.layers.headOnTop`, Lena — açık yaka + omuza inen saç: dikiş çene hattı ve saçın içi).
  * Katmansız rig'de portre BÜTÜN olarak küçük salınım + ölçülü eğme/sallama alır.
  *
  * Kare döngüsü JS thread'inde (requestAnimationFrame) saf hesap yapar ve yalnız
@@ -146,6 +148,8 @@ export function SpriteAvatar({
   /** Hareket çarpanı (kutu ölçeğinden) — kare döngüsü okur; kutu değişince döngü yeniden kurulmaz */
   const gainRef = useRef(1);
   const layered = !!(rig.layers && assets.layers);
+  /** Baş üstte düzeni (Lena): gövde başın ALTINDA çizilir — dikiş çene hattında ve saçın içinde */
+  const headOnTop = layered && !!rig.layers?.headOnTop;
   const grid = assets.grid ? rig.mouth.grid : undefined;
   const gridSize = useMemo(() => {
     const cells = Object.values(grid?.slots ?? {});
@@ -193,7 +197,8 @@ export function SpriteAvatar({
       setTile(b, kb, f > 0.005 ? f : 0);
     };
 
-    const life = createLife();
+    // tabanı gülümseyen karakter (rig.smileBase) konuşmazken gülümsemesini korur
+    const life = createLife(Math.random, { smileBase: rig.smileBase });
     const envelope = newEnvelope();
     const mouth = newMouthParams();
     let spans: MouthSpan[] = [];
@@ -392,9 +397,17 @@ export function SpriteAvatar({
                 <Image source={assets.layers.bg} style={{ width: rig.width, height: rig.height }} contentFit="fill" cachePolicy="memory" transition={0} />
               </Animated.View>
               {/* boyun altlığı gövdeyle oynar: baş kayınca yaka ile boyun arasında arka plan görünmesin */}
-              <Animated.View className="absolute inset-0" style={[{ transformOrigin: [bodyPx, bodyPy, 0] }, body]} pointerEvents="none">
-                <Image source={assets.layers.neck} style={rectStyle(rig.layers.neck)} transition={0} />
-              </Animated.View>
+              {rig.layers.neck && assets.layers.neck ? (
+                <Animated.View className="absolute inset-0" style={[{ transformOrigin: [bodyPx, bodyPy, 0] }, body]} pointerEvents="none">
+                  <Image source={assets.layers.neck} style={rectStyle(rig.layers.neck)} transition={0} />
+                </Animated.View>
+              ) : null}
+              {headOnTop ? (
+                // baş üstte düzeni: gövde başın altında; başın altındaki kısmı boyun teniyle doldurulmuş
+                <Animated.View className="absolute inset-0" style={[{ transformOrigin: [bodyPx, bodyPy, 0] }, body]} pointerEvents="none">
+                  <Image source={assets.layers.body} style={rectStyle(rig.layers.body)} transition={0} />
+                </Animated.View>
+              ) : null}
             </>
           ) : null}
           <Animated.View
@@ -453,7 +466,7 @@ export function SpriteAvatar({
             </View>
             {grinGeo && assets.expr?.smile ? <SpritePatch geometry={grinGeo} source={assets.expr.smile} a={grinA} b={grinB} /> : null}
           </Animated.View>
-          {layered && rig.layers && assets.layers ? (
+          {layered && !headOnTop && rig.layers && assets.layers ? (
             // gövde EN ÜSTTE: yaka ve tişört yakası boynun önünde — baş/ağız yamasının alt kenarını örter
             <Animated.View className="absolute inset-0" style={[{ transformOrigin: [bodyPx, bodyPy, 0] }, body]} pointerEvents="none">
               <Image source={assets.layers.body} style={rectStyle(rig.layers.body)} transition={0} />

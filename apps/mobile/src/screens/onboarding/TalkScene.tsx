@@ -2,38 +2,36 @@ import { Text, useWindowDimensions, View } from "react-native";
 import Animated, { Easing, FadeInDown, FadeOut } from "react-native-reanimated";
 import { Mic } from "lucide-react-native";
 import { withAlpha } from "../../../colors";
-import { TutorFigure } from "../../components/shared/TutorFigure";
 import { GLASS, GlassFill } from "../../components/ui/GlassFill";
 import { GradientFill } from "../../components/ui/GradientFill";
-import { useDraftTutorArt } from "../../hooks/useDraftTutorArt";
-import { useDraftTutorName } from "../../hooks/useTutorName";
+import { DUO_TALK } from "../../domain/tutorPoses";
 import { tr } from "../../i18n/tr";
 import { useThemeColors } from "../../theme/useThemeColors";
+import { ScenePose } from "./ScenePose";
 import { useLoopStep } from "./useLoopStep";
 
 const rise = FadeInDown.duration(380).easing(Easing.out(Easing.cubic));
 /** Kısa ekranda (SE sınıfı) figür küçülür — metin ve buton sığsın */
 const SHORT_SCREEN = 740;
+/** Belden yukarı ikilinin alt payı sohbet kartının ARKASINDA kalır — kesik bel görünmez */
+const POSE_TUCK = 0.16;
 
 /**
- * Tanıtım 1: ana sayfadaki süzülen öğretmen figürü + altında cam sohbet kartı — hoca sorar,
- * öğrenci cevaplar, hoca nazikçe düzeltir (doğru İngilizce cümle ayrı satırda, vurgulu —
- * ders ekranındaki gibi). Döngüde.
+ * Tanıtım 1: iki öğretmen (Kai + Lena) belden yukarı yan yana, önlerinde sohbet kartı bellerini
+ * örter — hoca sorar, öğrenci cevaplar, hoca nazikçe düzeltir (doğru İngilizce cümle ayrı satırda,
+ * vurgulu — ders ekranındaki gibi). Döngüde. Sohbetteki hoca Lena.
  */
 export function TalkScene() {
   const colors = useThemeColors();
   const { height } = useWindowDimensions();
   const step = useLoopStep(4, 1300);
   const s = tr.onboarding.scenes;
-  const { hero, portrait } = useDraftTutorArt();
-  const name = useDraftTutorName();
-  const scale = height < SHORT_SCREEN ? 0.72 : 1;
+  const name = tr.onboarding.welcome.speakers.lena;
+  // Uzun ekranda artan boşluk figüre gider (844 pt = taban boy)
+  const poseH = height < SHORT_SCREEN ? 150 : Math.min(260, 206 + (height - 844) * 0.7);
   return (
     <View className="items-center">
-      {/* Figür sabit 150×150 kutu — kısa ekranda ölçekle küçülür, boşluğu negatif kenarla geri alınır */}
-      <View style={{ transform: [{ scale }], marginVertical: (-150 * (1 - scale)) / 2, marginBottom: -18 * scale }}>
-        <TutorFigure hero={hero} portrait={portrait} />
-      </View>
+      <ScenePose art={DUO_TALK} height={poseH} tuck={POSE_TUCK} />
       <View
         className={`w-full gap-3 overflow-hidden rounded-[28px] p-4 ${GLASS ? "" : "border border-border bg-card shadow-md shadow-scrim/10"}`}
       >

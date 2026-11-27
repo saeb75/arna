@@ -34,7 +34,7 @@ export function AccountCard() {
           accessibilityRole="button"
           onPress={() => {
             HapticsService.tap();
-            router.push("/auth/save-progress");
+            router.push({ pathname: "/auth/login", params: { reason: "profile" } });
           }}
           className="h-12 flex-row items-center justify-center gap-2 overflow-hidden rounded-2xl active:opacity-90"
         >

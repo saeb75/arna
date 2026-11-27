@@ -4,6 +4,8 @@ import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 
 export type OnboardingStep =
+  /** Açılış videosu (Kai + Lena selamlaşır) — splash'tan hemen sonra */
+  | "welcome"
   | "intro"
   | "name"
   | "track"
@@ -16,8 +18,7 @@ export type OnboardingStep =
   | "occupation"
   | "goal"
   | "building"
-  | "plan"
-  | "notify";
+  | "plan";
 
 /**
  * Onboarding taslağı — cihazda KALICI: uygulama kapanırsa kaldığı adımdan
@@ -46,7 +47,7 @@ interface OnboardingState {
 }
 
 const initial = {
-  step: "intro" as OnboardingStep,
+  step: "welcome" as OnboardingStep,
   displayName: "",
   track: null,
   level: null,

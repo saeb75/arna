@@ -15,7 +15,8 @@ export type JourneyCardState = "completed" | "current" | "ready" | "upcoming";
  * Yolculuğun HAP KARTI — yalnız görünüm (`JourneyStop`'tan ayrıldı, 15 Kas 2026: onboarding'in
  * mini yolu ana sayfayla BİREBİR aynı görünsün). Solda konu ikonu, ad + alt bilgi, sağda ok ya
  * da bitmişse yeşil onay; kaldığın ders marka çerçeve + üstte rozet, ünite testi altın tonlu.
- * iOS 26'da native Liquid Glass, yoksa dolu kart. Konumu çağıran `style` ile verir
+ * iOS 26'da native Liquid Glass, yoksa dolu kart (`solid`: cam olsa da dolu — dolu bir yüzeyin İÇİNDE
+ * cam zemine karışıp tutarsız çiziliyordu, onboarding plan kâğıdı). Konumu çağıran `style` ile verir
  * (mutlak konum + genişlik); yükseklik sabittir. `onPress` yoksa dokunulmaz (süs).
  */
 export function JourneyCard({
@@ -26,6 +27,7 @@ export function JourneyCard({
   isTest = false,
   badge = null,
   metaHighlight = false,
+  solid = false,
   onPress,
   style,
 }: {
@@ -37,6 +39,8 @@ export function JourneyCard({
   badge?: string | null;
   /** Alt bilgi altın mürekkeple (hazır ünite testi) */
   metaHighlight?: boolean;
+  /** Cam olsa da dolu kart çiz (dolu yüzeyin içinde) */
+  solid?: boolean;
   onPress?: () => void;
   style?: StyleProp<ViewStyle>;
 }) {
@@ -44,6 +48,7 @@ export function JourneyCard({
   const current = state === "current";
   const dim = state === "upcoming";
   const done = state === "completed";
+  const glass = GLASS && !solid;
 
   return (
     <Pressable
@@ -55,7 +60,7 @@ export function JourneyCard({
         onPress?.();
       }}
       className={`flex-row items-center gap-2 rounded-full pl-2.5 pr-2.5 ${
-        GLASS
+        glass
           ? current
             ? "border border-brand/50"
             : ""
@@ -66,11 +71,13 @@ export function JourneyCard({
       // Konum çağırandan, yükseklik sabit — gerekçeli inline stil
       style={[{ height: JOURNEY_CARD_H }, style]}
     >
-      <GlassFill
-        radius={JOURNEY_CARD_H / 2}
-        interactive={!!onPress}
-        tint={current ? withAlpha(colors.brand, 0.18) : isTest ? withAlpha(colors["test-face"], 0.22) : undefined}
-      />
+      {glass ? (
+        <GlassFill
+          radius={JOURNEY_CARD_H / 2}
+          interactive={!!onPress}
+          tint={current ? withAlpha(colors.brand, 0.18) : isTest ? withAlpha(colors["test-face"], 0.22) : undefined}
+        />
+      ) : null}
       {/* Konu ikonu kutucuğu (ders başına elle seçilmiş — domain/lessonIcon); test kupa */}
       <View
         className={`size-8 items-center justify-center rounded-[10px] border ${

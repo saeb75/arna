@@ -120,8 +120,10 @@ export default function PrivacyPage() {
         conversation, your profile answers and your voice recordings are
         processed by the AI and speech providers listed below, acting on our
         behalf. We send them only what is needed for the request, and we do not
-        allow them to use your data to advertise to you. AI-generated replies
-        and corrections can be wrong.
+        allow them to use your data to advertise to you. Before your first
+        lesson or role play, the app asks for your permission to share this
+        data with these providers. AI-generated replies and corrections can be
+        wrong.
       </p>
 
       <h2>6. Legal bases (EEA / UK)</h2>

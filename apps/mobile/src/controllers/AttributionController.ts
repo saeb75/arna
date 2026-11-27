@@ -72,7 +72,7 @@ export class AttributionController {
     if (granted) await PurchasesService.collectDeviceIdentifiers();
   }
 
-  static signedIn(provider: "email" | "apple", fresh: boolean): void {
+  static signedIn(provider: "apple" | "google", fresh: boolean): void {
     void AttributionService.log(fresh ? AF_EVENTS.registration : AF_EVENTS.login, { af_registration_method: provider });
   }
 

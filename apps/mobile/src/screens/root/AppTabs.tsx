@@ -1,6 +1,8 @@
 import { useEffect } from "react";
 import { NativeTabs } from "expo-router/unstable-native-tabs";
 import { AttributionController } from "../../controllers/AttributionController";
+import { NotificationController } from "../../controllers/NotificationController";
+import { TourController } from "../../controllers/TourController";
 import { tr } from "../../i18n/tr";
 import { useThemeColors } from "../../theme/useThemeColors";
 
@@ -16,9 +18,13 @@ import { useThemeColors } from "../../theme/useThemeColors";
  */
 export function AppTabs() {
   const colors = useThemeColors();
-  // iOS izleme sorusu: onboarding bitti, uygulama ilk kez ekranda (kurulum başına bir kez)
+  // iOS izleme sorusu: onboarding bitti, uygulama ilk kez ekranda (kurulum başına bir kez).
+  // Ardından bildirim ön sorusu — her soğuk açılışta, izin yoksa; ilk giriş turu
+  // bekliyorsa bu açılışta sorulmaz (tur kullanıcıyı ilk derse götürür, ders bitince sorulur).
   useEffect(() => {
-    void AttributionController.askTrackingOnce();
+    void AttributionController.askTrackingOnce().then(() => {
+      if (!TourController.journeyPending) NotificationController.askOnLaunch();
+    });
   }, []);
   const trigger = { disableAutomaticContentInsets: true, disableTransparentOnScrollEdge: true } as const;
   return (

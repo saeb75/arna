@@ -175,7 +175,7 @@ export function LessonsScreen() {
           onAction={() => {
             const id = popover.stop.kind === "lesson" ? popover.stop.lesson.id : "";
             setPopover(null);
-            router.push(`/lesson/${id}`);
+            CurriculumController.openLesson(id);
           }}
           onClose={() => setPopover(null)}
         />

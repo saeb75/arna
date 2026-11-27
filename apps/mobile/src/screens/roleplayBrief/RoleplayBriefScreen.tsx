@@ -10,6 +10,7 @@ import { LoadFailed } from "../../components/ui/LoadFailed";
 import { Skeleton } from "../../components/ui/Skeleton";
 import { TopBar } from "../../components/ui/TopBar";
 import { RoleplayController } from "../../controllers/RoleplayController";
+import { AiConsentController } from "../../controllers/AiConsentController";
 import { RoleplaySessionController } from "../../controllers/RoleplaySessionController";
 import { categoryLook } from "../../domain/roleplayCategories";
 import { useTutorName } from "../../hooks/useTutorName";
@@ -125,7 +126,7 @@ export function RoleplayBriefScreen({ slug }: { slug: string }) {
             <NoticeBar text={tr.roleplay.brief.startFailed} />
           </View>
         ) : null}
-        <CtaButton label={tr.roleplay.brief.start} busy={opening} onPress={() => void RoleplaySessionController.start(slug)} breathe />
+        <CtaButton label={tr.roleplay.brief.start} busy={opening} onPress={() => AiConsentController.ensure(() => void RoleplaySessionController.start(slug))} breathe />
       </View>
       <TopBar title={brief.title} scrollY={scrollY} titleAfter={HERO_H - 60} />
     </View>

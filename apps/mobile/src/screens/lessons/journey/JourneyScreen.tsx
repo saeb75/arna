@@ -3,6 +3,7 @@ import { FlatList, View } from "react-native";
 import { router, useFocusEffect } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { DEFAULT_AVATAR_ID } from "@glotmate/contracts";
+import { CoachMarks } from "../../../components/shared/coach/CoachMarks";
 import { FadeFill } from "../../../components/ui/FadeFill";
 import { LoadFailed } from "../../../components/ui/LoadFailed";
 import { ScreenGlow } from "../../../components/ui/ScreenGlow";
@@ -30,6 +31,7 @@ import { LevelBanner } from "../LevelBanner";
 import { UnitHeader } from "../UnitHeader";
 import { JourneyHero } from "./JourneyHero";
 import { JourneyStop } from "./JourneyStop";
+import { useJourneyTour } from "./useJourneyTour";
 
 /**
  * ANA EKRAN — YOLCULUK görünümü (13 Kas 2026 DENEMESİ; referans görselden, GlotMate
@@ -49,6 +51,10 @@ export function JourneyScreen() {
   const { curriculum, error } = useCurriculumStore();
   const me = useMeStore((s) => s.me);
   const stats = useMeStore((s) => s.stats);
+
+  // İlk giriş turu: bugünkü ders kartı aydınlanır, seçilen seviyenin ilk dersine davet eder
+  const heroCardRef = useRef<View>(null);
+  const tour = useJourneyTour({ level: curriculum?.level ?? null, ready: !!curriculum, cardRef: heroCardRef });
 
   const rows = useMemo<JourneyRow[]>(() => (curriculum ? buildJourneyRows(curriculum) : []), [curriculum]);
   const offsets = useMemo(() => journeyOffsets(rows), [rows]);
@@ -111,7 +117,7 @@ export function JourneyScreen() {
   const avatarId = me?.tutor?.avatarId ?? DEFAULT_AVATAR_ID;
   const portrait = tutorPortrait(avatarId);
   const hero = tutorHero(avatarId);
-  const openLesson = (id: string) => router.push(`/lesson/${id}`);
+  const openLesson = (id: string) => CurriculumController.openLesson(id);
 
   // Kaldığın dersin ünitesi — sabit
   const ctx = contexts[startIndex] ?? null;
@@ -177,9 +183,11 @@ export function JourneyScreen() {
             onPress={() => placement && openLesson(placement.lesson.id)}
             portrait={portrait}
             hero={hero}
+            cardRef={heroCardRef}
           />
         </View>
       </View>
+      {tour.steps ? <CoachMarks steps={tour.steps} onDone={tour.onDone} /> : null}
     </View>
   );
 }
