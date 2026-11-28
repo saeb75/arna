@@ -2,13 +2,16 @@ import { Pressable, Text, View } from "react-native";
 import { Image } from "expo-image";
 import { AudioLines, Check, Volume2 } from "lucide-react-native";
 import type { PublicTutor } from "@glotmate/contracts";
+import { tutorHero } from "../../domain/tutorHero";
 import { tutorPortrait } from "../../domain/tutors";
 import { tr } from "../../i18n/tr";
 import { HapticsService } from "../../services/HapticsService";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /**
- * Öğretmen kartı — portre (paketlenmiş 2.5D görsel), ad ve ses ikonu. Dokunmak
+ * Öğretmen kartı — gülümseyen büst figürü (`tutorHero`, şeffaf zemin; yoksa 2.5D
+ * portre), ad ve ses ikonu. Rig portresi kartta kullanılmaz: gözsüz/nötr çizilir, göz ve
+ * gülümseme avatarda üstüne biner — kartta öğretmen gözü kapalı görünüyordu (28 Kas 2026). Dokunmak
  * seçer ve sesini çaldırır (ebeveynin işi); çalarken ikon dalgaya döner.
  * Onboarding adımı ve ayarlar sheet'i paylaşır.
  */
@@ -25,7 +28,8 @@ export function TutorCard({
   onPress: () => void;
 }) {
   const colors = useThemeColors();
-  const portrait = tutorPortrait(tutor.avatarId);
+  const hero = tutorHero(tutor.avatarId);
+  const portrait = hero === null ? tutorPortrait(tutor.avatarId) : null;
   const Sound = sampling ? AudioLines : Volume2;
   return (
     <Pressable
@@ -39,9 +43,22 @@ export function TutorCard({
       }}
       className={`overflow-hidden rounded-3xl border-2 active:opacity-80 ${selected ? "border-brand bg-brand/10" : "border-border bg-card"}`}
     >
-      <View className="aspect-[4/5] w-full bg-muted">
+      <View className={`aspect-[4/5] w-full overflow-hidden ${hero !== null ? "bg-brand/10" : "bg-muted"}`}>
         {/* expo-image NativeWind sınıfı almaz (cssInterop yok) — ölçü style ile, SpriteAvatar'daki gibi */}
-        {portrait !== null ? (
+        {hero !== null ? (
+          <>
+            {/* başın arkasında yumuşak marka ışığı; figür kartın altına oturur */}
+            <View className="absolute left-[12%] top-[14%] aspect-square w-[76%] rounded-full bg-brand/15" />
+            <Image
+              source={hero}
+              contentFit="contain"
+              contentPosition="bottom"
+              transition={0}
+              accessibilityIgnoresInvertColors
+              style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: "92%" }}
+            />
+          </>
+        ) : portrait !== null ? (
           <Image source={portrait} contentFit="cover" contentPosition="top" transition={0} accessibilityIgnoresInvertColors style={{ width: "100%", height: "100%" }} />
         ) : null}
         {selected ? (

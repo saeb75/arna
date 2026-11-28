@@ -14,7 +14,7 @@ const ORBS = [
 
 /**
  * Başlık kartının sağındaki öğretmen (yolculuk, rol yap) — referanstaki arının yerinde
- * öğrencinin KENDİ öğretmeni. `hero` varsa (şeffaf zeminli, kulaklıklı 3B figür — domain/tutorHero)
+ * öğrencinin KENDİ öğretmeni. `hero` varsa (şeffaf zeminli, gülümseyen büst — domain/tutorHero)
  * yumuşak marka ışığı önünde yavaşça süzülür; yoksa 2.5D portre yuvarlak çerçevede.
  * Etrafta küçük gradyan küreler. Yalnız süs; dokunuş yok. Hareket "azalt" ayarına uyar.
  */

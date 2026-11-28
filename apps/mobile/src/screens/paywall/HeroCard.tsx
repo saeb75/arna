@@ -66,12 +66,15 @@ export function HeroCard({
         style,
       ]}
     >
-      <View style={{ flex: 1, borderRadius: radius, overflow: "hidden" }} className="justify-between p-4">
+      {/* İç boşluk, ikon ve yazı kart boyuyla ölçeklenir — küçük telefonda etiket kesilmesin */}
+      <View style={{ flex: 1, borderRadius: radius, overflow: "hidden", padding: size * 0.11 }} className="justify-between">
         <GradientFill from={from} to={to} />
-        <View className="size-12 items-center justify-center rounded-2xl bg-on-image/20">
-          <Icon color={colors["on-image"]} size={26} strokeWidth={2.2} />
+        <View className="items-center justify-center rounded-2xl bg-on-image/20" style={{ width: size * 0.34, height: size * 0.34 }}>
+          <Icon color={colors["on-image"]} size={size * 0.19} strokeWidth={2.2} />
         </View>
-        <Text className="text-lg font-extrabold text-on-image">{label}</Text>
+        <Text numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.6} className="font-extrabold text-on-image" style={{ fontSize: Math.min(18, size * 0.15) }}>
+          {label}
+        </Text>
       </View>
       {slot === 0 ? <Sheen width={size} height={size * 1.2} radius={radius} delay={900} /> : null}
     </Animated.View>

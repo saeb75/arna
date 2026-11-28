@@ -363,7 +363,7 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
 - İlk açılışta Supabase **anonim** oturum açılır (`AuthController.boot`):
   onboarding ve dersler hesapsız çalışır. Ayrı login EKRANI yok.
 - **Giriş TEK sheet'tir** (`auth/login`, GlotCast deseni, içeriğe oturan formSheet):
-  öğretmen yelpazesi + sebep rozeti, sebebin başlığı (`?reason=profile` Profil kartından
+  marka rozeti (sebebin ikonu; öğretmen fotoğrafı YOK), sebebin başlığı (`?reason=profile` Profil kartından
   "İlerlemeni kaydet", `returning` onboarding'de "Hesabım var"), **Apple (iOS) + Google +
   "Şimdi değil"**, yasal satır. **E-posta/şifre YOK** (kaldırıldı; canlıda 2 test hesabıydı).
 - Mekanizma `AuthController.signInWith(provider)`: sağlayıcı belirteci önce misafire

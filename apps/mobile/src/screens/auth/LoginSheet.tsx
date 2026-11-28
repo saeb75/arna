@@ -4,6 +4,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { router, useLocalSearchParams } from "expo-router";
 import { CloudUpload, Info, ShieldCheck, UserRoundCheck, type LucideIcon } from "lucide-react-native";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
+import { LoginBadge } from "./LoginBadge";
 import { AuthController } from "../../controllers/AuthController";
 import { useTutorName } from "../../hooks/useTutorName";
 import { tr } from "../../i18n/tr";
@@ -11,7 +12,6 @@ import { HapticsService } from "../../services/HapticsService";
 import { useAuthStore } from "../../stores/useAuthStore";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { LegalLine } from "./LegalLine";
-import { LoginHero } from "./LoginHero";
 import { type LoginReason, toLoginReason } from "./loginReason";
 import { ProviderButton } from "./ProviderButton";
 
@@ -23,7 +23,7 @@ const REASON_ICON: Record<LoginReason, LucideIcon> = {
 
 /**
  * Giriş — GlotCast deseni: açan yerin üstünde içeriğine göre boylanan native
- * formSheet. Sebebin kendi sözleri (ilerlemeni kaydet / hesabınla dön), Apple
+ * formSheet. Marka rozeti, sebebin kendi sözleri (ilerlemeni kaydet / hesabınla dön), Apple
  * (iOS'ta), Google ve "Şimdi değil" (misafir devam eder). Misafir yeni bir
  * hesaba girerse AYNI kullanıcı kalıcı olur (ilerleme yerinde); hesap zaten
  * varsa o hesaba geçilir. Giriş bitince AuthController sheet'i kapatır.
@@ -32,7 +32,7 @@ const REASON_ICON: Record<LoginReason, LucideIcon> = {
 export function LoginSheet() {
   const colors = useThemeColors();
   const insets = useSafeAreaInsets();
-  // Kısa telefon (SE): daha küçük yelpaze, sheet kaydırmadan sığsın
+  // Kısa telefon (SE): daha küçük rozet, sheet kaydırmadan sığsın
   const compact = useWindowDimensions().height < 700;
   const reason = toLoginReason(useLocalSearchParams<{ reason?: string }>().reason);
   const busy = useAuthStore((s) => s.signingIn);
@@ -63,7 +63,7 @@ export function LoginSheet() {
     <View collapsable={false} className="bg-canvas" style={{ paddingBottom: Math.max(insets.bottom, 16) + 8 }}>
       <ScreenGlow height={320} />
       <View className={compact ? "pt-8" : "pt-10"}>
-        <LoginHero icon={REASON_ICON[reason]} size={compact ? 72 : 90} />
+        <LoginBadge icon={REASON_ICON[reason]} compact={compact} />
       </View>
 
       <View className="items-center gap-2 px-8 pt-5">
