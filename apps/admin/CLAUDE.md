@@ -73,6 +73,7 @@ src/
 │       ├── sessions/page.tsx · sessions/[id]/page.tsx # bug avı: transkript + imleç + LLM çağrıları
 │       ├── push/page.tsx        # elle push duyurusu (tek kullanıcı / tüm cihazlar, onaylı) + etkin cihaz sayısı
 │       ├── tutors/page.tsx      # öğretmenler (ad + 2.5D rig + ses); oluştur/düzenle diyalogda, silme yok (gizlenir)
+│       ├── audio-cache/page.tsx # kayıtlı ses (R2): dinle, aynı sesle yeniden üret, sil, kullanılmayan sesi toplu sil; sunucu sayfalı
 │       └── settings/            # /settings → /settings/voice; avatar/ ve voice/ AYRI sayfalar,
 │                                #   voice/[provider] sağlayıcı detayı (ses/model/önizleme)
 ├── api/index.ts            # TEK axios instance + JWT interceptor + errorCode() + errorData() (422/400 gövdesi)

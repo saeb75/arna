@@ -691,3 +691,108 @@ export const adminOverviewSchema = z.object({
   generatedAt: z.string(),
 });
 export type AdminOverview = z.infer<typeof adminOverviewSchema>;
+
+// ---------------------------------------------------------------------------
+// KAYITLI SES (28 Kas 2026) — `/v1/admin/audio-cache*`. Paylaşımlı metnin sesi bir kez
+// üretilip R2'de saklanır; panel listeler, dinletir, AYNI sesle yeniden ürettirir, siler,
+// artık kullanılmayan bir sesin kayıtlarını toplu temizler. Liste SUNUCU sayfalıdır.
+// ---------------------------------------------------------------------------
+
+export const AUDIO_CLIP_ORIGINS = ["content", "short", "english"] as const;
+export const audioClipOriginSchema = z.enum(AUDIO_CLIP_ORIGINS);
+export type AudioClipOrigin = z.infer<typeof audioClipOriginSchema>;
+
+export const AUDIO_CACHE_SORTS = ["newest", "most_played", "recently_played", "longest"] as const;
+export const adminAudioCacheQuerySchema = z.object({
+  page: z.coerce.number().int().min(1).default(1),
+  pageSize: z.coerce.number().int().refine((n) => (SESSION_PAGE_SIZES as readonly number[]).includes(n), "page size").default(25),
+  sort: z.enum(AUDIO_CACHE_SORTS).default("newest"),
+  /** Metin ya da ders kimliği içinde (ilike) */
+  q: z.string().trim().max(200).default(""),
+  /** `audioVoiceKey` biçiminde ses ya da "all" */
+  voice: z.string().max(300).default("all"),
+  origin: z.enum(["all", ...AUDIO_CLIP_ORIGINS]).default("all"),
+});
+export type AdminAudioCacheQuery = z.infer<typeof adminAudioCacheQuerySchema>;
+
+/** Sesin kimliği tek dizgede — süzgeç değeri ve React anahtarı */
+export function audioVoiceKey(v: { provider: string; voiceId: string; modelId: string }): string {
+  return `${v.provider}|${v.voiceId}|${v.modelId}`;
+}
+
+export const adminAudioClipSchema = z.object({
+  id: z.string().uuid(),
+  text: z.string(),
+  chars: z.number().int().nonnegative(),
+  origin: audioClipOriginSchema,
+  provider: z.string(),
+  voiceId: z.string(),
+  modelId: z.string(),
+  /** Bu sesi şu an kullanan öğretmenler (boş = eski ses, yetim kayıt) */
+  tutorNames: z.array(z.string()),
+  catalogLessonId: z.string().nullable(),
+  lessonTitle: z.string().nullable(),
+  language: z.string().nullable(),
+  /** Herkese açık R2 adresi — panel doğrudan çalar */
+  url: z.string(),
+  bytes: z.number().int().nonnegative(),
+  durationMs: z.number().int().nonnegative(),
+  hits: z.number().int().nonnegative(),
+  lastHitAt: z.string().nullable(),
+  createdAt: z.string(),
+  regeneratedAt: z.string().nullable(),
+});
+export type AdminAudioClip = z.infer<typeof adminAudioClipSchema>;
+
+/** Ses başına özet — süzülmemiş; `inUse` = en az bir öğretmen bu sesle konuşuyor */
+export const adminAudioVoiceSchema = z.object({
+  provider: z.string(),
+  voiceId: z.string(),
+  modelId: z.string(),
+  clips: z.number().int().nonnegative(),
+  chars: z.number().int().nonnegative(),
+  bytes: z.number().int().nonnegative(),
+  hits: z.number().int().nonnegative(),
+  tutorNames: z.array(z.string()),
+  inUse: z.boolean(),
+});
+export type AdminAudioVoice = z.infer<typeof adminAudioVoiceSchema>;
+
+export const adminAudioCacheResponseSchema = z.object({
+  /** R2 yapılandırılmış mı — değilse kayıt kapalı, liste yalnız eski satırlar */
+  enabled: z.boolean(),
+  clips: z.array(adminAudioClipSchema),
+  page: z.number().int().min(1),
+  pageSize: z.number().int().min(1),
+  total: z.number().int().nonnegative(),
+  voices: z.array(adminAudioVoiceSchema),
+  stats: z.object({
+    clips: z.number().int().nonnegative(),
+    chars: z.number().int().nonnegative(),
+    bytes: z.number().int().nonnegative(),
+    /** Kayıttan çalınan toplam dinleyiş */
+    hits: z.number().int().nonnegative(),
+    /** Kayıttan çalınarak YENİDEN ÜRETİLMEYEN karakter (Σ hits × chars) */
+    savedChars: z.number().int().nonnegative(),
+  }),
+  /** Süreç ömrü sayaçları (sunucu yeniden başlayınca sıfırlanır) */
+  runtime: z.object({
+    since: z.string(),
+    hits: z.number().int().nonnegative(),
+    misses: z.number().int().nonnegative(),
+    stored: z.number().int().nonnegative(),
+    skipped: z.number().int().nonnegative(),
+    storeFailures: z.number().int().nonnegative(),
+    /** Son saklanmayan sözler (kişisel/uzun model sözü) — "neden kaydedilmedi?" */
+    recentSkipped: z.array(z.object({ text: z.string(), at: z.string() })),
+  }),
+  generatedAt: z.string(),
+});
+export type AdminAudioCacheResponse = z.infer<typeof adminAudioCacheResponseSchema>;
+
+export const adminAudioVoiceDeleteBodySchema = z.object({
+  provider: z.string().min(1),
+  voiceId: z.string().min(1),
+  modelId: z.string().min(1),
+});
+export type AdminAudioVoiceDeleteBody = z.infer<typeof adminAudioVoiceDeleteBodySchema>;

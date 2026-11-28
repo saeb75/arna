@@ -40,10 +40,12 @@ import {
 } from "../../db/schema.js";
 import { getChrome } from "../../i18n/index.js";
 import { completeJson, completeText } from "../llm/index.js";
-import { getTtsSettings, openStream, resolveActiveTts, resolveLanguage, resolveTutorTts, synthesizeRunsToClips, TtsError, type CharAlignment, type TtsRun } from "../tts/index.js";
+import { getTtsSettings, resolveActiveTts, resolveLanguage, resolveTutorTts, synthesizeRunsToClips, TtsError, type CharAlignment, type TtsRun } from "../tts/index.js";
 import { castLessonContent, castNameFor, castPersona } from "../tutor/cast.js";
 import { FALLBACK_TUTOR_NAME, pinOf, resolvePinnedTutor, resolveTutorById, resolveTutorForUser, type PinnedTutor } from "../tutor/registry.js";
 import { refineRunsForInlineEnglish } from "../tts/inlineEnglish.js";
+import { openStreamWithCache } from "../tts/clipCache.js";
+import { englishClipContext, sessionClipContext } from "./ttsShare.js";
 import { ANSWER_REVIEW_VERSION, buildAnswerReviewPrompt } from "../llm/prompts/answer-review.v1.js";
 import { openaiClient } from "../llm/openai.js";
 import { resolveLesson, LayerError } from "../lesson/layers.js";
@@ -1011,7 +1013,9 @@ export async function ttsStreamTicket(
     }
     const coded = await codeRunsForTts(userId, owned, active, runs);
     if (coded.length === 0) throw new SessionError("stream_unsupported", "Seslendirilecek parça yok");
-    return { path: `/v1/tts/stream/${openStream(active, coded)}` };
+    // Paylaşımlı söz (ders anlatımı, görev, yönerge…) kayıtlıysa R2'den, değilse üretilir ve saklanır
+    const ctx = await sessionClipContext(userId, owned);
+    return { path: `/v1/tts/stream/${await openStreamWithCache(active, coded, ctx)}` };
   } catch (err) {
     if (err instanceof TtsError) throw new SessionError("tts_unavailable", err.message);
     throw err;
@@ -1050,7 +1054,7 @@ export async function ttsEnglishStreamTicket(userId: string, text: string): Prom
     }
     const coded = await englishRuns(active, text);
     if (coded.length === 0) throw new SessionError("stream_unsupported", "Seslendirilecek parça yok");
-    return { path: `/v1/tts/stream/${openStream(active, coded)}` };
+    return { path: `/v1/tts/stream/${await openStreamWithCache(active, coded, await englishClipContext(userId))}` };
   } catch (err) {
     if (err instanceof TtsError) throw new SessionError("tts_unavailable", err.message);
     throw err;

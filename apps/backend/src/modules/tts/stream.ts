@@ -19,6 +19,12 @@ import { TtsError, type TtsRun } from "./types.js";
  * isteyebilir (AVPlayer bayt aralığı yoklaması / yeniden bağlanma) — her istek baştan
  * alır, üretim İKİ KEZ yapılmaz. Kimse dinlemeye gelmezse üretim iptal edilir
  * (ücret durur); bitmiş bilet TTL sonunda silinir.
+ *
+ * KAYITLI SES (28 Kas 2026, `clipCache.ts`): bilet ses üretmeden de kesilebilir — kayıtlı
+ * mp3'ün herkese açık R2 adresine YÖNLENDİREN bilet (`openCachedTicket`). İstemci aynı
+ * bilet adresini çalar (oynatıcı 302'yi izler) ve ağız izini aynı uçtan tek seferde alır;
+ * istemci kayıtlı mı üretilen mi olduğunu bilmez. Üretilen bilet eksiksiz biterse
+ * `onComplete` tam mp3 + ağız iziyle çağrılır (kayıt oradan yazılır).
  */
 
 interface Ticket {
@@ -33,6 +39,8 @@ interface Ticket {
   createdAt: number;
   /** Bir GET en az bir kez bağlandı mı — bağlanılmamış uzun üretim iptal edilir */
   claimed: boolean;
+  /** Kayıtlı ses: GET bu adrese 302 ile yönlendirir (üretim yok) */
+  redirect: string | null;
 }
 
 const tickets = new Map<string, Ticket>();
@@ -58,17 +66,47 @@ function notify(t: Ticket): void {
   for (const fn of [...t.listeners]) fn();
 }
 
-/** Üretimi başlat, bilet kimliğini döndür. Sağlayıcı akış desteklemiyorsa TtsError. */
-export function openStream(active: ActiveTts, rawRuns: TtsRun[]): string {
-  if (!active.provider.stream) throw new TtsError("tts_unavailable", `${active.provider.name} akış desteklemiyor`);
+/** Sağlayıcıya giden kopya: seslendirilebilir metin, boş parça atılır (ekrandaki metin değişmez) */
+export function prepareRuns(rawRuns: TtsRun[]): TtsRun[] {
+  return rawRuns.map((r) => ({ ...r, text: speakableText(r.text) })).filter((r) => r.text);
+}
+
+function newTicket(): { id: string; t: Ticket } {
   sweep();
   if (tickets.size >= MAX_TICKETS) throw new TtsError("tts_unavailable", "Akış kapasitesi dolu");
-  const runs = rawRuns.map((r) => ({ ...r, text: speakableText(r.text) })).filter((r) => r.text);
-  if (runs.length === 0) throw new TtsError("tts_unavailable", "Seslendirilecek metin yok");
-
   const id = randomBytes(24).toString("base64url");
-  const t: Ticket = { chunks: [], levels: [], done: false, failed: false, listeners: new Set(), abort: new AbortController(), createdAt: Date.now(), claimed: false };
+  const t: Ticket = {
+    chunks: [],
+    levels: [],
+    done: false,
+    failed: false,
+    listeners: new Set(),
+    abort: new AbortController(),
+    createdAt: Date.now(),
+    claimed: false,
+    redirect: null,
+  };
   tickets.set(id, t);
+  return { id, t };
+}
+
+/** Üretimi başlat, bilet kimliğini döndür. Sağlayıcı akış desteklemiyorsa TtsError. */
+export function openStream(active: ActiveTts, rawRuns: TtsRun[]): string {
+  return openPreparedStream(active, prepareRuns(rawRuns));
+}
+
+/**
+ * `prepareRuns`tan geçmiş parçalarla üretim. `onComplete` yalnız üretim HATASIZ ve
+ * İPTALSİZ bitip en az bir mp3 parçası verdiyse çağrılır — yarım ses asla kaydedilmez.
+ */
+export function openPreparedStream(
+  active: ActiveTts,
+  runs: TtsRun[],
+  onComplete?: (mp3: Buffer, levels: number[]) => void,
+): string {
+  if (!active.provider.stream) throw new TtsError("tts_unavailable", `${active.provider.name} akış desteklemiyor`);
+  if (runs.length === 0) throw new TtsError("tts_unavailable", "Seslendirilecek metin yok");
+  const { id, t } = newTicket();
   const source = active.provider.stream({ runs, voiceId: active.voiceId, modelId: active.modelId }, t.abort.signal);
   void (async () => {
     try {
@@ -85,8 +123,31 @@ export function openStream(active: ActiveTts, rawRuns: TtsRun[]): string {
       t.done = true;
       notify(t);
     }
+    if (onComplete && !t.failed && !t.abort.signal.aborted && t.chunks.length > 0) {
+      try {
+        onComplete(Buffer.concat(t.chunks), t.levels);
+      } catch (err) {
+        console.warn(`[tts/stream] onComplete düştü: ${(err as Error).message}`);
+      }
+    }
   })();
   return id;
+}
+
+/** Kayıtlı ses bileti: üretim yok — GET `url`e yönlendirir, ağız izi baştan tamam */
+export function openCachedTicket(url: string, levels: number[]): string {
+  const { id, t } = newTicket();
+  t.redirect = url;
+  t.levels = levels;
+  t.done = true;
+  t.claimed = true;
+  return id;
+}
+
+/** Bilet hâlâ yaşıyor ve üretimi düşmemiş mi (eşzamanlı aynı ses isteği aynı bileti paylaşsın) */
+export function ticketUsable(id: string): boolean {
+  const t = tickets.get(id);
+  return Boolean(t && !t.failed && !t.abort.signal.aborted && Date.now() - t.createdAt < TTL_MS - 15_000);
 }
 
 export function getStreamTicket(id: string): Ticket | null {
@@ -114,6 +175,12 @@ export function mouthTrack(t: Ticket, from: number) {
  */
 export function pipeStreamTicket(t: Ticket, res: ServerResponse): void {
   t.claimed = true;
+  if (t.redirect) {
+    // Kayıtlı ses: R2'nin herkese açık adresi (oynatıcı izler; bayt bizim sunucudan akmaz)
+    res.writeHead(302, { location: t.redirect, "cache-control": "no-store" });
+    res.end();
+    return;
+  }
   let sent = 0;
   let headed = false;
   const finish = () => {

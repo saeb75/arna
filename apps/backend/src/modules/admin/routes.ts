@@ -11,6 +11,8 @@ import {
   adminRoleplayCreateBodySchema,
   adminRoleplaySpecBodySchema,
   adminSessionsQuerySchema,
+  adminAudioCacheQuerySchema,
+  adminAudioVoiceDeleteBodySchema,
   adminTtsPreviewBodySchema,
   adminTutorBodySchema,
   adminTutorCreateBodySchema,
@@ -45,6 +47,8 @@ import {
   setRoleplayStatus,
 } from "./roleplays.js";
 import { getAdminSessionDetail, getAdminSessions } from "./sessions.js";
+import { getAdminAudioCache } from "./audioCache.js";
+import { ClipCacheError, deleteClip, deleteVoiceClips, regenerateClip } from "../tts/clipCache.js";
 import { createTutor, listAdminTutors, TutorAdminError, updateTutor } from "./tutors.js";
 import { sampleLine } from "../tutor/routes.js";
 import { PushError, pushStats, sendPush } from "../push/service.js";
@@ -109,6 +113,15 @@ function sendTtsError(reply: FastifyReply, err: unknown) {
   if (err instanceof TtsError) {
     return reply.code(err.code === "provider_not_configured" ? 400 : 502).send({ error: err.code, message: err.message });
   }
+  throw err;
+}
+
+function sendClipError(reply: FastifyReply, err: unknown) {
+  if (err instanceof ClipCacheError) {
+    const status = err.code === "not_found" ? 404 : 409;
+    return reply.code(status).send({ error: err.code, message: err.message });
+  }
+  if (err instanceof TtsError) return reply.code(502).send({ error: "tts_unavailable", message: err.message });
   throw err;
 }
 
@@ -371,6 +384,44 @@ export default async function adminRoutes(app: FastifyInstance) {
     } catch (err) {
       return sendActionError(reply, err);
     }
+  });
+
+  // --- Kayıtlı ses (R2) -------------------------------------------------------
+  app.get("/admin/audio-cache", { preHandler: app.requireAdmin }, async (request, reply) => {
+    const q = adminAudioCacheQuerySchema.safeParse(request.query ?? {});
+    if (!q.success) return reply.code(400).send({ error: "invalid_params", issues: q.error.issues });
+    return await getAdminAudioCache(q.data);
+  });
+
+  // Aynı sesle yeniden üret (senkron, birkaç saniye) — satır yeni nesneye döner
+  app.post("/admin/audio-cache/:id/regenerate", { preHandler: app.requireAdmin }, async (request, reply) => {
+    const p = z.object({ id: z.string().uuid() }).safeParse(request.params);
+    if (!p.success) return reply.code(400).send({ error: "invalid_params" });
+    try {
+      await regenerateClip(p.data.id);
+      return { ok: true };
+    } catch (err) {
+      return sendClipError(reply, err);
+    }
+  });
+
+  // Kaydı sil — bir sonraki dinleyişte yeniden üretilip saklanır
+  app.delete("/admin/audio-cache/:id", { preHandler: app.requireAdmin }, async (request, reply) => {
+    const p = z.object({ id: z.string().uuid() }).safeParse(request.params);
+    if (!p.success) return reply.code(400).send({ error: "invalid_params" });
+    try {
+      await deleteClip(p.data.id);
+      return { ok: true };
+    } catch (err) {
+      return sendClipError(reply, err);
+    }
+  });
+
+  // Bir sesin TÜM kayıtları (öğretmenin sesi değişti → eski ses yetim)
+  app.post("/admin/audio-cache/delete-voice", { preHandler: app.requireAdmin }, async (request, reply) => {
+    const body = adminAudioVoiceDeleteBodySchema.safeParse(request.body);
+    if (!body.success) return reply.code(400).send({ error: "invalid_input" });
+    return { deleted: await deleteVoiceClips(body.data) };
   });
 
   // --- Ayarlar: TTS -----------------------------------------------------------

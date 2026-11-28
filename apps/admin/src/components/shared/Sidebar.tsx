@@ -1,6 +1,6 @@
 "use client";
 
-import { AudioLines, Bell, BookOpen, Drama, GraduationCap, LayoutDashboard, MessagesSquare, PersonStanding, Users } from "lucide-react";
+import { AudioLines, Bell, FileAudio, BookOpen, Drama, GraduationCap, LayoutDashboard, MessagesSquare, PersonStanding, Users } from "lucide-react";
 import { BrandMark } from "@/components/shared/BrandMark";
 import { SidebarNavItem } from "@/components/shared/SidebarNavItem";
 import { ThemeSwitcher } from "@/components/shared/ThemeSwitcher";
@@ -15,6 +15,7 @@ const NAV = [
   { href: "/users", label: "Users", icon: Users },
   { href: "/sessions", label: "Sessions", icon: MessagesSquare },
   { href: "/push", label: "Push", icon: Bell },
+  { href: "/audio-cache", label: "Audio cache", icon: FileAudio },
 ];
 
 /** Ayarlar ayrı grup: avatar ve ses BİRER sayfa (tek karışık ayar sayfası yerine) */

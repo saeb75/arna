@@ -155,6 +155,8 @@ const ERROR_LABEL: Record<string, string> = {
   generation_failed: "Generation failed — see the layer card for the report.",
   http_429: "Too many requests — wait a minute.",
   expo_unavailable: "Could not reach the Expo push service.",
+  cache_disabled: "Audio cache is off — R2 is not configured on the server.",
+  provider_unavailable: "This clip's voice provider has no API key or cannot stream — it cannot be regenerated.",
   http_502: "The generation service returned an error.",
 };
 
@@ -226,4 +228,12 @@ export function formatDuration(sec: number): string {
 
 export function formatMs(ms: number): string {
   return ms >= 1000 ? `${(ms / 1000).toFixed(1)} s` : `${ms} ms`;
+}
+
+/** Bayt → okunur boyut (1 KB = 1024 B) */
+export function formatBytes(n: number): string {
+  if (n < 1024) return `${n} B`;
+  if (n < 1024 ** 2) return `${(n / 1024).toFixed(1)} KB`;
+  if (n < 1024 ** 3) return `${(n / 1024 ** 2).toFixed(1)} MB`;
+  return `${(n / 1024 ** 3).toFixed(2)} GB`;
 }

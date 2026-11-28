@@ -757,3 +757,53 @@ export const pushTokens = pgTable(
   },
   (t) => [uniqueIndex("push_tokens_token_idx").on(t.token), index("push_tokens_user_idx").on(t.userId)],
 );
+
+/**
+ * KAYITLI SES (28 Kas 2026, kullanıcı kararı) — paylaşımlı metnin (ders anlatımı, görev,
+ * alıştırma cümlesi, kısa yönerge) üretilmiş sesi. Ses BİR KEZ üretilir, mp3 R2'de durur,
+ * sonraki her dinleyiş oradan gelir (`tts/clipCache.ts`).
+ *
+ * Anahtar ÖĞRETMENE değil SESİN KİMLİĞİNE bağlıdır: (sürüm, sağlayıcı, ses, model, metin).
+ * Öğretmenin sesi panelden değişince anahtar değişir → eski kayıt bir daha okunmaz, ilk
+ * dinleyen için yeniden üretilip saklanır. Aynı sesi kullanan iki öğretmen kaydı paylaşır.
+ * Eski sesin satırları yetim kalır; panel ses bazında temizler.
+ */
+export const ttsClips = pgTable(
+  "tts_clips",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    /** sha256(sürüm|sağlayıcı|ses|model|parçalar) — hex */
+    cacheKey: text("cache_key").notNull(),
+    version: integer("version").notNull(),
+    provider: text("provider").notNull(),
+    voiceId: text("voice_id").notNull(),
+    modelId: text("model_id").notNull(),
+    /** Sağlayıcıya giden parçalar (dil kodu çözülmüş, seslendirilebilir) — yeniden üretim bunlardan */
+    runs: jsonb("runs").notNull(),
+    /** Panelde arama/gösterim için birleşik metin */
+    text: text("text").notNull(),
+    chars: integer("chars").notNull(),
+    /** Neden paylaşımlı sayıldı: content (ders içeriği) | short (kısa sabit söz) | english (oturumsuz İngilizce) */
+    origin: text("origin").notNull(),
+    /** İlk üretildiği ders (panel süzgeci) — paylaşımlı olduğu için yalnız ipucu */
+    catalogLessonId: text("catalog_lesson_id"),
+    /** Öğrencinin ana dili (BCP-47) — oturumsuz İngilizcede null */
+    language: text("language"),
+    /** R2 nesne anahtarı; her üretimde yeni (rastgele ek) → CDN eski sesi vermez */
+    objectKey: text("object_key").notNull(),
+    bytes: integer("bytes").notNull(),
+    durationMs: integer("duration_ms").notNull(),
+    /** Ağız izi: MOUTH_FPS hızında 0..255 kareler, base64 (Gemini zaman damgası vermez) */
+    levels: text("levels").notNull(),
+    hits: integer("hits").notNull().default(0),
+    lastHitAt: timestamp("last_hit_at", { withTimezone: true }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    regeneratedAt: timestamp("regenerated_at", { withTimezone: true }),
+  },
+  (t) => [
+    uniqueIndex("tts_clips_key_idx").on(t.cacheKey),
+    index("tts_clips_voice_idx").on(t.provider, t.voiceId, t.modelId),
+    index("tts_clips_lesson_idx").on(t.catalogLessonId),
+    index("tts_clips_created_idx").on(t.createdAt),
+  ],
+);

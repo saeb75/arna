@@ -59,6 +59,18 @@ const envSchema = z.object({
    */
   EXPO_ACCESS_TOKEN: z.string().optional(),
 
+  /**
+   * Cloudflare R2 — KAYITLI SES (tts/clipCache.ts). Beşi birlikte yoksa kayıt kapalı:
+   * her ses bugünkü gibi her seferinde üretilir. Bucket herkese açık okunur
+   * (`R2_PUBLIC_BASE_URL` = r2.dev adresi ya da bağlı alan adı, sonda "/" yok); telefon
+   * kayıtlı sesi doğrudan oradan indirir — sunucu trafiği kullanıcıyla büyümesin.
+   */
+  R2_ACCOUNT_ID: z.string().optional(),
+  R2_ACCESS_KEY_ID: z.string().optional(),
+  R2_SECRET_ACCESS_KEY: z.string().optional(),
+  R2_BUCKET: z.string().optional(),
+  R2_PUBLIC_BASE_URL: z.string().url().optional(),
+
   /** Virgülle ayrılmış izinli origin listesi */
   CORS_ORIGINS: z.string().default("http://localhost:6567"),
 
