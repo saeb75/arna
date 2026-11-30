@@ -232,7 +232,7 @@ src/theme/        # useScheme, useThemeColors, motion (enter), layout (sekme bar
 src/services/     # cihaz G/Ç: Haptics, Purchases, Notifications, AppleAuth, Browser
 src/domain/       # saf yardımcılar: pro planları, dil adı, kategori/ilgi/track görünümü
 src/hooks/        # store birleşimleri: usePro
-src/i18n/tr.ts    # TÜM arayüz metni (bileşende sabit metin YOK)
+src/i18n/         # TÜM arayüz metni: tr.ts + en.ts, ekranlar `strings`i okur (bileşende sabit metin YOK)
 src/config/       # yasal URL'ler (EXPO_PUBLIC_* ile ezilir)
 ```
 
@@ -297,6 +297,39 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
 `shared`a TAŞINIR — kopyalanmaz.
 
 **Dosya başına TEK bileşen.** Yardımcı alt bileşen bile ayrı dosyaya çıkar.
+
+## Ana dil = arayüz dili (30 Kas 2026, kullanıcı kararı)
+
+- **TEK seçim:** onboarding'in ilk sorusu "Ana dilin hangisi?" (`LanguageStep`). Seçilen dil hem
+  hocanın açıklama dili (`nativeLanguage`) hem arayüz dilidir: arayüz çevirisi varsa o dilde, yoksa
+  İngilizce (`i18n/index.ts` → `uiLanguageFor`, paketler `BUNDLES = { tr, en }`). Türkçe dahil HİÇBİR dile
+  özel kod yazılmaz — yeni arayüz dili = `BUNDLES`'a paket; yeni ana dil = `domain/nativeLanguages`'a satır
+  (+ sunucu chrome paketi; listede yalnız sunucuda chrome'u olan diller durur: tr, es + "English = dilim yok").
+- **Varsayılan** (`defaultNativeLanguage`): telefonun birinci dili listedeyse o; değilse (İngilizce dahil)
+  telefonun BÖLGESİNDE baskın dil (tablodaki `regions`; İngilizce telefon + Türkiye bölgesi → Türkçe);
+  yoksa İngilizce. Varsayılan ön seçili ve listede EN ÜSTTE. Telefon okuması `i18n/device.ts` (iOS
+  `AppleLanguages`/`AppleLocale`, Android I18nManager; yeni native paket yok).
+- **Kök belirler** (`AppRoot`): onboarding sürerken taslaktaki seçim, sonra profil (`me.profile.nativeLanguage`),
+  o da yoksa telefon. `strings` YERİNDE güncellenir (`applyUiLanguage`) ve `RootStack` arayüz diliyle
+  `key`lenir → seçim anında bütün ekranlar yeni dilde yeniden kurulur. Bu yüzden metin MODÜL YÜKLENİRKEN
+  kopyalanmaz (`const X = strings.a` dosya düzeyinde YASAK; render'da ya da fonksiyonla oku).
+- Ana dil İngilizceyse açıklama dili sorusu (`tutor` adımı) ve Profil'deki "Açıklama dili" satırı
+  görünmez (iki seçenek aynı olurdu). Büyük harf `toLocaleUpperCase(uiLanguage())` (Türkçede i → İ).
+- Ana dil sonradan Profil'den DEĞİŞTİRİLEMEZ (henüz): `PATCH /me/profile` `nativeLanguage` almıyor.
+- `tr.ts` kaynak, `en.ts` aynı tip (`UiStrings`) — eksik anahtar derlemede yakalanır; İngilizce doğal
+  dil, birebir çeviri değil.
+
+## App Store incelemesi (30 Kas 2026)
+
+- **Arka planda ses YOK:** `expo-audio` (`enableBackgroundPlayback: false`) ve `expo-video`
+  (`supportsBackgroundPlayback`/`supportsPictureInPicture: false`) açıkça kapalı — ikisi de varsayılanla
+  `UIBackgroundModes: audio` ekliyordu; kullanılmayan arka plan modu App Review 2.5.4 reddidir. Arka
+  planda çalan bir özellik gelmeden açma. Doğrulama: `npx expo config --type introspect | grep "'audio'"` → 0
+  (yerel `ios/` klasörü eski plist taşır; EAS temiz prebuild yapar).
+- Yapay zekâ onayı (`AiConsentSheet`) sağlayıcıları ADIYLA söyler (OpenAI, Google) — 5.1.2(i).
+- Mağaza metadatası `store.config.json` (EAS Metadata; `EXPO_APPLE_TEAM_ID=47C334PP77 npx eas-cli metadata:push`).
+  Yaş derecelendirmesi (`advisory`) dosyada YOK: eas-cli Apple'ın yeni zorunlu `socialMedia` alanını
+  gönderemiyor — derecelendirme ASC'de elle.
 
 ## Kurulum ölçümü + izleme izni (14 Kas 2026, kullanıcı kararı; GlotCast deseni)
 
@@ -389,8 +422,10 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   derse girişin TEK kapısı `CurriculumController.openLesson` (yol, bugünkü ders kartı,
   ünite testi sonucu). Ekranda kilit/"Pro" İŞARETİ YOK — kilitli derse dokununca paywall
   açılır. Rol yapma ve ünite testi ücretsiz.
-- Onboarding: plan → **paywall** (`openUntilClosed("onboarding")`, GlotCast birebir düzen:
-  kapat 1,2 sn sonra, kart yelpazesi + seviye hapları + PRO) → **giriş sheet'i**
+- Onboarding: plan → **paywall** (`openUntilClosed("onboarding")`, GlotCast düzeni:
+  kapat 1,2 sn sonra; kahraman öğrencinin KENDİ öğretmeni — gülümseyen büst marka dairesinde,
+  yüzün yanında balon, iki bilgi çipi; 28 Kas 2026, kullanıcı kararı: kart yelpazesi + seviye
+  hapları "saçma duruyordu", emekli) → **giriş sheet'i**
   (`AuthController.openLoginUntilClosed`, misafire, "Şimdi değil" ile geçilir) → dersler.
 - **İlk giriş turu** (`TourController` + `components/shared/coach/CoachMarks`, GlotCast
   deseni): onboarding'den sonra ana ekranda bugünkü ders kartı aydınlanır, "Derse başla"
@@ -410,7 +445,7 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
 | `GET /curriculum/current` | seviye listesi + ilerleme |
 | `GET /me` · `GET /me/stats` | profil + abonelik · seri/dakika/7 gün |
 | `PATCH /me/profile` | profil alanları (seviye, track, açıklama dili, öğretmen `tutorId`, hedef, ad, saat dilimi) — müfredatı döner |
-| `GET /tutors` · `POST /tutors/:id/sample` | seçilebilir öğretmenler (+ varsayılan) · öğretmenin sesiyle kısa tanıtım klibi |
+| `GET /tutors` | seçilebilir öğretmenler (+ varsayılan); `POST /tutors/:id/sample` sunucuda duruyor, mobil artık çağırmıyor |
 | `GET /avatar` | kullanıcının öğretmeninin yüzü + adı (`{ activeId, tutorName }`) — ders/rol yapma sahnesi |
 | `DELETE /me` | hesabı ve kişisel veriyi sil |
 | `POST /me/entitlement/refresh` | satın alma sonrası zorla doğrulama |
@@ -506,8 +541,8 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
 - **ÖĞRETMEN SEÇİMİ (10 Kas 2026):** kullanıcı hocasını (yüz + ses + ad) onboarding'de
   (`TeacherStep`, seviye ile açıklama dili arasında) ve Ayarlar → Öğretmen'de (`TeacherSheet`)
   seçer; açıklama DİLİ ayrı sorudur (`TutorStep`/`TutorSheet`). Kartlar ortak
-  (`components/shared/TutorGrid` + `TutorCard`): paketlenmiş portre, dokunmak seçer + sesini
-  çalar (`TutorController.playSample` → `VoiceService.playClips`). Portresi bu derlemede
+  (`components/shared/TutorGrid` + `TutorCard`): gülümseyen büst + ad, dokunmak YALNIZ seçer —
+  ses örneği yok (30 Kas 2026, kullanıcı kararı; eski `playSample`/`playClips` silindi). Portresi bu derlemede
   olmayan öğretmen gösterilmez (`domain/tutors.pickableTutors`); liste boşsa adım ve satır
   hiç görünmez (eski davranış). Ad sabit yazılmaz: ekranlar `/me.tutor.name`
   (`hooks/useTutorName`) ya da oturumun `/v1/avatar` `tutorName`'ini okur, yoksa "Emma".
@@ -667,6 +702,6 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
 - Rota dosyasında (`src/app/`) iş mantığı, state, stil
 - Literal renk: `text-white`, `text-red-400`, hex string, `dark:` öneki — yalnız
   `colors.js` token'ları (bkz. Renk kuralı)
-- Bileşende sabit arayüz metni — yalnız `i18n/tr.ts`
+- Bileşende sabit arayüz metni — yalnız `i18n/` (`strings`; yeni anahtar tr.ts VE en.ts'e)
 - `withSpring`/zıplayan hareket, RN `Animated` (Reanimated var)
 - Tailwind v4'e / NativeWind v5'e kendi kendine geçiş — stabil çıkana kadar bekle

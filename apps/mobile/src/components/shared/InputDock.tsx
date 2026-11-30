@@ -4,7 +4,7 @@ import { hasWordContent } from "@glotmate/contracts";
 import Animated, { FadeIn, FadeOut, ZoomIn, ZoomOut } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ArrowUp } from "lucide-react-native";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { MicButton } from "./MicButton";
 
@@ -43,7 +43,7 @@ export function InputDock({
     <View className="rounded-t-[28px] border-t border-border bg-background px-4 pt-3" style={{ paddingBottom: insets.bottom + 10 }}>
       {recording ? (
         <Animated.View entering={FadeIn.duration(160)} exiting={FadeOut.duration(140)} className="mb-2 items-center">
-          <Text className="text-xs font-bold tracking-widest text-destructive">● {tr.lesson.releaseToSend.toUpperCase()}</Text>
+          <Text className="text-xs font-bold tracking-widest text-destructive">● {strings.lesson.releaseToSend.toUpperCase()}</Text>
         </Animated.View>
       ) : null}
       <View className="flex-row items-center gap-3">
@@ -63,7 +63,7 @@ export function InputDock({
             <Animated.View entering={ZoomIn.duration(180)} exiting={ZoomOut.duration(140)}>
               <Pressable
                 accessibilityRole="button"
-                accessibilityLabel={tr.common.send}
+                accessibilityLabel={strings.common.send}
                 onPress={send}
                 disabled={locked}
                 className={`size-9 items-center justify-center rounded-full bg-primary active:opacity-80 ${locked ? "opacity-40" : ""}`}

@@ -10,7 +10,7 @@ import { router } from "expo-router";
 import { api, errorCode } from "../api";
 import { AttributionController } from "./AttributionController";
 import { tutorOfAvatarResponse } from "../domain/tutors";
-import { tr } from "../i18n/tr";
+import { strings } from "../i18n";
 import { useMeStore } from "../stores/useMeStore";
 import { VoiceService } from "../lib/voice";
 import { HapticsService } from "../services/HapticsService";
@@ -83,7 +83,7 @@ export class RoleplaySessionController {
         if (this.store().stopped) return;
         this.store().set({ speaking: false, awaiting: true });
       },
-      () => this.notify(tr.notice.audioFailed),
+      () => this.notify(strings.notice.audioFailed),
     );
   }
 
@@ -165,7 +165,7 @@ export class RoleplaySessionController {
     } catch {
       // Aktarım hatası: söz ekranda kalır, öğrenci yeniden deneyebilir — akış kilitlenmez.
       // Artık SÖYLENİR: eskiden persona sebepsizce susuyordu.
-      if (!this.store().stopped) this.notify(tr.notice.replyFailed);
+      if (!this.store().stopped) this.notify(strings.notice.replyFailed);
       this.store().set({ awaiting: true });
     } finally {
       this.store().set({ busy: false });
@@ -182,7 +182,7 @@ export class RoleplaySessionController {
     const ok = await VoiceService.startRecording();
     if (!ok) {
       this.store().set({ recording: false });
-      this.notify(tr.notice.sttFailed);
+      this.notify(strings.notice.sttFailed);
     }
   }
 
@@ -194,7 +194,7 @@ export class RoleplaySessionController {
     if (this.store().stopped) return;
     if (result.kind === "text") return void (await this.say(result.text));
     // Boş ya da başarısız kayıt hak yemez — ama artık sessiz değil
-    this.notify(result.kind === "failed" ? tr.notice.sttFailed : tr.notice.didntHear);
+    this.notify(result.kind === "failed" ? strings.notice.sttFailed : strings.notice.didntHear);
   }
 
   /**
@@ -223,9 +223,9 @@ export class RoleplaySessionController {
 
   /** ✕ önce onay — çıkış denemeyi kaydetmez (sonuç için "Bitir") */
   static confirmExit(): void {
-    Alert.alert(tr.roleplay.play.exitTitle, tr.roleplay.play.exitBody, [
-      { text: tr.common.cancel, style: "cancel" },
-      { text: tr.roleplay.play.exitConfirm, style: "destructive", onPress: () => this.exit() },
+    Alert.alert(strings.roleplay.play.exitTitle, strings.roleplay.play.exitBody, [
+      { text: strings.common.cancel, style: "cancel" },
+      { text: strings.roleplay.play.exitConfirm, style: "destructive", onPress: () => this.exit() },
     ]);
   }
 

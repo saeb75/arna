@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { MistakeList } from "./MistakeList";
 import { NotebookPage } from "./NotebookPage";
 
@@ -11,7 +11,7 @@ export function NotebookMistakesScreen() {
     return () => NotebookController.stopAudio(); // sayfadan çıkınca ses sussun
   }, []);
   return (
-    <NotebookPage title={tr.notebook.grammarTitle}>
+    <NotebookPage title={strings.notebook.grammarTitle}>
       <MistakeList />
     </NotebookPage>
   );

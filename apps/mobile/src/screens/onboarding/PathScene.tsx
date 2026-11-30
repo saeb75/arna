@@ -6,13 +6,13 @@ import { Map, Trophy } from "lucide-react-native";
 import { JOURNEY_CARD_H, JourneyCard, type JourneyCardState } from "../../components/shared/JourneyCard";
 import { lessonIcon } from "../../domain/lessonIcon";
 import { DUO_PLAN } from "../../domain/tutorPoses";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { RoadSegment } from "./RoadSegment";
 import { ScenePose } from "./ScenePose";
 import { useLoopStep } from "./useLoopStep";
 
-/** A1'in ilk üç dersi (konu ikonu ana sayfadakiyle aynı) — `tr.onboarding.scenes.pathTitles` sırasıyla birebir */
+/** A1'in ilk üç dersi (konu ikonu ana sayfadakiyle aynı) — `strings.onboarding.scenes.pathTitles` sırasıyla birebir */
 const LESSONS = [
   { id: "a1-hello-im", kind: "phrases" },
   { id: "a1-am-is-are", kind: "grammar" },
@@ -46,7 +46,7 @@ export function PathScene() {
   const colors = useThemeColors();
   const { height } = useWindowDimensions();
   const [width, setWidth] = useState(0);
-  const titles = tr.onboarding.scenes.pathTitles;
+  const titles = strings.onboarding.scenes.pathTitles;
   // 0: boş kâğıt · 1..COUNT: o kadar satır yazıldı · son iki adım: plan hazır (son adım uzun bekler)
   const step = useLoopStep(COUNT + 3, WRITE_MS);
   const written = Math.min(step, COUNT);
@@ -68,7 +68,7 @@ export function PathScene() {
           <View className="size-6 items-center justify-center rounded-full bg-brand/15">
             <Map color={colors.brand} size={13} strokeWidth={2.4} />
           </View>
-          <Text className="text-[13px] font-bold text-foreground">{tr.onboarding.scenes.planTitle}</Text>
+          <Text className="text-[13px] font-bold text-foreground">{strings.onboarding.scenes.planTitle}</Text>
         </View>
         {/* Başlık ile yol arasında "Sıradaki" rozetine yer. Yükseklik satır sayısından — gerekçeli inline stil */}
         <View className="mt-3" onLayout={(e) => setWidth(e.nativeEvent.layout.width)} style={{ height: COUNT * ROW_H }}>
@@ -105,12 +105,12 @@ export function PathScene() {
                     }}
                   >
                     <JourneyCard
-                      title={lesson ? titles[i]! : tr.home.unitTest(1)}
-                      meta={lesson ? tr.journey.lessonMeta(i + 1, UNIT_SIZE, "A1") : tr.home.testSub}
+                      title={lesson ? titles[i]! : strings.home.unitTest(1)}
+                      meta={lesson ? strings.journey.lessonMeta(i + 1, UNIT_SIZE, "A1") : strings.home.testSub}
                       icon={lesson ? lessonIcon(lesson.id, lesson.kind) : Trophy}
                       state={state}
                       isTest={!lesson}
-                      badge={lesson && state === "current" ? tr.journey.upNext : null}
+                      badge={lesson && state === "current" ? strings.journey.upNext : null}
                       solid
                     />
                   </Animated.View>

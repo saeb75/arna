@@ -8,7 +8,7 @@ import { StatsGrid } from "./StatsGrid";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
 import { MeController } from "../../controllers/MeController";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useNotebookStore } from "../../stores/useNotebookStore";
 import { useTabBarSpace } from "../../theme/layout";
 import { enter } from "../../theme/motion";
@@ -42,7 +42,7 @@ export function NotebookScreen() {
       <ScrollView contentContainerStyle={{ paddingBottom: bottom }} contentContainerClassName="gap-4 px-4 pt-2" showsVerticalScrollIndicator={false}>
         <Animated.View entering={enter(0)} className="h-12 justify-center">
           <Text accessibilityRole="header" className="text-3xl font-extrabold tracking-tight text-foreground">
-            {tr.notebook.title}
+            {strings.notebook.title}
           </Text>
         </Animated.View>
 
@@ -53,17 +53,17 @@ export function NotebookScreen() {
         <Animated.View entering={enter(2)} className="flex-row gap-3">
           <NotebookTile
             icon={<SpellCheck color={colors["on-image"]} size={24} strokeWidth={2.4} />}
-            title={tr.notebook.grammarTitle}
+            title={strings.notebook.grammarTitle}
             count={mistakesLoaded ? mistakeCounts.error + mistakeCounts.unnatural : null}
-            unit={tr.notebook.grammarUnit}
+            unit={strings.notebook.grammarUnit}
             tone="bg-info"
             onPress={() => router.push("/notebook/mistakes")}
           />
           <NotebookTile
             icon={<Bookmark color={colors["on-image"]} size={24} strokeWidth={2.4} />}
-            title={tr.notebook.wordsTitle}
+            title={strings.notebook.wordsTitle}
             count={wordsLoaded ? words.length : null}
-            unit={tr.notebook.wordsUnit}
+            unit={strings.notebook.wordsUnit}
             tone="bg-positive"
             onPress={() => router.push("/notebook/words")}
           />

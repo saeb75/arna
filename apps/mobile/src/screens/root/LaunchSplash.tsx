@@ -8,7 +8,7 @@ import Animated, {
   useSharedValue,
   withTiming,
 } from "react-native-reanimated";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { SPLASH_BG, WORD } from "./launchSplashArt";
 import { SplashLetter } from "./SplashLetter";
 import { SplashLogo } from "./SplashLogo";
@@ -63,7 +63,7 @@ export function LaunchSplash({ start, ready, onDone }: { start: boolean; ready: 
   const veil = useAnimatedStyle(() => ({ opacity: fade.value }));
 
   const colors = WORD[scheme];
-  const [glot, mate] = tr.splash.wordmark;
+  const [glot, mate] = strings.splash.wordmark;
   const letters = [...glot.split("").map((c) => ({ c, color: colors.glot })), ...mate.split("").map((c) => ({ c, color: colors.mate }))];
 
   // Örtü tam ekran ve zemin rengi şemadan (çalışma zamanı değeri; tema token'ı değil, native splash rengi)
@@ -73,7 +73,7 @@ export function LaunchSplash({ start, ready, onDone }: { start: boolean; ready: 
       style={[{ position: "absolute", top: 0, right: 0, bottom: 0, left: 0, backgroundColor: SPLASH_BG[scheme] }, veil]}
       className="items-center justify-center"
     >
-      <View className="items-center" style={{ gap }} accessible accessibilityLabel={tr.splash.label}>
+      <View className="items-center" style={{ gap }} accessible accessibilityLabel={strings.splash.label}>
         <Animated.View style={logoLift}>
           <SplashLogo t={t} size={logo} />
         </Animated.View>

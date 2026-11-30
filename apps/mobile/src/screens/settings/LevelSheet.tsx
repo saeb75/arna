@@ -1,9 +1,11 @@
-import { ScrollView, Text } from "react-native";
+import { ScrollView } from "react-native";
 import { CEFR_LEVELS, type CefrLevel } from "@glotmate/contracts";
+import { ClayIcon } from "../../components/shared/ClayIcon";
 import { OptionCard } from "../../components/ui/OptionCard";
+import { LEVEL_ART } from "../../domain/clayIcons";
 import { SheetHeader } from "../../components/ui/SheetHeader";
 import { MeController } from "../../controllers/MeController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useMeStore } from "../../stores/useMeStore";
 import { closeSheetSoon } from "./closeSheet";
 
@@ -18,15 +20,16 @@ export function LevelSheet() {
     // Kaydırıcı sheet'in TEK ve KÖK çocuğu: native formSheet onu kaydırır (sarmalayan
     // flex-1 View içinde içerik sıfır yüksekliğe düşüyordu — simülatörde ölçüldü)
     <ScrollView className="flex-1 bg-canvas" contentContainerClassName="gap-2.5 px-5 pb-10 pt-8">
-        <SheetHeader title={tr.settings.levelTitle} body={tr.settings.levelBody} />
+        <SheetHeader title={strings.settings.levelTitle} body={strings.settings.levelBody} />
         {CEFR_LEVELS.map((key) => (
           <OptionCard
             key={key}
-            title={`${key} · ${tr.levels[key].name}`}
-            subtitle={tr.levels[key].line}
+            title={strings.levels[key].name}
+            subtitle={strings.levels[key].line}
             selected={level === key}
             onPress={() => void pick(key)}
-            icon={<Text className="text-sm font-extrabold text-brand">{key}</Text>}
+            icon={<ClayIcon source={LEVEL_ART[key]} />}
+            bareIcon
           />
         ))}
     </ScrollView>

@@ -2,7 +2,7 @@ import { ActivityIndicator, Pressable, Text, View } from "react-native";
 import Animated, { FadeInUp, FadeOutUp } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Sparkles } from "lucide-react-native";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { UpdatesController } from "../../controllers/UpdatesController";
 import { useUpdatesStore } from "../../stores/useUpdatesStore";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -25,8 +25,8 @@ export function UpdateBanner() {
           <Sparkles color={colors.brand} size={18} />
         </View>
         <View className="flex-1">
-          <Text className="text-sm font-semibold text-foreground">{tr.updates.title}</Text>
-          <Text className="text-xs text-muted-foreground">{tr.updates.body}</Text>
+          <Text className="text-sm font-semibold text-foreground">{strings.updates.title}</Text>
+          <Text className="text-xs text-muted-foreground">{strings.updates.body}</Text>
         </View>
         <Pressable
           accessibilityRole="button"
@@ -37,7 +37,7 @@ export function UpdateBanner() {
           {applying ? (
             <ActivityIndicator color={colors["primary-foreground"]} />
           ) : (
-            <Text className="text-sm font-bold text-primary-foreground">{tr.updates.restart}</Text>
+            <Text className="text-sm font-bold text-primary-foreground">{strings.updates.restart}</Text>
           )}
         </Pressable>
       </View>

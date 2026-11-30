@@ -5,7 +5,7 @@ import { scheduleOnRN } from "react-native-worklets";
 import type { RoleplayListItem } from "@glotmate/contracts";
 import { ObjectiveChip } from "../../components/shared/ObjectiveChip";
 import { tutorPose, type TutorPose } from "../../domain/tutorPoses";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { enter } from "../../theme/motion";
 import { RoleplayCard } from "../../components/shared/RoleplayCard";
 import { ScenePose } from "./ScenePose";
@@ -14,7 +14,7 @@ import { ScenePose } from "./ScenePose";
 const STEP = 288 + 12;
 /**
  * Kartların kategorisi, gerçek hedef sayısı ve rolü oynayan öğretmen + rol kıyafeti —
- * `tr.onboarding.scenes.rpCards` sırasıyla birebir (kafe barista Lena, otel resepsiyon Kai, ofis Lena)
+ * `strings.onboarding.scenes.rpCards` sırasıyla birebir (kafe barista Lena, otel resepsiyon Kai, ofis Lena)
  */
 const DEMO: readonly { category: string; objectives: number; cast: "kai" | "lena"; pose: TutorPose }[] = [
   { category: "Eating out", objectives: 5, cast: "lena", pose: "barista" },
@@ -45,7 +45,7 @@ export function RoleplayScene() {
   const reduceMotion = useReducedMotion();
   const { height } = useWindowDimensions();
   const poseH = height < SHORT_SCREEN ? 170 : 236;
-  const cards = tr.onboarding.scenes.rpCards;
+  const cards = strings.onboarding.scenes.rpCards;
   const [card, setCard] = useState(0);
   const [ticks, setTicks] = useState(0);
   // Kartların arkasındaki rol: kayma BAŞLARKEN değişir (kart varmadan karakter dönmeye başlasın)
@@ -63,7 +63,7 @@ export function RoleplayScene() {
           title: c.title,
           category: demo.category,
           scene: "",
-          personaName: tr.onboarding.welcome.speakers[demo.cast],
+          personaName: strings.onboarding.welcome.speakers[demo.cast],
           recommendedFrom: "A1",
           objectiveCount: demo.objectives,
           willPlayAt: "A1",

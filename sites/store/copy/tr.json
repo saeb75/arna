@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "headline": "Hocanla konuşarak\nİngilizce öğren",
+    "subline": "Seni dinler, düzeltir ve hatırlar",
+    "bubbles": {
+      "kai": "Hi Elif! Ready for\n**today's lesson**?",
+      "lena": "Let's practise\n**ordering a coffee**!"
+    }
+  },
+  "roleplay": {
+    "headline": "Gerçek hayatı\nprova et",
+    "subline": "Kafede, otelde, iş görüşmesinde konuş"
+  },
+  "fix": {
+    "headline": "Hatalarını\nnazikçe düzeltir",
+    "subline": "Neden yanlış olduğunu kendi dilinde anlatır",
+    "bubbles": {
+      "said": "I go to the cinema\nyesterday.",
+      "tutor": "Geçmiş zaman için\n**went** deriz:",
+      "right": "I **went** to the cinema\nyesterday."
+    }
+  },
+  "lesson": {
+    "headline": "Kendi dilinde\nanlatır",
+    "subline": "Kurallar Türkçe, örnekler İngilizce"
+  },
+  "drills": {
+    "headline": "Oynayarak\npekiştir",
+    "subline": "Boşluk doldur, sırala, dinle, konuş"
+  },
+  "path": {
+    "headline": "A1'den C2'ye\n395 ders",
+    "subline": "Seviyene göre bir yol, istediğin sırayla"
+  },
+  "habit": {
+    "headline": "Her gün\nbirkaç dakika",
+    "subline": "Serin büyür, ilerlemen görünür"
+  }
+}

@@ -1,7 +1,8 @@
 import { curriculumResponseSchema, type Interest } from "@glotmate/contracts";
 import { router } from "expo-router";
 import { api } from "../api";
-import { DEFAULT_NATIVE_LANGUAGE, deviceTimezone } from "../domain/language";
+import { deviceTimezone } from "../domain/language";
+import { deviceNativeLanguage } from "../i18n/device";
 import { HapticsService } from "../services/HapticsService";
 import { useCurriculumStore } from "../stores/useCurriculumStore";
 import { useMeStore } from "../stores/useMeStore";
@@ -20,16 +21,29 @@ let planRunning = false;
 type Answers = Parameters<ReturnType<typeof useOnboardingStore.getState>["set"]>[0];
 
 /**
- * Soru adımları — ilerleme çubuğu ve "n/8" bu sırayı sayar. Öğretmen seçimi ("teacher")
+ * Soru adımları — ilerleme çubuğu ve "n/7" bu sırayı sayar (meslek sorusu 30 Kas 2026'da kaldırıldı — kullanıcı kararı). Öğretmen seçimi ("teacher")
  * açıklama dilinden ("tutor") ÖNCE gelir: dil sorusu seçilen öğretmenin adıyla sorulur.
  * Öğretmen kaydı yoksa (GET /v1/tutors boş) adım hiç görünmez — eski davranış.
  */
-const ALL_QUESTION_STEPS: OnboardingStep[] = ["name", "track", "level", "teacher", "tutor", "interests", "occupation", "goal"];
+const ALL_QUESTION_STEPS: OnboardingStep[] = ["language", "name", "track", "level", "teacher", "tutor", "interests", "goal"];
 const ORDER: OnboardingStep[] = ["welcome", "intro", ...ALL_QUESTION_STEPS, "building", "plan"];
+
+/** Taslaktaki ana dil — seçilmediyse telefondan gelen varsayılan */
+export function draftNativeLanguage(): string {
+  return useOnboardingStore.getState().nativeLanguage ?? deviceNativeLanguage();
+}
+
+/**
+ * Adım bu kurulumda atlanıyor mu — öğretmen kaydı yoksa "teacher"; ana dil İngilizceyse açıklama dili
+ * ("tutor"): "kendi dilimde" ile "sadece İngilizce" aynı şey olurdu (30 Kas 2026).
+ */
+function skipped(step: OnboardingStep | undefined, tutors: boolean): boolean {
+  return (step === "teacher" && !tutors) || (step === "tutor" && draftNativeLanguage() === "en");
+}
 
 /** Görünen soru adımları — `hasTutors`: seçilebilir öğretmen var mı (store'dan) */
 export function questionSteps(hasTutors: boolean): OnboardingStep[] {
-  return hasTutors ? ALL_QUESTION_STEPS : ALL_QUESTION_STEPS.filter((s) => s !== "teacher");
+  return ALL_QUESTION_STEPS.filter((s) => !skipped(s, hasTutors));
 }
 
 function hasTutors(): boolean {
@@ -37,7 +51,7 @@ function hasTutors(): boolean {
 }
 
 /**
- * İLK AÇILIŞ — tanıtım → 7–8 soru → plan hazırlanıyor (POST /v1/onboarding) →
+ * İLK AÇILIŞ — tanıtım → 6–7 soru → plan hazırlanıyor (POST /v1/onboarding) →
  * plan → paywall → giriş → dersler (GlotCast deseni, 26 Kas 2026). Paywall ve giriş
  * SAYFA değil, planın üstünde açılır; ikisi de geçilebilir. Bildirim izni burada
  * sorulmaz: ders bitince ve her açılışta ön soruyla (NotificationController.maybeAsk).
@@ -53,6 +67,12 @@ export class OnboardingController {
     this.store().set(p);
   }
 
+  /** Ana dil seçimi — arayüz dili kökte buna göre değişir (`AppRoot` taslağı izler) */
+  static chooseNativeLanguage(code: string): void {
+    HapticsService.selection();
+    this.store().set({ nativeLanguage: code });
+  }
+
   static toggleInterest(key: Interest): void {
     const { interests } = this.store();
     if (interests.includes(key)) this.store().set({ interests: interests.filter((i) => i !== key) });
@@ -65,6 +85,12 @@ export class OnboardingController {
    */
   static repair(hasProfile: boolean): void {
     const { step } = this.store();
+    // Taslak bu ana dilde sorulmayan açıklama dili adımında kalmışsa bir sonraki soruya geç
+    if (skipped(step, true)) return this.store().set({ step: "interests", backwards: false });
+    // Ana dil sorusundan önceki sürümün taslağı: dil seçilmemiş ama sorular geçilmiş → varsayılan yazılır
+    if (!this.store().nativeLanguage && ALL_QUESTION_STEPS.indexOf(step) > 0) this.store().set({ nativeLanguage: deviceNativeLanguage() });
+    // Eski sürümün kalıcı taslağı kaldırılan meslek adımında kalmışsa bir sonraki soruya geç
+    if ((step as string) === "occupation") return this.store().set({ step: "goal", backwards: false });
     if (!hasProfile && step === "plan") this.store().set({ step: "building", backwards: false });
   }
 
@@ -73,7 +99,7 @@ export class OnboardingController {
     // Sıra TAM listeden yürür, öğretmen yoksa "teacher" atlanır — kalıcı taslak "teacher"da
     // kalmışken liste boş gelse bile indeks kaybolmaz
     let i = ORDER.indexOf(step) + 1;
-    while (ORDER[i] === "teacher" && !hasTutors()) i++;
+    while (skipped(ORDER[i], hasTutors())) i++;
     const to = ORDER[i];
     if (to) this.store().set({ step: to, backwards: false });
   }
@@ -81,7 +107,7 @@ export class OnboardingController {
   static back(): void {
     const { step } = this.store();
     let i = ALL_QUESTION_STEPS.indexOf(step) - 1;
-    while (ALL_QUESTION_STEPS[i] === "teacher" && !hasTutors()) i--;
+    while (i >= 0 && skipped(ALL_QUESTION_STEPS[i], hasTutors())) i--;
     if (i >= 0) this.store().set({ step: ALL_QUESTION_STEPS[i]!, backwards: true });
     else if (ALL_QUESTION_STEPS.includes(step)) this.store().set({ step: "intro", backwards: true });
   }
@@ -113,9 +139,8 @@ export class OnboardingController {
         dailyGoalMinutes: o.dailyGoal,
         track: o.track,
         interests: o.interests.length ? o.interests : ["travel"],
-        occupation: o.occupation.trim() || undefined,
         cefrLevel: o.level,
-        nativeLanguage: DEFAULT_NATIVE_LANGUAGE,
+        nativeLanguage: draftNativeLanguage(),
         tutorLanguage: o.tutorLanguage ?? "native",
         // Sunucu yalnız aktif öğretmeni yazar, geçersizi sessizce yok sayar (varsayılana düşer)
         ...(o.tutorId ? { tutorId: o.tutorId } : {}),

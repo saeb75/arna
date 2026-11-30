@@ -5,7 +5,7 @@ import { WebView } from "react-native-webview";
 import { AVATAR_SYSTEM_OF, avatarIdSchema, type AvatarActivity } from "@glotmate/contracts";
 import { SPRITE_RIG_GEOMETRY } from "@glotmate/contracts/avatar";
 import { SPRITE_ASSETS } from "../../domain/spriteAssets";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { AvatarBridge } from "../../lib/avatarBridge";
 import { Skeleton } from "../ui/Skeleton";
 import { SpeakingIndicator } from "./SpeakingIndicator";
@@ -127,7 +127,7 @@ export function AvatarStage({
         {!sceneReady && (
           <Animated.View exiting={FadeOut.duration(300)} className="absolute inset-0 items-center justify-center gap-3 bg-card">
             <Skeleton className="size-24 rounded-full" />
-            <Text className="text-xs font-semibold text-muted-foreground">{tr.lesson.avatarLoading(tutorName)}</Text>
+            <Text className="text-xs font-semibold text-muted-foreground">{strings.lesson.avatarLoading(tutorName)}</Text>
           </Animated.View>
         )}
       </View>

@@ -1,7 +1,7 @@
 import { Text, View } from "react-native";
 import { CircleCheck } from "lucide-react-native";
 import type { CefrLevel } from "@glotmate/contracts";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { LEVEL_ROW_H, type LevelState } from "../../lib/lessonPath";
 import { useThemeColors } from "../../theme/useThemeColors";
 
@@ -25,7 +25,7 @@ export function LevelBanner({ level, label, state }: { level: CefrLevel; label: 
       {state === "completed" ? (
         <View className="flex-row items-center gap-1">
           <CircleCheck color={colors.positive} size={14} strokeWidth={2.4} />
-          <Text className="text-xs font-semibold text-positive">{tr.home.completedLevel}</Text>
+          <Text className="text-xs font-semibold text-positive">{strings.home.completedLevel}</Text>
         </View>
       ) : null}
     </View>

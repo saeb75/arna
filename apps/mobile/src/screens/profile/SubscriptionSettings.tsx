@@ -4,7 +4,7 @@ import { SettingsRow } from "../../components/shared/SettingsRow";
 import { PaywallController } from "../../controllers/PaywallController";
 import { ProController } from "../../controllers/ProController";
 import { usePro } from "../../hooks/usePro";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useProStore } from "../../stores/useProStore";
 
 /** Abonelik: satın alımı geri yükle; Pro'da mağazanın abonelik sayfası. */
@@ -12,9 +12,9 @@ export function SubscriptionSettings() {
   const pro = usePro();
   const restoring = useProStore((s) => s.restoring);
   return (
-    <SettingsGroup title={tr.profile.groups.subscription}>
-      <SettingsRow icon={RotateCcw} label={tr.profile.rows.restore} accessory="none" busy={restoring} onPress={() => void PaywallController.restore()} />
-      {pro ? <SettingsRow icon={CreditCard} label={tr.profile.rows.manage} accessory="external" onPress={() => void ProController.manageSubscriptions()} /> : null}
+    <SettingsGroup title={strings.profile.groups.subscription}>
+      <SettingsRow icon={RotateCcw} label={strings.profile.rows.restore} accessory="none" busy={restoring} onPress={() => void PaywallController.restore()} />
+      {pro ? <SettingsRow icon={CreditCard} label={strings.profile.rows.manage} accessory="external" onPress={() => void ProController.manageSubscriptions()} /> : null}
     </SettingsGroup>
   );
 }

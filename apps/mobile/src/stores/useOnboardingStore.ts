@@ -7,6 +7,8 @@ export type OnboardingStep =
   /** Açılış videosu (Kai + Lena selamlaşır) — splash'tan hemen sonra */
   | "welcome"
   | "intro"
+  /** Ana dil — arayüz dili de buna göre (çevirisi varsa) */
+  | "language"
   | "name"
   | "track"
   | "level"
@@ -15,7 +17,6 @@ export type OnboardingStep =
   /** Açıklama DİLİ (native | english) */
   | "tutor"
   | "interests"
-  | "occupation"
   | "goal"
   | "building"
   | "plan";
@@ -28,13 +29,14 @@ export type OnboardingStep =
 interface OnboardingState {
   step: OnboardingStep;
   displayName: string;
+  /** Seçilen ana dil (null = henüz seçilmedi → telefondan gelen varsayılan) */
+  nativeLanguage: string | null;
   track: Track | null;
   level: CefrLevel | null;
   tutorLanguage: TutorLanguage | null;
   /** Seçilen öğretmen (null = seçmedi → sunucunun varsayılanı) */
   tutorId: string | null;
   interests: Interest[];
-  occupation: string;
   dailyGoal: 5 | 10 | 15 | null;
   /** "HH:MM" ya da null (hatırlatma yok) */
   reminderTime: string | null;
@@ -49,12 +51,12 @@ interface OnboardingState {
 const initial = {
   step: "welcome" as OnboardingStep,
   displayName: "",
+  nativeLanguage: null as string | null,
   track: null,
   level: null,
   tutorLanguage: "native" as TutorLanguage,
   tutorId: null as string | null,
   interests: [] as Interest[],
-  occupation: "",
   dailyGoal: 10 as const,
   reminderTime: "20:00" as string | null,
   submitted: false,

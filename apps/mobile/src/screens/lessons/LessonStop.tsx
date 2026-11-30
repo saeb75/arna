@@ -3,7 +3,7 @@ import { Pressable, Text, View } from "react-native";
 import Animated from "react-native-reanimated";
 import { Blocks, Check, MessagesSquare, Mic, type LucideIcon } from "lucide-react-native";
 import type { LessonKind } from "@glotmate/contracts";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { ROAD_R, type NodeRect, type PathStop } from "../../lib/lessonPath";
 import { HapticsService } from "../../services/HapticsService";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -88,7 +88,7 @@ export function LessonStop({
       <View className="mt-1.5 items-center">
         {current ? (
           <Text className={`text-[11px] font-extrabold tracking-widest ${INK_TEXT[t]}`}>
-            {stop.lesson.status === "in_progress" ? tr.home.bubbleContinue : tr.home.bubbleStart}
+            {stop.lesson.status === "in_progress" ? strings.home.bubbleContinue : strings.home.bubbleStart}
           </Text>
         ) : null}
         <Text

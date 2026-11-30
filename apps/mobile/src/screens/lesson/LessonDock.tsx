@@ -6,7 +6,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ArrowUp, Keyboard, MessageSquareText, Mic } from "lucide-react-native";
 import { MicButton } from "../../components/shared/MicButton";
 import { RoundIconButton } from "../../components/ui/RoundIconButton";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /**
@@ -46,7 +46,7 @@ export function LessonDock({
     setTyped("");
     onSend(typed.trim());
   };
-  const caption = recording ? tr.lesson.releaseToSend : locked ? tr.lesson.thinking(tutorName) : tr.lesson.holdToTalk;
+  const caption = recording ? strings.lesson.releaseToSend : locked ? strings.lesson.thinking(tutorName) : strings.lesson.holdToTalk;
 
   return (
     // Alt güvenli alan ÇALIŞMA ZAMANI değeri — gerekçeli inline stil
@@ -56,7 +56,7 @@ export function LessonDock({
           <RoundIconButton
             variant="muted"
             icon={<Mic color={colors.foreground} size={20} />}
-            label={tr.lesson.voiceInstead}
+            label={strings.lesson.voiceInstead}
             onPress={() => setTyping(false)}
           />
           <View className="h-12 flex-1 flex-row items-center rounded-full bg-muted pl-4 pr-1.5">
@@ -76,7 +76,7 @@ export function LessonDock({
               <Animated.View entering={ZoomIn.duration(180)} exiting={ZoomOut.duration(140)}>
                 <Pressable
                   accessibilityRole="button"
-                  accessibilityLabel={tr.common.send}
+                  accessibilityLabel={strings.common.send}
                   onPress={send}
                   disabled={locked}
                   className={`size-9 items-center justify-center rounded-full bg-primary active:opacity-80 ${locked ? "opacity-40" : ""}`}
@@ -93,14 +93,14 @@ export function LessonDock({
             <RoundIconButton
               variant="muted"
               icon={<Keyboard color={colors.foreground} size={20} />}
-              label={tr.lesson.typeInstead}
+              label={strings.lesson.typeInstead}
               onPress={() => setTyping(true)}
             />
             <MicButton size={76} locked={locked} recording={recording} onPressIn={onPressMic} onPressOut={onReleaseMic} />
             <RoundIconButton
               variant="muted"
               icon={<MessageSquareText color={colors.foreground} size={20} />}
-              label={tr.lesson.transcript}
+              label={strings.lesson.transcript}
               onPress={onTranscript}
             />
           </View>

@@ -1,10 +1,8 @@
 /**
- * ARAYÜZ METİNLERİ — Türkçe, TEK sözlük.
- *
- * Kök kural: arayüz şimdilik tek dilli (Türkçe); ders/rol yapma İÇERİĞİ
- * sunucudan dil etiketli gelir ve buraya girmez. Sabit metin bileşene yazılmaz,
- * buradan okunur — i18n geldiğinde bu dosya bir dil paketine dönüşür, ekranlar
- * değişmez. Chrome paketine (backend `src/i18n`) alan AÇILMAZ (hafıza kuralı).
+ * ARAYÜZ METİNLERİ — Türkçe. Telefonun dili Türkçeyse bu paket açılır, değilse İngilizce (`en.ts`);
+ * seçim `i18n/index.ts`'te, ekranlar `strings`'i okur (30 Kas 2026). Yeni anahtar İKİ pakete de yazılır
+ * (`UiStrings` tipi eksiği derlemede yakalar). Ders/rol yapma İÇERİĞİ sunucudan dil etiketli gelir ve
+ * buraya girmez. Chrome paketine (backend `src/i18n`) alan AÇILMAZ (hafıza kuralı).
  */
 export const tr = {
   common: {
@@ -182,6 +180,11 @@ export const tr = {
       /** Plan sayfası: plan kâğıdının başlığı */
       planTitle: "Sana özel yol haritası",
     },
+    language: {
+      title: "Ana dilin hangisi?",
+      body: "Hocan açıklamaları bu dilde yapar. Dilin listede yoksa English'i seç.",
+      otherHint: "Açıklamalar İngilizce olur",
+    },
     name: {
       title: "Sana nasıl hitap edelim?",
       body: "Öğretmenin derslerde seni adınla selamlayacak.",
@@ -198,9 +201,8 @@ export const tr = {
     /** Öğretmen seçimi (yüz + ses + ad) — açıklama DİLİ `tutor` adımıdır, karıştırma */
     teacher: {
       title: "Öğretmenini seç",
-      body: "Dokun ve sesini dinle. Derslerde ve rol yapmada seninle o konuşacak.",
+      body: "Derslerde ve rol yapmada seninle o konuşacak.",
       cta: (name: string) => `${name} ile devam et`,
-      listen: "Sesini dinlemek için dokun",
     },
     tutor: {
       // Ad ekle birleşmez (ünlü uyumu her adda tutmaz) — "{ad} …" nötr kurgu
@@ -211,11 +213,6 @@ export const tr = {
       title: "Neler ilgini çeker?",
       body: "Sohbetler bu konulara dokunsun. En az bir tane seç.",
       cta: (n: number) => (n > 0 ? `Devam · ${n} seçili` : "En az birini seç"),
-    },
-    occupation: {
-      title: "Ne iş yapıyorsun?",
-      body: (name: string) => `İstersen yaz; ${name} sohbetlerde örnekleri buna göre seçer.`,
-      placeholder: "Örn. yazılımcı, öğrenci, hemşire",
     },
     goal: {
       title: "Günde ne kadar zaman ayırabilirsin?",
@@ -283,14 +280,14 @@ export const tr = {
     restore: "Geri yükle",
     pro: "PRO",
     title: "Tüm derslerin kilidini aç",
-    subtitle: "A1'den C2'ye her seviyede, istediğin derse atla.",
+    subtitle: (tutor: string) => `${tutor} ile A1'den C2'ye her seviyede, istediğin derse atla.`,
     features: [
-      "6 seviyede 395 dersin tamamı",
       "Her derste hocanla birebir sesli pratik",
       "Her derste rol yapma ve alıştırma oyunları",
       "Sırayı sen seç, istediğin derse geç",
     ],
-    heroCards: { lesson: "Ders", roleplay: "Rol yap", drills: "Alıştırma" },
+    bubble: "Her derste yanındayım!",
+    chips: { levels: "A1 → C2", lessons: "395 ders" },
     package: {
       annual: "Yıllık",
       monthly: "Aylık",
@@ -592,7 +589,7 @@ export const tr = {
     trackTitle: "Konuşma bağlamı",
     trackBody: "Rol yapma sahnelerinin dekoru buna göre değişir.",
     teacherTitle: "Öğretmenini seç",
-    teacherBody: "Dokun ve sesini dinle. Bir sonraki dersten itibaren seninle o konuşur.",
+    teacherBody: "Bir sonraki dersten itibaren seninle o konuşur.",
     tutorTitle: "Açıklama dili",
     goalTitle: "Günlük hedef",
     nameTitle: "Adın",
@@ -605,7 +602,7 @@ export const tr = {
     title: "Konuşmaya hazır mısın?",
     mic: "Konuşarak öğrenmek için mikrofonuna ihtiyacımız var. Yalnızca butona basılı tuttuğunda dinleriz.",
     ai: (name: string) =>
-      `${name} bir yapay zekâ öğretmen. Sana cevap verebilmesi için söylediklerin ve yazdıkların güvendiğimiz yapay zekâ ortaklarına iletilir. Ses kayıtların saklanmaz, verilerin reklam için kullanılmaz ve satılmaz.`,
+      `${name} bir yapay zekâ öğretmen. Sana cevap verebilmesi için söylediklerin ve yazdıkların yapay zekâ ortaklarımız OpenAI ve Google'a iletilir. Ses kayıtların saklanmaz, verilerin reklam için kullanılmaz ve satılmaz.`,
     more: "Ayrıntılı bilgi için gizlilik politikası",
     accept: "Kabul et ve başla",
     later: "Şimdi değil",
@@ -646,3 +643,5 @@ export const tr = {
     loseGuestConfirm: "Hesaba geç",
   },
 };
+
+export type UiStrings = typeof tr;

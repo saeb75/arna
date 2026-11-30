@@ -1,7 +1,7 @@
 import { Text, View } from "react-native";
 import Animated, { FadeIn, FadeInDown } from "react-native-reanimated";
 import { Check } from "lucide-react-native";
-import { tr } from "../../i18n/tr";
+import { strings, uiLanguage } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /**
@@ -13,7 +13,7 @@ export function PracticeTargets({ phrases, used }: { phrases: string[]; used: st
   const colors = useThemeColors();
   return (
     <Animated.View entering={FadeInDown.duration(320)} className="gap-2 px-4 pb-3">
-      <Text className="text-xs font-bold tracking-widest text-brand">{tr.lesson.practiceTargets.toLocaleUpperCase("tr")}</Text>
+      <Text className="text-xs font-bold tracking-widest text-brand">{strings.lesson.practiceTargets.toLocaleUpperCase(uiLanguage())}</Text>
       <View className="flex-row flex-wrap gap-2">
         {phrases.map((p) => {
           const done = used.includes(p);

@@ -6,14 +6,14 @@ import { LoadFailed } from "../../components/ui/LoadFailed";
 import { SheetHeader } from "../../components/ui/SheetHeader";
 import { Skeleton } from "../../components/ui/Skeleton";
 import { TutorController } from "../../controllers/TutorController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useMeStore } from "../../stores/useMeStore";
 import { useTutorsStore } from "../../stores/useTutorsStore";
 import { closeSheetSoon } from "./closeSheet";
 
 /**
- * Öğretmen (yüz + ses + ad) — açıklama DİLİ `TutorSheet`te. Karta dokunmak seçer ve
- * sesini çalar; kayıt "Kaydet"le (dokunur dokunmaz kapanmaz: sesleri karşılaştırabilsin).
+ * Öğretmen (yüz + ses + ad) — açıklama DİLİ `TutorSheet`te. Karta dokunmak seçer (ses
+ * örneği YOK — 30 Kas 2026); kayıt "Kaydet"le.
  * Taslak seçim sunumsal yerel durum (NameSheet deseni). Bir sonraki dersten geçerli.
  */
 export function TeacherSheet() {
@@ -21,16 +21,13 @@ export function TeacherSheet() {
   const saving = useMeStore((s) => s.saving);
   const tutors = useTutorsStore((s) => s.tutors);
   const failed = useTutorsStore((s) => s.error !== null);
-  const sampling = useTutorsStore((s) => s.sampling);
   const [picked, setPicked] = useState<string | null>(current);
 
   useEffect(() => {
     void TutorController.load();
-    return () => TutorController.stopSample(); // sheet kapanınca ses susar
   }, []);
 
   const save = async () => {
-    TutorController.stopSample();
     if (!picked || picked === current) return closeSheetSoon();
     if (await TutorController.save(picked)) closeSheetSoon();
   };
@@ -38,17 +35,13 @@ export function TeacherSheet() {
   return (
     // Kaydırıcı sheet'in TEK ve KÖK çocuğu (LevelSheet notu)
     <ScrollView className="flex-1 bg-canvas" contentContainerClassName="gap-4 px-5 pb-10 pt-8">
-      <SheetHeader title={tr.settings.teacherTitle} body={tr.settings.teacherBody} />
+      <SheetHeader title={strings.settings.teacherTitle} body={strings.settings.teacherBody} />
       {tutors?.length ? (
         <TutorGrid
           tutors={tutors}
           selectedId={picked}
-          samplingId={sampling}
           delay={0}
-          onPick={(id) => {
-            setPicked(id);
-            void TutorController.playSample(id);
-          }}
+          onPick={setPicked}
         />
       ) : tutors ? null : failed ? (
         <LoadFailed onRetry={() => void TutorController.load()} />
@@ -58,7 +51,7 @@ export function TeacherSheet() {
           <Skeleton className="aspect-[4/5] w-[48.5%] rounded-3xl" />
         </View>
       )}
-      <CtaButton label={tr.common.save} busy={saving} disabled={!tutors?.length || !picked} onPress={() => void save()} />
+      <CtaButton label={strings.common.save} busy={saving} disabled={!tutors?.length || !picked} onPress={() => void save()} />
     </ScrollView>
   );
 }

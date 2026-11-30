@@ -8,7 +8,7 @@ import {
   wordLookupResponseSchema,
 } from "@glotmate/contracts";
 import { api, errorCode } from "../api";
-import { tr } from "../i18n/tr";
+import { strings } from "../i18n";
 import { VoiceService } from "../lib/voice";
 import { HapticsService } from "../services/HapticsService";
 import { useNotebookStore, type MistakeFilter, type ReviewEntry } from "../stores/useNotebookStore";
@@ -148,7 +148,7 @@ export class NotebookController {
     } catch (err) {
       const now = this.store().word;
       if (now?.word === cur.word) this.store().set({ word: { ...now, saved: !saved } });
-      ToastController.error(errorCode(err) === "word_limit" ? tr.notebook.wordLimit : tr.errors.generic);
+      ToastController.error(errorCode(err) === "word_limit" ? strings.notebook.wordLimit : strings.errors.generic);
     }
   }
 
@@ -214,7 +214,7 @@ export class NotebookController {
     try {
       await api.delete(`/v1/me/mistakes/${id}`);
     } catch {
-      ToastController.error(tr.errors.generic);
+      ToastController.error(strings.errors.generic);
       void this.loadMistakes();
     }
   }
@@ -239,7 +239,7 @@ export class NotebookController {
       await api.delete(`/v1/me/words/${encodeURIComponent(word)}`);
     } catch {
       this.store().set({ words: before });
-      ToastController.error(tr.errors.generic);
+      ToastController.error(strings.errors.generic);
     }
   }
 
@@ -252,7 +252,7 @@ export class NotebookController {
     const done = () => {
       if (this.store().speakingText === text) this.store().set({ speakingText: null });
     };
-    void VoiceService.speak(null, [{ lang: "en", text: text.slice(0, 300) }], done, () => ToastController.error(tr.notice.audioFailed));
+    void VoiceService.speak(null, [{ lang: "en", text: text.slice(0, 300) }], done, () => ToastController.error(strings.notice.audioFailed));
   }
 
   static stopAudio(): void {

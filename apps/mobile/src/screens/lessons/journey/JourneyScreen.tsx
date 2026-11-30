@@ -12,7 +12,7 @@ import { CurriculumController } from "../../../controllers/CurriculumController"
 import { MeController } from "../../../controllers/MeController";
 import { tutorHero } from "../../../domain/tutorHero";
 import { tutorPortrait } from "../../../domain/tutors";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import {
   buildJourneyRows,
   journeyContexts,
@@ -177,9 +177,9 @@ export function JourneyScreen() {
           <JourneyHero
             name={me?.profile?.displayName ?? ""}
             streak={stats?.streak ?? 0}
-            title={placement?.lesson.title ?? tr.journey.levelDone}
+            title={placement?.lesson.title ?? strings.journey.levelDone}
             subtitle={ctx?.title ? `${curriculum.level} · ${ctx.title}` : `${curriculum.level} · ${curriculum.label}`}
-            action={placement ? (placement.lesson.status === "in_progress" ? tr.journey.continue : tr.journey.start) : null}
+            action={placement ? (placement.lesson.status === "in_progress" ? strings.journey.continue : strings.journey.start) : null}
             onPress={() => placement && openLesson(placement.lesson.id)}
             portrait={portrait}
             hero={hero}

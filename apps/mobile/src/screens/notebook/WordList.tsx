@@ -5,7 +5,7 @@ import { EmptyState } from "../../components/ui/EmptyState";
 import { LoadFailed } from "../../components/ui/LoadFailed";
 import { Skeleton } from "../../components/ui/Skeleton";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useNotebookStore } from "../../stores/useNotebookStore";
 import { usePageBottomSpace } from "../../theme/layout";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -45,8 +45,8 @@ export function WordList() {
         ) : (
           <EmptyState
             icon={<Bookmark color={colors["muted-foreground"]} size={20} />}
-            title={tr.notebook.emptyWordsTitle}
-            body={tr.notebook.emptyWordsBody}
+            title={strings.notebook.emptyWordsTitle}
+            body={strings.notebook.emptyWordsBody}
           />
         )
       }

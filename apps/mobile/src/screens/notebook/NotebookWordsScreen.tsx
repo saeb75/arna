@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { NotebookPage } from "./NotebookPage";
 import { WordList } from "./WordList";
 
@@ -11,7 +11,7 @@ export function NotebookWordsScreen() {
     return () => NotebookController.stopAudio(); // sayfadan çıkınca ses sussun
   }, []);
   return (
-    <NotebookPage title={tr.notebook.wordsTitle}>
+    <NotebookPage title={strings.notebook.wordsTitle}>
       <WordList />
     </NotebookPage>
   );

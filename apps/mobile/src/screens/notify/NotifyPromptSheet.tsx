@@ -8,7 +8,7 @@ import { ScreenGlow } from "../../components/ui/ScreenGlow";
 import { TextButton } from "../../components/ui/TextButton";
 import { NotificationController, type NotifyAskReason } from "../../controllers/NotificationController";
 import { useTutorName } from "../../hooks/useTutorName";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { HapticsService } from "../../services/HapticsService";
 import { useSettingsStore } from "../../stores/useSettingsStore";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -34,7 +34,7 @@ export function NotifyPromptSheet() {
   const tutorName = useTutorName();
   const [busy, setBusy] = useState(false);
   const Icon = ICON[reason];
-  const copy = tr.notifyPrompt[reason];
+  const copy = strings.notifyPrompt[reason];
 
   return (
     // Güvenli alan ÇALIŞMA ZAMANI değeri — gerekçeli inline stil
@@ -55,7 +55,7 @@ export function NotifyPromptSheet() {
       </View>
       <View className="gap-2 px-6 pt-8">
         <CtaButton
-          label={tr.notifyPrompt.turnOn}
+          label={strings.notifyPrompt.turnOn}
           busy={busy}
           onPress={async () => {
             setBusy(true);
@@ -66,7 +66,7 @@ export function NotifyPromptSheet() {
         />
         <TextButton
           center
-          label={tr.notifyPrompt.notNow}
+          label={strings.notifyPrompt.notNow}
           onPress={() => {
             HapticsService.tap();
             close();

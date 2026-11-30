@@ -3,7 +3,7 @@ import { WifiOff } from "lucide-react-native";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
 import { AuthController } from "../../controllers/AuthController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /** Açılış düştü (ağ yok, oturum açılamadı) — tek eylem: tekrar dene. */
@@ -16,10 +16,10 @@ export function BootError() {
         <View className="size-20 items-center justify-center rounded-full bg-brand/10">
           <WifiOff color={colors.brand} size={34} />
         </View>
-        <Text className="text-center text-2xl font-extrabold tracking-tight text-foreground">{tr.errors.bootTitle}</Text>
-        <Text className="text-center text-base leading-snug text-muted-foreground">{tr.errors.bootBody}</Text>
+        <Text className="text-center text-2xl font-extrabold tracking-tight text-foreground">{strings.errors.bootTitle}</Text>
+        <Text className="text-center text-base leading-snug text-muted-foreground">{strings.errors.bootBody}</Text>
       </View>
-      <CtaButton label={tr.common.retry} onPress={() => void AuthController.boot()} />
+      <CtaButton label={strings.common.retry} onPress={() => void AuthController.boot()} />
     </View>
   );
 }

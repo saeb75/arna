@@ -3,7 +3,7 @@ import Animated, { FadeIn } from "react-native-reanimated";
 import { spokenWordHits, type DrillOf } from "@glotmate/contracts";
 import { MicButton } from "../MicButton";
 import { TextButton } from "../../ui/TextButton";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { useDrillHost } from "./DrillHost";
 import { ListenButton } from "./ListenButton";
 import { TapToTranslate } from "./TapToTranslate";
@@ -46,9 +46,9 @@ export function SpeakDrill({ item, checked }: Props) {
 
       {heard && !checked && (
         <Animated.View entering={FadeIn.duration(200)} className="gap-0.5 px-1">
-          <Text className="text-xs font-semibold text-muted-foreground">{tr.drill.youSaid}</Text>
+          <Text className="text-xs font-semibold text-muted-foreground">{strings.drill.youSaid}</Text>
           <Text className="text-base text-foreground">{heard}</Text>
-          {attempts > 0 && <Text className="pt-1 text-sm font-semibold text-warning">{tr.drill.tryAgain}</Text>}
+          {attempts > 0 && <Text className="pt-1 text-sm font-semibold text-warning">{strings.drill.tryAgain}</Text>}
         </Animated.View>
       )}
 
@@ -62,8 +62,8 @@ export function SpeakDrill({ item, checked }: Props) {
             onPressIn={speech.press}
             onPressOut={speech.release}
           />
-          <Text className="text-sm text-muted-foreground">{tr.drill.holdToSpeak}</Text>
-          <TextButton center label={tr.drill.cantSpeak} onPress={speech.cantSpeak} />
+          <Text className="text-sm text-muted-foreground">{strings.drill.holdToSpeak}</Text>
+          <TextButton center label={strings.drill.cantSpeak} onPress={speech.cantSpeak} />
         </View>
       )}
     </View>

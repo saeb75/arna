@@ -9,7 +9,7 @@ import Animated, {
   withTiming,
 } from "react-native-reanimated";
 import { AudioLines } from "lucide-react-native";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /**
@@ -36,7 +36,7 @@ export function SpeakingIndicator({ speaking, name }: { speaking: boolean; /** Ã
           <AudioLines color={speaking ? colors["on-brand"] : colors["muted-foreground"]} size={28} />
         </View>
       </View>
-      <Text className="text-xs font-semibold text-muted-foreground">{speaking ? tr.lesson.speaking(name) : name}</Text>
+      <Text className="text-xs font-semibold text-muted-foreground">{speaking ? strings.lesson.speaking(name) : name}</Text>
     </View>
   );
 }

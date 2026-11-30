@@ -2,7 +2,7 @@ import { useMemo } from "react";
 import { useWindowDimensions, View } from "react-native";
 import Svg, { Path } from "react-native-svg";
 import { Trophy } from "lucide-react-native";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { JOURNEY_CARD_RIGHT, JOURNEY_COLS, journeyLink, journeyRowHeight, type JourneyRow } from "../../../lib/journeyPath";
 import { useThemeColors } from "../../../theme/useThemeColors";
 import { lessonIcon } from "../../../domain/lessonIcon";
@@ -42,15 +42,15 @@ export function JourneyStop({
   const left = x - CARD_LEAD;
   const Icon = stop.kind === "lesson" ? lessonIcon(stop.lesson.id, stop.lesson.kind) : Trophy;
 
-  const title = stop.kind === "lesson" ? stop.lesson.title : tr.home.unitTest(stop.unitIndex);
+  const title = stop.kind === "lesson" ? stop.lesson.title : strings.home.unitTest(stop.unitIndex);
   const meta =
     stop.kind === "lesson"
-      ? tr.journey.lessonMeta(stop.indexInUnit + 1, stop.unitSize, row.level)
+      ? strings.journey.lessonMeta(stop.indexInUnit + 1, stop.unitSize, row.level)
       : stop.state === "ready"
-        ? tr.home.testReady
-        : tr.home.testSub;
+        ? strings.home.testReady
+        : strings.home.testSub;
   const badge =
-    stop.kind === "lesson" && current ? (stop.lesson.status === "in_progress" ? tr.journey.inProgress : tr.journey.upNext) : null;
+    stop.kind === "lesson" && current ? (stop.lesson.status === "in_progress" ? strings.journey.inProgress : strings.journey.upNext) : null;
 
   return (
     // Satır yüksekliği lib'den — gerekçeli inline stil

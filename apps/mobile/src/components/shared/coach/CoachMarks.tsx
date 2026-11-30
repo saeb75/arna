@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Pressable, StyleSheet, Text, useWindowDimensions, View } from "react-native";
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from "react-native-reanimated";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { HapticsService } from "../../../services/HapticsService";
 import { CoachCard } from "./CoachCard";
 import { CoachScrim } from "./CoachScrim";
@@ -82,12 +82,12 @@ export function CoachMarks({
             <View />
           ) : (
             <Pressable accessibilityRole="button" onPress={() => onDone("skipped", step)} hitSlop={10} className="active:opacity-60">
-              <Text className="text-sm font-semibold text-muted-foreground">{tr.tour.skip}</Text>
+              <Text className="text-sm font-semibold text-muted-foreground">{strings.tour.skip}</Text>
             </Pressable>
           )}
           <Pressable accessibilityRole="button" onPress={next} className="h-11 justify-center rounded-full bg-primary px-5 active:opacity-80">
             <Text className="text-[15px] font-bold text-primary-foreground">
-              {step.action ? step.action.label : last ? tr.tour.gotIt : tr.tour.next}
+              {step.action ? step.action.label : last ? strings.tour.gotIt : strings.tour.next}
             </Text>
           </Pressable>
         </View>

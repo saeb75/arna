@@ -1,7 +1,7 @@
 import { Pressable, Text, View } from "react-native";
 import { Check, ChevronRight } from "lucide-react-native";
 import { ProgressRing } from "../../components/ui/ProgressRing";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /**
@@ -27,7 +27,7 @@ export function TodayCard({
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`${tr.home.todayMinutes(Math.floor(minutes), goal)}. ${topLine}, ${title}`}
+      accessibilityLabel={`${strings.home.todayMinutes(Math.floor(minutes), goal)}. ${topLine}, ${title}`}
       onPress={onPress}
       className="h-[84px] flex-row items-center gap-3.5 rounded-3xl border border-border bg-card px-3.5 active:opacity-90"
     >
@@ -40,7 +40,7 @@ export function TodayCard({
       </ProgressRing>
       <View className="flex-1 gap-0.5">
         <Text numberOfLines={1} className="text-[11px] font-bold tracking-widest text-brand">
-          {tr.home.today} · {done ? tr.home.goalDone : tr.home.todayMinutes(Math.floor(minutes), goal)}
+          {strings.home.today} · {done ? strings.home.goalDone : strings.home.todayMinutes(Math.floor(minutes), goal)}
         </Text>
         <Text numberOfLines={1} className="text-[17px] font-bold text-foreground">
           {title}

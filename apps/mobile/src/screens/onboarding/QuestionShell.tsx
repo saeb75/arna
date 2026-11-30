@@ -6,7 +6,7 @@ import { ChevronLeft } from "lucide-react-native";
 import { ProgressBar } from "../../components/ui/ProgressBar";
 import { RoundIconButton } from "../../components/ui/RoundIconButton";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 export const rise = (i: number) => FadeInDown.delay(80 + i * 60).duration(420).easing(Easing.out(Easing.cubic));
@@ -42,13 +42,13 @@ export function QuestionShell({
       <View className="h-12 flex-row items-center gap-3 px-4">
         <View className="w-10">
           {onBack ? (
-            <RoundIconButton variant="muted" icon={<ChevronLeft color={colors.foreground} size={22} />} label={tr.common.back} onPress={onBack} />
+            <RoundIconButton variant="muted" icon={<ChevronLeft color={colors.foreground} size={22} />} label={strings.common.back} onPress={onBack} />
           ) : null}
         </View>
         <View className="flex-1">
           <ProgressBar value={progress} className="h-2" />
         </View>
-        <Text className="w-10 text-right text-xs font-semibold tabular-nums text-muted-foreground">{tr.onboarding.questionCount(index, total)}</Text>
+        <Text className="w-10 text-right text-xs font-semibold tabular-nums text-muted-foreground">{strings.onboarding.questionCount(index, total)}</Text>
       </View>
       <View className="gap-2 px-6 pb-4 pt-5">
         <Animated.Text entering={rise(0)} accessibilityRole="header" className="text-3xl font-extrabold leading-tight tracking-tight text-foreground">

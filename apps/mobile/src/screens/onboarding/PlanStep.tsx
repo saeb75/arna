@@ -11,11 +11,11 @@ import { GLASS, GlassFill } from "../../components/ui/GlassFill";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
 import { Skeleton } from "../../components/ui/Skeleton";
 import { CurriculumController } from "../../controllers/CurriculumController";
-import { OnboardingController } from "../../controllers/OnboardingController";
-import { DEFAULT_NATIVE_LANGUAGE, languageName } from "../../domain/language";
+import { draftNativeLanguage, OnboardingController } from "../../controllers/OnboardingController";
+import { languageName } from "../../domain/language";
 import { useDraftTutorArt } from "../../hooks/useDraftTutorArt";
 import { useDraftTutorName } from "../../hooks/useTutorName";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { currentPlacement } from "../../lib/lessonPath";
 import { useCurriculumStore } from "../../stores/useCurriculumStore";
 import { useOnboardingStore } from "../../stores/useOnboardingStore";
@@ -52,32 +52,32 @@ export function PlanStep() {
   const rows: { Icon: LucideIcon; label: string; value: ReactNode }[] = [
     {
       Icon: Gauge,
-      label: tr.onboarding.plan.level,
+      label: strings.onboarding.plan.level,
       value: (
         <View className="rounded-full bg-brand/15 px-3 py-1">
           <Text className="text-sm font-bold text-brand">
-            {o.level} · {o.level ? tr.levels[o.level].name : ""}
+            {o.level} · {o.level ? strings.levels[o.level].name : ""}
           </Text>
         </View>
       ),
     },
     ...(hasTutors
-      ? [{ Icon: GraduationCap, label: tr.onboarding.plan.teacher, value: <Text className="text-base font-bold text-foreground">{tutorName}</Text> }]
+      ? [{ Icon: GraduationCap, label: strings.onboarding.plan.teacher, value: <Text className="text-base font-bold text-foreground">{tutorName}</Text> }]
       : []),
-    { Icon: Clock, label: tr.onboarding.plan.goal, value: <Text className="text-base font-bold text-foreground">{tr.common.minutesLong(goal)}</Text> },
+    { Icon: Clock, label: strings.onboarding.plan.goal, value: <Text className="text-base font-bold text-foreground">{strings.common.minutesLong(goal)}</Text> },
     {
       Icon: Languages,
-      label: tr.onboarding.plan.tutor,
+      label: strings.onboarding.plan.tutor,
       value: (
         <Text className="text-base font-bold text-foreground">
-          {o.tutorLanguage === "english" ? tr.tutorLanguage.english : tr.tutorLanguage.nativeShort(languageName(DEFAULT_NATIVE_LANGUAGE))}
+          {o.tutorLanguage === "english" ? strings.tutorLanguage.english : strings.tutorLanguage.nativeShort(languageName(draftNativeLanguage()))}
         </Text>
       ),
     },
     {
       Icon: MessageCircle,
-      label: tr.onboarding.plan.context,
-      value: <Text className="text-base font-bold text-foreground">{o.track ? tr.tracks[o.track].title : ""}</Text>,
+      label: strings.onboarding.plan.context,
+      value: <Text className="text-base font-bold text-foreground">{o.track ? strings.tracks[o.track].title : ""}</Text>,
     },
   ];
   const surface = GLASS ? "" : "border border-border bg-card";
@@ -89,13 +89,13 @@ export function PlanStep() {
       <ScrollView contentContainerClassName="gap-5 px-4 pb-6">
         <View className="gap-2 px-2 pt-4">
           <Animated.Text entering={enter(0)} className="text-xs font-bold tracking-widest text-brand">
-            {tr.onboarding.plan.eyebrow}
+            {strings.onboarding.plan.eyebrow}
           </Animated.Text>
           <Animated.Text entering={enter(1)} className="text-4xl font-extrabold leading-tight tracking-tight text-foreground">
-            {tr.onboarding.plan.title(o.displayName.trim())}
+            {strings.onboarding.plan.title(o.displayName.trim())}
           </Animated.Text>
           <Animated.Text entering={enter(2)} className="text-lg leading-snug text-muted-foreground">
-            {tr.onboarding.plan.body}
+            {strings.onboarding.plan.body}
           </Animated.Text>
         </View>
 
@@ -103,9 +103,9 @@ export function PlanStep() {
           {placement && level ? (
             <HeroCard
               chipIcon={MapPin}
-              chip={tr.onboarding.plan.firstLesson}
+              chip={strings.onboarding.plan.firstLesson}
               title={placement.lesson.title}
-              subtitle={placement.unitTitle ? `${level} · ${placement.unitTitle}` : `${level} · ${tr.levels[level].name}`}
+              subtitle={placement.unitTitle ? `${level} · ${placement.unitTitle}` : `${level} · ${strings.levels[level].name}`}
               action={null}
               onPress={() => {}}
               portrait={portrait}
@@ -135,16 +135,16 @@ export function PlanStep() {
             <CalendarCheck color={colors["on-brand"]} size={26} />
           </View>
           <View className="flex-1">
-            <Text className="text-sm text-muted-foreground">{tr.onboarding.plan.projectionLead}</Text>
+            <Text className="text-sm text-muted-foreground">{strings.onboarding.plan.projectionLead}</Text>
             <View className="flex-row flex-wrap items-baseline">
               <CountUp to={sessions} delay={900} className="text-3xl font-extrabold text-brand" />
-              <Text className="ml-2 flex-1 text-[15px] leading-snug text-foreground">{tr.onboarding.plan.projection}</Text>
+              <Text className="ml-2 flex-1 text-[15px] leading-snug text-foreground">{strings.onboarding.plan.projection}</Text>
             </View>
           </View>
         </Animated.View>
       </ScrollView>
       <View className="px-6 pt-2" style={{ paddingBottom: insets.bottom + 12 }}>
-        <CtaButton label={tr.onboarding.plan.cta} onPress={() => void OnboardingController.afterPlan()} breathe />
+        <CtaButton label={strings.onboarding.plan.cta} onPress={() => void OnboardingController.afterPlan()} breathe />
       </View>
     </View>
   );

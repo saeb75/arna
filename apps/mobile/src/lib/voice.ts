@@ -484,65 +484,6 @@ export const VoiceService = {
     await viaClips();
   },
 
-  /**
-   * Hazır klipleri (base64 mp3) sırayla çal — öğretmen seçimindeki ses örneği
-   * (`POST /v1/tutors/:id/sample` zaten klip döndürür). Avatar yok, köprü yok: düz
-   * expo-audio. `onEnd` TAM BİR KEZ (bitiş, hata, watchdog ya da yeni bir konuşma/
-   * stopPlayback'te ÇAĞRILMAZ — abandon). Oynatma modu derslerle aynı (sessiz anahtarda da çalar).
-   */
-  async playClips(clips: AvatarClip[], onEnd: () => void): Promise<void> {
-    this.stopPlayback();
-    const gen = generation;
-    let settled = false;
-    let watchdog: ReturnType<typeof setTimeout> | null = null;
-    const abandon = () => {
-      settled = true;
-      if (watchdog) clearTimeout(watchdog);
-    };
-    const settle = () => {
-      if (settled) return;
-      abandon();
-      if (current?.settle === settle) current = null;
-      onEnd();
-    };
-    current = { settle, abandon };
-    await setAudioModeAsync({ playsInSilentMode: true, allowsRecording: false }).catch(() => undefined);
-    await ensurePlaybackRoute();
-    if (gen !== generation || settled || clips.length === 0) {
-      settle();
-      return;
-    }
-    watchdog = setTimeout(settle, clips.reduce((sum, c) => sum + clipMaxSeconds(c) * 1000 + 3_000, 5_000));
-    const playClip = async (index: number): Promise<void> => {
-      const clip = clips[index];
-      if (!clip || gen !== generation) return settle();
-      try {
-        const path = `${FileSystem.cacheDirectory}sample-${gen}-${index}.mp3`;
-        await FileSystem.writeAsStringAsync(path, clip.audioBase64, { encoding: FileSystem.EncodingType.Base64 });
-        if (gen !== generation) return settle();
-        const player = createAudioPlayer({ uri: path });
-        currentPlayer = player;
-        let clipDone = false;
-        player.addListener("playbackStatusUpdate", (status) => {
-          if (gen !== generation || !status.didJustFinish || clipDone) return;
-          clipDone = true;
-          try {
-            player.remove();
-          } catch {
-            /* zaten kaldırılmış */
-          }
-          if (currentPlayer === player) currentPlayer = null;
-          if (index + 1 < clips.length) void playClip(index + 1);
-          else settle();
-        });
-        player.play();
-      } catch {
-        settle();
-      }
-    };
-    void playClip(0);
-  },
-
   stopPlayback(): void {
     generation++; // yoldaki TTS yanıtlarını ve dinleyicileri geçersiz kıl
     const pending = current;

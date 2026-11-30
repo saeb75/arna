@@ -9,7 +9,7 @@ import Animated, {
   withTiming,
 } from "react-native-reanimated";
 import { Mic } from "lucide-react-native";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { HapticsService } from "../../services/HapticsService";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { GradientFill } from "../ui/GradientFill";
@@ -52,7 +52,7 @@ export function MicButton({
       <Animated.View className="absolute rounded-full bg-destructive" style={[{ width: SIZE, height: SIZE }, halo]} />
       <Pressable
         accessibilityRole="button"
-        accessibilityLabel={recording ? tr.lesson.releaseToSend : tr.lesson.holdToTalk}
+        accessibilityLabel={recording ? strings.lesson.releaseToSend : strings.lesson.holdToTalk}
         disabled={disabled}
         onPressIn={() => {
           HapticsService.tap();

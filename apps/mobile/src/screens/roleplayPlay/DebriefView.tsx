@@ -9,7 +9,7 @@ import { CountUp } from "../../components/ui/CountUp";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { ProgressRing } from "../../components/ui/ProgressRing";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useRoleplaySessionStore } from "../../stores/useRoleplaySessionStore";
 import { enter } from "../../theme/motion";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -48,15 +48,15 @@ export function DebriefView({
             </View>
           </ProgressRing>
           <Animated.Text entering={enter(1)} className="mt-3 text-3xl font-extrabold tracking-tight text-foreground">
-            {done >= Math.ceil(total / 2) ? tr.roleplay.debrief.great : tr.roleplay.debrief.good}
+            {done >= Math.ceil(total / 2) ? strings.roleplay.debrief.great : strings.roleplay.debrief.good}
           </Animated.Text>
           <Animated.Text entering={enter(2)} className="text-center text-base text-muted-foreground">
-            {tr.roleplay.debrief.body(done, total)}
+            {strings.roleplay.debrief.body(done, total)}
           </Animated.Text>
         </View>
 
         <Animated.View entering={enter(3)} className="gap-3">
-          <Text className="text-xl font-bold tracking-tight text-foreground">{tr.roleplay.debrief.goals}</Text>
+          <Text className="text-xl font-bold tracking-tight text-foreground">{strings.roleplay.debrief.goals}</Text>
           <View className="gap-2">
             {objectives.map((o) => (
               <View key={o.id} className={`gap-2 rounded-3xl border p-4 ${o.done ? "border-positive/30 bg-positive/10" : "border-border bg-card"}`}>
@@ -79,7 +79,7 @@ export function DebriefView({
 
         {debrief?.coaching.length ? (
           <Animated.View entering={enter(4)} className="gap-3">
-            <Text className="text-xl font-bold tracking-tight text-foreground">{tr.roleplay.debrief.coaching(tutorName)}</Text>
+            <Text className="text-xl font-bold tracking-tight text-foreground">{strings.roleplay.debrief.coaching(tutorName)}</Text>
             <View className="gap-2">
               {debrief.coaching.map((runs, i) => (
                 <View key={i} className="flex-row gap-3 rounded-3xl border border-border bg-card p-4">
@@ -94,8 +94,8 @@ export function DebriefView({
         ) : null}
       </ScrollView>
       <View className="gap-1 px-5 pt-2" style={{ paddingBottom: insets.bottom + 12 }}>
-        <CtaButton label={tr.roleplay.debrief.back} onPress={onBack} />
-        <Button label={tr.roleplay.debrief.again} variant="ghost" onPress={onAgain} />
+        <CtaButton label={strings.roleplay.debrief.back} onPress={onBack} />
+        <Button label={strings.roleplay.debrief.again} variant="ghost" onPress={onAgain} />
       </View>
     </View>
   );

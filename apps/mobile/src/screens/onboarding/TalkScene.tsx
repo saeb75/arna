@@ -5,7 +5,7 @@ import { withAlpha } from "../../../colors";
 import { GLASS, GlassFill } from "../../components/ui/GlassFill";
 import { GradientFill } from "../../components/ui/GradientFill";
 import { DUO_TALK } from "../../domain/tutorPoses";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { ScenePose } from "./ScenePose";
 import { useLoopStep } from "./useLoopStep";
@@ -25,8 +25,8 @@ export function TalkScene() {
   const colors = useThemeColors();
   const { height } = useWindowDimensions();
   const step = useLoopStep(4, 1300);
-  const s = tr.onboarding.scenes;
-  const name = tr.onboarding.welcome.speakers.lena;
+  const s = strings.onboarding.scenes;
+  const name = strings.onboarding.welcome.speakers.lena;
   // Uzun ekranda artan boşluk figüre gider (844 pt = taban boy)
   const poseH = height < SHORT_SCREEN ? 150 : Math.min(260, 206 + (height - 844) * 0.7);
   return (

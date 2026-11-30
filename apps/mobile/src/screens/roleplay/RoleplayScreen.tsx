@@ -12,7 +12,7 @@ import { Skeleton } from "../../components/ui/Skeleton";
 import { RoleplayController } from "../../controllers/RoleplayController";
 import { categoryLook, categoryOrder } from "../../domain/roleplayCategories";
 import { useTutorName } from "../../hooks/useTutorName";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useMeStore } from "../../stores/useMeStore";
 import { useRoleplayStore } from "../../stores/useRoleplayStore";
 import { useTabBarSpace } from "../../theme/layout";
@@ -76,9 +76,9 @@ export function RoleplayScreen() {
       >
         <Animated.View entering={enter(i++)} className="gap-1 px-4">
           <Text accessibilityRole="header" className="text-3xl font-extrabold tracking-tight text-foreground">
-            {tr.roleplay.title}
+            {strings.roleplay.title}
           </Text>
-          <Text className="text-base text-muted-foreground">{tr.roleplay.subtitle(tutorName)}</Text>
+          <Text className="text-base text-muted-foreground">{strings.roleplay.subtitle(tutorName)}</Text>
         </Animated.View>
 
         {error && !list ? (
@@ -100,13 +100,13 @@ export function RoleplayScreen() {
           </View>
         ) : !list.length ? (
           <View className="px-4">
-            <EmptyState icon={<Drama color={colors["muted-foreground"]} size={22} />} title={tr.roleplay.empty} />
+            <EmptyState icon={<Drama color={colors["muted-foreground"]} size={22} />} title={strings.roleplay.empty} />
           </View>
         ) : (
           <>
             {forYou.length ? (
               <Animated.View entering={enter(i++)}>
-                <RoleplayShelf title={tr.roleplay.forYou} subtitle={`${level} · ${tr.levels[level].name}`} items={forYou} large onOpen={open} />
+                <RoleplayShelf title={strings.roleplay.forYou} subtitle={`${level} · ${strings.levels[level].name}`} items={forYou} large onOpen={open} />
               </Animated.View>
             ) : null}
             {shelves.map((shelf) => (

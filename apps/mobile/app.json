@@ -34,9 +34,7 @@
       "package": "com.imtiyaz.glotmate",
       "permissions": [
         "android.permission.RECORD_AUDIO",
-        "android.permission.MODIFY_AUDIO_SETTINGS",
-        "android.permission.FOREGROUND_SERVICE",
-        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+        "android.permission.MODIFY_AUDIO_SETTINGS"
       ]
     },
     "web": {
@@ -61,6 +59,7 @@
       [
         "expo-audio",
         {
+          "enableBackgroundPlayback": false,
           "microphonePermission": "GlotMate uses the microphone so you can speak your answers to your English tutor. It records only while you hold the talk button."
         }
       ],
@@ -78,7 +77,13 @@
         }
       ],
       "react-native-appsflyer",
-      "expo-video",
+      [
+        "expo-video",
+        {
+          "supportsBackgroundPlayback": false,
+          "supportsPictureInPicture": false
+        }
+      ],
       [
         "@react-native-google-signin/google-signin",
         {

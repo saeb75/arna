@@ -1,6 +1,6 @@
 import { Text, View } from "react-native";
 import { CloudOff } from "lucide-react-native";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { Button } from "./Button";
 
@@ -12,9 +12,9 @@ export function LoadFailed({ title, body, onRetry }: { title?: string; body?: st
       <View className="size-12 items-center justify-center rounded-full bg-muted">
         <CloudOff color={colors["muted-foreground"]} size={22} />
       </View>
-      <Text className="text-center text-base font-semibold text-foreground">{title ?? tr.errors.loadTitle}</Text>
-      <Text className="text-center text-sm text-muted-foreground">{body ?? tr.errors.loadBody}</Text>
-      <Button label={tr.common.retry} onPress={onRetry} size="sm" className="mt-1" />
+      <Text className="text-center text-base font-semibold text-foreground">{title ?? strings.errors.loadTitle}</Text>
+      <Text className="text-center text-sm text-muted-foreground">{body ?? strings.errors.loadBody}</Text>
+      <Button label={strings.common.retry} onPress={onRetry} size="sm" className="mt-1" />
     </View>
   );
 }

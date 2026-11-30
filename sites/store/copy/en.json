@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "headline": "Learn English by\ntalking to a tutor",
+    "subline": "They listen, correct you and remember you",
+    "bubbles": {
+      "kai": "Hi Sarah! Ready for\n**today's lesson**?",
+      "lena": "Let's practise\n**ordering a coffee**!"
+    }
+  },
+  "roleplay": {
+    "headline": "Rehearse\nreal life",
+    "subline": "Speak at a café, a hotel, a job interview"
+  },
+  "fix": {
+    "headline": "Gentle fixes,\nclear reasons",
+    "subline": "Every mistake explained, simply",
+    "bubbles": {
+      "said": "I go to the cinema\nyesterday.",
+      "tutor": "For the past,\nwe say **went**:",
+      "right": "I **went** to the cinema\nyesterday."
+    }
+  },
+  "lesson": {
+    "headline": "Short lessons,\nreal examples",
+    "subline": "A quick explanation, then you speak"
+  },
+  "drills": {
+    "headline": "Practise\nlike a game",
+    "subline": "Fill in, arrange, listen and speak"
+  },
+  "path": {
+    "headline": "395 lessons,\nA1 to C2",
+    "subline": "A path for your level, in any order"
+  },
+  "habit": {
+    "headline": "A few minutes\na day",
+    "subline": "Grow your streak, see your progress"
+  }
+}

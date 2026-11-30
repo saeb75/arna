@@ -3,7 +3,7 @@ import Animated from "react-native-reanimated";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { TextField } from "../../components/ui/TextField";
 import { OnboardingController } from "../../controllers/OnboardingController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useOnboardingStore } from "../../stores/useOnboardingStore";
 import { QuestionShell, rise, type ShellProps } from "./QuestionShell";
 
@@ -15,9 +15,9 @@ export function NameStep({ shell }: { shell: ShellProps }) {
     <KeyboardAvoidingView className="flex-1" behavior={Platform.OS === "ios" ? "padding" : undefined}>
       <QuestionShell
         {...shell}
-        title={tr.onboarding.name.title}
-        body={tr.onboarding.name.body}
-        footer={<CtaButton label={tr.common.continue} disabled={!ok} onPress={() => OnboardingController.next()} />}
+        title={strings.onboarding.name.title}
+        body={strings.onboarding.name.body}
+        footer={<CtaButton label={strings.common.continue} disabled={!ok} onPress={() => OnboardingController.next()} />}
       >
         <Animated.View entering={rise(2)} className="px-6">
           <TextField
@@ -29,7 +29,7 @@ export function NameStep({ shell }: { shell: ShellProps }) {
             autoComplete="given-name"
             textContentType="givenName"
             returnKeyType="next"
-            placeholder={tr.onboarding.name.placeholder}
+            placeholder={strings.onboarding.name.placeholder}
             onChangeText={(displayName) => OnboardingController.answer({ displayName })}
             onSubmitEditing={() => ok && OnboardingController.next()}
           />

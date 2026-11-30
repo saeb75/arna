@@ -7,7 +7,7 @@ import { LoadFailed } from "../../components/ui/LoadFailed";
 import { Skeleton } from "../../components/ui/Skeleton";
 import { CurriculumController } from "../../controllers/CurriculumController";
 import { MeController } from "../../controllers/MeController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import {
   buildPathRows,
   indexAtOffset,
@@ -164,13 +164,13 @@ export function LessonsScreen() {
         <NodePopover
           rect={popover.rect}
           title={popover.stop.lesson.title}
-          subtitle={tr.home.lessonOf(popover.stop.indexInUnit + 1, popover.stop.unitSize)}
+          subtitle={strings.home.lessonOf(popover.stop.indexInUnit + 1, popover.stop.unitSize)}
           action={
             popover.stop.lesson.status === "completed"
-              ? tr.home.actionReview
+              ? strings.home.actionReview
               : popover.stop.lesson.status === "in_progress"
-                ? tr.home.actionContinue
-                : tr.home.actionStart
+                ? strings.home.actionContinue
+                : strings.home.actionStart
           }
           onAction={() => {
             const id = popover.stop.kind === "lesson" ? popover.stop.lesson.id : "";
@@ -182,9 +182,9 @@ export function LessonsScreen() {
       ) : popover?.stop.kind === "test" ? (
         <NodePopover
           rect={popover.rect}
-          title={tr.home.unitTest(popover.stop.unitIndex)}
-          subtitle={tr.home.testSub}
-          action={popover.stop.state === "completed" ? tr.home.actionReview : tr.home.actionStart}
+          title={strings.home.unitTest(popover.stop.unitIndex)}
+          subtitle={strings.home.testSub}
+          action={popover.stop.state === "completed" ? strings.home.actionReview : strings.home.actionStart}
           onAction={() => {
             const s = popover.stop;
             setPopover(null);

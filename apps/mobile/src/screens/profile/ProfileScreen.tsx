@@ -7,7 +7,7 @@ import { ScreenGlow } from "../../components/ui/ScreenGlow";
 import { MeController } from "../../controllers/MeController";
 import { ProController } from "../../controllers/ProController";
 import { usePro } from "../../hooks/usePro";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useTabBarSpace } from "../../theme/layout";
 import { enter } from "../../theme/motion";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -55,7 +55,7 @@ export function ProfileScreen() {
       >
         <Animated.View entering={enter(i++)} className="h-12 justify-center">
           <Text accessibilityRole="header" className="text-3xl font-extrabold tracking-tight text-foreground">
-            {tr.profile.title}
+            {strings.profile.title}
           </Text>
         </Animated.View>
         <Animated.View entering={enter(i++)} className="gap-3">

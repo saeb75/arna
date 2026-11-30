@@ -3,7 +3,7 @@ import { AlarmClock, Moon, Sun, Sunrise } from "lucide-react-native";
 import { OptionCard } from "../../components/ui/OptionCard";
 import { SheetHeader } from "../../components/ui/SheetHeader";
 import { NotificationController } from "../../controllers/NotificationController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useSettingsStore } from "../../stores/useSettingsStore";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { closeSheetSoon } from "./closeSheet";
@@ -21,12 +21,12 @@ export function ReminderSheet() {
   const current = useSettingsStore((s) => s.reminderTime);
   return (
     <View className="gap-3 bg-canvas px-5 pb-10 pt-8">
-      <SheetHeader title={tr.settings.reminderTitle} />
+      <SheetHeader title={strings.settings.reminderTitle} />
       {TIMES.map(({ time, Icon }) => (
         <OptionCard
           key={time}
           title={time}
-          subtitle={tr.onboarding.goal.reminders[time]}
+          subtitle={strings.onboarding.goal.reminders[time]}
           icon={<Icon color={colors.brand} size={22} />}
           selected={current === time}
           onPress={async () => {

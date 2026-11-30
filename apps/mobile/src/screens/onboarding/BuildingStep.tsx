@@ -9,11 +9,11 @@ import { ProgressRing } from "../../components/ui/ProgressRing";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
 import { OnboardingController } from "../../controllers/OnboardingController";
 import { useDraftTutorName } from "../../hooks/useTutorName";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { HapticsService } from "../../services/HapticsService";
 import { useThemeColors } from "../../theme/useThemeColors";
 
-const ITEM_COUNT = tr.onboarding.building.items("").length;
+const ITEM_COUNT = strings.onboarding.building.items("").length;
 const STEP_MS = 650;
 
 /**
@@ -25,7 +25,7 @@ const STEP_MS = 650;
 export function BuildingStep() {
   const colors = useThemeColors();
   const insets = useSafeAreaInsets();
-  const items = tr.onboarding.building.items(useDraftTutorName());
+  const items = strings.onboarding.building.items(useDraftTutorName());
   const [done, setDone] = useState(0);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -60,7 +60,7 @@ export function BuildingStep() {
         <CountUp key={attempt} to={100} duration={total} delay={150} format={(v) => `${Math.round(v)}%`} className="text-4xl font-extrabold text-foreground" />
       </ProgressRing>
       <Animated.Text entering={FadeInDown.delay(200).duration(420)} className="mt-8 text-center text-2xl font-extrabold tracking-tight text-foreground">
-        {failed ? tr.onboarding.building.failed : done >= ITEM_COUNT ? tr.onboarding.building.done : tr.onboarding.building.title}
+        {failed ? strings.onboarding.building.failed : done >= ITEM_COUNT ? strings.onboarding.building.done : strings.onboarding.building.title}
       </Animated.Text>
       <View className="mt-6 w-full gap-3">
         {items.map((item, i) => {
@@ -85,7 +85,7 @@ export function BuildingStep() {
       </View>
       {failed ? (
         <View className="mt-8 w-full">
-          <CtaButton label={tr.common.retry} onPress={() => setAttempt((a) => a + 1)} />
+          <CtaButton label={strings.common.retry} onPress={() => setAttempt((a) => a + 1)} />
         </View>
       ) : null}
     </View>

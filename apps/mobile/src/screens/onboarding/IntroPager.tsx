@@ -4,7 +4,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useScheme } from "../../theme/useScheme";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { CameraStage, type CameraPoint } from "./CameraStage";
@@ -82,14 +82,14 @@ export function IntroPager({
           <ProgressSegments count={COUNT} index={index} color={colors.foreground} />
           {index === 0 ? (
             <Pressable accessibilityRole="button" onPress={onHaveAccount} hitSlop={10} className="active:opacity-70">
-              <Text className="text-sm font-semibold text-foreground">{tr.onboarding.haveAccount}</Text>
+              <Text className="text-sm font-semibold text-foreground">{strings.onboarding.haveAccount}</Text>
             </Pressable>
           ) : null}
         </View>
       </View>
       <CameraStage index={index} points={ROUTE} decor={<IntroWorldDecor />} renderStation={(i) => <IntroPage page={PAGES[i]!} />} />
       <View className="px-6 pt-5" style={{ paddingBottom: insets.bottom + 12 }}>
-        <CtaButton label={index === COUNT - 1 ? tr.onboarding.finish : tr.common.continue} onPress={() => go(index + 1)} />
+        <CtaButton label={index === COUNT - 1 ? strings.onboarding.finish : strings.common.continue} onPress={() => go(index + 1)} />
       </View>
     </View>
   );

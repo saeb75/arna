@@ -1,0 +1,61 @@
+
+/**
+ * ANA DİL SEÇENEKLERİ (30 Kas 2026, kullanıcı kararı): öğrenci TEK bir dil seçer — hoca açıklamaları o
+ * dilde yapar, arayüz de o dilin çevirisi varsa o dilde açılır (yoksa İngilizce; `i18n/index.ts`).
+ * Listeye yalnız sunucuda tam desteği (chrome paketi, backend `src/i18n`) olan diller girer; "en" =
+ * "dilim listede yok" — açıklamalar da İngilizce. Yeni dil = buraya satır + sunucu chrome paketi
+ * (+ istenirse arayüz çevirisi). Dile ÖZEL kod yazılmaz; bölgeler yalnız varsayılan seçim için veridir.
+ */
+export interface NativeLanguage {
+  code: string;
+  /** Dilin kendi dilindeki adı — her arayüzde aynı yazılır */
+  autonym: string;
+  /** Bu dilin baskın olduğu bölgeler (ISO 3166) — telefon dili listede değilse varsayılanı bölgeden bul */
+  regions: string[];
+}
+
+export const NATIVE_LANGUAGES: NativeLanguage[] = [
+  { code: "tr", autonym: "Türkçe", regions: ["TR", "CY"] },
+  {
+    code: "es",
+    autonym: "Español",
+    regions: ["ES", "MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO", "DO", "HN", "PY", "SV", "NI", "CR", "PA", "UY", "PR", "GQ"],
+  },
+  { code: "en", autonym: "English", regions: [] },
+];
+
+/** "tr-TR" → "tr" */
+export const languageOf = (locale: string): string => locale.replace(/_/g, "-").split("-")[0]!.toLowerCase();
+
+/** "en-TR" → "TR", "zh-Hans-CN" → "CN" (yoksa null) */
+export function regionOf(locale: string): string | null {
+  const parts = locale.replace(/_/g, "-").split("-").slice(1);
+  return parts.find((p) => /^[A-Za-z]{2}$|^\d{3}$/.test(p))?.toUpperCase() ?? null;
+}
+
+/** Dil listede yoksa / seçilmediyse */
+export const FALLBACK_NATIVE_LANGUAGE = "en";
+
+export function autonym(code: string): string | null {
+  return NATIVE_LANGUAGES.find((l) => l.code === code)?.autonym ?? null;
+}
+
+/**
+ * Telefona göre varsayılan ana dil: telefonun BİRİNCİ dili listedeyse o; değilse (İngilizce dahil — o
+ * "dilim yok" seçeneği, eşleşme sayılmaz) yerel ayarın BÖLGESİNDE baskın olan dil (İngilizce telefon +
+ * Türkiye bölgesi → Türkçe); o da yoksa İngilizce. SAF (telefon okuması `i18n/device`) — test:
+ * scripts/test-native-language.ts.
+ */
+export function defaultNativeLanguage(locales: string[]): string {
+  const first = locales[0];
+  if (!first) return FALLBACK_NATIVE_LANGUAGE;
+  const lang = languageOf(first);
+  if (lang !== FALLBACK_NATIVE_LANGUAGE && NATIVE_LANGUAGES.some((l) => l.code === lang)) return lang;
+  const region = locales.map(regionOf).find((r) => r !== null) ?? null;
+  return NATIVE_LANGUAGES.find((l) => region !== null && l.regions.includes(region))?.code ?? FALLBACK_NATIVE_LANGUAGE;
+}
+
+/** Seçim listesinin sırası: varsayılan (telefondan gelen) en üstte, gerisi tablo sırasıyla */
+export function orderedNativeLanguages(first: string): NativeLanguage[] {
+  return [...NATIVE_LANGUAGES].sort((a, b) => Number(b.code === first) - Number(a.code === first));
+}

@@ -1,5 +1,5 @@
 import { Text, View } from "react-native";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { UNIT_ROW_H } from "../../lib/lessonPath";
 
 /**
@@ -26,7 +26,7 @@ export function UnitHeader({
       <View className="w-full flex-row items-center gap-3">
         <View className="h-px flex-1 bg-border" />
         <Text className="text-[11px] font-extrabold tracking-widest text-muted-foreground">
-          {tr.home.unitEyebrow(unitIndex)} · {tr.home.unitProgress(done, total)}
+          {strings.home.unitEyebrow(unitIndex)} · {strings.home.unitProgress(done, total)}
         </Text>
         <View className="h-px flex-1 bg-border" />
       </View>

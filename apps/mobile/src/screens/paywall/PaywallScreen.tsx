@@ -2,16 +2,17 @@ import { useEffect, useState } from "react";
 import { Pressable, ScrollView, Text, useWindowDimensions, View } from "react-native";
 import Animated, { FadeIn } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Drama, Layers, Mic, Route, X } from "lucide-react-native";
+import { Drama, Mic, Route, X } from "lucide-react-native";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { RoundIconButton } from "../../components/ui/RoundIconButton";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
 import { Skeleton } from "../../components/ui/Skeleton";
 import { PaywallController, type PaywallSource } from "../../controllers/PaywallController";
 import { savingsPct } from "../../domain/pro";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useProStore } from "../../stores/useProStore";
 import { enter } from "../../theme/motion";
+import { useDraftTutorName } from "../../hooks/useTutorName";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { FeatureRow } from "./FeatureRow";
 import { LegalFooter } from "./LegalFooter";
@@ -19,10 +20,11 @@ import { PaywallHero } from "./PaywallHero";
 import { ctaLabel, planNote, planTitle, termsLine } from "./planText";
 import { PlanRow } from "./PlanRow";
 
-const FEATURE_ICONS = [Layers, Mic, Drama, Route];
+const FEATURE_ICONS = [Mic, Drama, Route];
 
 /**
- * GlotMate Pro (GlotCast paywall'ının birebir düzeni): kart yelpazesi + seviye hapları,
+ * GlotMate Pro (GlotCast paywall düzeni; 28 Kas 2026'dan beri kahraman öğrencinin KENDİ
+ * öğretmeni — `PaywallHero`),
  * Pro'nun açtıkları (her seviyenin ilk dersi dışındaki TÜM dersler — 26 Kas 2026),
  * offering planları (mağaza fiyatlarıyla; deneme yalnız bu Apple ID'ye vaat
  * edilebiliyorsa), nefes alan tek eylem, mağaza şartları ve bağlantılar.
@@ -35,6 +37,7 @@ export function PaywallScreen({ source }: { source: PaywallSource }) {
   const purchasing = useProStore((s) => s.purchasing);
   const restoring = useProStore((s) => s.restoring);
   const preview = useProStore((s) => s.preview);
+  const tutorName = useDraftTutorName();
   const [key, setKey] = useState<string | null>(null);
   const [heroSpace, setHeroSpace] = useState(0);
   const chosen = plans?.find((p) => p.key === key) ?? plans?.[0];
@@ -52,10 +55,10 @@ export function PaywallScreen({ source }: { source: PaywallSource }) {
       <View className="flex-row items-center justify-between px-4">
         {/* Kapat bir nefes sonra belirir: sayfa kapatılmadan önce okunsun */}
         <Animated.View entering={FadeIn.delay(1200).duration(400)}>
-          <RoundIconButton variant="muted" icon={<X color={colors["muted-foreground"]} size={20} />} label={tr.common.close} onPress={() => PaywallController.close()} />
+          <RoundIconButton variant="muted" icon={<X color={colors["muted-foreground"]} size={20} />} label={strings.common.close} onPress={() => PaywallController.close()} />
         </Animated.View>
         <Pressable accessibilityRole="button" disabled={restoring} onPress={() => void PaywallController.restore()} hitSlop={10} className="active:opacity-60">
-          <Text className="text-sm font-semibold text-muted-foreground">{tr.paywall.restore}</Text>
+          <Text className="text-sm font-semibold text-muted-foreground">{strings.paywall.restore}</Text>
         </Pressable>
       </View>
 
@@ -67,15 +70,15 @@ export function PaywallScreen({ source }: { source: PaywallSource }) {
         <View className="gap-5 px-6 pt-2">
           <View className="items-center gap-1.5">
             <Animated.Text entering={enter(0, 120)} accessibilityRole="header" className="text-center text-3xl font-extrabold leading-tight tracking-tight text-foreground">
-              {tr.paywall.title}
+              {strings.paywall.title}
             </Animated.Text>
             <Animated.Text entering={enter(1, 120)} className="text-center text-base text-muted-foreground">
-              {tr.paywall.subtitle}
+              {strings.paywall.subtitle(tutorName)}
             </Animated.Text>
           </View>
 
           <View className="gap-2.5">
-            {tr.paywall.features.map((text, i) => {
+            {strings.paywall.features.map((text, i) => {
               const Icon = FEATURE_ICONS[i]!;
               return (
                 <Animated.View key={text} entering={enter(2 + i, 120)}>
@@ -93,7 +96,7 @@ export function PaywallScreen({ source }: { source: PaywallSource }) {
               </>
             ) : !plans.length ? (
               <View className="h-[68px] justify-center rounded-2xl border border-border bg-card px-4">
-                <Text className="text-center text-sm text-muted-foreground">{tr.paywall.noPlans}</Text>
+                <Text className="text-center text-sm text-muted-foreground">{strings.paywall.noPlans}</Text>
               </View>
             ) : (
               plans.map((plan) => {
@@ -104,15 +107,15 @@ export function PaywallScreen({ source }: { source: PaywallSource }) {
                     title={planTitle(plan)}
                     note={planNote(plan)}
                     price={plan.price}
-                    sub={plan.perWeek ? tr.paywall.perWeek(plan.perWeek) : null}
-                    badge={save > 0 ? tr.paywall.save(save) : null}
+                    sub={plan.perWeek ? strings.paywall.perWeek(plan.perWeek) : null}
+                    badge={save > 0 ? strings.paywall.save(save) : null}
                     selected={chosen?.key === plan.key}
                     onPress={() => setKey(plan.key)}
                   />
                 );
               })
             )}
-            {preview ? <Text className="text-center text-xs text-muted-foreground">{tr.paywall.preview}</Text> : null}
+            {preview ? <Text className="text-center text-xs text-muted-foreground">{strings.paywall.preview}</Text> : null}
           </Animated.View>
         </View>
       </ScrollView>

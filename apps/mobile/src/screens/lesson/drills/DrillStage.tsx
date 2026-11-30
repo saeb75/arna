@@ -6,7 +6,7 @@ import { DrillCard } from "../../../components/shared/drills/DrillCard";
 import { DrillHostProvider, type DrillHostValue } from "../../../components/shared/drills/DrillHost";
 import { LessonDrillController } from "../../../controllers/LessonDrillController";
 import { drillItemKey } from "../../../domain/drills";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { useLessonSessionStore } from "../../../stores/useLessonSessionStore";
 import { HintCard } from "../HintCard";
 import { DrillSummary } from "./DrillSummary";
@@ -35,7 +35,7 @@ export function DrillStage({ items }: { items: DrillItem[] }) {
       speaking,
       check: (answer) => LessonDrillController.check(answer),
       next: () => LessonDrillController.next(),
-      continueLabel: tr.drill.continue,
+      continueLabel: strings.drill.continue,
       translate: (text) => void LessonDrillController.translate(text),
       translation,
       recall: () => LessonDrillController.recall(),
@@ -65,14 +65,14 @@ export function DrillStage({ items }: { items: DrillItem[] }) {
     <View className="flex-1">
       <Animated.View key={`h${key}`} entering={FadeInDown.duration(300)} className="gap-1 px-5 pb-3">
         <Text className="text-xs font-bold tracking-widest text-brand">
-          {isRetry ? tr.drill.retryEyebrow : tr.drill.eyebrow(drill.cursor + 1, total)}
+          {isRetry ? strings.drill.retryEyebrow : strings.drill.eyebrow(drill.cursor + 1, total)}
         </Text>
-        <Text className="text-xl font-bold tracking-tight text-foreground">{tr.drill.instruction[item.type]}</Text>
+        <Text className="text-xl font-bold tracking-tight text-foreground">{strings.drill.instruction[item.type]}</Text>
       </Animated.View>
 
       {hint && (
         <Animated.View entering={FadeIn.duration(200)}>
-          <HintCard hint={hint} label={tr.drill.recall} />
+          <HintCard hint={hint} label={strings.drill.recall} />
         </Animated.View>
       )}
 

@@ -9,7 +9,7 @@ import Animated, {
   withTiming,
 } from "react-native-reanimated";
 import { Check, Trophy } from "lucide-react-native";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { ROAD_R, type NodeRect, type PathStop } from "../../lib/lessonPath";
 import { HapticsService } from "../../services/HapticsService";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -54,7 +54,7 @@ export function TestStop({
         <Pressable
           ref={ref}
           accessibilityRole="button"
-          accessibilityLabel={tr.home.unitTest(stop.unitIndex)}
+          accessibilityLabel={strings.home.unitTest(stop.unitIndex)}
           onPressIn={press.onPressIn}
           onPressOut={press.onPressOut}
           onPress={() => {
@@ -76,9 +76,9 @@ export function TestStop({
           ) : null}
         </Pressable>
       </View>
-      <Text className="mt-2 text-base font-extrabold text-foreground">{tr.home.unitTest(stop.unitIndex)}</Text>
+      <Text className="mt-2 text-base font-extrabold text-foreground">{strings.home.unitTest(stop.unitIndex)}</Text>
       <Text className={`text-[13px] font-semibold ${ready ? "text-test-ink" : "text-muted-foreground"}`}>
-        {ready ? tr.home.testReady : tr.home.testSub}
+        {ready ? strings.home.testReady : strings.home.testSub}
       </Text>
     </View>
   );

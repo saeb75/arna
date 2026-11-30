@@ -13,7 +13,7 @@ import { UserTurn } from "../../components/shared/UserTurn";
 import { WordCard } from "../../components/shared/WordCard";
 import { NotebookController } from "../../controllers/NotebookController";
 import { RoleplaySessionController } from "../../controllers/RoleplaySessionController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useRoleplaySessionStore } from "../../stores/useRoleplaySessionStore";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { DebriefView } from "./DebriefView";
@@ -125,7 +125,7 @@ export function RoleplayPlayScreen({ slug }: { slug: string }) {
       <InputDock
         locked={locked}
         recording={s.recording}
-        placeholder={s.busy ? tr.lesson.thinking(s.tutorName) : tr.roleplay.play.placeholder}
+        placeholder={s.busy ? strings.lesson.thinking(s.tutorName) : strings.roleplay.play.placeholder}
         onSend={(t) => void RoleplaySessionController.say(t)}
         onPressMic={() => void RoleplaySessionController.pressMic()}
         onReleaseMic={() => void RoleplaySessionController.releaseMic()}
@@ -136,7 +136,7 @@ export function RoleplayPlayScreen({ slug }: { slug: string }) {
       {s.phase === "ending" ? (
         <Animated.View entering={FadeIn.duration(200)} className="absolute inset-0 items-center justify-center gap-3 bg-canvas/90">
           <ActivityIndicator color={colors.brand} size="large" />
-          <Text className="text-base font-semibold text-foreground">{tr.roleplay.play.finishing}</Text>
+          <Text className="text-base font-semibold text-foreground">{strings.roleplay.play.finishing}</Text>
         </Animated.View>
       ) : null}
     </KeyboardAvoidingView>

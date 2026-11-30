@@ -1,0 +1,115 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "version": "1.0.2",
+    "release": {
+      "automaticRelease": true
+    },
+    "info": {
+      "en-US": {
+        "title": "GlotMate: AI English Tutor",
+        "subtitle": "Speaking practice & roleplay",
+        "description": "Learn English by talking. GlotMate gives you a personal English tutor who listens to you, gently corrects you and walks you through every lesson, from A1 to C2.\n\nA TUTOR WITH A FACE AND A VOICE\nChoose the tutor you like. They explain each topic in short, clear steps, ask you questions and wait for your answer. Hold the mic and speak; your tutor answers out loud.\n\n395 LESSONS, A1 TO C2\nA complete course for every level, built around the phrases people really use. Each lesson is short: a quick explanation, real examples, then you speak. Start at your level and jump to any lesson you want.\n\nPRACTICE LIKE A GAME\nAfter each explanation, a quick game-style round locks it in: fill the gap, arrange the words, listen and choose, find the mistake and say the sentence out loud.\n\nREHEARSE REAL LIFE\nOrder at a café, check in at a hotel, get through a job interview. In role-plays your tutor plays the other person and you see the phrases to use as you go. At the end you get a short debrief.\n\nGENTLE FIXES, CLEAR REASONS\nWhen you speak freely, GlotMate checks your sentences in the background. A mistake gets the correct sentence and a simple explanation, without interrupting the conversation. Everything is saved in Progress so you can review it later.\n\nTAP ANY WORD\nNot sure what your tutor just said? Tap a word to see its meaning and the whole sentence translated, then save it to your words.\n\nUNIT TESTS\nFinish a unit and check yourself with a short test built from what you learned. It shows you what to review and never locks you out.\n\nA FEW MINUTES A DAY\nSet a daily goal, grow your streak and get a reminder at the time you choose.\n\nGLOTMATE PRO\nThe first lesson of every level, all role-plays and all unit tests are free. GlotMate Pro unlocks all 395 lessons. Payment is charged to your Apple ID. The subscription renews automatically unless cancelled at least 24 hours before the end of the current period; manage or cancel it anytime in your App Store settings.\n\nPrivacy Policy: https://glotmate.imtiyaz.io/privacy\nTerms of Use: https://glotmate.imtiyaz.io/terms",
+        "keywords": [
+          "learn",
+          "speak",
+          "conversation",
+          "grammar",
+          "vocabulary",
+          "esl",
+          "ielts",
+          "toefl",
+          "fluency",
+          "lesson",
+          "teacher",
+          "talk",
+          "chat",
+          "course"
+        ],
+        "promoText": "Your personal English tutor: speak in every lesson, rehearse real-life conversations and get gentle corrections. 395 lessons from A1 to C2.",
+        "supportUrl": "https://glotmate.imtiyaz.io/",
+        "marketingUrl": "https://glotmate.imtiyaz.io/",
+        "privacyPolicyUrl": "https://glotmate.imtiyaz.io/privacy",
+        "screenshots": {
+          "APP_IPHONE_65": [
+            "../../sites/store/export/en-US/1284x2778/01.png",
+            "../../sites/store/export/en-US/1284x2778/02.png",
+            "../../sites/store/export/en-US/1284x2778/03.png",
+            "../../sites/store/export/en-US/1284x2778/04.png",
+            "../../sites/store/export/en-US/1284x2778/05.png",
+            "../../sites/store/export/en-US/1284x2778/06.png",
+            "../../sites/store/export/en-US/1284x2778/07.png"
+          ],
+          "APP_IPHONE_67": [
+            "../../sites/store/export/en-US/1320x2868/01.png",
+            "../../sites/store/export/en-US/1320x2868/02.png",
+            "../../sites/store/export/en-US/1320x2868/03.png",
+            "../../sites/store/export/en-US/1320x2868/04.png",
+            "../../sites/store/export/en-US/1320x2868/05.png",
+            "../../sites/store/export/en-US/1320x2868/06.png",
+            "../../sites/store/export/en-US/1320x2868/07.png"
+          ]
+        }
+      },
+      "tr": {
+        "title": "GlotMate: İngilizce Öğretmeni",
+        "subtitle": "Yapay zeka ile konuşma pratiği",
+        "description": "İngilizceyi konuşarak öğren. GlotMate sana seni dinleyen, hatalarını nazikçe düzelten ve her derste yanında olan kişisel bir İngilizce hoca verir. A1'den C2'ye kadar.\n\nYÜZÜ VE SESİ OLAN BİR HOCA\nSevdiğin hocayı seç. Her konuyu kısa ve net adımlarla anlatır, sana soru sorar ve cevabını bekler. Mikrofona basılı tut ve konuş; hocan sesli cevap verir.\n\nKENDİ DİLİNDE ANLATIR\nKurallar Türkçe, örnekler İngilizce. İstersen dersleri tamamen İngilizce de yapabilirsin.\n\nA1'DEN C2'YE 395 DERS\nHer seviye için insanların gerçekten kullandığı kalıplar üzerine kurulu, eksiksiz bir program. Dersler kısa: kısa bir anlatım, gerçek örnekler, sonra sen konuşursun. Seviyenden başla, istediğin derse atla.\n\nOYUNLA PEKİŞTİR\nHer anlatımdan sonra kısa, oyun gibi bir tur konuyu oturtur: boşluğu doldur, kelimeleri sırala, dinle ve seç, hatayı bul, cümleyi sesli söyle.\n\nGERÇEK HAYATI PROVA ET\nKafede sipariş ver, otelde giriş yap, iş görüşmesinden geç. Rol yapmada karşındaki kişiyi hocan oynar, kullanacağın kalıpları ekranda görürsün. Sonunda kısa bir değerlendirme alırsın.\n\nHATALARINI NAZİKÇE DÜZELTİR\nSerbestçe konuştuğunda GlotMate cümlelerini arka planda kontrol eder. Hatanın doğrusunu ve nedenini Türkçe, sade bir dille görürsün; sohbet bölünmez. Hepsi İlerleme'de saklanır, sonra tekrar edebilirsin.\n\nBİR KELİMEYE DOKUN\nHocanın söylediği bir kelimeyi anlamadın mı? Dokun; anlamını ve cümlenin çevirisini gör, sonra kelimelerine kaydet.\n\nÜNİTE TESTLERİ\nBir üniteyi bitirince öğrendiklerinden oluşan kısa bir testle kendini dene. Neyi tekrar etmen gerektiğini gösterir, hiçbir dersi kilitlemez.\n\nGÜNDE BİRKAÇ DAKİKA\nGünlük hedefini belirle, serini büyüt ve seçtiğin saatte hatırlatma al.\n\nGLOTMATE PRO\nHer seviyenin ilk dersi, tüm rol yapma sahneleri ve tüm ünite testleri ücretsizdir. GlotMate Pro 395 dersin tamamını açar. Ödeme Apple Kimliğinden alınır. Abonelik, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir; App Store ayarlarından istediğin zaman yönetebilir veya iptal edebilirsin.\n\nGizlilik Politikası: https://glotmate.imtiyaz.io/privacy\nKullanım Koşulları: https://glotmate.imtiyaz.io/terms",
+        "keywords": [
+          "ingilizce",
+          "öğren",
+          "ders",
+          "konuş",
+          "gramer",
+          "kelime",
+          "english",
+          "speaking",
+          "ai",
+          "ielts",
+          "yds",
+          "toefl",
+          "sohbet",
+          "hoca",
+          "kurs",
+          "dil"
+        ],
+        "promoText": "Kişisel İngilizce hocan: her derste konuş, gerçek hayat sahnelerini prova et, hatalarını nazikçe düzeltsin. A1'den C2'ye 395 ders.",
+        "supportUrl": "https://glotmate.imtiyaz.io/",
+        "marketingUrl": "https://glotmate.imtiyaz.io/",
+        "privacyPolicyUrl": "https://glotmate.imtiyaz.io/privacy",
+        "screenshots": {
+          "APP_IPHONE_65": [
+            "../../sites/store/export/tr/1284x2778/01.png",
+            "../../sites/store/export/tr/1284x2778/02.png",
+            "../../sites/store/export/tr/1284x2778/03.png",
+            "../../sites/store/export/tr/1284x2778/04.png",
+            "../../sites/store/export/tr/1284x2778/05.png",
+            "../../sites/store/export/tr/1284x2778/06.png",
+            "../../sites/store/export/tr/1284x2778/07.png"
+          ],
+          "APP_IPHONE_67": [
+            "../../sites/store/export/tr/1320x2868/01.png",
+            "../../sites/store/export/tr/1320x2868/02.png",
+            "../../sites/store/export/tr/1320x2868/03.png",
+            "../../sites/store/export/tr/1320x2868/04.png",
+            "../../sites/store/export/tr/1320x2868/05.png",
+            "../../sites/store/export/tr/1320x2868/06.png",
+            "../../sites/store/export/tr/1320x2868/07.png"
+          ]
+        }
+      }
+    },
+    "copyright": "2026 IMTIYAZ",
+    "categories": [
+      "EDUCATION"
+    ],
+    "review": {
+      "firstName": "saeb",
+      "lastName": "jafarirendi",
+      "email": "support@imtiyaz.io",
+      "phone": "+905421008365",
+      "demoRequired": false,
+      "notes": "Hello! No account is needed to review GlotMate.\n\n1. Complete the short onboarding (native language, name, level, tutor and a few preferences).\n2. On the subscription screen, tap X (top left) to close it, or buy GlotMate Pro with a sandbox account. \"Restore\" is at the top right.\n3. On the sign-in sheet, tap \"Not now\" to continue as a guest, or sign in with Apple or Google.\n\nFree without a subscription: the first lesson of every level (e.g. the first lesson on the Lessons tab), all role-plays (Role-play tab) and all unit tests. The other lessons need GlotMate Pro (auto-renewable subscription: weekly or yearly).\n\nAI and privacy: the tutor is an AI. Before the first lesson or role-play, a consent sheet explains that what the user says and types is sent to our AI providers (OpenAI and Google) and asks for permission. The microphone is used only while the talk button is held.\n\nApp Tracking Transparency: the system prompt appears once, right after onboarding, when the Lessons tab opens. If it does not appear, \"Allow Apps to Request to Track\" is turned off in the device's Settings > Privacy & Security > Tracking.\n\nAccount deletion: Profile > Account > Delete account (available for guests and signed-in users)."
+    }
+  }
+}

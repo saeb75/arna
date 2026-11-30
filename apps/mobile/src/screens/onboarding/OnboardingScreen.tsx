@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { BackHandler, View } from "react-native";
 import Animated, { Easing, FadeIn, FadeOut, SlideInRight, SlideOutLeft, useReducedMotion } from "react-native-reanimated";
+import { LanguageStep } from "./LanguageStep";
 import { OnboardingController, questionSteps } from "../../controllers/OnboardingController";
 import { TutorController } from "../../controllers/TutorController";
 import { useMeStore } from "../../stores/useMeStore";
@@ -12,7 +13,6 @@ import { InterestsStep } from "./InterestsStep";
 import { IntroPager } from "./IntroPager";
 import { LevelStep } from "./LevelStep";
 import { NameStep } from "./NameStep";
-import { OccupationStep } from "./OccupationStep";
 import { PlanStep } from "./PlanStep";
 import { TeacherStep } from "./TeacherStep";
 import { TrackStep } from "./TrackStep";
@@ -85,7 +85,9 @@ export function OnboardingScreen() {
   return (
     <View className="flex-1 bg-canvas">
       <Animated.View key={step} entering={enterAnim} exiting={exitAnim} className="absolute inset-0">
-        {step === "name" ? (
+        {step === "language" ? (
+          <LanguageStep shell={shell} />
+        ) : step === "name" ? (
           <NameStep shell={shell} />
         ) : step === "track" ? (
           <TrackStep shell={shell} />
@@ -97,8 +99,6 @@ export function OnboardingScreen() {
           <TutorStep shell={shell} />
         ) : step === "interests" ? (
           <InterestsStep shell={shell} />
-        ) : step === "occupation" ? (
-          <OccupationStep shell={shell} />
         ) : step === "goal" ? (
           <GoalStep shell={shell} />
         ) : step === "building" ? (

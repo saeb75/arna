@@ -18,7 +18,7 @@ import { LoadFailed } from "../../components/ui/LoadFailed";
 import { ProgressBar } from "../../components/ui/ProgressBar";
 import { RoundIconButton } from "../../components/ui/RoundIconButton";
 import { Skeleton } from "../../components/ui/Skeleton";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { HapticsService } from "../../services/HapticsService";
 import { SoundService } from "../../services/SoundService";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -49,10 +49,9 @@ import { LivesRow } from "./LivesRow";
  * CLAUDE.md'nin "durum store'da" kuralı controller'ın VERİ sahipliğiyle ilgili.
  */
 
-const ERROR_TEXT: Record<string, string> = {
-  not_enough_items: tr.errors.unitNotReady,
-  unit_not_found: tr.errors.unitNotReady,
-};
+/** Hata kodu → metin (fonksiyon: metinler arayüz diliyle değişir, modül yüklenirken kopyalanmaz) */
+const errorText = (code: string): string | undefined =>
+  code === "not_enough_items" || code === "unit_not_found" ? strings.errors.unitNotReady : undefined;
 
 export function CheckpointScreen({ level, unit }: { level: string; unit: string }) {
   const unitIndex = Number(unit);
@@ -144,7 +143,7 @@ export function CheckpointScreen({ level, unit }: { level: string; unit: string 
       speaking,
       check,
       next,
-      continueLabel: last ? tr.checkpoint.finish : tr.checkpoint.next,
+      continueLabel: last ? strings.checkpoint.finish : strings.checkpoint.next,
       feedbackFor: (choice) => {
         if (!item || choice === null) return null;
         return (item.kind === "drill" || item.kind === "mcq" ? item.optionFeedback?.[choice] : null) || null;
@@ -156,8 +155,8 @@ export function CheckpointScreen({ level, unit }: { level: string; unit: string 
   if (error) {
     return (
       <View className="flex-1 justify-center gap-4 bg-canvas px-6">
-        <LoadFailed body={ERROR_TEXT[error]} onRetry={retry} />
-        <CtaButton label={tr.checkpoint.backToLessons} onPress={() => router.replace("/lessons")} />
+        <LoadFailed body={errorText(error)} onRetry={retry} />
+        <CtaButton label={strings.checkpoint.backToLessons} onPress={() => router.replace("/lessons")} />
       </View>
     );
   }
@@ -201,7 +200,7 @@ export function CheckpointScreen({ level, unit }: { level: string; unit: string 
     // Güvenli alan ÇALIŞMA ZAMANI değeri — gerekçeli inline stil
     <View className="flex-1 bg-canvas" style={{ paddingTop: insets.top + 6, paddingBottom: insets.bottom + 12 }}>
       <View className="h-14 flex-row items-center gap-3 px-4">
-        <RoundIconButton variant="muted" icon={<X color={colors.foreground} size={20} />} label={tr.checkpoint.exit} onPress={() => router.replace("/lessons")} />
+        <RoundIconButton variant="muted" icon={<X color={colors.foreground} size={20} />} label={strings.checkpoint.exit} onPress={() => router.replace("/lessons")} />
         <View className="flex-1">
           <ProgressBar value={progress} className="h-2.5" />
         </View>
@@ -209,8 +208,8 @@ export function CheckpointScreen({ level, unit }: { level: string; unit: string 
       </View>
 
       <Animated.View key={`h${key}`} entering={FadeInDown.duration(300)} className="gap-1 px-5 pb-3 pt-4">
-        <Text className="text-xs font-bold tracking-widest text-brand">{tr.drill.eyebrow(index + 1, checkpoint.items.length)}</Text>
-        <Text className="text-xl font-bold tracking-tight text-foreground">{tr.drill.instruction[drill.type]}</Text>
+        <Text className="text-xs font-bold tracking-widest text-brand">{strings.drill.eyebrow(index + 1, checkpoint.items.length)}</Text>
+        <Text className="text-xl font-bold tracking-tight text-foreground">{strings.drill.instruction[drill.type]}</Text>
       </Animated.View>
 
       <DrillHostProvider value={host}>

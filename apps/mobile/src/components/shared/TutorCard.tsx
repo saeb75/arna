@@ -1,42 +1,36 @@
 import { Pressable, Text, View } from "react-native";
 import { Image } from "expo-image";
-import { AudioLines, Check, Volume2 } from "lucide-react-native";
+import { Check } from "lucide-react-native";
 import type { PublicTutor } from "@glotmate/contracts";
 import { tutorHero } from "../../domain/tutorHero";
 import { tutorPortrait } from "../../domain/tutors";
-import { tr } from "../../i18n/tr";
 import { HapticsService } from "../../services/HapticsService";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /**
  * Öğretmen kartı — gülümseyen büst figürü (`tutorHero`, şeffaf zemin; yoksa 2.5D
- * portre), ad ve ses ikonu. Rig portresi kartta kullanılmaz: gözsüz/nötr çizilir, göz ve
+ * portre) ve ad. Rig portresi kartta kullanılmaz: gözsüz/nötr çizilir, göz ve
  * gülümseme avatarda üstüne biner — kartta öğretmen gözü kapalı görünüyordu (28 Kas 2026). Dokunmak
- * seçer ve sesini çaldırır (ebeveynin işi); çalarken ikon dalgaya döner.
+ * seçer — ses örneği YOK (30 Kas 2026, kullanıcı kararı).
  * Onboarding adımı ve ayarlar sheet'i paylaşır.
  */
 export function TutorCard({
   tutor,
   selected,
-  sampling,
   onPress,
 }: {
   tutor: PublicTutor;
   selected: boolean;
-  /** Bu öğretmenin ses örneği isteniyor/çalıyor */
-  sampling: boolean;
   onPress: () => void;
 }) {
   const colors = useThemeColors();
   const hero = tutorHero(tutor.avatarId);
   const portrait = hero === null ? tutorPortrait(tutor.avatarId) : null;
-  const Sound = sampling ? AudioLines : Volume2;
   return (
     <Pressable
       accessibilityRole="radio"
       accessibilityState={{ selected }}
       accessibilityLabel={tutor.name}
-      accessibilityHint={tr.onboarding.teacher.listen}
       onPress={() => {
         HapticsService.selection();
         onPress();
@@ -67,13 +61,10 @@ export function TutorCard({
           </View>
         ) : null}
       </View>
-      <View className="flex-row items-center justify-between gap-2 px-3.5 py-3">
-        <Text numberOfLines={1} className="flex-1 text-[17px] font-bold text-foreground">
+      <View className="px-3.5 py-3">
+        <Text numberOfLines={1} className="text-center text-[17px] font-bold text-foreground">
           {tutor.name}
         </Text>
-        <View className={`size-8 items-center justify-center rounded-full ${sampling ? "bg-brand" : "bg-muted"}`}>
-          <Sound color={sampling ? colors["on-brand"] : colors.brand} size={16} />
-        </View>
       </View>
     </Pressable>
   );

@@ -3,7 +3,7 @@ import { Text, View } from "react-native";
 import { MapPin } from "lucide-react-native";
 import { HeroCard } from "../../../components/shared/HeroCard";
 import { StreakPill } from "../../../components/shared/StreakPill";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { JOURNEY_HERO_H } from "../../../lib/journeyPath";
 
 /**
@@ -43,14 +43,14 @@ export function JourneyHero({
     <View className="px-4" style={{ height: JOURNEY_HERO_H }}>
       <View className="h-10 flex-row items-center justify-between">
         <Text numberOfLines={1} className="flex-1 text-[14px] font-semibold text-muted-foreground">
-          {tr.home.greeting(name)}
+          {strings.home.greeting(name)}
         </Text>
         <StreakPill streak={streak} />
       </View>
       <View ref={cardRef} collapsable={false} className="mt-3">
         <HeroCard
           chipIcon={MapPin}
-          chip={tr.journey.todayLesson}
+          chip={strings.journey.todayLesson}
           title={title}
           subtitle={subtitle}
           action={action}

@@ -4,7 +4,7 @@ import Animated, { interpolate, useAnimatedStyle, type SharedValue } from "react
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { router } from "expo-router";
 import { ChevronLeft, X } from "lucide-react-native";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { RoundIconButton } from "./RoundIconButton";
 
@@ -43,7 +43,7 @@ export function TopBar({
       <View className="h-14 flex-row items-center justify-between gap-3 px-4" pointerEvents="box-none">
         <RoundIconButton
           icon={<Icon color={colors.foreground} size={22} strokeWidth={2.2} />}
-          label={close ? tr.common.close : tr.common.back}
+          label={close ? strings.common.close : strings.common.back}
           onPress={back}
         />
         {title ? (

@@ -8,7 +8,7 @@ import { CountUp } from "../../components/ui/CountUp";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { ProgressRing } from "../../components/ui/ProgressRing";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { enter } from "../../theme/motion";
 import { useThemeColors } from "../../theme/useThemeColors";
 
@@ -46,19 +46,19 @@ export function CheckpointResult({ unitIndex, passed, score, total, weakLessonId
           </Animated.View>
         </ProgressRing>
         <Animated.Text entering={enter(1)} className="mt-3 text-xs font-bold tracking-widest text-brand">
-          {tr.checkpoint.resultEyebrow(unitIndex)}
+          {strings.checkpoint.resultEyebrow(unitIndex)}
         </Animated.Text>
         <Animated.Text entering={enter(2)} className="text-3xl font-extrabold tracking-tight text-foreground">
-          {passed ? tr.checkpoint.passed : tr.checkpoint.failed}
+          {passed ? strings.checkpoint.passed : strings.checkpoint.failed}
         </Animated.Text>
         <Animated.Text entering={enter(3)} className="text-center text-base leading-snug text-muted-foreground">
-          {passed ? tr.checkpoint.passedBody : tr.checkpoint.failedBody}
+          {passed ? strings.checkpoint.passedBody : strings.checkpoint.failedBody}
         </Animated.Text>
       </View>
 
       {weakLessonIds.length > 0 && (
         <Animated.View entering={enter(4)} className="gap-1 rounded-3xl border border-border bg-card p-2">
-          <Text className="px-2 pb-1 pt-2 text-sm font-semibold text-muted-foreground">{tr.checkpoint.review}</Text>
+          <Text className="px-2 pb-1 pt-2 text-sm font-semibold text-muted-foreground">{strings.checkpoint.review}</Text>
           {weakLessonIds.map((id) => (
             <Pressable key={id} onPress={() => CurriculumController.openLesson(id, { replace: true })} className="flex-row items-center gap-2 rounded-2xl px-2 py-3 active:bg-muted">
               <Text className="flex-1 text-base font-medium text-foreground">{readable(id)}</Text>
@@ -68,12 +68,12 @@ export function CheckpointResult({ unitIndex, passed, score, total, weakLessonId
         </Animated.View>
       )}
 
-      {saveError && <Text className="text-center text-xs text-muted-foreground">{tr.checkpoint.saveFailed}</Text>}
+      {saveError && <Text className="text-center text-xs text-muted-foreground">{strings.checkpoint.saveFailed}</Text>}
 
       <Animated.View entering={enter(5)} className="gap-2">
-        <CtaButton label={tr.checkpoint.backToLessons} onPress={() => router.replace("/lessons")} />
+        <CtaButton label={strings.checkpoint.backToLessons} onPress={() => router.replace("/lessons")} />
         {/* Sunucu her derlemede farklı örneklem veriyor — gerçekten yeni sorular */}
-        <Button label={tr.checkpoint.retry} variant="ghost" onPress={onRetry} />
+        <Button label={strings.checkpoint.retry} variant="ghost" onPress={onRetry} />
       </Animated.View>
     </View>
   );

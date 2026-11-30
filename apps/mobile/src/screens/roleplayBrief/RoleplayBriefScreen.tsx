@@ -14,7 +14,7 @@ import { AiConsentController } from "../../controllers/AiConsentController";
 import { RoleplaySessionController } from "../../controllers/RoleplaySessionController";
 import { categoryLook } from "../../domain/roleplayCategories";
 import { useTutorName } from "../../hooks/useTutorName";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useRoleplaySessionStore } from "../../stores/useRoleplaySessionStore";
 import { useRoleplayStore } from "../../stores/useRoleplayStore";
 import { enter } from "../../theme/motion";
@@ -87,22 +87,22 @@ export function RoleplayBriefScreen({ slug }: { slug: string }) {
 
         <View className="gap-6 px-5 pt-6">
           <Animated.View entering={enter(2)}>
-            <PersonaCard persona={brief.persona} label={tr.roleplay.brief.persona} />
+            <PersonaCard persona={brief.persona} label={strings.roleplay.brief.persona} />
           </Animated.View>
 
           <Animated.View entering={enter(3)} className="gap-2">
-            <Text className="text-sm font-semibold text-muted-foreground">{tr.roleplay.brief.scene}</Text>
+            <Text className="text-sm font-semibold text-muted-foreground">{strings.roleplay.brief.scene}</Text>
             <Text className="text-[17px] leading-relaxed text-foreground">{brief.scene}</Text>
             <View className="mt-1 flex-row items-center gap-1.5">
               <Languages color={colors["muted-foreground"]} size={14} />
-              <Text className="text-xs font-medium text-muted-foreground">{tr.roleplay.brief.english}</Text>
+              <Text className="text-xs font-medium text-muted-foreground">{strings.roleplay.brief.english}</Text>
             </View>
           </Animated.View>
 
           <Animated.View entering={enter(4)} className="gap-3">
             <View className="gap-0.5">
-              <Text className="text-xl font-bold tracking-tight text-foreground">{tr.roleplay.brief.goals}</Text>
-              <Text className="text-sm text-muted-foreground">{tr.roleplay.brief.goalsBody(tutorName)}</Text>
+              <Text className="text-xl font-bold tracking-tight text-foreground">{strings.roleplay.brief.goals}</Text>
+              <Text className="text-sm text-muted-foreground">{strings.roleplay.brief.goalsBody(tutorName)}</Text>
             </View>
             <View className="gap-1 rounded-3xl border border-border bg-card p-2">
               {brief.objectives.map((o, i) => (
@@ -114,7 +114,7 @@ export function RoleplayBriefScreen({ slug }: { slug: string }) {
           {brief.raised ? (
             <Animated.View entering={enter(5)} className="flex-row items-center gap-2.5 rounded-2xl bg-info/10 px-4 py-3">
               <Info color={colors.info} size={18} />
-              <Text className="flex-1 text-sm font-medium text-foreground">{tr.roleplay.brief.raised(brief.playedLevel)}</Text>
+              <Text className="flex-1 text-sm font-medium text-foreground">{strings.roleplay.brief.raised(brief.playedLevel)}</Text>
             </Animated.View>
           ) : null}
         </View>
@@ -123,10 +123,10 @@ export function RoleplayBriefScreen({ slug }: { slug: string }) {
       <View className="border-t border-border bg-background px-5 pt-3" style={{ paddingBottom: insets.bottom + 12 }}>
         {startFailed ? (
           <View className="-mx-5 pb-1">
-            <NoticeBar text={tr.roleplay.brief.startFailed} />
+            <NoticeBar text={strings.roleplay.brief.startFailed} />
           </View>
         ) : null}
-        <CtaButton label={tr.roleplay.brief.start} busy={opening} onPress={() => AiConsentController.ensure(() => void RoleplaySessionController.start(slug))} breathe />
+        <CtaButton label={strings.roleplay.brief.start} busy={opening} onPress={() => AiConsentController.ensure(() => void RoleplaySessionController.start(slug))} breathe />
       </View>
       <TopBar title={brief.title} scrollY={scrollY} titleAfter={HERO_H - 60} />
     </View>

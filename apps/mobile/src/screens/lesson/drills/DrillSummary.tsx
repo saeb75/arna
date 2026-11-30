@@ -3,7 +3,7 @@ import Animated from "react-native-reanimated";
 import { Trophy } from "lucide-react-native";
 import { CtaButton } from "../../../components/ui/CtaButton";
 import { LessonSessionController } from "../../../controllers/LessonSessionController";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { enter } from "../../../theme/motion";
 import { useThemeColors } from "../../../theme/useThemeColors";
 
@@ -17,14 +17,14 @@ export function DrillSummary({ ok, total }: { ok: number; total: number }) {
           <Trophy color={colors.brand} size={38} strokeWidth={2.2} />
         </Animated.View>
         <Animated.Text entering={enter(1)} className="text-center text-2xl font-extrabold tracking-tight text-foreground">
-          {tr.drill.doneTitle}
+          {strings.drill.doneTitle}
         </Animated.Text>
         <Animated.Text entering={enter(2)} className="text-center text-base text-muted-foreground">
-          {tr.drill.doneBody(ok, total)}
+          {strings.drill.doneBody(ok, total)}
         </Animated.Text>
       </View>
       <Animated.View entering={enter(3)}>
-        <CtaButton breathe label={tr.drill.toRoleplay} onPress={() => LessonSessionController.afterDrills()} />
+        <CtaButton breathe label={strings.drill.toRoleplay} onPress={() => LessonSessionController.afterDrills()} />
       </Animated.View>
     </View>
   );

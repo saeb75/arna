@@ -1,7 +1,7 @@
 import { Pressable, Text, View } from "react-native";
 import Animated, { FadeIn } from "react-native-reanimated";
 import { Languages } from "lucide-react-native";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { useDrillHost } from "./DrillHost";
 import { useThemeColors } from "../../../theme/useThemeColors";
 
@@ -23,7 +23,7 @@ export function TapToTranslate({ text }: { text: string }) {
         className="flex-row items-center gap-1.5 self-start rounded-full bg-muted px-3 py-1.5 active:opacity-70"
       >
         <Languages color={colors["muted-foreground"]} size={14} />
-        <Text className="text-xs font-semibold text-muted-foreground">{tr.drill.tapToTranslate}</Text>
+        <Text className="text-xs font-semibold text-muted-foreground">{strings.drill.tapToTranslate}</Text>
       </Pressable>
       {open && (
         <Animated.Text entering={FadeIn.duration(200)} className="text-[15px] leading-5 text-muted-foreground">

@@ -2,7 +2,7 @@ import { Pressable, Text, View } from "react-native";
 import { ArrowUpRight, Crown } from "lucide-react-native";
 import { GradientFill } from "../../components/ui/GradientFill";
 import { ProController } from "../../controllers/ProController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useMeStore } from "../../stores/useMeStore";
 import { useThemeColors } from "../../theme/useThemeColors";
 
@@ -18,8 +18,8 @@ export function ProActiveCard() {
           <Crown color={colors["on-brand"]} size={22} strokeWidth={2.4} />
         </View>
         <View className="flex-1 gap-0.5">
-          <Text className="text-lg font-bold text-foreground">{source === "admin" ? tr.pro.activeAdmin : tr.pro.active}</Text>
-          <Text className="text-sm leading-snug text-muted-foreground">{tr.pro.activeBody}</Text>
+          <Text className="text-lg font-bold text-foreground">{source === "admin" ? strings.pro.activeAdmin : strings.pro.active}</Text>
+          <Text className="text-sm leading-snug text-muted-foreground">{strings.pro.activeBody}</Text>
         </View>
       </View>
       {source !== "admin" ? (
@@ -28,7 +28,7 @@ export function ProActiveCard() {
           onPress={() => void ProController.manageSubscriptions()}
           className="h-11 flex-row items-center justify-center gap-1.5 rounded-2xl border border-border bg-card active:opacity-80"
         >
-          <Text className="text-[15px] font-semibold text-foreground">{tr.pro.manage}</Text>
+          <Text className="text-[15px] font-semibold text-foreground">{strings.pro.manage}</Text>
           <ArrowUpRight color={colors.foreground} size={16} />
         </Pressable>
       ) : null}

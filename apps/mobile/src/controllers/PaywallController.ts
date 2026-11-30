@@ -3,7 +3,7 @@ import { router } from "expo-router";
 import type { PurchasesPackage } from "react-native-purchases";
 import { LEGAL } from "../config/legal";
 import { PREVIEW_PACKAGES, toPlans, type StorePackage } from "../domain/pro";
-import { tr } from "../i18n/tr";
+import { strings } from "../i18n";
 import { BrowserService } from "../services/BrowserService";
 import { HapticsService } from "../services/HapticsService";
 import { PurchasesService } from "../services/PurchasesService";
@@ -91,7 +91,7 @@ export class PaywallController {
   static async purchase(key: string): Promise<void> {
     const store = useProStore.getState();
     if (store.preview) {
-      notice(tr.paywall.preview);
+      notice(strings.paywall.preview);
       return;
     }
     const pkg = offered.find((p) => p.identifier === key);
@@ -104,9 +104,9 @@ export class PaywallController {
       await ProController.refreshEntitlement();
       HapticsService.success();
       this.close();
-      ToastController.success(tr.paywall.purchased, tr.paywall.purchasedBody);
+      ToastController.success(strings.paywall.purchased, strings.paywall.purchasedBody);
     } catch {
-      notice(tr.paywall.failed, tr.errors.generic);
+      notice(strings.paywall.failed, strings.errors.generic);
     } finally {
       useProStore.getState().set({ purchasing: false });
     }
@@ -115,7 +115,7 @@ export class PaywallController {
   static async restore(): Promise<void> {
     const store = useProStore.getState();
     if (store.preview) {
-      notice(tr.paywall.preview);
+      notice(strings.paywall.preview);
       return;
     }
     if (store.restoring) return;
@@ -126,12 +126,12 @@ export class PaywallController {
       if (pro || useProStore.getState().storeActive) {
         HapticsService.success();
         this.close();
-        ToastController.success(tr.paywall.restored);
+        ToastController.success(strings.paywall.restored);
       } else {
-        notice(tr.paywall.nothingToRestore);
+        notice(strings.paywall.nothingToRestore);
       }
     } catch {
-      notice(tr.paywall.failed, tr.errors.generic);
+      notice(strings.paywall.failed, strings.errors.generic);
     } finally {
       useProStore.getState().set({ restoring: false });
     }

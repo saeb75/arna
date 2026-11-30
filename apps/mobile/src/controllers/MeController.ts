@@ -6,7 +6,7 @@ import {
 } from "@glotmate/contracts";
 import { api, errorCode } from "../api";
 import { deviceTimezone } from "../domain/language";
-import { tr } from "../i18n/tr";
+import { strings } from "../i18n";
 import { useCurriculumStore } from "../stores/useCurriculumStore";
 import { useMeStore } from "../stores/useMeStore";
 import { ToastController } from "./ToastController";
@@ -68,10 +68,10 @@ export class MeController {
           },
         });
       }
-      if (!opts.quiet) ToastController.success(tr.settings.saved);
+      if (!opts.quiet) ToastController.success(strings.settings.saved);
       return true;
     } catch {
-      if (!opts.quiet) ToastController.error(tr.errors.generic);
+      if (!opts.quiet) ToastController.error(strings.errors.generic);
       return false;
     } finally {
       store.set({ saving: false });
@@ -91,7 +91,7 @@ export class MeController {
       await api.delete("/v1/me");
       return true;
     } catch {
-      ToastController.error(tr.errors.generic);
+      ToastController.error(strings.errors.generic);
       return false;
     }
   }

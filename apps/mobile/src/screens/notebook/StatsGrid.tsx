@@ -1,7 +1,7 @@
 import { View } from "react-native";
 import { Clock, Drama, GraduationCap } from "lucide-react-native";
 import { Skeleton } from "../../components/ui/Skeleton";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useMeStore } from "../../stores/useMeStore";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { StatTile } from "./StatTile";
@@ -29,9 +29,9 @@ export function StatsGrid() {
         <>
           <StreakTile streak={stats.streak} best={stats.bestStreak} goalMet={stats.todayMinutes >= stats.dailyGoalMinutes} />
           <View className="flex-row gap-3">
-            <StatTile icon={Clock} color={colors.brand} tint="bg-brand/15" value={stats.totalMinutes} label={tr.profile.minutes} delay={80} />
-            <StatTile icon={GraduationCap} color={colors.info} tint="bg-info/15" value={stats.lessonsCompleted} label={tr.profile.lessons} delay={140} />
-            <StatTile icon={Drama} color={colors.positive} tint="bg-positive/15" value={stats.roleplaysCompleted} label={tr.profile.roleplays} delay={200} />
+            <StatTile icon={Clock} color={colors.brand} tint="bg-brand/15" value={stats.totalMinutes} label={strings.profile.minutes} delay={80} />
+            <StatTile icon={GraduationCap} color={colors.info} tint="bg-info/15" value={stats.lessonsCompleted} label={strings.profile.lessons} delay={140} />
+            <StatTile icon={Drama} color={colors.positive} tint="bg-positive/15" value={stats.roleplaysCompleted} label={strings.profile.roleplays} delay={200} />
           </View>
         </>
       )}

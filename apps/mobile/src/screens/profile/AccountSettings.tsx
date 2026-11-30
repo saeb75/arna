@@ -4,7 +4,7 @@ import { SettingsGroup } from "../../components/shared/SettingsGroup";
 import { SettingsRow } from "../../components/shared/SettingsRow";
 import { AuthController } from "../../controllers/AuthController";
 import { useTutorName } from "../../hooks/useTutorName";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useAuthStore } from "../../stores/useAuthStore";
 
 /**
@@ -16,30 +16,30 @@ export function AccountSettings() {
   const busy = useAuthStore((s) => s.busy);
   const tutorName = useTutorName();
   return (
-    <SettingsGroup title={tr.profile.groups.account}>
+    <SettingsGroup title={strings.profile.groups.account}>
       {!anonymous ? (
         <SettingsRow
           icon={LogOut}
-          label={tr.profile.rows.signOut}
+          label={strings.profile.rows.signOut}
           accessory="none"
           onPress={() =>
-            Alert.alert(tr.profile.signOutTitle, tr.profile.signOutBody, [
-              { text: tr.common.cancel, style: "cancel" },
-              { text: tr.profile.rows.signOut, style: "destructive", onPress: () => void AuthController.signOut() },
+            Alert.alert(strings.profile.signOutTitle, strings.profile.signOutBody, [
+              { text: strings.common.cancel, style: "cancel" },
+              { text: strings.profile.rows.signOut, style: "destructive", onPress: () => void AuthController.signOut() },
             ])
           }
         />
       ) : null}
       <SettingsRow
         icon={Trash}
-        label={tr.profile.rows.delete}
+        label={strings.profile.rows.delete}
         accessory="none"
         destructive
         busy={busy}
         onPress={() =>
-          Alert.alert(tr.profile.deleteTitle, tr.profile.deleteBody(tutorName), [
-            { text: tr.common.cancel, style: "cancel" },
-            { text: tr.profile.deleteConfirm, style: "destructive", onPress: () => void AuthController.deleteAccount() },
+          Alert.alert(strings.profile.deleteTitle, strings.profile.deleteBody(tutorName), [
+            { text: strings.common.cancel, style: "cancel" },
+            { text: strings.profile.deleteConfirm, style: "destructive", onPress: () => void AuthController.deleteAccount() },
           ])
         }
       />

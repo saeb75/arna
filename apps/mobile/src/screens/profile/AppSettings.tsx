@@ -4,7 +4,7 @@ import { SettingsGroup } from "../../components/shared/SettingsGroup";
 import { SettingsRow } from "../../components/shared/SettingsRow";
 import { SettingsSwitchRow } from "../../components/shared/SettingsSwitchRow";
 import { NotificationController } from "../../controllers/NotificationController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useSettingsStore } from "../../stores/useSettingsStore";
 import { AppearanceRow } from "./AppearanceRow";
 
@@ -17,22 +17,22 @@ export function AppSettings() {
   const reminderTime = useSettingsStore((s) => s.reminderTime);
   const alwaysOnboarding = useSettingsStore((s) => s.alwaysOnboarding);
   return (
-    <SettingsGroup title={tr.profile.groups.app}>
+    <SettingsGroup title={strings.profile.groups.app}>
       <AppearanceRow />
       <SettingsSwitchRow
         icon={Bell}
-        label={tr.profile.rows.reminder}
-        description={reminderOn ? tr.profile.rows.reminderBody(reminderTime) : tr.profile.rows.reminderOff}
+        label={strings.profile.rows.reminder}
+        description={reminderOn ? strings.profile.rows.reminderBody(reminderTime) : strings.profile.rows.reminderOff}
         value={reminderOn}
         onChange={(on) => void NotificationController.toggle(on)}
       />
       {reminderOn ? (
-        <SettingsRow icon={AlarmClock} label={tr.profile.rows.reminderTime} value={reminderTime} onPress={() => router.push("/settings/reminder")} />
+        <SettingsRow icon={AlarmClock} label={strings.profile.rows.reminderTime} value={reminderTime} onPress={() => router.push("/settings/reminder")} />
       ) : null}
       <SettingsSwitchRow
         icon={RotateCcw}
-        label={tr.profile.rows.alwaysOnboarding}
-        description={tr.profile.rows.alwaysOnboardingBody}
+        label={strings.profile.rows.alwaysOnboarding}
+        description={strings.profile.rows.alwaysOnboardingBody}
         value={alwaysOnboarding}
         onChange={(on) => useSettingsStore.getState().set({ alwaysOnboarding: on })}
       />

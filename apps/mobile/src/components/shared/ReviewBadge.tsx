@@ -2,7 +2,7 @@ import { Pressable } from "react-native";
 import Animated, { FadeIn } from "react-native-reanimated";
 import { Check, CircleAlert, Ellipsis, Languages, RotateCw, Sparkles } from "lucide-react-native";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useNotebookStore } from "../../stores/useNotebookStore";
 import { useThemeColors } from "../../theme/useThemeColors";
 
@@ -32,7 +32,7 @@ export function ReviewBadge({ messageId }: { messageId: string }) {
     <Animated.View key={kind} entering={FadeIn.duration(220)}>
       <Pressable
         accessibilityRole="button"
-        accessibilityLabel={tr.notebook.badge[kind]}
+        accessibilityLabel={strings.notebook.badge[kind]}
         hitSlop={10}
         onPress={() => NotebookController.openReview(messageId)}
         className={`size-8 items-center justify-center rounded-full active:opacity-70 ${look.box}`}

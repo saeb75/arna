@@ -3,7 +3,7 @@ import { BookOpen, CircleAlert, Drama, MicOff, Sparkles, Square, Volume2 } from 
 import type { MistakeItem } from "@glotmate/contracts";
 import { RunsText } from "../../components/shared/RunsText";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /**
@@ -20,7 +20,7 @@ export function MistakeCard({ item, speaking }: { item: MistakeItem; speaking: b
       <View className={`flex-row items-center gap-1.5 self-start rounded-full px-2.5 py-1 ${isError ? "bg-warning/15" : "bg-info/15"}`}>
         {isError ? <CircleAlert color={colors.warning} size={13} strokeWidth={2.4} /> : <Sparkles color={colors.info} size={13} strokeWidth={2.4} />}
         <Text className={`text-[11px] font-bold ${isError ? "text-warning" : "text-info"}`}>
-          {isError ? tr.notebook.kindError : tr.notebook.kindUnnatural}
+          {isError ? strings.notebook.kindError : strings.notebook.kindUnnatural}
         </Text>
       </View>
 
@@ -30,7 +30,7 @@ export function MistakeCard({ item, speaking }: { item: MistakeItem; speaking: b
         <Text className="flex-1 text-[17px] font-bold leading-6 text-foreground">{item.corrected}</Text>
         <Pressable
           accessibilityRole="button"
-          accessibilityLabel={speaking ? tr.notebook.stop : tr.notebook.listen}
+          accessibilityLabel={speaking ? strings.notebook.stop : strings.notebook.listen}
           hitSlop={6}
           onPress={() => void NotebookController.speak(item.corrected)}
           className="size-10 items-center justify-center rounded-full bg-card active:opacity-70"
@@ -54,13 +54,13 @@ export function MistakeCard({ item, speaking }: { item: MistakeItem; speaking: b
         </View>
         <Pressable
           accessibilityRole="button"
-          accessibilityHint={tr.notebook.notMineHint}
+          accessibilityHint={strings.notebook.notMineHint}
           hitSlop={8}
           onPress={() => void NotebookController.dismissMistake(item.id)}
           className="flex-row items-center gap-1.5 active:opacity-60"
         >
           <MicOff color={colors["muted-foreground"]} size={13} />
-          <Text className="text-[12.5px] font-semibold text-muted-foreground">{tr.notebook.notMine}</Text>
+          <Text className="text-[12.5px] font-semibold text-muted-foreground">{strings.notebook.notMine}</Text>
         </Pressable>
       </View>
     </View>

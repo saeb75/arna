@@ -11,7 +11,7 @@ import {
   type LucideIcon,
 } from "lucide-react-native";
 import { ROLEPLAY_CATEGORIES } from "@glotmate/contracts";
-import { tr } from "../i18n/tr";
+import { strings } from "../i18n";
 
 /**
  * Rol yapma kategorisi → raf etiketi, ikon ve kart gradyanının renk token'ları
@@ -44,7 +44,7 @@ export function categoryLook(category: string): CategoryLook {
   const look = LOOK[category] ?? OTHER;
   return {
     key: category,
-    label: tr.roleplay.categories[category] ?? tr.roleplay.categories.other!,
+    label: strings.roleplay.categories[category] ?? strings.roleplay.categories.other!,
     icon: look.icon,
     from: look.from,
     to: look.to,

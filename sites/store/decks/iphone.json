@@ -1,0 +1,320 @@
+{
+  "device": "iphone",
+  "canvas": {
+    "w": 1320,
+    "h": 2868
+  },
+  "sizes": [
+    {
+      "label": "6.9\"",
+      "w": 1320,
+      "h": 2868
+    },
+    {
+      "label": "6.5\"",
+      "w": 1284,
+      "h": 2778
+    }
+  ],
+  "theme": {
+    "from": "brand-from",
+    "to": "brand-to",
+    "angle": 160,
+    "glow": 0.5,
+    "box": "#ffffff",
+    "headline": "#b94d17",
+    "subline": "#ffffff",
+    "island": false
+  },
+  "slides": [
+    {
+      "id": "hero",
+      "textY": 230,
+      "headlineSize": 140,
+      "sublineSize": 72,
+      "shot": null,
+      "phone": null,
+      "callouts": [],
+      "layers": [
+        {
+          "id": "duo",
+          "src": "decor/duo_talk.webp",
+          "x": 660,
+          "y": 2188.0,
+          "width": 1820,
+          "rotate": 0,
+          "above": true,
+          "shadow": false
+        }
+      ],
+      "bubbles": [
+        {
+          "id": "kai",
+          "x": 440,
+          "y": 980,
+          "width": 780,
+          "kind": "tutor",
+          "tail": "left",
+          "size": 74,
+          "rotate": -2
+        },
+        {
+          "id": "lena",
+          "x": 890,
+          "y": 1290,
+          "width": 780,
+          "kind": "tutor",
+          "tail": "right",
+          "size": 74,
+          "rotate": 2
+        }
+      ]
+    },
+    {
+      "id": "roleplay",
+      "textY": 230,
+      "headlineSize": 140,
+      "sublineSize": 72,
+      "shot": "roleplay.png",
+      "phone": {
+        "x": 660,
+        "y": 800,
+        "width": 1040,
+        "rotate": 0
+      },
+      "callouts": [
+        {
+          "id": "chat",
+          "shot": null,
+          "crop": {
+            "x": 0.02,
+            "y": 0.5,
+            "w": 0.96,
+            "h": 0.27
+          },
+          "x": 660,
+          "y": 2130,
+          "width": 1220,
+          "rotate": -1.5,
+          "radius": 44
+        },
+        {
+          "id": "goals",
+          "shot": null,
+          "crop": {
+            "x": 0.0,
+            "y": 0.114,
+            "w": 1.0,
+            "h": 0.048
+          },
+          "x": 660,
+          "y": 1180,
+          "width": 1260,
+          "rotate": 1.5,
+          "radius": 36
+        }
+      ],
+      "layers": []
+    },
+    {
+      "id": "fix",
+      "textY": 230,
+      "headlineSize": 140,
+      "sublineSize": 72,
+      "shot": null,
+      "phone": null,
+      "callouts": [],
+      "layers": [
+        {
+          "id": "duo",
+          "src": "decor/duo_notes.webp",
+          "x": 660,
+          "y": 2156.9707927677327,
+          "width": 1480,
+          "rotate": 0,
+          "above": false,
+          "shadow": false
+        }
+      ],
+      "bubbles": [
+        {
+          "id": "said",
+          "x": 800,
+          "y": 790,
+          "width": 800,
+          "kind": "student",
+          "tail": "right",
+          "size": 60,
+          "rotate": 1.5,
+          "mark": "warn"
+        },
+        {
+          "id": "tutor",
+          "x": 520,
+          "y": 1060,
+          "width": 820,
+          "kind": "tutor",
+          "tail": "left",
+          "size": 60,
+          "rotate": -1.5
+        },
+        {
+          "id": "right",
+          "x": 740,
+          "y": 1320,
+          "width": 880,
+          "kind": "fix",
+          "tail": "none",
+          "size": 60,
+          "rotate": 1,
+          "mark": "check"
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "textY": 230,
+      "headlineSize": 140,
+      "sublineSize": 72,
+      "shot": "lesson.png",
+      "phone": {
+        "x": 660,
+        "y": 800,
+        "width": 1040,
+        "rotate": 0
+      },
+      "callouts": [
+        {
+          "id": "point",
+          "shot": null,
+          "crop": {
+            "x": 0.02,
+            "y": 0.41,
+            "w": 0.96,
+            "h": 0.235
+          },
+          "x": 660,
+          "y": 2020,
+          "width": 1220,
+          "rotate": -1.5,
+          "radius": 44
+        }
+      ],
+      "layers": []
+    },
+    {
+      "id": "drills",
+      "textY": 230,
+      "headlineSize": 140,
+      "sublineSize": 72,
+      "shot": "drill-correct.png",
+      "phone": {
+        "x": 660,
+        "y": 800,
+        "width": 1040,
+        "rotate": 0
+      },
+      "callouts": [
+        {
+          "id": "tiles",
+          "shot": "drill-arrange.png",
+          "crop": {
+            "x": 0.0,
+            "y": 0.355,
+            "w": 1.0,
+            "h": 0.125
+          },
+          "x": 660,
+          "y": 2470,
+          "width": 1240,
+          "rotate": -1.5,
+          "radius": 44
+        }
+      ],
+      "layers": []
+    },
+    {
+      "id": "path",
+      "textY": 230,
+      "headlineSize": 140,
+      "sublineSize": 72,
+      "shot": "lessons.png",
+      "phone": {
+        "x": 660,
+        "y": 800,
+        "width": 1040,
+        "rotate": 0
+      },
+      "callouts": [
+        {
+          "id": "today",
+          "shot": null,
+          "crop": {
+            "x": 0.02,
+            "y": 0.115,
+            "w": 0.96,
+            "h": 0.215
+          },
+          "x": 660,
+          "y": 1560,
+          "width": 1220,
+          "rotate": 1.5,
+          "radius": 44
+        }
+      ],
+      "layers": []
+    },
+    {
+      "id": "habit",
+      "textY": 230,
+      "headlineSize": 140,
+      "sublineSize": 72,
+      "shot": null,
+      "phone": null,
+      "callouts": [
+        {
+          "id": "streak",
+          "shot": "notebook.png",
+          "crop": {
+            "x": 0.02,
+            "y": 0.13,
+            "w": 0.96,
+            "h": 0.14
+          },
+          "x": 660,
+          "y": 1000,
+          "width": 1240,
+          "rotate": -2,
+          "radius": 44
+        },
+        {
+          "id": "stats",
+          "shot": "notebook.png",
+          "crop": {
+            "x": 0.02,
+            "y": 0.275,
+            "w": 0.96,
+            "h": 0.125
+          },
+          "x": 660,
+          "y": 1390,
+          "width": 1200,
+          "rotate": 1.5,
+          "radius": 44
+        }
+      ],
+      "layers": [
+        {
+          "id": "duo",
+          "src": "decor/duo_highfive.webp",
+          "x": 660,
+          "y": 2286.6727989487517,
+          "width": 1500,
+          "rotate": 0,
+          "above": true,
+          "shadow": false
+        }
+      ]
+    }
+  ]
+}

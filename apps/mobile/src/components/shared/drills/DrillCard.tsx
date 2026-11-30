@@ -4,7 +4,7 @@ import Animated, { FadeInDown } from "react-native-reanimated";
 import { drillTilePool, type DrillAnswer, type DrillItem } from "@glotmate/contracts";
 import { CtaButton } from "../../ui/CtaButton";
 import { drillCorrectText } from "../../../domain/drills";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { CompleteChatDrill } from "./CompleteChatDrill";
 import { DrillFeedback } from "./DrillFeedback";
 import { FillChoiceDrill } from "./FillChoiceDrill";
@@ -110,7 +110,7 @@ export function DrillCard({ item, itemKey, verdictOk }: Props) {
         )}
         {checked && <CtaButton label={host.continueLabel} onPress={host.next} />}
         {showCheck && (
-          <CtaButton label={tr.drill.check} disabled={!answer} onPress={() => answer && check(answer)} />
+          <CtaButton label={strings.drill.check} disabled={!answer} onPress={() => answer && check(answer)} />
         )}
       </View>
     </View>

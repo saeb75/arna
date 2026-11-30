@@ -7,7 +7,7 @@ import { SheetHeader } from "../../components/ui/SheetHeader";
 import { TextButton } from "../../components/ui/TextButton";
 import { AiConsentController } from "../../controllers/AiConsentController";
 import { useTutorName } from "../../hooks/useTutorName";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /**
@@ -29,25 +29,25 @@ export function AiConsentSheet() {
 
   return (
     <View className="gap-4 bg-canvas px-5 pb-10 pt-8">
-      <SheetHeader title={tr.aiConsent.title} />
+      <SheetHeader title={strings.aiConsent.title} />
       <View className="flex-row gap-3">
         <View className="size-10 items-center justify-center rounded-2xl bg-brand/15">
           <Mic color={colors.brand} size={20} />
         </View>
-        <Text className="flex-1 text-[15px] leading-snug text-foreground">{tr.aiConsent.mic}</Text>
+        <Text className="flex-1 text-[15px] leading-snug text-foreground">{strings.aiConsent.mic}</Text>
       </View>
       <View className="flex-row gap-3">
         <View className="size-10 items-center justify-center rounded-2xl bg-brand/15">
           <Sparkles color={colors.brand} size={20} />
         </View>
-        <Text className="flex-1 text-[15px] leading-snug text-foreground">{tr.aiConsent.ai(tutorName)}</Text>
+        <Text className="flex-1 text-[15px] leading-snug text-foreground">{strings.aiConsent.ai(tutorName)}</Text>
       </View>
       <Pressable accessibilityRole="link" onPress={AiConsentController.openPrivacy} hitSlop={6} className="self-start">
-        <Text className="text-sm font-semibold text-brand underline">{tr.aiConsent.more}</Text>
+        <Text className="text-sm font-semibold text-brand underline">{strings.aiConsent.more}</Text>
       </Pressable>
       <View className="gap-1 pt-2">
-        <CtaButton label={tr.aiConsent.accept} onPress={() => void AiConsentController.accept()} />
-        <TextButton label={tr.aiConsent.later} onPress={later} center />
+        <CtaButton label={strings.aiConsent.accept} onPress={() => void AiConsentController.accept()} />
+        <TextButton label={strings.aiConsent.later} onPress={later} center />
       </View>
     </View>
   );

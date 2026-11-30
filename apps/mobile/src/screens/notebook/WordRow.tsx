@@ -2,7 +2,7 @@ import { Pressable, Text, View } from "react-native";
 import { Square, Volume2, X } from "lucide-react-native";
 import type { SavedWord } from "@glotmate/contracts";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /** Kaydedilen kelime: İngilizcesi (dinlenebilir), ana dildeki anlamı, görüldüğü cümle, sil. */
@@ -12,7 +12,7 @@ export function WordRow({ item, speaking }: { item: SavedWord; speaking: boolean
     <View className="flex-row items-center gap-3 rounded-3xl border border-border bg-card py-3.5 pl-3 pr-3">
       <Pressable
         accessibilityRole="button"
-        accessibilityLabel={`${speaking ? tr.notebook.stop : tr.notebook.listen}: ${item.word}`}
+        accessibilityLabel={`${speaking ? strings.notebook.stop : strings.notebook.listen}: ${item.word}`}
         hitSlop={6}
         onPress={() => void NotebookController.speak(item.word)}
         className="size-10 items-center justify-center rounded-full bg-brand/10 active:opacity-70"
@@ -30,7 +30,7 @@ export function WordRow({ item, speaking }: { item: SavedWord; speaking: boolean
       </View>
       <Pressable
         accessibilityRole="button"
-        accessibilityLabel={`${tr.notebook.remove}: ${item.word}`}
+        accessibilityLabel={`${strings.notebook.remove}: ${item.word}`}
         hitSlop={8}
         onPress={() => void NotebookController.removeWord(item.word)}
         className="size-9 items-center justify-center rounded-full bg-muted active:opacity-70"

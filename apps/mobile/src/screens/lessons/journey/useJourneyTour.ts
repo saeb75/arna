@@ -4,7 +4,7 @@ import type { CoachEnd, CoachStep, Spot } from "../../../components/shared/coach
 import { AttributionController } from "../../../controllers/AttributionController";
 import { CurriculumController } from "../../../controllers/CurriculumController";
 import { TourController } from "../../../controllers/TourController";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 
 const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 const measure = (ref: RefObject<View | null>) =>
@@ -47,9 +47,9 @@ export function useJourneyTour({ level, ready, cardRef }: { level: string | null
         {
           key: "first_lesson",
           spot,
-          title: tr.tour.title,
-          body: tr.tour.body(level),
-          action: { label: tr.tour.cta, run: () => CurriculumController.openLesson(lessonId) },
+          title: strings.tour.title,
+          body: strings.tour.body(level),
+          action: { label: strings.tour.cta, run: () => CurriculumController.openLesson(lessonId) },
         },
       ]);
     })();

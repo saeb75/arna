@@ -1,6 +1,6 @@
 import { Text, View } from "react-native";
 import Animated from "react-native-reanimated";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { enter } from "../../../theme/motion";
 
 interface Props {
@@ -25,7 +25,7 @@ export function ChatLine({ index, who, text, filled }: Props) {
   const textTone = blank ? (filled ? "text-foreground" : "text-muted-foreground") : mine ? "text-primary-foreground" : "text-foreground";
   return (
     <Animated.View entering={enter(index, 0)} className={`max-w-[85%] gap-1 ${mine ? "self-end items-end" : "self-start"}`}>
-      <Text className="px-1 text-xs font-semibold text-muted-foreground">{mine ? tr.drill.you : tr.drill.them}</Text>
+      <Text className="px-1 text-xs font-semibold text-muted-foreground">{mine ? strings.drill.you : strings.drill.them}</Text>
       <View className={`rounded-2xl px-4 py-2.5 ${bubble}`}>
         <Text className={`text-[17px] leading-6 ${textTone}`}>{body}</Text>
       </View>

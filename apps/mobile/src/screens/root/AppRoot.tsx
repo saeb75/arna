@@ -6,7 +6,11 @@ import { ToastHost } from "../../components/shared/ToastHost";
 import { AttributionController } from "../../controllers/AttributionController";
 import { AuthController } from "../../controllers/AuthController";
 import { UpdatesController } from "../../controllers/UpdatesController";
+import { deviceNativeLanguage } from "../../i18n/device";
+import { applyUiLanguage } from "../../i18n";
 import { useAuthStore } from "../../stores/useAuthStore";
+import { useMeStore } from "../../stores/useMeStore";
+import { useOnboardingStore } from "../../stores/useOnboardingStore";
 import { useSettingsStore } from "../../stores/useSettingsStore";
 import { BootError } from "./BootError";
 import { LaunchSplash } from "./LaunchSplash";
@@ -29,6 +33,12 @@ export function AppRoot() {
   // Açılış animasyonu: güncelleme kontrolü bitince native splash kalkar ve örtü oynar
   const [splashStarted, setSplashStarted] = useState(false);
   const splashDone = useAuthStore((s) => s.splashDone);
+  // ARAYÜZ DİLİ = ana dil (onboarding sürerken taslaktaki seçim; sonra profil; o da yoksa telefon). Çevirisi olan dil
+  // kendi dilinde, olmayan İngilizce açılır. Metinler render sırasında okunduğu için dil değişince
+  // ekran ağacı `key` ile yeniden kurulur (onboarding adımı kalıcı taslakta — kaybolmaz).
+  const profileNative = useMeStore((s) => s.me?.profile?.nativeLanguage ?? null);
+  const draftNative = useOnboardingStore((s) => (s.submitted ? null : s.nativeLanguage));
+  const ui = applyUiLanguage(draftNative ?? profileNative ?? deviceNativeLanguage());
 
   useEffect(() => {
     // Önce güncelleme (splash ekranda, süre sınırlı): varsa uygulanır ve süreç yeniden
@@ -47,7 +57,7 @@ export function AppRoot() {
   return (
     <GestureHandlerRootView className="flex-1">
       <ThemeRoot>
-        {bootError ? <BootError /> : ready && hydrated ? <RootStack /> : null}
+        {bootError ? <BootError /> : ready && hydrated ? <RootStack key={ui} /> : null}
         <ToastHost />
         {splashDone ? null : (
           <LaunchSplash start={splashStarted} ready={!!bootError || (ready && hydrated)} onDone={finishSplash} />

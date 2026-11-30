@@ -2,7 +2,7 @@ import type { AuthError, Session } from "@supabase/supabase-js";
 import { Alert } from "react-native";
 import { router } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
-import { tr } from "../i18n/tr";
+import { strings } from "../i18n";
 import { supabase } from "../lib/supabase";
 import { AppleAuthService } from "../services/AppleAuthService";
 import { GoogleAuthService } from "../services/GoogleAuthService";
@@ -53,9 +53,9 @@ function belongsToAnotherAccount(error: AuthError | Error | null | undefined): b
 /** "Misafir ilerlemen bu cihazda kalacak, yine de hesaba geç?" — true = geç */
 function confirmSwitch(): Promise<boolean> {
   return new Promise((resolve) => {
-    Alert.alert(tr.auth.loseGuestTitle, tr.auth.loseGuestBody, [
-      { text: tr.common.cancel, style: "cancel", onPress: () => resolve(false) },
-      { text: tr.auth.loseGuestConfirm, style: "destructive", onPress: () => resolve(true) },
+    Alert.alert(strings.auth.loseGuestTitle, strings.auth.loseGuestBody, [
+      { text: strings.common.cancel, style: "cancel", onPress: () => resolve(false) },
+      { text: strings.auth.loseGuestConfirm, style: "destructive", onPress: () => resolve(true) },
     ], { cancelable: true, onDismiss: () => resolve(false) });
   });
 }
@@ -185,10 +185,10 @@ export class AuthController {
       AttributionController.signedIn(provider, false);
       HapticsService.success();
       await this.restart(data.session);
-      ToastController.success(tr.auth.signedIn);
+      ToastController.success(strings.auth.signedIn);
     } catch (err) {
       if (__DEV__) console.warn(`[auth] ${provider} sign-in failed`, err);
-      ToastController.error(tr.auth.failed(PROVIDER_NAME[provider]));
+      ToastController.error(strings.auth.failed(PROVIDER_NAME[provider]));
     } finally {
       this.store().set({ signingIn: null });
     }
@@ -201,7 +201,7 @@ export class AuthController {
     await MeController.load();
     HapticsService.success();
     if (router.canGoBack()) router.back();
-    ToastController.success(tr.auth.linked);
+    ToastController.success(strings.auth.linked);
   }
 
   /**
@@ -249,7 +249,7 @@ export class AuthController {
       await ProController.forget();
       useOnboardingStore.getState().reset();
       this.store().clear();
-      ToastController.info(tr.profile.deleted);
+      ToastController.info(strings.profile.deleted);
       await this.restart(null);
     } finally {
       this.store().set({ busy: false });

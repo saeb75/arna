@@ -1,6 +1,6 @@
 import { Pressable, Text } from "react-native";
 import { Volume2 } from "lucide-react-native";
-import { tr } from "../../../i18n/tr";
+import { strings } from "../../../i18n";
 import { HapticsService } from "../../../services/HapticsService";
 import { useDrillHost } from "./DrillHost";
 import { useThemeColors } from "../../../theme/useThemeColors";
@@ -12,7 +12,7 @@ export function ListenButton({ text, large = true }: { text: string; large?: boo
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={tr.drill.replay}
+      accessibilityLabel={strings.drill.replay}
       onPress={() => {
         HapticsService.tap();
         play(text);
@@ -21,7 +21,7 @@ export function ListenButton({ text, large = true }: { text: string; large?: boo
     >
       <Volume2 color={colors.brand} size={large ? 34 : 20} strokeWidth={2.4} />
       <Text className={`font-semibold text-brand ${large ? "text-base" : "text-sm"} ${speaking ? "opacity-60" : ""}`}>
-        {tr.drill.replay}
+        {strings.drill.replay}
       </Text>
     </Pressable>
   );

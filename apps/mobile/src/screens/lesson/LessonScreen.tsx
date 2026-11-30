@@ -13,7 +13,7 @@ import { Skeleton } from "../../components/ui/Skeleton";
 import { AiConsentController } from "../../controllers/AiConsentController";
 import { LessonSessionController } from "../../controllers/LessonSessionController";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useLessonSessionStore, type LessonMessage } from "../../stores/useLessonSessionStore";
 import { CaptionCard } from "./CaptionCard";
 import { HintCard } from "./HintCard";
@@ -81,10 +81,10 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
     return (
       <View className="flex-1 justify-center gap-4 bg-canvas px-6">
         <LoadFailed
-          body={loadError === "lesson_not_ready" ? tr.errors.lessonNotReady : undefined}
+          body={loadError === "lesson_not_ready" ? strings.errors.lessonNotReady : undefined}
           onRetry={() => void LessonSessionController.open(catalogLessonId)}
         />
-        <CtaButton label={tr.common.back} onPress={() => router.back()} />
+        <CtaButton label={strings.common.back} onPress={() => router.back()} />
       </View>
     );
   }
@@ -227,14 +227,14 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
         {notice && <NoticeBar text={notice} />}
         {phase === "wrapup" && (
           <Animated.View entering={FadeInDown.duration(320)} className="px-4 pb-1 pt-2">
-            <CtaButton label={tr.lesson.finish} onPress={() => void LessonSessionController.finish()} />
+            <CtaButton label={strings.lesson.finish} onPress={() => void LessonSessionController.finish()} />
           </Animated.View>
         )}
 
         <LessonDock
           locked={inputLocked}
           recording={recording}
-          placeholder={inputLocked ? tr.lesson.thinking(tutorName) : awaiting ? tr.lesson.placeholderAnswer : tr.lesson.placeholderBarge(tutorName)}
+          placeholder={inputLocked ? strings.lesson.thinking(tutorName) : awaiting ? strings.lesson.placeholderAnswer : strings.lesson.placeholderBarge(tutorName)}
           tutorName={tutorName}
           onSend={(t) => void LessonSessionController.handleUserText(t)}
           onPressMic={() => void LessonSessionController.pressMic()}

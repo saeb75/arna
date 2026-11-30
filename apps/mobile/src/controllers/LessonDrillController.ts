@@ -12,7 +12,7 @@ import {
   type RichText,
 } from "@glotmate/contracts";
 import { api } from "../api";
-import { tr } from "../i18n/tr";
+import { strings } from "../i18n";
 import { VoiceService } from "../lib/voice";
 import { HapticsService } from "../services/HapticsService";
 import { SoundService } from "../services/SoundService";
@@ -111,7 +111,7 @@ export class LessonDrillController {
         : item.type === "speak"
           ? item.sentence
           : null;
-    this.say([{ lang: "l1", text: tr.drill.instruction[item.type] }], () => {
+    this.say([{ lang: "l1", text: strings.drill.instruction[item.type] }], () => {
       if (!audio) return;
       const now = this.current();
       const { drill: d, drillVerdict, recording, busy } = this.store();
@@ -137,7 +137,7 @@ export class LessonDrillController {
         this.store().set({ speaking: false });
         after?.();
       },
-      () => LessonSync.notify(tr.notice.audioFailed),
+      () => LessonSync.notify(strings.notice.audioFailed),
     );
   }
 
@@ -272,10 +272,10 @@ export class LessonDrillController {
       const text = (res.data as { text?: string }).text?.trim();
       if (this.store().drillTranslation?.source !== source) return; // bu arada başka metne geçildi
       this.store().set({ drillTranslation: text ? { source, text } : null });
-      if (!text) LessonSync.notify(tr.drill.translateFailed);
+      if (!text) LessonSync.notify(strings.drill.translateFailed);
     } catch {
       if (this.store().drillTranslation?.source === source) this.store().set({ drillTranslation: null });
-      LessonSync.notify(tr.drill.translateFailed);
+      LessonSync.notify(strings.drill.translateFailed);
     }
   }
 
@@ -290,7 +290,7 @@ export class LessonDrillController {
     const ok = await VoiceService.startRecording();
     if (!ok) {
       this.store().set({ recording: false });
-      LessonSync.notify(tr.notice.sttFailed);
+      LessonSync.notify(strings.notice.sttFailed);
     }
   }
 
@@ -303,7 +303,7 @@ export class LessonDrillController {
       const result = await VoiceService.stopRecording(sessionId);
       if (this.store().stopped) return;
       if (result.kind === "text") this.submitSpeech(result.text);
-      else LessonSync.notify(result.kind === "failed" ? tr.notice.sttFailed : tr.notice.didntHear);
+      else LessonSync.notify(result.kind === "failed" ? strings.notice.sttFailed : strings.notice.didntHear);
     } finally {
       this.store().set({ busy: false });
     }

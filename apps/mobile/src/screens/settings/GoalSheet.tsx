@@ -3,7 +3,7 @@ import { Coffee, Flame, Footprints } from "lucide-react-native";
 import { OptionCard } from "../../components/ui/OptionCard";
 import { SheetHeader } from "../../components/ui/SheetHeader";
 import { MeController } from "../../controllers/MeController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useMeStore } from "../../stores/useMeStore";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { closeSheetSoon } from "./closeSheet";
@@ -24,12 +24,12 @@ export function GoalSheet() {
   };
   return (
     <View className="gap-3 bg-canvas px-5 pb-10 pt-8">
-      <SheetHeader title={tr.settings.goalTitle} />
+      <SheetHeader title={strings.settings.goalTitle} />
       {GOALS.map(({ min, Icon }) => (
         <OptionCard
           key={min}
-          title={tr.onboarding.goal.options[min].title}
-          subtitle={tr.onboarding.goal.options[min].body}
+          title={strings.onboarding.goal.options[min].title}
+          subtitle={strings.onboarding.goal.options[min].body}
           icon={<Icon color={colors.brand} size={22} />}
           selected={goal === min}
           onPress={() => void pick(min)}

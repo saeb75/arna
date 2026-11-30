@@ -3,7 +3,7 @@ import { CircleCheck, Target } from "lucide-react-native";
 import type { RoleplayListItem } from "@glotmate/contracts";
 import { RoleplayArt } from "./RoleplayArt";
 import { categoryLook } from "../../domain/roleplayCategories";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { HapticsService } from "../../services/HapticsService";
 import { useThemeColors } from "../../theme/useThemeColors";
 
@@ -36,7 +36,7 @@ export function RoleplayCard({ item, large = false, onPress }: { item: RoleplayL
           {last ? (
             <View className="flex-row items-center gap-1 rounded-full bg-on-image px-2 py-1">
               <CircleCheck color={colors.positive} size={12} strokeWidth={2.6} />
-              <Text className="text-[11px] font-extrabold text-positive">{tr.roleplay.lastScore(last.done, last.total)}</Text>
+              <Text className="text-[11px] font-extrabold text-positive">{strings.roleplay.lastScore(last.done, last.total)}</Text>
             </View>
           ) : null}
         </View>
@@ -47,7 +47,7 @@ export function RoleplayCard({ item, large = false, onPress }: { item: RoleplayL
           <View className="flex-row items-center gap-1.5">
             <Target color={colors["on-image-muted"]} size={13} />
             <Text numberOfLines={1} className="text-xs font-semibold text-on-image-muted">
-              {item.personaName} · {tr.roleplay.goals(item.objectiveCount)}
+              {item.personaName} · {strings.roleplay.goals(item.objectiveCount)}
             </Text>
           </View>
         </View>

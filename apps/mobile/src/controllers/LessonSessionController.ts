@@ -18,7 +18,7 @@ import { api, errorCode } from "../api";
 import { AttributionController } from "./AttributionController";
 import { NotebookController } from "./NotebookController";
 import { tutorOfAvatarResponse } from "../domain/tutors";
-import { tr } from "../i18n/tr";
+import { strings } from "../i18n";
 import { useMeStore } from "../stores/useMeStore";
 import { VoiceService } from "../lib/voice";
 import { LessonDrillController } from "./LessonDrillController";
@@ -201,7 +201,7 @@ export class LessonSessionController {
         this.store().set({ speaking: false });
         onEnd();
       },
-      () => LessonSync.notify(tr.notice.audioFailed),
+      () => LessonSync.notify(strings.notice.audioFailed),
     );
   }
 
@@ -282,7 +282,7 @@ export class LessonSessionController {
     const res = await this.chat(text, { phase: "lecture", beatId: beat?.id, interjection: true, interruptedText });
     if (this.store().stopped) return;
     if (!res) {
-      LessonSync.notify(tr.notice.replyFailed);
+      LessonSync.notify(strings.notice.replyFailed);
       resume();
       return;
     }
@@ -508,9 +508,9 @@ export class LessonSessionController {
 
   /** ✕ önce onay sorar — yanlışlıkla dokunuş dersi kesmesin. Çıkış exit()'te. */
   static confirmExit(): void {
-    Alert.alert(tr.lesson.exitTitle, tr.lesson.exitBody, [
-      { text: tr.common.cancel, style: "cancel" },
-      { text: tr.lesson.exitConfirm, style: "destructive", onPress: () => this.exit() },
+    Alert.alert(strings.lesson.exitTitle, strings.lesson.exitBody, [
+      { text: strings.common.cancel, style: "cancel" },
+      { text: strings.lesson.exitConfirm, style: "destructive", onPress: () => this.exit() },
     ]);
   }
 
@@ -694,7 +694,7 @@ export class LessonSessionController {
       if (this.store().stopped) return;
       if (!res) {
         this.store().set({ practiceTurn: turnIndex }); // hata tur yemez
-        LessonSync.notify(tr.notice.replyFailed);
+        LessonSync.notify(strings.notice.replyFailed);
         this.arrive("practice");
         return;
       }
@@ -737,7 +737,7 @@ export class LessonSessionController {
       const res = await this.chat(text, { phase: "wrapup" });
       if (this.store().stopped) return;
       if (!res) {
-        LessonSync.notify(tr.notice.replyFailed);
+        LessonSync.notify(strings.notice.replyFailed);
         return this.arrive("wrapup");
       }
       const replyRuns = res.runs?.length ? res.runs : enRuns(res.text);
@@ -807,7 +807,7 @@ export class LessonSessionController {
     if (!res) {
       // Aktarım hatası deneme hakkı YEMEZ — sayaçlar geri alınır ve öğrenciye söylenir
       this.store().set({ beatExchanges: s.beatExchanges, attempt });
-      LessonSync.notify(tr.notice.replyFailed);
+      LessonSync.notify(strings.notice.replyFailed);
       this.arrive(waitingKind);
       return;
     }
@@ -877,7 +877,7 @@ export class LessonSessionController {
     const ok = await VoiceService.startRecording();
     if (!ok) {
       this.store().set({ recording: false });
-      LessonSync.notify(tr.notice.sttFailed);
+      LessonSync.notify(strings.notice.sttFailed);
       if (held) this.resumeHeld(); // kayıt açılamadı: ders kaldığı yerden sürsün
     }
   }
@@ -890,7 +890,7 @@ export class LessonSessionController {
     if (this.store().stopped) return;
     if (result.kind === "text") return void this.handleUserText(result.text);
     // Boş ya da başarısız kayıt hak yemez — ama artık SESSİZ değil
-    LessonSync.notify(result.kind === "failed" ? tr.notice.sttFailed : tr.notice.didntHear);
+    LessonSync.notify(result.kind === "failed" ? strings.notice.sttFailed : strings.notice.didntHear);
     if (held) {
       this.resumeHeld(); // araya girme sözü gelmedi: ders kaldığı yerden sürer
       return;

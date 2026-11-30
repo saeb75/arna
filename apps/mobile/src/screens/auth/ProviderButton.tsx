@@ -1,6 +1,6 @@
 import { ActivityIndicator, Pressable, Text, View } from "react-native";
 import type { SignInProvider } from "../../controllers/AuthController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useThemeColors } from "../../theme/useThemeColors";
 import { AppleLogo } from "./AppleLogo";
 import { GoogleLogo } from "./GoogleLogo";
@@ -36,7 +36,7 @@ export function ProviderButton({
         {busy ? <ActivityIndicator color={mark} /> : apple ? <AppleLogo color={mark} /> : <GoogleLogo />}
       </View>
       <Text className={`-ml-6 flex-1 text-center text-base font-semibold ${apple ? "text-apple-button-foreground" : "text-foreground"}`}>
-        {apple ? tr.auth.apple : tr.auth.google}
+        {apple ? strings.auth.apple : strings.auth.google}
       </Text>
     </Pressable>
   );

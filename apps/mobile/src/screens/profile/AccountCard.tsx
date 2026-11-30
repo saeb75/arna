@@ -2,7 +2,7 @@ import { Pressable, Text, View } from "react-native";
 import { router } from "expo-router";
 import { CloudCheck, ShieldCheck, UserRound } from "lucide-react-native";
 import { GradientFill } from "../../components/ui/GradientFill";
-import { tr } from "../../i18n/tr";
+import { strings, uiLanguage } from "../../i18n";
 import { HapticsService } from "../../services/HapticsService";
 import { useAuthStore } from "../../stores/useAuthStore";
 import { useMeStore } from "../../stores/useMeStore";
@@ -26,8 +26,8 @@ export function AccountCard() {
             <UserRound color={colors["muted-foreground"]} size={26} />
           </View>
           <View className="flex-1 gap-0.5">
-            <Text className="text-lg font-bold leading-tight text-foreground">{tr.profile.guestTitle}</Text>
-            <Text className="text-sm leading-snug text-muted-foreground">{tr.profile.guestBody}</Text>
+            <Text className="text-lg font-bold leading-tight text-foreground">{strings.profile.guestTitle}</Text>
+            <Text className="text-sm leading-snug text-muted-foreground">{strings.profile.guestBody}</Text>
           </View>
         </View>
         <Pressable
@@ -40,13 +40,13 @@ export function AccountCard() {
         >
           <GradientFill />
           <ShieldCheck color={colors["on-brand"]} size={18} strokeWidth={2.4} />
-          <Text className="text-base font-bold text-on-brand">{tr.profile.saveProgress}</Text>
+          <Text className="text-base font-bold text-on-brand">{strings.profile.saveProgress}</Text>
         </Pressable>
       </View>
     );
   }
 
-  const initial = (name || email || "").charAt(0).toLocaleUpperCase("tr");
+  const initial = (name || email || "").charAt(0).toLocaleUpperCase(uiLanguage());
   return (
     <View className="flex-row items-center gap-4 rounded-3xl border border-border bg-card p-4">
       <View className="size-14 items-center justify-center overflow-hidden rounded-full">
@@ -64,7 +64,7 @@ export function AccountCard() {
         ) : null}
         <View className="mt-1 flex-row items-center gap-1 self-start rounded-full bg-positive/10 px-2 py-0.5">
           <CloudCheck color={colors.positive} size={13} strokeWidth={2.4} />
-          <Text className="text-xs font-semibold text-positive">{tr.profile.synced}</Text>
+          <Text className="text-xs font-semibold text-positive">{strings.profile.synced}</Text>
         </View>
       </View>
     </View>

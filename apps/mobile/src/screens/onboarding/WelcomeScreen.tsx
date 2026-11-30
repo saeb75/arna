@@ -8,7 +8,7 @@ import { vars } from "nativewind";
 import { cssVariables, themeColors } from "../../../colors";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { FadeFill } from "../../components/ui/FadeFill";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useAuthStore } from "../../stores/useAuthStore";
 import { useScheme } from "../../theme/useScheme";
 import { VideoService } from "../../services/VideoService";
@@ -47,7 +47,7 @@ export function WelcomeScreen({ onDone, onHaveAccount }: { onDone: () => void; o
   const vh = vw / WELCOME_RATIO;
   const panel = skipped || time >= clip.panelAt;
   const cue = panel ? null : clip.cues.find((c) => time >= c.start && time < c.end);
-  const copy = tr.onboarding.welcome;
+  const copy = strings.onboarding.welcome;
 
   return (
     // Temanın CSS değişkenleri STİL olarak — sınıfla ifade edilemez
@@ -71,7 +71,7 @@ export function WelcomeScreen({ onDone, onHaveAccount }: { onDone: () => void; o
       {/* Güvenli alan ÇALIŞMA ZAMANI değeri — gerekçeli inline stil */}
       <View className="flex-row justify-end px-6" style={{ paddingTop: insets.top + 10 }}>
         <Pressable accessibilityRole="button" onPress={onHaveAccount} hitSlop={10} className="h-9 justify-center active:opacity-70">
-          <Text className="text-sm font-semibold text-foreground">{tr.onboarding.haveAccount}</Text>
+          <Text className="text-sm font-semibold text-foreground">{strings.onboarding.haveAccount}</Text>
         </Pressable>
       </View>
 
@@ -79,7 +79,7 @@ export function WelcomeScreen({ onDone, onHaveAccount }: { onDone: () => void; o
         {panel ? (
           <View className="gap-2">
             <Animated.Text entering={enter(0)} className="text-xs font-bold tracking-widest text-brand">
-              {tr.onboarding.intro.eyebrow}
+              {strings.onboarding.intro.eyebrow}
             </Animated.Text>
             <Animated.Text entering={enter(1)} className="text-4xl font-extrabold leading-tight tracking-tight text-foreground">
               {copy.title}

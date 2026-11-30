@@ -5,7 +5,7 @@ import { EmptyState } from "../../components/ui/EmptyState";
 import { LoadFailed } from "../../components/ui/LoadFailed";
 import { Skeleton } from "../../components/ui/Skeleton";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useNotebookStore } from "../../stores/useNotebookStore";
 import { usePageBottomSpace } from "../../theme/layout";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -52,8 +52,8 @@ export function MistakeList() {
         ) : (
           <EmptyState
             icon={<PartyPopper color={colors["muted-foreground"]} size={20} />}
-            title={total > 0 ? tr.notebook.emptyFilterTitle : tr.notebook.emptyMistakesTitle}
-            body={total > 0 ? undefined : tr.notebook.emptyMistakesBody}
+            title={total > 0 ? strings.notebook.emptyFilterTitle : strings.notebook.emptyMistakesTitle}
+            body={total > 0 ? undefined : strings.notebook.emptyMistakesBody}
           />
         )
       }

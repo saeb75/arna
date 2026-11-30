@@ -1,13 +1,13 @@
 import { Text } from "react-native";
 import { LEGAL } from "../../config/legal";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { BrowserService } from "../../services/BrowserService";
 
 const LINK = "font-semibold text-muted-foreground underline";
 
 /** Giriş seçeneklerinin altında: Kullanım Koşulları ve Gizlilik Politikası, ikisi de dokunulabilir */
 export function LegalLine() {
-  const l = tr.auth.legal;
+  const l = strings.auth.legal;
   return (
     <Text className="text-center text-xs leading-relaxed text-muted-foreground">
       {l.before}

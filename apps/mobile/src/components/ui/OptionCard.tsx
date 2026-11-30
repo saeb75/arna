@@ -23,6 +23,7 @@ export function OptionCard({
   disabled = false,
   tone,
   glass = false,
+  bareIcon = false,
 }: {
   title: string;
   subtitle?: string;
@@ -36,6 +37,8 @@ export function OptionCard({
   /** Değerlendirme sonrası renk (test): doğru/yanlış */
   tone?: "positive" | "negative";
   glass?: boolean;
+  /** İkon kendi zeminini taşıyor (clay görsel) — tonlu karo çizilmez, yuva biraz büyür */
+  bareIcon?: boolean;
 }) {
   const colors = useThemeColors();
   const onGlass = glass && GLASS && !tone;
@@ -64,7 +67,8 @@ export function OptionCard({
       className={`flex-row items-center gap-3.5 rounded-2xl border-2 px-4 py-3.5 active:opacity-80 ${frame}`}
     >
       {onGlass ? <GlassFill radius={16} interactive tint={selected ? withAlpha(colors.brand, 0.16) : undefined} /> : null}
-      {icon ? <View className={`size-11 items-center justify-center rounded-xl ${onGlass ? "bg-brand/10" : "bg-muted"}`}>{icon}</View> : null}
+      {icon && bareIcon ? <View className="size-12 items-center justify-center">{icon}</View> : null}
+      {icon && !bareIcon ? <View className={`size-11 items-center justify-center rounded-xl ${onGlass ? "bg-brand/10" : "bg-muted"}`}>{icon}</View> : null}
       <View className="flex-1 gap-0.5">
         <Text className="text-[17px] font-semibold text-foreground">{title}</Text>
         {subtitle ? <Text className="text-sm leading-snug text-muted-foreground">{subtitle}</Text> : null}

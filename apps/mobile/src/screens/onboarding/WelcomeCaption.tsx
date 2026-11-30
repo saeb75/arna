@@ -1,6 +1,6 @@
 import { Text } from "react-native";
 import Animated, { FadeOut } from "react-native-reanimated";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { enter } from "../../theme/motion";
 import type { WelcomeLine, WelcomeSpeaker } from "./welcomeCues";
 
@@ -12,7 +12,7 @@ const ALIGN: Record<WelcomeSpeaker, string> = { kai: "self-start", lena: "self-e
  * Ekran onu her cümlede yeni anahtarla takar: aşağıdan süzülerek gelir, sönerek gider.
  */
 export function WelcomeCaption({ speaker, line }: { speaker: WelcomeSpeaker; line: WelcomeLine }) {
-  const copy = tr.onboarding.welcome;
+  const copy = strings.onboarding.welcome;
   return (
     <Animated.View
       entering={enter(0)}

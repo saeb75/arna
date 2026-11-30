@@ -2,7 +2,7 @@ import { Pressable, Text, View } from "react-native";
 import Animated, { FadeInDown, FadeOut } from "react-native-reanimated";
 import { Bookmark, BookmarkCheck, X } from "lucide-react-native";
 import { NotebookController } from "../../controllers/NotebookController";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { useNotebookStore } from "../../stores/useNotebookStore";
 import { useThemeColors } from "../../theme/useThemeColors";
 
@@ -25,7 +25,7 @@ export function WordCard() {
       <View className="flex-1 gap-0.5">
         <Text className="text-[17px] font-bold text-brand">{word.word}</Text>
         <Text className={`text-[15px] leading-5 ${word.translation ? "text-foreground" : "text-muted-foreground"}`}>
-          {word.translation ?? (word.failed ? tr.notebook.wordFailed : tr.notebook.wordLoading)}
+          {word.translation ?? (word.failed ? strings.notebook.wordFailed : strings.notebook.wordLoading)}
         </Text>
         {word.sentenceTranslation ? (
           <Text numberOfLines={3} className="pt-1 text-[13px] leading-[18px] text-muted-foreground">
@@ -36,7 +36,7 @@ export function WordCard() {
       {word.translation ? (
         <Pressable
           accessibilityRole="button"
-          accessibilityLabel={word.saved ? tr.notebook.unsaveWord : tr.notebook.saveWord}
+          accessibilityLabel={word.saved ? strings.notebook.unsaveWord : strings.notebook.saveWord}
           accessibilityState={{ selected: word.saved }}
           hitSlop={8}
           onPress={() => void NotebookController.toggleSaveWord()}
@@ -51,7 +51,7 @@ export function WordCard() {
       ) : null}
       <Pressable
         accessibilityRole="button"
-        accessibilityLabel={tr.common.close}
+        accessibilityLabel={strings.common.close}
         hitSlop={8}
         onPress={() => NotebookController.closeWord()}
         className="size-10 items-center justify-center rounded-full bg-muted active:opacity-70"

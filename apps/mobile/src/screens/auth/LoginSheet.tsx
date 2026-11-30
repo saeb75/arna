@@ -7,7 +7,7 @@ import { ScreenGlow } from "../../components/ui/ScreenGlow";
 import { LoginBadge } from "./LoginBadge";
 import { AuthController } from "../../controllers/AuthController";
 import { useTutorName } from "../../hooks/useTutorName";
-import { tr } from "../../i18n/tr";
+import { strings } from "../../i18n";
 import { HapticsService } from "../../services/HapticsService";
 import { useAuthStore } from "../../stores/useAuthStore";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -55,7 +55,7 @@ export function LoginSheet() {
     if (router.canGoBack()) router.back();
   };
 
-  const copy = tr.auth.reasons[reason];
+  const copy = strings.auth.reasons[reason];
   const none = !apple && !google;
 
   return (
@@ -67,7 +67,7 @@ export function LoginSheet() {
       </View>
 
       <View className="items-center gap-2 px-8 pt-5">
-        <Text className="text-xs font-bold tracking-widest text-brand">{tr.auth.eyebrow}</Text>
+        <Text className="text-xs font-bold tracking-widest text-brand">{strings.auth.eyebrow}</Text>
         <Text accessibilityRole="header" className="text-center text-3xl font-extrabold leading-tight tracking-tight text-foreground">
           {copy.title}
         </Text>
@@ -78,7 +78,7 @@ export function LoginSheet() {
         {none ? (
           <View className="flex-row items-center gap-2.5 rounded-2xl bg-muted px-4 py-3">
             <Info color={colors["muted-foreground"]} size={18} />
-            <Text className="flex-1 text-sm leading-snug text-muted-foreground">{tr.auth.unavailable}</Text>
+            <Text className="flex-1 text-sm leading-snug text-muted-foreground">{strings.auth.unavailable}</Text>
           </View>
         ) : null}
         {apple ? (
@@ -104,7 +104,7 @@ export function LoginSheet() {
           onPress={notNow}
           className={`h-12 items-center justify-center rounded-2xl active:bg-muted ${busy ? "opacity-50" : ""}`}
         >
-          <Text className="text-base font-semibold text-muted-foreground">{tr.auth.notNow}</Text>
+          <Text className="text-base font-semibold text-muted-foreground">{strings.auth.notNow}</Text>
         </Pressable>
       </View>
 
