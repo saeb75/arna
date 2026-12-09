@@ -38,7 +38,13 @@ export function draftNativeLanguage(): string {
  * ("tutor"): "kendi dilimde" ile "sadece İngilizce" aynı şey olurdu (30 Kas 2026).
  */
 function skipped(step: OnboardingStep | undefined, tutors: boolean): boolean {
-  return (step === "teacher" && !tutors) || (step === "tutor" && draftNativeLanguage() === "en");
+  return (
+    (step === "teacher" && !tutors) ||
+    (step === "tutor" && draftNativeLanguage() === "en") ||
+    // Apple/Google ile giriş yapmış kullanıcıya ad SORULMAZ (App Review 4.8, 9 Ara 2026):
+    // ad sağlayıcıdan gelir (AuthController.rememberName), yoksa "Learner" — Profil'den değişir
+    (step === "name" && !useAuthStore.getState().isAnonymous)
+  );
 }
 
 /** Görünen soru adımları — `hasTutors`: seçilebilir öğretmen var mı (store'dan) */
@@ -86,7 +92,7 @@ export class OnboardingController {
   static repair(hasProfile: boolean): void {
     const { step } = this.store();
     // Taslak bu ana dilde sorulmayan açıklama dili adımında kalmışsa bir sonraki soruya geç
-    if (skipped(step, true)) return this.store().set({ step: "interests", backwards: false });
+    if (skipped(step, true)) return this.next();
     // Ana dil sorusundan önceki sürümün taslağı: dil seçilmemiş ama sorular geçilmiş → varsayılan yazılır
     if (!this.store().nativeLanguage && ALL_QUESTION_STEPS.indexOf(step) > 0) this.store().set({ nativeLanguage: deviceNativeLanguage() });
     // Eski sürümün kalıcı taslağı kaldırılan meslek adımında kalmışsa bir sonraki soruya geç

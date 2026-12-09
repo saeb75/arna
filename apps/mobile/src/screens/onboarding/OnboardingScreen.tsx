@@ -4,6 +4,7 @@ import Animated, { Easing, FadeIn, FadeOut, SlideInRight, SlideOutLeft, useReduc
 import { LanguageStep } from "./LanguageStep";
 import { OnboardingController, questionSteps } from "../../controllers/OnboardingController";
 import { TutorController } from "../../controllers/TutorController";
+import { useAuthStore } from "../../stores/useAuthStore";
 import { useMeStore } from "../../stores/useMeStore";
 import { useOnboardingStore } from "../../stores/useOnboardingStore";
 import { useTutorsStore } from "../../stores/useTutorsStore";
@@ -35,9 +36,11 @@ export function OnboardingScreen() {
   useEffect(() => {
     void TutorController.load();
   }, []);
+  // Giriş yapılınca ad adımı atlanır — taslak o adımdaysa repair bir sonrakine geçirir
+  const isAnonymous = useAuthStore((s) => s.isAnonymous);
   useEffect(() => {
     OnboardingController.repair(hasProfile);
-  }, [hasProfile]);
+  }, [hasProfile, isAnonymous]);
   // Android geri tuşu: sorularda bir önceki soru (aksi hâlde uygulamadan çıkar)
   useEffect(() => {
     const sub = BackHandler.addEventListener("hardwareBackPress", () => {

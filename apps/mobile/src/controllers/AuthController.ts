@@ -1,4 +1,4 @@
-import type { AuthError, Session } from "@supabase/supabase-js";
+import type { AuthError, Session, User } from "@supabase/supabase-js";
 import { Alert } from "react-native";
 import { router } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
@@ -48,6 +48,16 @@ let loginWaiters: (() => void)[] = [];
 function belongsToAnotherAccount(error: AuthError | Error | null | undefined): boolean {
   const code = (error as AuthError | undefined)?.code ?? "";
   return code === "identity_already_exists" || code === "email_exists" || code === "user_already_exists";
+}
+
+/** Hesabın bilinen adı: Apple'ın ilk girişte verdiği (bizim yazdığımız) ya da Google'ın belirteçteki adı */
+function accountName(user: User | null | undefined): string {
+  const m = (user?.user_metadata ?? {}) as Record<string, unknown>;
+  for (const key of ["full_name", "name", "given_name"]) {
+    const v = m[key];
+    if (typeof v === "string" && v.trim()) return v.trim().slice(0, 60);
+  }
+  return "";
 }
 
 /** "Misafir ilerlemen bu cihazda kalacak, yine de hesaba geç?" — true = geç */
@@ -167,11 +177,14 @@ export class AuthController {
     try {
       const credential = provider === "google" ? await GoogleAuthService.signIn() : await AppleAuthService.signIn();
       if (!credential) return;
+      // Apple adı yalnız ilk yetkilendirmede verir; Google'ınki belirteçte (metadata'dan okunur)
+      const providerName = "fullName" in credential ? (credential.fullName as string | null) : null;
 
       if (this.store().isAnonymous) {
         const { error } = await supabase.auth.linkIdentity({ provider, token: credential.token });
         if (!error) {
           AttributionController.signedIn(provider, true);
+          await this.rememberName(providerName);
           await this.afterLink();
           return;
         }
@@ -184,6 +197,7 @@ export class AuthController {
       if (error || !data.session) throw error ?? new Error("no_session");
       AttributionController.signedIn(provider, false);
       HapticsService.success();
+      await this.rememberName(providerName, data.session.user);
       await this.restart(data.session);
       ToastController.success(strings.auth.signedIn);
     } catch (err) {
@@ -192,6 +206,21 @@ export class AuthController {
     } finally {
       this.store().set({ signingIn: null });
     }
+  }
+
+  /**
+   * SIGN IN WITH APPLE ADI (App Review 4 / 4.8, 9 Ara 2026 reddi): Apple adı YALNIZ ilk
+   * yetkilendirmede verir ve Supabase onu saklamaz → hesabın metadata'sına yazılır, sonraki
+   * girişte oradan okunur. Onboarding taslağında ad yoksa bu ad kullanılır; giriş yapmış
+   * kullanıcıya ad sorusu SORULMAZ (`OnboardingController.skipped`) — Apple'ın verdiği bilgiyi
+   * yeniden istemek reddetme sebebi. Hata sessizdir: ad yoksa profil "Learner" olur, Profil'den değişir.
+   */
+  private static async rememberName(fromProvider: string | null, user?: User): Promise<void> {
+    const name = fromProvider?.trim().slice(0, 60) || accountName(user);
+    if (!name) return;
+    if (fromProvider) await supabase.auth.updateUser({ data: { full_name: name } }).catch(() => undefined);
+    const draft = useOnboardingStore.getState();
+    if (!draft.displayName.trim()) draft.set({ displayName: name });
   }
 
   /** Bağlama bitti: yeni belirteç (is_anonymous=false) + profil tazele, sheet'i kapat */

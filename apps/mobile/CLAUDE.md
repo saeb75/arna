@@ -327,6 +327,12 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   planda çalan bir özellik gelmeden açma. Doğrulama: `npx expo config --type introspect | grep "'audio'"` → 0
   (yerel `ios/` klasörü eski plist taşır; EAS temiz prebuild yapar).
 - Yapay zekâ onayı (`AiConsentSheet`) sağlayıcıları ADIYLA söyler (OpenAI, Google) — 5.1.2(i).
+- **Girişten SONRA ad/e-posta SORULMAZ** (9 Ara 2026, Guideline 4 reddi, build 21): reviewer "Hesabım var" →
+  Apple ile yeni hesap → profilsiz hesap onboarding'e düştü → "Adın ne?" çıktı. Artık giriş yapmış (anonim
+  olmayan) kullanıcıya onboarding'in `name` adımı hiç gösterilmez (`OnboardingController.skipped`); ad
+  sağlayıcıdan gelir — Apple adı YALNIZ ilk yetkilendirmede verir, `AuthController.rememberName` onu hesabın
+  `user_metadata.full_name`'ine yazar (sonraki girişte oradan), Google'ınki zaten metadata'da; yoksa "Learner",
+  Profil'den değişir. Misafir akışında ad girişten ÖNCE sorulur — o serbest.
 - Mağaza metadatası `store.config.json` (EAS Metadata; `EXPO_APPLE_TEAM_ID=47C334PP77 npx eas-cli metadata:push`).
   Yaş derecelendirmesi (`advisory`) dosyada YOK: eas-cli Apple'ın yeni zorunlu `socialMedia` alanını
   gönderemiyor — derecelendirme ASC'de elle.
