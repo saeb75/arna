@@ -63,7 +63,9 @@ export function PaywallScreen({ source }: { source: PaywallSource }) {
       </View>
 
       <ScrollView contentContainerClassName="flex-grow" bounces={false} showsVerticalScrollIndicator={false}>
-        <View className="min-h-[120px] flex-1 justify-center" onLayout={(e) => setHeroSpace(e.nativeEvent.layout.height)}>
+        {/* Görsel yalnız ARTAN alanı alır: kısa ekranda (SE / iPad uyumluluk modu) eski 120 pt taban boş kalıp
+            (görsel 120'nin altında çizilmez) haftalık planı ekranın altına itiyordu — App Review, 10 Ara 2026 */}
+        <View className="flex-1 justify-center" onLayout={(e) => setHeroSpace(e.nativeEvent.layout.height)}>
           {heroSpace > 0 ? <PaywallHero width={width} height={heroSpace - 8} /> : null}
         </View>
 

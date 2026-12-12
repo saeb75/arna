@@ -333,6 +333,14 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   sağlayıcıdan gelir — Apple adı YALNIZ ilk yetkilendirmede verir, `AuthController.rememberName` onu hesabın
   `user_metadata.full_name`'ine yazar (sonraki girişte oradan), Google'ınki zaten metadata'da; yoksa "Learner",
   Profil'den değişir. Misafir akışında ad girişten ÖNCE sorulur — o serbest.
+- **KISA EKRAN = iPad İNCELEMESİ** (10 Ara 2026, build 22 reddi ekranları): App Review iPad'de test eder;
+  uygulama iPhone'a özel olduğundan iPad onu **375×667 pt** (iPhone SE boyu) uyumluluk penceresinde açar.
+  Tanıtımda sahne başlığın üstüne binmiş, figürün başı kesilmişti. Her ekran yayından önce **iPhone SE (3.
+  nesil)** simülatöründe gezilir (İngilizce dil — metin daha uzun). Kurallar: sabit boylu sahne kendi
+  alanına SIĞAR (`IntroPage` → `FitScene`: ölç, gerekirse küçült); alt eylemi iten sabit `min-h` boşluk
+  bırakmaz (paywall görseli yalnız artan alanı alır, küçükse rozetsiz); ek kart (drill "Konuyu hatırla")
+  kaydırılan alanın İÇİNDE durur; `GradientFill` ebeveynin ölçüsünü sayıyla izler (yüzdeli Svg büyüyen
+  butonda yeniden çizilmiyordu).
 - Mağaza metadatası `store.config.json` (EAS Metadata; `EXPO_APPLE_TEAM_ID=47C334PP77 npx eas-cli metadata:push`).
   Yaş derecelendirmesi (`advisory`) dosyada YOK: eas-cli Apple'ın yeni zorunlu `socialMedia` alanını
   gönderemiyor — derecelendirme ASC'de elle.

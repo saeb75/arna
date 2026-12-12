@@ -55,7 +55,8 @@ export function InterestsStep({ shell }: { shell: ShellProps }) {
                   accessibilityIgnoresInvertColors
                   style={{ position: "absolute", right: 10, bottom: 10, width: 80, height: 60 }}
                 />
-                <Text numberOfLines={2} className="w-3/5 text-[15px] font-bold leading-tight text-foreground">
+                {/* Ad üst satırda TAM genişlik — görsel sağ altta; dar sütunda "Technology" kelime ortasından bölünüyordu (SE, 10 Ara 2026) */}
+                <Text numberOfLines={2} className="text-[15px] font-bold leading-tight text-foreground">
                   {strings.interests[key]}
                 </Text>
                 <View className={`size-6 items-center justify-center rounded-md border-2 ${on ? "border-brand bg-brand" : "border-border"}`}>

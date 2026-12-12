@@ -70,14 +70,20 @@ export function DrillStage({ items }: { items: DrillItem[] }) {
         <Text className="text-xl font-bold tracking-tight text-foreground">{strings.drill.instruction[item.type]}</Text>
       </Animated.View>
 
-      {hint && (
-        <Animated.View entering={FadeIn.duration(200)}>
-          <HintCard hint={hint} label={strings.drill.recall} />
-        </Animated.View>
-      )}
-
       <DrillHostProvider value={host}>
-        <DrillCard key={key} item={item} itemKey={key} verdictOk={verdict && verdict.itemKey === key ? verdict.ok : null} />
+        <DrillCard
+          key={key}
+          item={item}
+          itemKey={key}
+          verdictOk={verdict && verdict.itemKey === key ? verdict.ok : null}
+          top={
+            hint ? (
+              <Animated.View entering={FadeIn.duration(200)}>
+                <HintCard hint={hint} label={strings.drill.recall} />
+              </Animated.View>
+            ) : null
+          }
+        />
       </DrillHostProvider>
     </View>
   );

@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useMemo, useState, type ReactNode } from "react";
 import { ScrollView, View } from "react-native";
 import Animated, { FadeInDown } from "react-native-reanimated";
 import { drillTilePool, type DrillAnswer, type DrillItem } from "@glotmate/contracts";
@@ -23,6 +23,11 @@ interface Props {
   itemKey: string;
   /** Kontrol edildiyse sonucu (null = henüz kontrol edilmedi) */
   verdictOk: boolean | null;
+  /**
+   * Maddenin ÜSTÜNDE, kaydırılan alanın içinde gösterilen içerik (derste "Konuyu hatırla" kartı).
+   * Dışarıda dursa kısa ekranda (SE / iPad uyumluluk modu) soruyu ve şıkları aşağı itip sabit kalıyordu.
+   */
+  top?: ReactNode;
 }
 
 /**
@@ -30,7 +35,7 @@ interface Props {
  * kaçıncı şık seçildi, hangi kartlar dizildi). Karar, puan ve sıra controller'da
  * (contracts drillGrade). Ana eylem tek: Kontrol et → Devam.
  */
-export function DrillCard({ item, itemKey, verdictOk }: Props) {
+export function DrillCard({ item, itemKey, verdictOk, top }: Props) {
   const host = useDrillHost();
   const checked = verdictOk !== null;
   const [choice, setChoice] = useState<number | null>(null);
@@ -94,6 +99,8 @@ export function DrillCard({ item, itemKey, verdictOk }: Props) {
     <View className="flex-1">
       {/* grow: içerik kısa olduğunda gövde kalan alanı doldurur (konuşma kartında mikrofon ortalanır) */}
       <ScrollView className="flex-1" contentContainerClassName="grow gap-5 px-5 pb-4 pt-2" keyboardShouldPersistTaps="handled">
+        {/* Kartın kendi yatay payı var (mx-4) — kaydırma alanının payını geri alır */}
+        {top ? <View className="-mx-5">{top}</View> : null}
         <Animated.View entering={FadeInDown.delay(60).duration(380)} className="grow">
           {body}
         </Animated.View>
