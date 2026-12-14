@@ -1,20 +1,9 @@
+import { AB_EVENTS, type PaywallPurchase, purchaseEvent } from "../domain/attribution";
 import { AttributionService } from "../services/AttributionService";
 import { PurchasesService } from "../services/PurchasesService";
 import { TrackingService } from "../services/TrackingService";
 import { useAuthStore } from "../stores/useAuthStore";
 import { useMeStore } from "../stores/useMeStore";
-
-/**
- * AppsFlyer'ın hazır olay adları. SATIN ALMA burada loglanmaz: RevenueCat geliri
- * AppsFlyer'a sunucudan sunucuya bildirir, ikisi birden çift sayardı.
- */
-const AF_EVENTS = {
-  login: "af_login",
-  registration: "af_complete_registration",
-  tutorialCompletion: "af_tutorial_completion",
-  lessonCompleted: "lesson_completed",
-  roleplayCompleted: "roleplay_completed",
-} as const;
 
 /** Çalışma başına bir kez: izleme sorusu (sürerken aynı söz döner) */
 let trackingAsk: Promise<void> | null = null;
@@ -23,11 +12,13 @@ const TRACKING_ASK_DELAY_MS = 800;
 let watching = false;
 
 /**
- * KURULUM ÖLÇÜMÜ + İZLEME İZNİ (14 Kas 2026, kullanıcı kararı; GlotCast deseni).
- * AppsFlyer oturum okunduktan sonra başlar (kurulum kullanıcı kimliğini taşır — misafir
- * dahil, kimlik Supabase kimliği), RevenueCat AppsFlyer kimliğini alır. iOS'un izleme
- * sorusu onboarding'den SONRA, sekme kabuğu ilk kez ekrandayken sorulur. Hiçbir akış
- * kararı bu sınıfa bağlı değildir; her çağrı sessizce düşebilir.
+ * KURULUM ÖLÇÜMÜ + İZLEME İZNİ — Airbridge (14 Ara 2026, GlotCast deseni; AppsFlyer emekli).
+ * SDK açılışta native başlar; kullanıcıyı RevenueCat'in müşteri kimliğiyle tanır (= Supabase kimliği,
+ * misafir dahil) — RevenueCat'in sunucudan gelen satın almaları Airbridge'de AYNI kullanıcıya düşer.
+ * RevenueCat de Airbridge cihaz kimliğini alır (`$airbridgeDeviceId`). Paywall satın alması ayrıca
+ * telefondan loglanır (Meta). iOS izleme sorusu onboarding'den SONRA, sekme kabuğu ilk kez ekrandayken;
+ * Airbridge kurulum olayını cevaba kadar (≤300 sn, `airbridge.json`) bekletir. Hiçbir akış kararı bu
+ * sınıfa bağlı değildir; her çağrı sessizce düşebilir.
  */
 export class AttributionController {
   /** Açılışta bir kez (AppRoot) */
@@ -37,17 +28,17 @@ export class AttributionController {
     let begun = false;
     const begin = (userId: string | null) => {
       begun = true;
-      AttributionService.start(userId);
-      void AttributionService.uid().then((uid) => {
-        if (uid) void PurchasesService.linkAppsFlyer(uid);
-      });
+      AttributionService.setUserId(userId);
+      // RevenueCat bu ana kadar kurulu (ProController aynı oturum değişiminde önce başlar)
+      void this.linkDevice();
     };
     useAuthStore.subscribe((now, before) => {
       const id = now.session?.user.id ?? null;
       if (!begun) {
         if (now.ready) begin(id);
       } else if (id !== (before.session?.user.id ?? null)) {
-        AttributionService.setCustomerUserId(id);
+        // Yeni RevenueCat müşterisi cihaz kimliklerini `PurchasesService.logIn`'de alır
+        AttributionService.setUserId(id);
       }
     });
     const auth = useAuthStore.getState();
@@ -67,24 +58,43 @@ export class AttributionController {
   private static async askTracking(): Promise<void> {
     if (!(await TrackingService.canAsk())) return;
     await new Promise((resolve) => setTimeout(resolve, TRACKING_ASK_DELAY_MS));
-    const granted = await TrackingService.request();
-    // İzin varsa RevenueCat reklam kimliğini okur (satın almalar AppsFlyer'da eşleşir)
-    if (granted) await PurchasesService.collectDeviceIdentifiers();
+    await TrackingService.request();
+    // İzin varsa RevenueCat reklam kimliğini de okur (satın almalar Airbridge'de eşleşir)
+    await this.linkDevice();
+  }
+
+  /** Cihaz kimlikleri + Airbridge cihaz kimliği RevenueCat müşterisine (denemeler/satın almalar onlarla gider) */
+  private static async linkDevice(): Promise<void> {
+    await PurchasesService.linkDevice(await AttributionService.deviceId());
   }
 
   static signedIn(provider: "apple" | "google", fresh: boolean): void {
-    void AttributionService.log(fresh ? AF_EVENTS.registration : AF_EVENTS.login, { af_registration_method: provider });
+    AttributionService.log(fresh ? AB_EVENTS.signUp : AB_EVENTS.signIn, { action: provider });
   }
 
   static onboardingCompleted(): void {
-    void AttributionService.log(AF_EVENTS.tutorialCompletion, { af_success: true });
+    AttributionService.log(AB_EVENTS.tutorialCompleted);
   }
 
+  /** Bitirilen ders → hazır "içerik görüntülendi" olayı (Meta ViewContent) */
   static lessonCompleted(lessonId: string): void {
-    void AttributionService.log(AF_EVENTS.lessonCompleted, { af_content_id: lessonId, af_content_type: "lesson" });
+    AttributionService.log(AB_EVENTS.contentViewed, { products: [{ productID: lessonId, name: "lesson" }] });
   }
 
   static roleplayCompleted(slug: string): void {
-    void AttributionService.log(AF_EVENTS.roleplayCompleted, { af_content_id: slug, af_content_type: "roleplay" });
+    AttributionService.log(AB_EVENTS.contentViewed, { products: [{ productID: slug, name: "roleplay" }] });
+  }
+
+  static paywallShown(source: string): void {
+    AttributionService.log(AB_EVENTS.checkoutStarted, { label: source });
+  }
+
+  /**
+   * Paywall satın alması, TELEFONDAN: Airbridge bunu Meta'ya Purchase olarak bu cihazın kurulumuyla yollar —
+   * RevenueCat'in sunucudan gelen Subscribe'ı (yenilemeler dahil) iOS 14+ atfında bunu veremez.
+   */
+  static purchased(purchase: PaywallPurchase): void {
+    const { category, attributes } = purchaseEvent(purchase);
+    AttributionService.log(category, attributes);
   }
 }

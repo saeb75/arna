@@ -24,7 +24,7 @@ buradaki desene uyar. Desen tartışılacaksa önce bu dosya güncellenir, sonra
 | expo-apple-authentication | SDK | Sign in with Apple — yalnız `services/AppleAuthService` |
 | @react-native-google-signin/google-signin | 17.x | Google ile giriş — yalnız `services/GoogleAuthService` (26 Kas 2026, kullanıcı isteği; sürüm 1.0.2'ye çıktı) |
 | expo-tracking-transparency | SDK | iOS izleme izni (ATT) — yalnız `services/TrackingService` |
-| react-native-appsflyer | **6.x** | kurulum ölçümü — yalnız `services/AttributionService`; 7.x tamamen yeni API, GlotCast 6.18'de |
+| airbridge-react-native-sdk + airbridge-expo-sdk | **4.13.0** (sabit) | kurulum ölçümü — yalnız `services/AttributionService`; GlotCast'le aynı sürüm (14 Ara 2026, AppsFlyer emekli) |
 | expo-video | SDK | açılış videosu — modül `services/VideoService`'ten korumalı yüklenir (17 Kas 2026, onayla; 1.0.1 build'ine girer) |
 
 **Native bağımlılık = yeni build.** Ekleme/çıkarma kullanıcıya SORULMADAN
@@ -345,19 +345,26 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   Yaş derecelendirmesi (`advisory`) dosyada YOK: eas-cli Apple'ın yeni zorunlu `socialMedia` alanını
   gönderemiyor — derecelendirme ASC'de elle.
 
-## Kurulum ölçümü + izleme izni (14 Kas 2026, kullanıcı kararı; GlotCast deseni)
+## Kurulum ölçümü + izleme izni — AIRBRIDGE (14 Ara 2026, kullanıcı kararı; GlotCast deseni, AppsFlyer emekli)
 
-- `AttributionController.start()` (AppRoot) AppsFlyer'ı oturum okununca başlatır; müşteri kimliği
-  Supabase kimliği (misafir dahil), RevenueCat AppsFlyer kimliğini alır (`PurchasesService.linkAppsFlyer`).
-  Anahtarlar `EXPO_PUBLIC_APPSFLYER_DEV_KEY` + `EXPO_PUBLIC_APPSFLYER_APP_ID` (iOS'ta ikisi de yoksa
-  SDK hiç başlamaz); geliştirme derlemesinde kapalı.
-- iOS izleme sorusu onboarding'den SONRA, sekme kabuğu ilk göründüğünde (`AppTabs` →
-  `askTrackingOnce`, 800 ms sonra); AppsFlyer ilk açılış olayını cevaba kadar (≤60 sn) bekletir.
-- Olaylar: `af_tutorial_completion` (onboarding), `af_complete_registration` / `af_login`,
-  `lesson_completed`, `roleplay_completed`. SATIN ALMA loglanmaz (RevenueCat sunucudan bildirir).
-- Hiçbir akış kararı buna bağlı değildir; her çağrı sessizce düşebilir.
-- İzin metinleri `app.json` (İngilizce) + `locales/tr.json` (Türkçe): mikrofon ve izleme.
-- Bu iki paket native → sürüm 1.0.1'e çıktı; 1.0.0 derlemeleri bu koddan OTA ALAMAZ.
+- SDK açılışta NATIVE başlar (`airbridge-expo-sdk` eklentisi; `app.json` → `appName: glotmate` + `appToken`,
+  derlemeye gömülü — OTA ile değişmez). `airbridge.json` (mobil kökte, derlemede pakete kopyalanır):
+  kurulum olayı ATT cevabını ≤300 sn bekler, yalnız Airbridge derin bağlantıları izlenir.
+- `AttributionController.start()` (AppRoot) oturum okununca Airbridge kullanıcısını RevenueCat müşteri
+  kimliğine eşitler (= Supabase kimliği, misafir dahil) — RevenueCat'in sunucudan sunucuya Airbridge'e
+  yolladığı deneme/satın alma/yenilemeler AYNI kullanıcıya düşer. RevenueCat Airbridge cihaz kimliğini
+  `$airbridgeDeviceId` özelliğiyle alır (`PurchasesService.linkDevice`; hesap değişince `logIn` yeniden yazar).
+- iOS izleme sorusu onboarding'den SONRA, sekme kabuğu ilk göründüğünde (`AppTabs` → `askTrackingOnce`, 800 ms).
+- Olaylar YALNIZ Airbridge HAZIR olaylarıdır (Core plan özel olay saymaz; `domain/attribution.ts`):
+  `completeTutorial` (onboarding), `user.signup`/`user.signin`, `initiateCheckout` (paywall açıldı, `label` =
+  kaynak), `ecommerce.product.viewed` (ders/rol yapma BİTTİ), paywall satın alması TELEFONDAN
+  `ecommerce.order.completed` ya da ücretsiz denemede `startTrial` (değer + para birimi + işlem kimliği) — Meta'nın
+  optimize ettiği olay kurulumun cihazını taşısın; RevenueCat'in sunucu Subscribe'ı iOS 14+ atfında bunu veremez.
+- Geliştirme derlemesi JS olayı yollamaz (`EXPO_PUBLIC_ATTRIBUTION_IN_DEV=1` ile açılır); kurulum olayını native SDK yine yollar.
+- Hiçbir akış kararı buna bağlı değildir; her çağrı sessizce düşebilir. SDK tembel + korumalı yüklenir (eski build'e OTA).
+- İzin metinleri `app.json` (İngilizce) + `locales/tr.json` (Türkçe): mikrofon ve izleme. Meta SKAN kimlikleri
+  `SKAdNetworkItems`'ta. Derin bağlantı (Airbridge takip linki → ekran) YOK — gerekirse `associatedDomains` + yönlendirme ayrıca.
+- Native değişiklik → sürüm 1.0.3; 1.0.2 ve öncesi bu koddan OTA ALAMAZ.
 
 ## Açılış videosu (17 Kas 2026, kullanıcı kararı)
 

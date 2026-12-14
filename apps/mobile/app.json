@@ -2,7 +2,7 @@
   "expo": {
     "name": "GlotMate",
     "slug": "glotmate",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "orientation": "portrait",
     "icon": "./assets/brand/icon.png",
     "scheme": "glotmate",
@@ -18,8 +18,15 @@
         "ITSAppUsesNonExemptEncryption": false,
         "NSMicrophoneUsageDescription": "GlotMate uses the microphone so you can speak your answers to your English tutor. It records only while you hold the talk button.",
         "NSUserTrackingUsageDescription": "This lets us measure which ads bring people to GlotMate. Your lessons work the same either way.",
-        "NSAdvertisingAttributionReportEndpoint": "https://appsflyer-skadnetwork.com/",
-        "CFBundleAllowMixedLocalizations": true
+        "CFBundleAllowMixedLocalizations": true,
+        "SKAdNetworkItems": [
+          {
+            "SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
+          },
+          {
+            "SKAdNetworkIdentifier": "n38lu8286q.skadnetwork"
+          }
+        ]
       },
       "usesAppleSignIn": true
     },
@@ -76,7 +83,13 @@
           "userTrackingPermission": "This lets us measure which ads bring people to GlotMate. Your lessons work the same either way."
         }
       ],
-      "react-native-appsflyer",
+      [
+        "airbridge-expo-sdk",
+        {
+          "appName": "glotmate",
+          "appToken": "021feddf9ad047cc8ed4cacf4c6a6d83"
+        }
+      ],
       [
         "expo-video",
         {

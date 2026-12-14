@@ -7,6 +7,7 @@ import { strings } from "../i18n";
 import { BrowserService } from "../services/BrowserService";
 import { HapticsService } from "../services/HapticsService";
 import { PurchasesService } from "../services/PurchasesService";
+import { AttributionController } from "./AttributionController";
 import { useMeStore } from "../stores/useMeStore";
 import { useProStore } from "../stores/useProStore";
 import { ProController } from "./ProController";
@@ -58,8 +59,9 @@ export class PaywallController {
   }
 
   /** Ekran takıldı/söküldü — üst üste açılma koruması gerçek ekranı izler */
-  static mounted(): void {
+  static mounted(source: PaywallSource): void {
     open = true;
+    AttributionController.paywallShown(source);
   }
 
   static unmounted(): void {
@@ -100,6 +102,11 @@ export class PaywallController {
     try {
       const result = await PurchasesService.purchase(pkg);
       if (result === "cancelled") return;
+      AttributionController.purchased({
+        product: pkg.product,
+        transactionId: result.transactionId,
+        freeTrial: Boolean(store.plans?.find((p) => p.key === key)?.trial),
+      });
       useProStore.getState().set({ storeActive: true });
       await ProController.refreshEntitlement();
       HapticsService.success();

@@ -145,7 +145,7 @@ export default function PrivacyPage() {
         <li><strong>Google</strong> (Gemini, Cloud Translation), <strong>Microsoft Azure</strong>, <strong>ElevenLabs</strong> and <strong>Inworld</strong>: the tutor&apos;s voice and translations;</li>
         <li><strong>Apple</strong>: Sign in with Apple and App Store purchases;</li>
         <li><strong>RevenueCat</strong>: purchase status;</li>
-        <li><strong>AppsFlyer</strong>: install attribution and marketing measurement;</li>
+        <li><strong>Airbridge</strong>: install attribution and marketing measurement;</li>
         <li><strong>Expo</strong>: app updates;</li>
         <li><strong>Cloudflare</strong> and our hosting providers: delivering and protecting the Service.</li>
       </ul>

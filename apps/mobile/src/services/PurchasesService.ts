@@ -7,6 +7,8 @@ import Purchases, {
 } from "react-native-purchases";
 
 let configured = false;
+/** Airbridge cihaz kimliği — hesap değişince yeni müşteriye de yazılır */
+let airbridgeId: string | null = null;
 
 /** Platformun genel (public) SDK anahtarı — EAS env + .env.local (ikisi birlikte güncellenir) */
 const API_KEY =
@@ -40,32 +42,28 @@ export class PurchasesService {
   }
 
   /**
-   * AppsFlyer kurulum kimliği + cihaz kimlikleri (reklam kimliği yalnız izleme izni varsa)
-   * müşteriye yazılır: RevenueCat deneme/satın almaları AppsFlyer'a bunlarla yollar. Asla fırlatmaz.
+   * Cihaz kimlikleri (reklam kimliği yalnız izleme izni varsa) + Airbridge cihaz kimliği müşteriye
+   * yazılır: RevenueCat deneme/satın almaları Airbridge'e bunlarla yollar. Kimlik saklanır — hesap
+   * değişince (`logIn`) yeni müşteriye de yazılır. Asla fırlatmaz.
    */
-  static async linkAppsFlyer(appsFlyerId: string): Promise<void> {
+  static async linkDevice(airbridgeDeviceId?: string | null): Promise<void> {
+    if (airbridgeDeviceId) airbridgeId = airbridgeDeviceId;
     if (!configured) return;
     try {
       await Purchases.collectDeviceIdentifiers();
-      await Purchases.setAppsflyerID(appsFlyerId);
+      // RN SDK'da setAirbridgeDeviceID yok; native SDK aynı ayrılmış özelliği yazar
+      if (airbridgeId) await Purchases.setAttributes({ $airbridgeDeviceId: airbridgeId });
     } catch {
-      // yoksay
-    }
-  }
-
-  static async collectDeviceIdentifiers(): Promise<void> {
-    if (!configured) return;
-    try {
-      await Purchases.collectDeviceIdentifiers();
-    } catch {
-      // yoksay
+      // Bir sonraki açılış yeniden bağlar
     }
   }
 
   /** Başka bir hesaba geçildi (mevcut hesapla giriş) — satın almalar o kimliğe bağlanır */
   static async logIn(appUserId: string): Promise<CustomerInfo | null> {
     if (!configured) return null;
-    return (await Purchases.logIn(appUserId)).customerInfo;
+    const { customerInfo } = await Purchases.logIn(appUserId);
+    void this.linkDevice();
+    return customerInfo;
   }
 
   static async logOut(): Promise<void> {
@@ -101,11 +99,11 @@ export class PurchasesService {
     );
   }
 
-  /** Mağazanın satın alma sayfası — kullanıcı kapatırsa "cancelled"; diğer hatalar fırlar */
-  static async purchase(pkg: PurchasesPackage): Promise<"purchased" | "cancelled"> {
+  /** Mağazanın satın alma sayfası — alındıysa işlem kimliği, kullanıcı kapatırsa "cancelled"; diğer hatalar fırlar */
+  static async purchase(pkg: PurchasesPackage): Promise<{ transactionId: string | null } | "cancelled"> {
     try {
-      await Purchases.purchasePackage(pkg);
-      return "purchased";
+      const { transaction } = await Purchases.purchasePackage(pkg);
+      return { transactionId: transaction?.transactionIdentifier || null };
     } catch (error) {
       if ((error as { userCancelled?: boolean | null }).userCancelled) return "cancelled";
       throw error;

@@ -1,0 +1,4 @@
+{
+  "autoDetermineTrackingAuthorizationTimeoutInSecond": 300,
+  "trackAirbridgeDeeplinkOnlyEnabled": true
+}

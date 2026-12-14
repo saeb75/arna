@@ -43,9 +43,11 @@ export function PaywallScreen({ source }: { source: PaywallSource }) {
   const chosen = plans?.find((p) => p.key === key) ?? plans?.[0];
 
   useEffect(() => {
-    PaywallController.mounted();
+    PaywallController.mounted(source);
     void PaywallController.load();
     return () => PaywallController.unmounted();
+    // Kaynak paywall açıkken değişmez — yalnız açılışta bir kez
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (
