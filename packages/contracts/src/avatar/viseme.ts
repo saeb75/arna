@@ -212,6 +212,22 @@ function wordToVisemes(input: string): number[] {
   return out;
 }
 
+/**
+ * Latin harf katlama (14 Ara 2026): aksanlı harf TEMEL harfine iner (NFD + birleşen işaret
+ * silinir: ö→o, ü→u, ñ→n, é→e), ayrışmayan birkaç Latin harfi tabloyla. Eskiden `[^a-z]`
+ * süzgeci bu harfleri SİLİYORDU ("Gözlük" → "gzlk"): Ö/Ü'de dudak hiç yuvarlanmıyordu.
+ * Dile özgü kural DEĞİLDİR — her Latin alfabeli dile aynı uygulanır; Latin dışı harfler
+ * silinmez (wordToVisemes onları nötr ünsüz sayar), yalnız temel harfe inmez.
+ */
+const LATIN_EXTRA: Record<string, string> = { ı: "i", ø: "o", ł: "l", ß: "ss", æ: "ae", œ: "oe", đ: "d", ð: "d", þ: "th", ŋ: "ng" };
+export function foldLatin(text: string): string {
+  return text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/\p{M}+/gu, "")
+    .replace(/[ıøłßæœđðþŋ]/g, (c) => LATIN_EXTRA[c] ?? c);
+}
+
 type Seg = { v: number; w: number };
 
 /** Ardışık aynı viseme'leri birleştirir (tt, ll gibi çiftler tek ses üretir) */
@@ -227,7 +243,7 @@ function pushSeg(segs: Seg[], v: number, w: number) {
 /** Tek kelime — noktalama atılır, duraklama zaten gerçek boşluktan gelir */
 function wordToSegments(text: string): Seg[] {
   const segs: Seg[] = [];
-  const clean = text.toLowerCase().replace(/[^a-z]/g, "");
+  const clean = foldLatin(text).replace(/[^\p{L}]/gu, "");
   if (!clean) return segs;
   for (const v of wordToVisemes(clean)) pushSeg(segs, v, WEIGHT[v]!);
   return segs;
@@ -236,10 +252,10 @@ function wordToSegments(text: string): Seg[] {
 function chunkToSegments(text: string): Seg[] {
   const segs: Seg[] = [];
   // Kelimeleri ve noktalama işaretlerini ayrı token olarak al
-  const tokens = text.match(/[a-zA-Z']+|[.!?]+|[,;:—-]/g) ?? [];
+  const tokens = foldLatin(text).match(/[\p{L}']+|[.!?]+|[,;:—-]/gu) ?? [];
   for (const token of tokens) {
-    if (/^[a-zA-Z']+$/.test(token)) {
-      for (const v of wordToVisemes(token.toLowerCase().replace(/'/g, ""))) {
+    if (/^[\p{L}']+$/u.test(token)) {
+      for (const v of wordToVisemes(token.replace(/'/g, ""))) {
         pushSeg(segs, v, WEIGHT[v]!);
       }
     } else if (/^[.!?]+$/.test(token)) {
