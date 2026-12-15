@@ -1,0 +1,109 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "A estas alturas el próximo año",
+    "theme": "Imaginar tu vida dentro de un año",
+    "summary": "Aprendiste a formar el futuro continuo con «will be» y un verbo terminado en «-ing». También viste cómo usarlo para acciones que estarán en curso en un momento futuro.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar el futuro continuo, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Después de «will be», conserva siempre la forma terminada en «-ing»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí tienes otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "señala un momento concreto del futuro. Usa el futuro continuo para una acción que estará sucediendo y que todavía no habrá terminado en ese momento."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Lo mismo ocurre cuando se indica una hora específica:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una cafetería con Lucy, hablando sobre el futuro.",
+        "userGoal": "Describe qué estarás haciendo y dónde estarás viviendo a estas alturas el próximo año.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás almorzando con David en la cafetería de la oficina.",
+        "userGoal": "Explica qué trabajo esperas estar haciendo y dónde estarás viviendo dentro de un año.",
+        "personaRole": "colega de trabajo"
+      },
+      "travel": {
+        "scenario": "Mientras viajas por el extranjero, conoces a Sophie en la sala común de un hostal.",
+        "userGoal": "Describe qué estarás haciendo y dónde estarás viviendo a estas alturas el próximo año.",
+        "personaRole": "otra persona que viaja"
+      },
+      "academic": {
+        "scenario": "Estás en el despacho de orientación universitaria hablando sobre tus futuros estudios.",
+        "userGoal": "Explica qué estarás haciendo y dónde estarás viviendo a estas alturas el próximo año.",
+        "personaRole": "responsable de orientación universitaria"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con el señor Clark, que te examina.",
+        "userGoal": "Describe qué estarás haciendo y dónde estarás viviendo a estas alturas el próximo año.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «will be» va seguido de la forma del verbo terminada en «-ing».",
+        "Incorrecto: esta opción no utiliza la estructura del futuro continuo.",
+        "Incorrecto: después de «will» falta «be» para formar el futuro continuo."
+      ],
+      "q3": [
+        "Correcto: el futuro continuo expresa una acción que estará en curso en un momento futuro.",
+        "Incorrecto: esta lección no presenta el futuro continuo como una acción terminada en el pasado.",
+        "Incorrecto: esta lección usa el futuro continuo para una acción en curso en un momento futuro, no para una verdad general."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

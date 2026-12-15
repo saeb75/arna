@@ -1,0 +1,133 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Esto, eso, estos y esos",
+    "theme": "Elegir artículos en un puesto de mercado",
+    "summary": "Aprendiste a usar “this” y “these” para cosas cercanas. También aprendiste a usar “that” y “those” para cosas lejanas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", usa la primera forma para una cosa cercana y la segunda para varias cosas cercanas. Mira estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "La palabra «mine» indica que una cosa o varias cosas son tuyas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", usa la primera forma para una cosa lejana y la segunda para varias cosas lejanas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Puedes usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "al elegir entre cosas, para no repetir el nombre de la cosa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en un puesto de mercado con muchas cosas parecidas.",
+        "userGoal": "Elige entre las cosas y di cuál quieres.",
+        "personaRole": "quien vende en el puesto de mercado"
+      },
+      "work": {
+        "scenario": "Estás eligiendo muebles de un catálogo con alguien del trabajo.",
+        "userGoal": "Di qué artículos prefieres y por qué.",
+        "personaRole": "una persona del trabajo que elige muebles de oficina"
+      },
+      "travel": {
+        "scenario": "Estás eligiendo un recuerdo en una tienda pequeña.",
+        "userGoal": "Compara las cosas y elige una.",
+        "personaRole": "quien atiende una tienda de recuerdos"
+      },
+      "academic": {
+        "scenario": "La persona que enseña ha colocado objetos cerca y lejos de ti.",
+        "userGoal": "Di qué cosas están cerca y cuáles están lejos.",
+        "personaRole": "la persona que te enseña"
+      },
+      "exam": {
+        "scenario": "La persona que examina pone dos imágenes delante de ti.",
+        "userGoal": "Elige entre ellas y explica tu elección.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: “these” se usa con más de una cosa cercana.",
+        "Incorrecto: “this” se usa para una sola cosa, no para varios zapatos.",
+        "Incorrecto: “those” se usa para cosas lejanas, pero los zapatos que llevas puestos están cerca; además, con varias cosas se usa “are”, no “is”."
+      ],
+      "q3": [
+        "Correcto: “this one” permite elegir una cosa cercana sin repetir su nombre.",
+        "No es la respuesta esperada: “that one” señala una cosa lejana.",
+        "Incorrecto: para elegir una sola cosa, usa “this one” o “that one”."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

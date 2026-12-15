@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Bloqueos y plazos",
+    "theme": "Una negociación a la que se le acaban el tiempo y la paciencia",
+    "summary": "Aprendiste a mover una conversación que había dejado de avanzar. Viste cómo nombrar el bloqueo, fijar una fecha y apartar por un momento el punto que estorba.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras el bloqueo como algo compartido y no como culpa de la otra parte. Nombrarlo funciona una vez; repetido, se convierte en una queja contra el otro lado. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Un plazo con fecha convierte un desacuerdo abierto en una decisión con día fijo;"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es la forma abreviada, propia de los negocios, de «by the end of the week». Solo funciona si la fecha es real: un plazo que pasa sin consecuencias te deja sin fuerza para negociar. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con la forma completa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "apartas un punto que bloquea para que lo demás pueda avanzar. Lo que se aparta hay que retomarlo; si en realidad lo estás abandonando, se va a notar. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una decisión compartida lleva semanas sin avanzar.",
+        "userGoal": "Rompe el bloqueo.",
+        "personaRole": "una amistad atascada contigo en una decisión conjunta"
+      },
+      "work": {
+        "scenario": "Una sola cláusula está bloqueando todo un contrato.",
+        "userGoal": "Aparta la cláusula y fija una fecha.",
+        "personaRole": "la otra parte de la negociación, atascada en una cláusula"
+      },
+      "travel": {
+        "scenario": "Los preparativos del viaje se han atascado en un detalle.",
+        "userGoal": "Aparta el detalle y fija una fecha.",
+        "personaRole": "alguien que organiza el viaje contigo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza los bloqueos en una negociación.",
+        "userGoal": "Nombra el bloqueo, aparta el punto y fija una fecha.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te describen una negociación estancada.",
+        "userGoal": "Rompe el bloqueo.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: apartar un punto permite que el resto del acuerdo avance.",
+        "Incorrecto: lo apartado hay que retomarlo; abandonarlo en silencio no es el propósito.",
+        "Incorrecto: apartar un punto no sirve para alargar el plazo, sino para que lo demás avance."
+      ],
+      "q3": [
+        "Correcto: se notará que el punto nunca se retomó.",
+        "Incorrecto: lo que se nota no es el registro de la frase, sino que el punto quedó abandonado.",
+        "Incorrecto: lo que se nota no tiene que ver con el plazo, sino con que el punto no volvió a tratarse."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

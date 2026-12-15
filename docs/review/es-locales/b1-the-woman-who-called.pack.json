@@ -1,0 +1,115 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La mujer que llamó",
+    "theme": "Identificar a alguien dentro de un grupo",
+    "summary": "Aprendiste a unir oraciones con «who», «which» y «that». Estas palabras te permiten identificar o describir personas y cosas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para unir oraciones e identificar o describir personas. Esta palabra sustituye a la persona de la segunda oración, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para unir oraciones e identificar o describir cosas. Ambas palabras sustituyen a la cosa de la segunda oración, y muchas veces puedes usar la segunda en lugar de la primera:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Lucy, que vive en tu edificio, en el pasillo del bloque de apartamentos.",
+        "userGoal": "Ayuda a Lucy a elegir a una persona del edificio que pueda regar sus plantas usando las expresiones objetivo.",
+        "personaRole": "persona que vive en el mismo edificio"
+      },
+      "work": {
+        "scenario": "Estás en la oficina con David, hablando sobre quién debería encargarse de un proyecto nuevo.",
+        "userGoal": "Identifica a una persona del equipo para el proyecto describiéndola con las expresiones objetivo.",
+        "personaRole": "responsable de la oficina"
+      },
+      "travel": {
+        "scenario": "Estás en la sala de un hotel con Sophie, que trabaja como guía, hablando sobre actividades en grupo.",
+        "userGoal": "Ayuda a Sophie a identificar qué huéspedes deberían participar en una excursión de senderismo usando las expresiones objetivo.",
+        "personaRole": "guía de turismo"
+      },
+      "academic": {
+        "scenario": "Estás en el aula después de clase, hablando con el profesor Carter sobre un proyecto en grupo.",
+        "userGoal": "Describe a una persona de tu clase que debería ser elegida para el proyecto usando las expresiones objetivo.",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "Estás en una sala realizando una prueba oral con Taylor, la persona que te examina.",
+        "userGoal": "Describe a una persona o una cosa de un grupo usando las expresiones objetivo.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «who» sirve para identificar o describir a personas.",
+        "«Which» se usa aquí para cosas, no para personas.",
+        "Aunque «that» puede identificar, «likes» no concuerda con el sujeto plural «People»."
+      ],
+      "q2": [
+        "Correcto: «that» puede identificar o describir una cosa.",
+        "«Who» se usa para personas, no para cosas.",
+        "«Where» no es una de las formas usadas aquí para identificar cosas."
+      ],
+      "q3": [
+        "Correcto: «who» se usa para identificar o describir a una persona.",
+        "«Which» se usa para cosas, no para personas.",
+        "«Where» no es la forma usada aquí para identificar a una persona."
+      ],
+      "q4": [
+        "Correcto: «who» une las oraciones e identifica a una persona.",
+        "«Which» se usa para cosas, no para personas.",
+        "«Whose» no es la forma que se enseña aquí para identificar a una persona."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

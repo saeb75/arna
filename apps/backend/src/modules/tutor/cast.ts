@@ -49,9 +49,26 @@ export function castPersona<T extends { persona: { name: string } }>(value: T, c
 /** Ders içeriğinin rol yapma bölümü (`practice.persona`) — istemciye giden nesne */
 export function castLessonContent<
   T extends { practice: { persona: { name: string; role: string }; scenario: string; userGoal: string; avatarOpening: string } },
->(content: T, castAs: string | null): T {
+>(
+  content: T,
+  castAs: string | null,
+  /**
+   * Öğretmenin cinsiyetine göre sahne tarifi (dil paketi `byGender[cinsiyet]`). Verilirse
+   * nötr tarifin yerini alır — gramer cinsiyeti olan dilde Kai "un amigo", Lena "una amiga"
+   * olur. Ad değişimi bu metnin ÜZERİNDE yapılır.
+   */
+  genderedScene?: { scenario: string; userGoal: string; personaRole: string } | null,
+): T {
   if (!castAs) return content;
-  const p = content.practice;
+  const base = content.practice;
+  const p = genderedScene
+    ? {
+        ...base,
+        persona: { ...base.persona, role: genderedScene.personaRole },
+        scenario: genderedScene.scenario,
+        userGoal: genderedScene.userGoal,
+      }
+    : base;
   const from = p.persona.name;
   // Yalnız sahne metinleri — `mustUse` (ölçülen hedef kalıplar) ASLA değişmez
   const sw = (t: string) => swapName(t, from, castAs);

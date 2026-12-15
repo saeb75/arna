@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Detalles sobre parte de un grupo",
+    "theme": "resumir varios problemas relacionados",
+    "summary": "Aprendiste a añadir información sobre una parte de un grupo con «of which» y «of whom». También viste cómo unir esos detalles en una sola oración.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "se usa para retomar cosas. La cláusula añade información adicional, así que lleva una coma delante, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "retoma personas y mantiene un tono formal. En una conversación informal, la gente suele decir «and all of them» y usar dos oraciones. Estos ejemplos muestran el uso formal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "muestra que puedes usar cualquier palabra de cantidad, como «some», «several», «half», «most» o «neither». Este patrón es propio de una escritura cuidada más que de la conversación cotidiana:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere conocer algo más que un resumen de tu semana.",
+        "userGoal": "Añade detalles sobre grupos de cosas.",
+        "personaRole": "una amistad que escucha cómo fue tu semana"
+      },
+      "work": {
+        "scenario": "Un informe escrito repite la misma información en varias oraciones cortas.",
+        "userGoal": "Une los detalles para usar menos oraciones.",
+        "personaRole": "una persona del equipo que revisa el informe"
+      },
+      "travel": {
+        "scenario": "Un viaje incluyó varias conexiones.",
+        "userGoal": "Describe el grupo añadiendo un detalle.",
+        "personaRole": "alguien que compartió un viaje difícil"
+      },
+      "academic": {
+        "scenario": "En clase están uniendo oraciones sobre grupos.",
+        "userGoal": "Añade un detalle sobre una parte de un grupo.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por un grupo de cosas.",
+        "userGoal": "Une detalles sobre una parte del grupo.",
+        "personaRole": "quien examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «whom» retoma a las personas del grupo de candidatos.",
+        "Incorrecto: «which» se usa aquí para cosas, no para personas.",
+        "Incorrecto: después de la preposición «of» se necesita «whom», no «who»."
+      ],
+      "q3": [
+        "Correcto: «whom» es la opción formal que retoma a personas después de «of».",
+        "Incorrecto: «which» retoma cosas, no personas.",
+        "Incorrecto: «what» no forma este patrón para retomar a las personas de un grupo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

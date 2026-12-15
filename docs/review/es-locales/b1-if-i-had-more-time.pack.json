@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Si tuviera más tiempo",
+    "theme": "Soñar con una vida diferente",
+    "summary": "Aprendiste a usar el segundo condicional para hablar de situaciones presentes irreales o poco probables. Practicaste «if I had», «I would» y «I'd probably» para imaginar una vida diferente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa el segundo condicional para hablar de situaciones irreales o poco probables en el presente. Su estructura es"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Puedes cambiar el orden de las dos partes, como muestran estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", «I'd» es la contracción de «I would». Usa esta expresión para indicar que algo sería probable dentro de la situación imaginaria:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás con Sophie en un parque, hablando de cómo sería la vida si pudieras cambiar cualquier cosa.",
+        "userGoal": "Imagina y describe una vida completamente diferente usando expresiones del segundo condicional.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás tomando un café con tu colega Mark y empiezan a hablar de lo que harían si tuvieran un trabajo totalmente diferente.",
+        "userGoal": "Habla de cómo sería la vida con otra profesión usando expresiones del segundo condicional.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás esperando un vuelo retrasado en el aeropuerto con Lucia y empiezan a hablar de lo que harían si vivieran en otro país.",
+        "userGoal": "Imagina que vives en otro país y describe lo que harías usando expresiones del segundo condicional.",
+        "personaRole": "acompañante de viaje"
+      },
+      "academic": {
+        "scenario": "Te reúnes con Patel, la persona que te orienta en la universidad, y te pide imaginar cómo sería tu vida si hubieras elegido otra materia de estudio.",
+        "userGoal": "Habla de cómo sería diferente tu vida con otro campo de estudio usando expresiones del segundo condicional.",
+        "personaRole": "responsable de orientación universitaria"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral con Johnson, que te hace preguntas sobre situaciones imaginarias.",
+        "userGoal": "Responde preguntas sobre situaciones presentes irreales usando expresiones del segundo condicional.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Es correcta porque usa el pasado simple después de «if» y «would» con el verbo base.",
+        "No es correcta porque no usa la estructura del segundo condicional indicada en la lección.",
+        "No es correcta porque coloca «would» en la parte con «if» y no sigue la estructura indicada."
+      ],
+      "q3": [
+        "Es correcta porque «I'd» es la contracción de «I would».",
+        "No es correcta porque «I'm» no es la contracción de «I would».",
+        "No es correcta porque «I'll» no es la contracción de «I would»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

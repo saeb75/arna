@@ -1,0 +1,121 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Si hubiera estudiado, ahora sería rico",
+    "theme": "Una decisión pasada y su resultado presente",
+    "summary": "Aprendiste a unir una condición pasada con un resultado presente en una sola oración. Así puedes explicar cómo una decisión antigua influye en la situación actual.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "mantiene la parte con la condición en pasado perfecto, igual que en el tercer condicional. Aquí, la contracción une el sujeto con «had»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Observa el mismo patrón en este otro caso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "forma la parte del resultado con «would» y el verbo en su forma base, sin «have». Precisamente esa ausencia de «have» sitúa el resultado en el presente."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "puede incluir palabras como «now» o «today» para dejar claro que el resultado pertenece al presente. Si el resultado también pertenece al pasado, usa el tercer condicional estándar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades de la época escolar se reencuentran y comparan los caminos que tomaron.",
+        "userGoal": "Describe cómo una decisión pasada moldea tu vida actual.",
+        "personaRole": "una amistad de la época escolar"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo está decidiendo si formarse para cambiar de profesión.",
+        "userGoal": "Describe cómo una elección anterior te afecta hoy.",
+        "personaRole": "una persona del trabajo que considera cambiar de profesión"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan hablan de las vidas que podrían haber tenido.",
+        "userGoal": "Contrasta tu vida actual con un pasado diferente.",
+        "personaRole": "alguien que conoces durante un viaje"
+      },
+      "academic": {
+        "scenario": "En clase se relacionan decisiones pasadas con situaciones presentes.",
+        "userGoal": "Construye un condicional mixto.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen oral te preguntan por qué una decisión pasada sigue siendo importante.",
+        "userGoal": "Relaciona correctamente una condición pasada con un resultado presente.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el pasado perfecto expresa la condición pasada y «would be» presenta el resultado actual.",
+        "Incorrecto: «would have been» sitúa el resultado en el pasado, aunque «now» exige un resultado presente.",
+        "Incorrecto: para esta condición pasada necesitas el pasado perfecto, no el pasado simple."
+      ],
+      "q3": [
+        "Correcto: «would» más el verbo base, sin «have», expresa el resultado presente.",
+        "Incorrecto: «would have been» presenta un resultado pasado, no uno actual.",
+        "Incorrecto: el pasado simple solo afirma una situación pasada y no expresa el resultado condicional."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

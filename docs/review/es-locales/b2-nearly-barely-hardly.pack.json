@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Nearly, barely y hardly",
+    "theme": "Describir algo que se salvó por poco",
+    "summary": "Aprendiste que «barely» y «hardly» ya llevan dentro el sentido negativo. También viste que «nearly» y «almost» no funcionan como negativos.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Barely» significa «por muy poco» y ya transmite por sí sola una sensación negativa. Por eso se dice «there was barely enough» y no «there wasn't barely enough». Fíjate en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa «casi ninguno», y «hardly ever» significa «casi nunca». El verbo que va con ellas se queda en positivo, porque el negativo ya está ahí."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «hardly ever»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Nearly» y «almost» no funcionan como negativos: significan que algo estuvo cerca de ocurrir. La sensación viene de la situación y no de la palabra: «we nearly crashed» alarma, pero «I am nearly finished» no. Mira"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "en un ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «almost»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Algo se terminó justo a tiempo.",
+        "userGoal": "Describe lo cerca que estuvo.",
+        "personaRole": "una amistad después de un momento muy justo"
+      },
+      "work": {
+        "scenario": "Un proyecto salió adelante con recursos muy ajustados.",
+        "userGoal": "Describe lo poco que había.",
+        "personaRole": "alguien del trabajo que revisa los recursos"
+      },
+      "travel": {
+        "scenario": "Se alcanzó una conexión casi sin tiempo de sobra.",
+        "userGoal": "Describe el margen que hubo.",
+        "personaRole": "una persona que viaja contigo tras una conexión muy justa"
+      },
+      "academic": {
+        "scenario": "La clase describe márgenes muy ajustados.",
+        "userGoal": "Usa «barely» y «hardly» correctamente.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por una ocasión en la que algo casi sale mal.",
+        "userGoal": "Usa las formas con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «barely» ya transmite el sentido negativo, así que el verbo va en positivo.",
+        "Incorrecto: «barely» ya es negativa por sí sola; no se combina con «couldn't».",
+        "Incorrecto: no se añade «not», porque «barely» ya transmite el sentido negativo."
+      ],
+      "q3": [
+        "Correcto: «nearly» no funciona como negativo; la sensación depende de la situación.",
+        "Incorrecto: «barely» transmite por sí sola una sensación negativa.",
+        "Incorrecto: «hardly» ya lleva dentro el sentido negativo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

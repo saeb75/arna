@@ -1,0 +1,122 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo mismo, de dos maneras",
+    "theme": "La misma noticia para un cliente y para una amistad",
+    "summary": "Practicaste cómo decir un mismo mensaje primero de manera formal y luego de manera informal. También viste que la información puede ser la misma, pero las palabras cambian el tono social.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La versión formal usa formas completas, verbos más largos y ninguna contracción. Por ejemplo, se escribe «I am writing to inform you» en lugar de «just letting you know». Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y por escrito:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La versión informal usa contracciones, «phrasal verbs» y oraciones más cortas. «I can't make it» dice lo mismo que «I am unable to attend»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La información básica puede ser la misma, pero las palabras cambian el significado social: la distancia, la calidez y la urgencia. Elegir mal el registro es un error social, no gramatical. Para decir que dos versiones cuentan lo mismo, tienes"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad que aprende inglés contigo no tiene claro cuándo hay que ser formal.",
+        "userGoal": "Da las dos versiones de un mensaje.",
+        "personaRole": "una amistad que aprende inglés contigo"
+      },
+      "work": {
+        "scenario": "La misma noticia tiene que llegar a un cliente y a alguien de tu equipo.",
+        "userGoal": "Prepara las dos versiones.",
+        "personaRole": "alguien del trabajo que redacta dos mensajes"
+      },
+      "travel": {
+        "scenario": "La persona que te aloja tiene curiosidad por cómo cambia el inglés según la formalidad.",
+        "userGoal": "Muestra los dos registros.",
+        "personaRole": "quien te aloja y siente curiosidad por los registros del inglés"
+      },
+      "academic": {
+        "scenario": "La clase está pasando mensajes de un registro a otro.",
+        "userGoal": "Da las dos versiones.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden las dos versiones.",
+        "userGoal": "Cambia de registro con limpieza.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: usa formas completas y ninguna contracción, como pide el registro formal.",
+        "Incorrecto: lleva una contracción y una expresión coloquial; es la versión informal.",
+        "Incorrecto: es una frase muy corta y con contracción, propia del registro informal."
+      ],
+      "q3": [
+        "Correcto: cambian las palabras y el tono social, mientras que el mensaje de fondo sigue siendo parecido.",
+        "Incorrecto: la información básica puede seguir siendo la misma; lo que cambia es la forma de decirla.",
+        "Incorrecto: los dos registros son gramaticalmente correctos; equivocarse de registro es un error social."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

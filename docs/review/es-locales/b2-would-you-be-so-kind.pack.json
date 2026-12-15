@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Tendrías la amabilidad?",
+    "theme": "Pedir un favor a alguien de mayor rango",
+    "summary": "Aprendiste a hacer peticiones en lenguaje formal. También practicaste cómo decidir hasta qué nivel de formalidad conviene llegar.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula «would you be so kind as to», que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", está en el extremo más formal de la escala. En situaciones cotidianas puede sonar rígida o incluso sarcástica."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es formal, pero suena natural al hablar y en un correo. Es una opción cortés en general para situaciones profesionales o con personas poco conocidas, cuando dudas de cuánta formalidad usar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «if it's not too much trouble» reconoces que estás pidiendo un favor. Puede ir después de la petición o antes."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y al principio:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Le pides un favor a una persona de mayor rango a la que apenas conoces.",
+        "userGoal": "Haz la petición con el nivel de formalidad adecuado.",
+        "personaRole": "un contacto de mayor rango al que apenas conoces"
+      },
+      "work": {
+        "scenario": "Hay que hacerle una petición con mucho cuidado a alguien que es cliente de tu empresa.",
+        "userGoal": "Hazla de manera formal.",
+        "personaRole": "cliente a quien no debes ofender"
+      },
+      "travel": {
+        "scenario": "Un trámite oficial exige una petición formal.",
+        "userGoal": "Pide de manera formal.",
+        "personaRole": "una persona que atiende en una oficina pública"
+      },
+      "academic": {
+        "scenario": "La clase ordena peticiones según su formalidad.",
+        "userGoal": "Haz peticiones con distintos niveles de formalidad.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen, quien te examina hace el papel de una persona de alto rango.",
+        "userGoal": "Haz una petición formal.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I wonder if you could» es cortés en general y es la opción más segura cuando tienes dudas.",
+        "Incorrecto: es muy formal y puede sonar rígida o incluso sarcástica.",
+        "Incorrecto: es una orden directa, sin ninguna fórmula de cortesía."
+      ],
+      "q3": [
+        "Correcto: «if it's not too much trouble» reconoce que estás pidiendo un favor.",
+        "Incorrecto: «as soon as possible» habla de rapidez, no reconoce el favor.",
+        "Incorrecto: «at your earliest convenience» habla del plazo, no reconoce el favor."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

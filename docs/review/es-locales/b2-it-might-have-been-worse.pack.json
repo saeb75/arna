@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Pudo haber sido peor",
+    "theme": "Poner en perspectiva un susto",
+    "summary": "Aprendiste a hablar de posibilidades del pasado con «might have» y «could have». También viste que al hablar se dice «could've», pero nunca se escribe «could of».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «might have» más el participio pasado dices que algo posiblemente ocurrió, pero no tienes certeza. Si hablas de algo que estuvo a punto de pasar, el contexto tiene que dejarlo claro. Mira cómo funciona"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Could have» funciona igual y muchas veces describe una capacidad o un riesgo. La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "con «wrong» es muy habitual para contar que algo se evitó por poco."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al hablar, «could have» se contrae y queda así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "Pero ojo: «could of» nunca es correcto al escribir, aunque suene así."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "En tu calle algo estuvo a punto de salir muy mal.",
+        "userGoal": "Describe cómo pudo haber terminado.",
+        "personaRole": "alguien del vecindario después de un susto"
+      },
+      "work": {
+        "scenario": "Un error se detectó justo a tiempo.",
+        "userGoal": "Describe los resultados posibles.",
+        "personaRole": "alguien del trabajo después de un error evitado por poco"
+      },
+      "travel": {
+        "scenario": "Una conexión retrasada casi deja en tierra a varias personas.",
+        "userGoal": "Describe lo que pudo haber pasado.",
+        "personaRole": "una persona que viaja contigo después de un retraso"
+      },
+      "academic": {
+        "scenario": "La clase describe situaciones que casi salen mal.",
+        "userGoal": "Describe una posibilidad del pasado.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por una ocasión en la que algo casi sale mal.",
+        "userGoal": "Usa «might have» y «could have» con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «could have» va el participio pasado, que aquí es «hurt».",
+        "Incorrecto: «hurted» no existe; el participio pasado es «hurt».",
+        "Incorrecto: «could of» nunca es correcto al escribir; la forma es «could have»."
+      ],
+      "q3": [
+        "Correcto: «might have» indica que era posible, sin certeza.",
+        "Incorrecto: «would have» lo presenta como un resultado seguro, no como una simple posibilidad.",
+        "Incorrecto: «was» afirma un hecho; no expresa ninguna duda."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

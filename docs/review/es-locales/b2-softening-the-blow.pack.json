@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Suavizar el golpe",
+    "theme": "Anunciar una decisión que no va a gustar",
+    "summary": "Aprendiste a suavizar una mala noticia con expresiones que ponen distancia. Viste cómo anunciarla, cómo nombrar un problema sin culpar a nadie y cómo hablar de algo que aún no está confirmado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Unfortunately» anuncia la mala noticia antes de que la oración la dé. Con una señal basta; acumular varias suena evasivo. Empieza así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras el problema sin culpar a nadie. «There is» evita decir quién lo causó, y eso baja la tensión:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "añade dos capas de distancia: «seems» y «may». Úsala cuando el problema todavía no está confirmado, no para evitar la responsabilidad:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tienes que avisar de un retraso a tu cliente.",
+        "userGoal": "Da la noticia con delicadeza.",
+        "personaRole": "tu cliente, que espera buenas noticias"
+      },
+      "work": {
+        "scenario": "Un proveedor ha cometido un error y tienes que plantearlo.",
+        "userGoal": "Plantéalo sin culpar a nadie.",
+        "personaRole": "la persona de la empresa proveedora a quien debes corregir"
+      },
+      "travel": {
+        "scenario": "Hay que explicar un problema con la reserva a una persona alojada.",
+        "userGoal": "Da la noticia con delicadeza.",
+        "personaRole": "una persona alojada cuya reserva tiene un problema"
+      },
+      "academic": {
+        "scenario": "La clase está practicando cómo dar mensajes difíciles.",
+        "userGoal": "Suaviza la noticia en la medida adecuada.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen, quien te examina hace el papel de alguien que espera buenas noticias.",
+        "userGoal": "Da la mala noticia con la distancia adecuada.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «seems» y «may» añaden dos capas de distancia.",
+        "Incorrecto: afirma el error directamente, sin ninguna distancia.",
+        "Incorrecto: no pone distancia y además culpa a la otra persona."
+      ],
+      "q3": [
+        "Correcto: «I'm afraid there's» nombra el problema sin decir quién lo causó.",
+        "Incorrecto: «You created» culpa directamente a la otra persona.",
+        "Incorrecto: «Your side» señala a la otra parte como responsable."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

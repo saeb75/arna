@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un lugar que conozco bien",
+    "theme": "Convencer a alguien de visitar un lugar que te encanta",
+    "summary": "Practicaste cómo describir con riqueza y detalle un lugar que conoces bien. Aprendiste a expresar tu valoración, hablar de impresiones recurrentes y conectar el pasado del lugar con su estado actual.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "colocas tu valoración al principio, para que la descripción tenga una idea central y no sea solo una lista de características. Observa cómo puede destacar una cualidad o toda una situación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce un hábito o una impresión que se repite. Así dejas claro que tienes una relación prolongada con el lugar y que no hablas de una única visita:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "describes lo que no ha cambiado, algo que puede revelar tanto sobre un lugar como sus cambios. El presente perfecto conecta cómo era antes con cómo es ahora:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad va a visitar un lugar que conoces bien.",
+        "userGoal": "Descríbelo con riqueza de detalles.",
+        "personaRole": "una amistad que planea visitar tu ciudad natal"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo te pregunta por tus orígenes.",
+        "userGoal": "Describe el lugar con detalle y amplitud.",
+        "personaRole": "una persona de otro país que trabaja contigo"
+      },
+      "travel": {
+        "scenario": "Alguien está decidiendo si visita el lugar.",
+        "userGoal": "Descríbelo con sinceridad y riqueza de detalles.",
+        "personaRole": "una persona que viaja en esa dirección"
+      },
+      "academic": {
+        "scenario": "En clase están describiendo lugares conocidos.",
+        "userGoal": "Describe el lugar ampliamente e incluye tu valoración.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "Quien te examina te pide una respuesta larga.",
+        "userGoal": "Describe el lugar con riqueza de detalles y amplitud.",
+        "personaRole": "quien realiza el examen"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Es correcta porque «What I love about it is...» coloca tu valoración al frente y da una idea central a la descripción.",
+        "Es comprensible, pero solo presenta un dato y no pone tu valoración al principio.",
+        "Es una afirmación enfática, pero no organiza la descripción alrededor de lo que valoras del lugar."
+      ],
+      "q3": [
+        "Es correcta porque «Every time I go back» introduce una impresión recurrente y muestra una relación prolongada con el lugar.",
+        "No es correcta porque se refiere únicamente a la primera visita, no a una experiencia recurrente.",
+        "No es correcta porque habla de una visita futura, no de algo que sucede habitualmente."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

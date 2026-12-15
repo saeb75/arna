@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Vivo aquí desde hace años",
+    "theme": "Hablar de cuánto tiempo llevas haciendo algo",
+    "summary": "Aprendiste a usar el present perfect con «for» y «since». Ahora puedes decir cuánto tiempo lleva ocurriendo algo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar el present perfect, usa «have» o «has» seguido del participio pasado. En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "la palabra «for» indica cuánto ha durado un estado o una actividad que continúa; va antes de un período de tiempo, como tres años o mucho tiempo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En estos casos no uses el presente simple."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "la palabra «since» indica el momento en que comenzó una acción que continúa hasta ahora. Va antes de un momento o acontecimiento específico, como un año concreto o una etapa de la vida."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Sophie, que vive en tu mismo edificio, en el pasillo.",
+        "userGoal": "Dile a Sophie cuánto tiempo llevas viviendo en el edificio usando el present perfect con «for» y «since».",
+        "personaRole": "persona que vive en el mismo edificio"
+      },
+      "work": {
+        "scenario": "Estás tomando café con David durante una pausa en el trabajo.",
+        "userGoal": "Dile a David cuánto tiempo llevas trabajando en la empresa usando el present perfect con «for» y «since».",
+        "personaRole": "colega de trabajo"
+      },
+      "travel": {
+        "scenario": "Estás registrándote en un hotel y conversando con Linda en la recepción.",
+        "userGoal": "Dile a Linda cuánto tiempo llevas en esta ciudad usando el present perfect con «for» y «since».",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Al comienzo del semestre, el profesor Carter pregunta al alumnado sobre su vida.",
+        "userGoal": "Dile al profesor Carter cuánto tiempo llevas estudiando en esta escuela usando el present perfect con «for» y «since».",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y la examinadora Green te hace preguntas sobre tu vida.",
+        "userGoal": "Dile a la examinadora Green cuánto tiempo llevas viviendo en tu ciudad actual usando el present perfect con «for» y «since».",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "«Since» introduce un momento de inicio, no un período como «five years».",
+        "Correcto: «for» va antes de un período de tiempo como «five years».",
+        "«From» no se usa aquí para expresar cuánto tiempo ha durado una situación que continúa."
+      ],
+      "q3": [
+        "«For» se usa antes de un período de tiempo, así que no es la opción adecuada aquí.",
+        "Correcto: «since» introduce el momento específico en que comenzó la acción.",
+        "«During» no se usa para indicar el punto de inicio de una acción que continúa hasta ahora."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

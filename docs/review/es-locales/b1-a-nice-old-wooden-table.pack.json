@@ -1,0 +1,111 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una bonita mesa antigua de madera",
+    "theme": "Muebles en un mercado de segunda mano",
+    "summary": "Aprendiste el orden de los adjetivos antes de un sustantivo. Practicaste combinaciones como «nice old», «small round» y «big red one».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando usas varios adjetivos antes de un sustantivo, el orden habitual es: opinión, tamaño, antigüedad, forma, color y material."
+          },
+          {
+            "kind": "l1",
+            "text": "Por eso, la opinión va antes que la antigüedad, y el tamaño antes que el color:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si no quieres repetir el sustantivo, puedes usar «one» después de los adjetivos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La palabra que indica el material va al final de los adjetivos, justo al lado del sustantivo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes verla después de otros adjetivos, como el tamaño y la forma:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Además, una palabra de material casi nunca se usa con «very» ni adopta una forma comparativa."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en un mercado de segunda mano muy concurrido y hablas con quien vende distintos muebles.",
+        "userGoal": "Describe qué muebles te interesan usando los adjetivos en el orden correcto.",
+        "personaRole": "quien vende en el mercado"
+      },
+      "work": {
+        "scenario": "Hablas con la persona responsable de tu equipo sobre distintas opciones de mobiliario para una oficina nueva.",
+        "userGoal": "Describe claramente las opciones para que sepa a qué muebles te refieres.",
+        "personaRole": "Responsable de la oficina"
+      },
+      "travel": {
+        "scenario": "Te alojas en un hostal en el extranjero y hablas con recepción sobre los muebles para tu habitación.",
+        "userGoal": "Describe los muebles que quieres para tu habitación usando los adjetivos en el orden correcto.",
+        "personaRole": "Personal de recepción del hostal"
+      },
+      "academic": {
+        "scenario": "Tú y tu clase están eligiendo muebles para la exposición de un proyecto escolar.",
+        "userGoal": "Describe las opciones para que el grupo pueda decidir qué muebles utilizar.",
+        "personaRole": "alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral con la señora Carter y hablan sobre los muebles de tu casa.",
+        "userGoal": "Describe un mueble que tengas usando los adjetivos en el orden correcto.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: en «nice old chair», la opinión va antes que la antigüedad.",
+        "Incorrecto: «old nice chair» coloca la antigüedad antes que la opinión.",
+        "Incorrecto: los adjetivos deben ir antes del sustantivo, no después."
+      ],
+      "q2": [
+        "Correcto: en «small round», el tamaño va antes que la forma.",
+        "Incorrecto: «round small» coloca la forma antes que el tamaño.",
+        "Incorrecto: «small» no lleva una «s» en esta expresión."
+      ],
+      "q3": [
+        "Correcto: en «big red one», el tamaño va antes que el color y «one» evita repetir el sustantivo.",
+        "Incorrecto: «red big one» coloca el color antes que el tamaño.",
+        "Incorrecto: «one» debe ir después de los adjetivos."
+      ],
+      "q4": [
+        "Correcto: en «lovely old», la opinión va antes que la antigüedad.",
+        "Incorrecto: «old lovely» coloca la antigüedad antes que la opinión.",
+        "Incorrecto: «old» no lleva una «s» en esta expresión."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

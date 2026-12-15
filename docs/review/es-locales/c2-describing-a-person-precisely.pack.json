@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Describir a una persona con precisión",
+    "theme": "Describir a alguien complejo a quien no lo conoce",
+    "summary": "Practicaste cómo describir a una persona sin caer en tópicos. También aprendiste a separar la impresión que da alguien de un juicio sobre su carácter.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "te comprometes con una sola cualidad central en lugar de enumerar varias."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Elegir una es lo difícil; una lista genérica de adjetivos rara vez le dice a quien escucha qué cualidad importa más."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuentas la impresión que da esa persona, no afirmas nada sobre su carácter."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La distinción importa porque las impresiones a menudo son erróneas, y quizá más adelante tengas que decirlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas la descripción como tuya y no como un hecho establecido."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Al asumir la descripción como propia, puedes usar un adjetivo fuerte sin que se convierta en un veredicto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Describes a alguien a una amistad que no conoce a esa persona.",
+        "userGoal": "Descríbela con precisión.",
+        "personaRole": "una amistad que no conoce a la persona"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo necesita una valoración real de una persona.",
+        "userGoal": "Separa la impresión del juicio.",
+        "personaRole": "alguien del trabajo que contrata personal para tu equipo"
+      },
+      "travel": {
+        "scenario": "Tú y quien viaja contigo describen a alguien que conocen de manera distinta.",
+        "userGoal": "Describe con precisión y asume tu valoración como propia.",
+        "personaRole": "una persona que viaja contigo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la precisión al describir.",
+        "userGoal": "Comprométete con una sola cualidad y defiéndela.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te pregunta por una persona.",
+        "userGoal": "Descríbela con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: una lista de adjetivos no dice qué cualidad importa más.",
+        "Incorrecto: una lista de adjetivos puede ser gramaticalmente correcta; el problema es que no destaca ninguna cualidad.",
+        "Incorrecto: el problema no es el registro, sino que no se sabe qué cualidad importa más."
+      ],
+      "q3": [
+        "Correcto: al asumir la descripción como tuya, un adjetivo fuerte no se convierte en un veredicto.",
+        "Incorrecto: la expresión no tiene relación con evitar el pasado.",
+        "Incorrecto: no sirve para describir a más personas, sino para marcar la descripción como tuya."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

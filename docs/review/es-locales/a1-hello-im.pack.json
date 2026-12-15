@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hola, soy…",
+    "theme": "Conocer a una persona del curso",
+    "summary": "Aprendiste a saludar y decir tu nombre. También aprendiste a preguntar cómo está otra persona.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir quién eres, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "y después tu nombre, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decirlo de una forma más corta, con el mismo significado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando conoces a alguien por primera vez, di"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", como en este ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La otra persona suele responder así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de saludar, puedes preguntar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "tanto a alguien que conoces como a alguien que acabas de conocer:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Puedes responder brevemente que estás bien o que no estás mal, y dar las gracias. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Conoces por primera vez a alguien del vecindario en el ascensor de tu edificio.",
+        "userGoal": "Saluda, di tu nombre y pregunta cómo está.",
+        "personaRole": "alguien del vecindario"
+      },
+      "work": {
+        "scenario": "Es la primera mañana de David en la oficina y se detiene junto a tu escritorio.",
+        "userGoal": "Preséntate y hazle una pregunta también.",
+        "personaRole": "una persona recién incorporada al equipo"
+      },
+      "travel": {
+        "scenario": "Esperas en la puerta de embarque de un aeropuerto junto a otra persona que viaja.",
+        "userGoal": "Preséntate e inicia una breve conversación cordial.",
+        "personaRole": "otra persona en la puerta de embarque"
+      },
+      "academic": {
+        "scenario": "Es el primer día de un curso y el asiento de al lado está vacío.",
+        "userGoal": "Preséntate a la persona que se sienta a tu lado y pregúntale cómo está.",
+        "personaRole": "otra persona del curso"
+      },
+      "exam": {
+        "scenario": "Estás al comienzo de un breve examen oral.",
+        "userGoal": "Preséntate con cortesía y responde a quien te examina.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta expresión se usa cuando conoces a alguien por primera vez.",
+        "No es correcto: esta opción indica que ya conocías a la persona.",
+        "No es correcto: esta opción se usa para despedirse por la noche."
+      ],
+      "q3": [
+        "Correcto: es una respuesta breve y natural a una pregunta sobre cómo estás.",
+        "No es correcto: esta opción sirve para decir tu nombre.",
+        "No es correcto: esta opción responde a una presentación, no a una pregunta sobre cómo estás."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

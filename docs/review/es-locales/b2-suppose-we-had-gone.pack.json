@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Supongamos que hubiéramos ido",
+    "theme": "Dos amistades que repasan un viejo «¿y si…?»",
+    "summary": "Aprendiste a abrir una versión imaginaria del pasado y a desarrollarla. También viste qué forma del verbo hace que esa situación sea irreal.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las palabras «suppose» y «supposing» abren una situación imaginaria e invitan a la otra persona a entrar en ella. Con el pasado perfecto, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", señalan un pasado que nunca ocurrió."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «supposing»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión «imagine if» es el equivalente informal y es muy común al hablar. Fíjate en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ": después de «if», «we'd» es la forma corta de «we had», no de «we would»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «what if» puedes abrir una pregunta sobre el pasado o sobre el futuro. Lo que hace irreal la situación es el pasado perfecto que va después, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Recuerdan una noche que cambió las cosas.",
+        "userGoal": "Imagina la versión alternativa.",
+        "personaRole": "una amistad que estuvo allí"
+      },
+      "work": {
+        "scenario": "El equipo pone a prueba una decisión que ya se tomó.",
+        "userGoal": "Desarrolla qué habría pasado con la alternativa.",
+        "personaRole": "alguien del trabajo que revisa una decisión"
+      },
+      "travel": {
+        "scenario": "Elegiste una ruta en lugar de otra.",
+        "userGoal": "Imagina la otra ruta.",
+        "personaRole": "una persona que viaja contigo"
+      },
+      "academic": {
+        "scenario": "La clase imagina historias alternativas.",
+        "userGoal": "Abre y desarrolla un pasado irreal.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te invitan a imaginar una alternativa.",
+        "userGoal": "Abre la situación imaginaria y desarróllala hasta el final.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «supposing» con el pasado perfecto «had said» señala un pasado que nunca ocurrió.",
+        "Incorrecto: después de «supposing» se necesita el pasado perfecto, no «would say».",
+        "Incorrecto: «say» está en presente y no señala un pasado irreal."
+      ],
+      "q3": [
+        "Correcto: «we'd» es aquí «we had», y con ello se abre un pasado imaginario.",
+        "Incorrecto: «will» habla del futuro, no de un pasado imaginario.",
+        "Incorrecto: «now» habla del presente, no del pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Te habría llamado",
+    "theme": "Disculparse por algo que no hiciste",
+    "summary": "Aprendiste a completar el resultado de una situación irreal del pasado. Para ello, usaste «would have» más el participio pasado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para expresar el resultado, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido del participio pasado. En la parte con la condición, usa «had» más el participio pasado, no «would»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al hablar, «would have» suele contraerse, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Aunque suene parecido a «would of», esa escritura nunca es correcta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con el verbo «be», el resultado toma la forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Si el resultado es menos seguro, «could have» o «might have» sustituyen a «would have»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tuviste dificultades sin ayuda con algo en lo que una amistad podría haberte ayudado.",
+        "userGoal": "Di qué habría ocurrido si hubieras pedido ayuda.",
+        "personaRole": "una amistad que te habría ayudado"
+      },
+      "work": {
+        "scenario": "El equipo recuerda una semana que salió mal.",
+        "userGoal": "Describe el resultado si se hubiera repartido el trabajo.",
+        "personaRole": "una persona del equipo que repasa una semana difícil"
+      },
+      "travel": {
+        "scenario": "Exploraste por tu cuenta y te perdiste la mayoría de los lugares de interés.",
+        "userGoal": "Di qué habría sido diferente con guía.",
+        "personaRole": "guía a quien no contrataste"
+      },
+      "academic": {
+        "scenario": "La clase está completando oraciones sobre situaciones irreales del pasado.",
+        "userGoal": "Completa correctamente la parte del resultado.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por un resultado irreal del pasado.",
+        "userGoal": "Construye correctamente la parte del resultado.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «would have» va seguido del participio pasado «told».",
+        "Incorrecto: después de «would have» necesitas el participio «told», no «tell».",
+        "Incorrecto: debe escribirse «would have»; «would of» nunca es correcto."
+      ],
+      "q3": [
+        "Correcto: «might have» presenta el resultado como menos seguro.",
+        "Incorrecto: «would have» presenta un resultado más seguro, pero aquí se necesita expresar menor certeza.",
+        "Incorrecto: «was» afirma un hecho pasado y no construye el resultado irreal pedido."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

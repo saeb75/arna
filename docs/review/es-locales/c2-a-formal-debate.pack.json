@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un debate formal",
+    "theme": "Un debate estructurado con posturas asignadas",
+    "summary": "Practicaste cómo defender una postura clara ante una moción siguiendo las convenciones del debate. Aprendiste a declarar tu postura, a reformular el argumento contrario y a dirigir tu afirmación a quienes deciden.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "declaras tu postura antes de dar tus razones, como exige la mayoría de los formatos de debate. En un debate formal defiendes la postura que te asignan, así que la frase expresa una posición, no una creencia:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O anunciando tus razones:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "reformulas el argumento de la otra parte antes de responderlo. Tiene que ser una reformulación que esa persona reconocería; una versión a tu conveniencia es un hombre de paja y se puntúa como tal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En un debate, con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "sometes tu afirmación al juicio del público o del jurado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En un contrainterrogatorio, esta misma fórmula se dirige a un testigo; en un debate se dirige a propósito a quienes deciden, no a tu oponente. También se usa así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad organizan un debate de práctica.",
+        "userGoal": "Argumenta siguiendo la forma convencional.",
+        "personaRole": "una amistad en un debate de práctica"
+      },
+      "work": {
+        "scenario": "En el trabajo se celebra un debate moderado de manera formal.",
+        "userGoal": "Declara tu postura y responde al argumento contrario.",
+        "personaRole": "alguien del trabajo que modera el debate"
+      },
+      "travel": {
+        "scenario": "Una discusión en el hostal se ha convertido en un debate en toda regla.",
+        "userGoal": "Defiende la postura que te asignaron.",
+        "personaRole": "alguien que viaja y participa en el debate del hostal"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las convenciones del debate.",
+        "userGoal": "Argumenta siguiendo las convenciones.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te plantean una moción.",
+        "userGoal": "Oponte a ella siguiendo las convenciones.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: expresa una posición en el debate, que no tiene por qué ser lo que crees.",
+        "Incorrecto: la postura es asignada, así que la frase no revela la opinión privada de quien habla.",
+        "Incorrecto: la frase declara la postura de quien habla en el debate, no la opinión del público."
+      ],
+      "q3": [
+        "Correcto: la mayoría de los formatos de debate lo exige.",
+        "Incorrecto: no es que las razones valgan menos; es una exigencia del formato.",
+        "Incorrecto: la razón no es ahorrar tiempo, sino cumplir con el formato del debate."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

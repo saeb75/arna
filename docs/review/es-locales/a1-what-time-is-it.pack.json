@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué hora es?",
+    "theme": "Horarios de una tienda",
+    "summary": "Aprendiste a decir la hora. También aprendiste cuándo usar «at», «on» e «in» para hablar del tiempo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para saber la hora, pregunta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Usa «o'clock» solo para las horas en punto. Para hablar de las partes de la hora, usa «half past», «quarter past» y «quarter to», como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "así: la primera palabra va con horas del reloj, la segunda con días y la tercera con meses, años y partes del día."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad están eligiendo una película y una hora.",
+        "userGoal": "Habla de las horas y acuerda cuándo reunirse.",
+        "personaRole": "una amistad que planea ir al cine"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo intenta programar una reunión durante una semana con muchos compromisos.",
+        "userGoal": "Di cuándo tienes tiempo y acuerda una hora.",
+        "personaRole": "una persona del trabajo que programa una reunión"
+      },
+      "travel": {
+        "scenario": "Estás preguntando por el horario de apertura y las horas de las visitas.",
+        "userGoal": "Pregunta por las horas y repítelas para confirmarlas.",
+        "personaRole": "la persona de recepción del museo"
+      },
+      "academic": {
+        "scenario": "La persona que da la clase muestra diferentes relojes.",
+        "userGoal": "Di las horas y cuándo haces distintas cosas.",
+        "personaRole": "la persona que da tu clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te pregunta por tu horario diario.",
+        "userGoal": "Di claramente las horas de tu día.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «a quarter past nine» indica que ha pasado un cuarto de hora desde las nueve.",
+        "Incorrecto: «a quarter to nine» indica que falta un cuarto de hora para las nueve.",
+        "Incorrecto: esta no es la forma correcta de expresar un cuarto de hora."
+      ],
+      "q3": [
+        "Correcto: se usa «at» con una hora del reloj.",
+        "Incorrecto: «in» no se usa con una hora del reloj.",
+        "Incorrecto: «on» se usa con días, no con una hora del reloj."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

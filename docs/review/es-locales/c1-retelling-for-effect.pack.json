@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La misma historia, dos versiones",
+    "theme": "Los mismos hechos contados a una amistad y a tu responsable",
+    "summary": "Practicaste cómo contar una misma historia de dos maneras para dos públicos distintos. También aprendiste a resumirla y a plantearla de otro modo cuando no se entiende.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "ofrece el resumen antes de que te lo pidan."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Ofrecerlo de entrada muestra que sabes que la otra persona tiene poco tiempo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "resumes una historia, muchas veces a mitad del relato, cuando notas que quien escucha se distrae."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Usarla y después seguir hablando largo rato es un fallo frecuente y que se nota."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cambias el enfoque para alguien que no te siguió."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "No repite lo mismo: lo plantea de otra manera, y por eso resulta útil."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad se perdió casi toda tu historia sobre un vuelo cancelado.",
+        "userGoal": "Resúmela y, si hace falta, plantéala de otra manera.",
+        "personaRole": "una amistad que se perdió tu historia"
+      },
+      "work": {
+        "scenario": "Tu responsable tiene treinta segundos.",
+        "userGoal": "Resume la historia en una sola frase.",
+        "personaRole": "responsable de tu equipo, entre dos reuniones"
+      },
+      "travel": {
+        "scenario": "Una persona que viaja contigo no entendió tu historia sobre un ferri perdido.",
+        "userGoal": "Plantéala de otra manera en vez de repetirla.",
+        "personaRole": "una persona que viaja contigo y no te siguió"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo adaptar el discurso al público.",
+        "userGoal": "Resume y plantea la historia de otra manera.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden dos versiones.",
+        "userGoal": "Resume y plantea la historia de otra manera.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: seguir hablando largo rato después de decirla es un fallo frecuente y que se nota.",
+        "Incorrecto: el fallo no está en usarla al final, sino en seguir hablando largo rato después.",
+        "Incorrecto: usarla con un verbo en pasado no es ningún fallo."
+      ],
+      "q3": [
+        "Correcto: plantea la idea de otra manera en vez de repetirla, y por eso es útil.",
+        "Incorrecto: no consiste en repetir las mismas palabras despacio, sino en cambiar el enfoque.",
+        "Incorrecto: no cierra la conversación; cambia el enfoque para quien no te siguió."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

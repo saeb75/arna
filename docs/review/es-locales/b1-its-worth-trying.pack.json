@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Vale la pena intentarlo",
+    "theme": "Animar a probar algo nuevo",
+    "summary": "Aprendiste tres expresiones fijas que siempre van seguidas de un verbo terminado en -ing. Puedes usarlas para animar o desanimar a alguien y para hablar de una acción que no puedes evitar.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir que hacer algo es buena idea o resulta útil. Después va un verbo terminado en -ing, no un infinitivo con «to»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir que una acción es inútil o innecesaria. También puedes añadir la preposición «in» antes del verbo terminado en -ing; no uses un infinitivo con «to»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir que no puedes evitar hacer algo. Aquí el verbo de la expresión no significa «ayudar», así que después se usa la forma en -ing y no el infinitivo con «to»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades conversan en una cafetería sobre probar pasatiempos nuevos.",
+        "userGoal": "Anima a Sophie a probar la clase de baile usando las expresiones de la lección.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Dos colegas hablan en la sala de descanso de la oficina sobre compartir ideas en el trabajo.",
+        "userGoal": "Anima o desanima a David a presentar su idea usando las expresiones de la lección.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan esperan en la fila de un concurrido mercado de comida en una ciudad extranjera.",
+        "userGoal": "Anima o desanima a Lucia a probar la comida callejera usando las expresiones de la lección.",
+        "personaRole": "acompañante de viaje"
+      },
+      "academic": {
+        "scenario": "Quien dirige un grupo de estudio invita a alguien a una sesión de repaso grupal antes de los exámenes.",
+        "userGoal": "Anima a esa persona a participar en la sesión usando las expresiones de la lección.",
+        "personaRole": "responsable del grupo de estudio"
+      },
+      "exam": {
+        "scenario": "En una prueba oral, la persona examinadora pregunta cómo animar a alguien a probar cosas nuevas.",
+        "userGoal": "Demuestra que puedes usar las expresiones de la lección para animar o desanimar a alguien.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Incorrecto: después de esta expresión no se usa el infinitivo con «to».",
+        "Correcto: esta expresión va seguida de un verbo terminado en -ing.",
+        "Incorrecto: el verbo debe llevar la terminación -ing."
+      ],
+      "q3": [
+        "Incorrecto: esta expresión no va seguida de un infinitivo con «to».",
+        "Correcto: el verbo que sigue a esta expresión termina en -ing.",
+        "Incorrecto: aquí no se usa la forma básica del verbo, sino la forma en -ing."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "De no haber sido por ti",
+    "theme": "Reconocer a quien cambió un resultado",
+    "summary": "Aprendiste a nombrar la única causa que cambió un resultado. Viste tres formas de hacerlo, para causas pasadas y para causas que siguen siendo ciertas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con el esquema «had it not been for X, Y would have happened» nombras lo único que impidió que pasara Y. Es la forma invertida de «if it had not been for»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión «but for» es la versión compacta y va seguida de un grupo nominal. Dice lo mismo con menos palabras, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras una causa que sigue siendo cierta ahora; con «if it hadn't been for», una causa pasada."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y una causa presente también puede cambiar un resultado pasado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Le das las gracias a alguien cuya ayuda fue decisiva.",
+        "userGoal": "Di qué habría pasado sin esa ayuda.",
+        "personaRole": "alguien que te ayudó hace años"
+      },
+      "work": {
+        "scenario": "Un proyecto estuvo a punto de fracasar y un solo factor lo salvó.",
+        "userGoal": "Nombra la causa decisiva.",
+        "personaRole": "alguien del trabajo que revisa un proyecto rescatado"
+      },
+      "travel": {
+        "scenario": "Una sola intervención salvó un viaje.",
+        "userGoal": "Nombra el factor decisivo.",
+        "personaRole": "alguien que viaja contigo, tras un buen susto"
+      },
+      "academic": {
+        "scenario": "En el seminario se analizan las afirmaciones causales.",
+        "userGoal": "Nombra una causa decisiva y lo que habría pasado sin ella.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te pregunta por una influencia decisiva.",
+        "userGoal": "Nombra la causa y lo que habría pasado sin ella.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «if it weren't for» nombra una causa que sigue siendo cierta ahora.",
+        "Incorrecto: «had it not been for» nombra una causa pasada, no una presente.",
+        "Incorrecto: después de «but for» hace falta una forma como «would be»; «it was ideal» no encaja."
+      ],
+      "q2": [
+        "Correcto: «but for» va seguido de un grupo nominal y luego de «would have been».",
+        "Incorrecto: falta «for»; la expresión es «but for».",
+        "Incorrecto: el orden de las palabras al final es incorrecto; debe ser «would have been perfect»."
+      ],
+      "q3": [
+        "Correcto: es la forma invertida, con «had» al principio y «not» después de «it».",
+        "Incorrecto: «not» va después de «it»: «had it not been».",
+        "Incorrecto: la forma invertida empieza con «had», no con «have»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¡Un frío tremendo!",
+    "theme": "Historias exageradas sobre el tiempo y los lugares",
+    "summary": "Aprendiste palabras descriptivas fuertes como «freezing» y «huge». También aprendiste a intensificarlas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las palabras"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "ya incluyen la idea de «very»: por ejemplo, «freezing» significa «muy frío» y «huge», «muy grande». Por eso, normalmente no se dice «very freezing»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Puedes usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para intensificar una descripción. La primera forma se usa antes de palabras fuertes en lugar de «very»; la segunda funciona tanto con palabras fuertes como con palabras normales."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una expresión como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "hace que una historia suene más viva que una palabra normal acompañada de «very». Al hablar, normalmente se enfatiza la palabra fuerte."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas del vecindario intentan superarse contando historias sobre el tiempo.",
+        "userGoal": "Describe un clima extremo con palabras fuertes.",
+        "personaRole": "una persona vecina a la que le encantan las buenas historias"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo está describiendo un viaje de negocios difícil.",
+        "userGoal": "Describe las condiciones con palabras fuertes.",
+        "personaRole": "una persona del trabajo que acaba de volver de viaje"
+      },
+      "travel": {
+        "scenario": "La persona que guía el viaje explica qué condiciones pueden esperarse.",
+        "userGoal": "Reacciona y describe situaciones extremas que hayas vivido.",
+        "personaRole": "la persona que te prepara para el tiempo que hará"
+      },
+      "academic": {
+        "scenario": "La clase está sustituyendo palabras normales por palabras fuertes.",
+        "userGoal": "Describe algo extremo.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina pregunta por una experiencia extrema.",
+        "userGoal": "Descríbela con palabras fuertes.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «absolutely» intensifica adecuadamente la palabra fuerte «freezing».",
+        "Incorrecto: no es lo habitual, porque «freezing» ya contiene la idea de «very cold».",
+        "Incorrecto: «more» no es el intensificador adecuado en esta oración."
+      ],
+      "q3": [
+        "Correcto: «huge» expresa la idea de «very big» con una palabra fuerte.",
+        "Incorrecto: «tiny» expresa un tamaño extremadamente pequeño.",
+        "Incorrecto: «narrow» describe poca anchura, no un tamaño extremadamente grande."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

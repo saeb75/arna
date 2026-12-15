@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Más grande y mejor",
+    "theme": "Comparar dos apartamentos de alquiler",
+    "summary": "Aprendiste a comparar dos cosas con «-er» y «than». También aprendiste a expresar si la diferencia es grande o pequeña.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para comparar con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", añade «-er» a una palabra descriptiva corta y pon «than» delante del segundo elemento. En muchas palabras de una sílaba que terminan en consonante, vocal y consonante, duplica la consonante final, como en «bigger»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando la palabra termina en «-y», cambia la «y» por «-ier». El resto de la oración no cambia."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Pon «much», «a lot» o «a bit» antes del comparativo para indicar el tamaño de la diferencia, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". El comparativo de «good» es irregular: «better»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Has visto dos apartamentos y no puedes decidir cuál elegir.",
+        "userGoal": "Compara los dos apartamentos y di cuál es mejor.",
+        "personaRole": "una amistad que te ayuda a decidir"
+      },
+      "work": {
+        "scenario": "El equipo tiene que elegir una de dos plantas para mudarse.",
+        "userGoal": "Compara los dos espacios para el equipo.",
+        "personaRole": "una persona del equipo que examina dos oficinas"
+      },
+      "travel": {
+        "scenario": "Hay dos hoteles disponibles para las mismas fechas y en el mismo rango de precios.",
+        "userGoal": "Compara los dos hoteles y elige uno.",
+        "personaRole": "una persona de una agencia de viajes"
+      },
+      "academic": {
+        "scenario": "La clase está comparando pares de objetos y lugares cotidianos.",
+        "userGoal": "Compara dos cosas que conozcas bien.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden comparar dos lugares conocidos.",
+        "userGoal": "Compáralos con claridad y di cuál prefieres.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «heavy» termina en «-y», así que cambia a «heavier».",
+        "Incorrecto: con esta palabra el comparativo se forma cambiando la terminación, no con «more».",
+        "Incorrecto: la «y» cambia a «i» antes de añadir «-er»."
+      ],
+      "q3": [
+        "Correcto: «better» es el comparativo irregular de «good» y «much» indica una gran diferencia.",
+        "Incorrecto: «better» ya es comparativo; no se añade «more» delante.",
+        "Incorrecto: «good» tiene un comparativo irregular, «better»; no se dice «gooder»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

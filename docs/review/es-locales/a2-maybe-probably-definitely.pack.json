@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Quizá, probablemente o definitivamente",
+    "theme": "Responder sin comprometerte del todo",
+    "summary": "Aprendiste a expresar distintos grados de seguridad. Ahora puedes indicar desde una certeza total hasta que algo probablemente no suceda.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "es una respuesta sincera, no una negativa. Añade «yet» o explica el motivo para mostrar que decidirás más adelante:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "indica que algo es probable, pero no seguro. En negativo, «probably» va antes de «not»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Observa también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Definitely» y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "son las opciones más fuertes de esta lección. Normalmente van antes del verbo principal, después de «be» y después del primer auxiliar o modal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate también en su posición aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad necesita respuestas sobre varias invitaciones.",
+        "userGoal": "Responde a cada invitación con sinceridad.",
+        "personaRole": "una amistad que organiza tres eventos"
+      },
+      "work": {
+        "scenario": "Una persona de tu equipo necesita confirmaciones para una hoja de planificación.",
+        "userGoal": "Responde expresando con sinceridad tu grado de certeza.",
+        "personaRole": "alguien del equipo que solicita confirmaciones"
+      },
+      "travel": {
+        "scenario": "El grupo debe confirmar qué actividades quiere hacer.",
+        "userGoal": "Responde con distintos grados de certeza.",
+        "personaRole": "la persona que organiza la excursión"
+      },
+      "academic": {
+        "scenario": "La clase responde preguntas con distintos grados de certeza.",
+        "userGoal": "Responde con distintos grados de certeza.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pregunta por tus planes futuros.",
+        "userGoal": "Indica qué grado de certeza tienes sobre cada plan.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «definitely» ocupa la posición adecuada después del primer auxiliar.",
+        "Incorrecto: «definitely» está mal colocado y la negación final no corresponde.",
+        "Incorrecto: mezcla dos grados de certeza y coloca los elementos de forma poco natural."
+      ],
+      "q3": [
+        "Correcto: es la respuesta menos segura; indica que aún no lo sabes.",
+        "Incorrecto: expresa certeza total, no inseguridad.",
+        "Incorrecto: expresa una certeza muy alta, no que todavía no hayas decidido."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

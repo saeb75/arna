@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No bebo café",
+    "theme": "Explicar tus hábitos cuando te ofrecen algo",
+    "summary": "Aprendiste a decir lo que no haces con «don't» y «doesn't». También aprendiste a usar el verbo en su forma simple después de estas palabras.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con los sujetos «yo», «tú», «nosotros» y «ellos», usa «don't» seguido del verbo en su forma simple, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". «Don't» es la versión corta de «do not»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con los sujetos «él», «ella» y «eso», usa «doesn't», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Después de «doesn't», el verbo no lleva la terminación «-s»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás de visita en casa de alguien y te ofrecen comida y bebida.",
+        "userGoal": "Di con amabilidad qué no comes o no bebes.",
+        "personaRole": "la persona anfitriona que ofrece comida y bebida"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo está eligiendo un restaurante para el equipo.",
+        "userGoal": "Explica qué no comes y sugiere una alternativa.",
+        "personaRole": "alguien del trabajo que organiza un almuerzo de equipo"
+      },
+      "travel": {
+        "scenario": "Estás pidiendo comida en un restaurante con un menú limitado.",
+        "userGoal": "Explica qué no comes y pregunta qué opciones hay.",
+        "personaRole": "quien atiende en un restaurante pequeño"
+      },
+      "academic": {
+        "scenario": "La clase está hablando de hábitos que las personas no tienen.",
+        "userGoal": "Di tres cosas que no haces.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En un examen, te preguntan por las cosas que evitas.",
+        "userGoal": "Di lo que no haces usando «don't» y «doesn't».",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con «he» se usa «doesn't» y después va el verbo sin «-s».",
+        "Incorrecto: con «he» debes usar «doesn't», no «don't».",
+        "Incorrecto: después de «doesn't», el verbo no lleva «-s»."
+      ],
+      "q3": [
+        "Correcto: con «I» se usa «don't» seguido del verbo en su forma simple.",
+        "Incorrecto: para formar esta oración negativa necesitas «don't», no «no».",
+        "Incorrecto: con «I» se usa «don't», no «doesn't»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

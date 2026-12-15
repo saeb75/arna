@@ -1,0 +1,122 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Dar una opinión difícil",
+    "theme": "Decirle a alguien que su trabajo aún no es suficiente",
+    "summary": "Practicaste cómo dar una opinión sincera que describe la conducta y no el carácter. También aprendiste a pedir la versión de la otra persona y a proponer un siguiente paso en común.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «what I've observed is…» describes una conducta en lugar de juzgar a la persona. Una conducta se puede cambiar; un veredicto sobre el carácter no deja salida."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "invitas a la otra persona a dar su versión antes de que saques conclusiones. Preguntar después de la observación, pero antes de la conclusión, mantiene la conversación en las dos direcciones."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y en una versión más larga:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «I'd like us to agree on…» propones un siguiente paso compartido en lugar de dar una orden. La palabra «us» hace que el seguimiento sea conjunto y no impuesto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad que organiza los eventos de tu club sigue incumpliendo los plazos.",
+        "userGoal": "Dale una opinión sincera y constructiva.",
+        "personaRole": "una amistad que organiza los eventos de tu club"
+      },
+      "work": {
+        "scenario": "Alguien de tu equipo necesita una opinión honesta sobre su trabajo.",
+        "userGoal": "Describe la conducta y acuerda un paso.",
+        "personaRole": "integrante del equipo que diriges"
+      },
+      "travel": {
+        "scenario": "La persona con quien viajas ha llegado tarde todas las mañanas y ya perdieron dos excursiones.",
+        "userGoal": "Dale tu opinión sin tener autoridad sobre ella.",
+        "personaRole": "la persona con quien viajas"
+      },
+      "academic": {
+        "scenario": "La persona con quien estudias en tu grupo envió tarde los tres últimos borradores.",
+        "userGoal": "Describe la conducta, pide su versión y acuerda un paso.",
+        "personaRole": "la persona con quien trabajas en tu grupo de estudio"
+      },
+      "exam": {
+        "scenario": "Quien te examina hace el papel de la persona que recibe la opinión.",
+        "userGoal": "Da una opinión sincera y constructiva.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: una conducta se puede cambiar; un veredicto no deja salida.",
+        "Incorrecto: la razón no es que sea más cortés en todas las culturas, sino que una conducta se puede cambiar.",
+        "Incorrecto: la razón no es la sencillez gramatical, sino que una conducta se puede cambiar."
+      ],
+      "q3": [
+        "Correcto: «us» hace que el seguimiento sea conjunto y no impuesto.",
+        "Incorrecto: su efecto no es sonar más formal, sino compartir el siguiente paso.",
+        "Incorrecto: no transmite más urgencia; hace que el paso sea de ambas partes."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

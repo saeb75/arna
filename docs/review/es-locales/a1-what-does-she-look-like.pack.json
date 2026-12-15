@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué aspecto tiene?",
+    "theme": "Describir a alguien que esperas conocer",
+    "summary": "Aprendiste a describir el aspecto físico de una persona. También aprendiste a preguntar cómo es físicamente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para indicar la altura, la edad y el aspecto general, usa el verbo «be», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Observa estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para describir el pelo, los ojos o las gafas, usa «have» o «has», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". El color va antes del sustantivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para preguntar por el aspecto físico de una persona, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Es diferente de «What is she like?», que pregunta por la personalidad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tu prima llega y una amistad tuya irá a buscarla a la estación.",
+        "userGoal": "Describe a la persona para que tu amistad pueda encontrarla.",
+        "personaRole": "una amistad que va a buscar a tu prima"
+      },
+      "work": {
+        "scenario": "Una visita llegará a tu oficina y en recepción necesitan una descripción.",
+        "userGoal": "Describe a la persona que viene de visita.",
+        "personaRole": "personal de recepción que espera una visita"
+      },
+      "travel": {
+        "scenario": "Falta una persona de tu grupo turístico.",
+        "userGoal": "Dile a quien guía el grupo cómo es esa persona.",
+        "personaRole": "guía que busca a una persona del grupo"
+      },
+      "academic": {
+        "scenario": "La clase describe a las personas que aparecen en unas fotos.",
+        "userGoal": "Describe a una persona en detalle.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te piden que describas a alguien que conoces.",
+        "userGoal": "Describe claramente su aspecto físico.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: se usa «has» para describir los ojos.",
+        "Incorrecto: para hablar de los ojos se necesita «has», no «is».",
+        "Incorrecto: la frase mezcla estructuras y añade «are» de forma innecesaria."
+      ],
+      "q3": [
+        "Correcto: esta es la pregunta adecuada para saber cómo es alguien físicamente.",
+        "Incorrecto: esta pregunta habla de lo que le gusta, no de su aspecto.",
+        "Incorrecto: esta estructura no sirve para preguntar por el aspecto físico."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

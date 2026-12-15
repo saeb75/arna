@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mañana y la próxima semana",
+    "theme": "Acordar cuándo se harán las tareas",
+    "summary": "Aprendiste a decir cuándo ocurrirá algo con next, in y later this. También practicaste cómo fijar tareas en distintos momentos futuros.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En expresiones como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", «next» se usa con la semana, el mes o el año que viene. No pongas «in», «on» ni «at» delante de «next» ni de «tomorrow»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuenta hacia adelante desde ahora. Por ejemplo, «in» seguido de diez minutos indica un momento diez minutos después de ahora, no algo que sucede durante esos diez minutos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para señalar una parte posterior del periodo en el que estás ahora. La expresión del segundo ejemplo, que significa «al final del mes», también es útil para situar un acontecimiento futuro."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Compartes casa con otra persona y hay varias tareas pequeñas pendientes.",
+        "userGoal": "Di cuándo se hará cada tarea.",
+        "personaRole": "una amistad con una larga lista de tareas"
+      },
+      "work": {
+        "scenario": "El equipo tiene que poner fechas junto a una lista de tareas.",
+        "userGoal": "Di cuándo puedes hacer cada tarea.",
+        "personaRole": "una persona del equipo que organiza el trabajo"
+      },
+      "travel": {
+        "scenario": "El grupo está organizando las actividades para el resto de la semana.",
+        "userGoal": "Pregunta y di cuándo ocurrirán las actividades.",
+        "personaRole": "quien coordina el viaje"
+      },
+      "academic": {
+        "scenario": "La clase está completando una agenda para el próximo mes.",
+        "userGoal": "Di cuándo ocurrirán tres cosas de tu agenda.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por la semana que viene.",
+        "userGoal": "Di claramente cuándo ocurrirá cada cosa.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: next month señala el mes que viene sin preposición.",
+        "Incorrecto: aquí no se usa the antes de next month.",
+        "Incorrecto: no se pone in antes de next month."
+      ],
+      "q3": [
+        "Correcto: in más una duración cuenta hacia adelante desde ahora.",
+        "Incorrecto: ago sitúa el momento en el pasado, no en el futuro.",
+        "Incorrecto: last se refiere a un periodo pasado, no a un momento futuro."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ética y renuncias",
+    "theme": "Un caso difícil sin respuesta limpia",
+    "summary": "Practicaste cómo hablar de un dilema en el que todas las opciones tienen un costo. También aprendiste a decir quién lo paga y cómo valoras cada opción.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "descartas la opción sin costo antes de que alguien la proponga."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es honesta si después eliges; si quien debe decidir la usa para no decidir, es quedarse sin tomar partido."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "señalas que el costo no desaparece, sino que pasa a otra parte."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "A menos que el contexto ya lo deje claro, di quién lo paga; si no, la frase se convierte en una manera de restarle importancia al costo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "expresa cómo valoras realmente una opción: como el daño menor o como una ganancia neta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Hacer explícita tu valoración es lo que permite que otras personas la cuestionen en lugar de adivinarla."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te ha planteado un dilema sin buena respuesta.",
+        "userGoal": "Sopésalo y di cuál es el costo.",
+        "personaRole": "una amistad que plantea un dilema"
+      },
+      "work": {
+        "scenario": "Hay que tomar una decisión real entre dos opciones costosas.",
+        "userGoal": "Di de forma explícita cómo ordenas las opciones.",
+        "personaRole": "alguien del trabajo ante una decisión con renuncias reales"
+      },
+      "travel": {
+        "scenario": "En la conversación ha surgido un caso ético.",
+        "userGoal": "Sopésalo con honestidad.",
+        "personaRole": "una persona que viaja contigo y comenta un caso ético"
+      },
+      "academic": {
+        "scenario": "El seminario analiza decisiones que implican renuncias.",
+        "userGoal": "Ordena las opciones de forma explícita y di cuál es el costo.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te plantea un dilema.",
+        "userGoal": "Sopésalo y di quién paga el costo.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: es no tomar partido cuando se usa para evitar elegir.",
+        "Incorrecto: que el dilema sea auténtico no la convierte en una evasiva; lo importante es si después eliges.",
+        "Incorrecto: decirla al empezar la respuesta no es el problema; lo es usarla para no decidir."
+      ],
+      "q3": [
+        "Correcto: afirma que el costo pasa a otra parte en lugar de desaparecer.",
+        "Incorrecto: la frase dice justo lo contrario: alguien paga en cualquier caso.",
+        "Incorrecto: no dice que el costo sea siempre igual, sino que no desaparece."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

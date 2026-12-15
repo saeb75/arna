@@ -1,0 +1,143 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Dejar claro lo esencial",
+    "theme": "Una discusión en la que necesitas que se entienda una sola cosa",
+    "summary": "Practicaste cómo marcar el punto clave de un argumento para que no pase inadvertido. También viste que el énfasis pierde fuerza si se repite.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "anuncias que lo que sigue es tu postura, no un matiz. Pero si la repites mucho, puede sonar a la defensiva y perder fuerza."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "adviertes contra una mala interpretación que ya esperas. Es una expresión fuerte, así que encaja cuando hay un riesgo real de que te entiendan mal."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas un punto como el que hay que recordar. Como reclama el máximo peso, usarla una segunda vez en el mismo tramo le quita valor a la primera."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y en una versión más corta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha malinterpretado tu postura varias veces.",
+        "userGoal": "Haz que el punto clave no pueda pasar inadvertido.",
+        "personaRole": "una amistad que ya te ha malinterpretado antes"
+      },
+      "work": {
+        "scenario": "Una recomendación debe llegarle a alguien que solo la leerá por encima.",
+        "userGoal": "Marca el punto clave con énfasis.",
+        "personaRole": "integrante de la junta directiva que escucha una recomendación"
+      },
+      "travel": {
+        "scenario": "Hablas con alguien que va a difundir lo que digas.",
+        "userGoal": "Deja el punto clave sin ambigüedad.",
+        "personaRole": "periodista que probablemente te citará"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza el peso retórico.",
+        "userGoal": "Marca un punto clave con énfasis.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te invita a presentar un argumento sólido.",
+        "userGoal": "Marca el punto clave con claridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: anuncia que lo que sigue es la postura, no un matiz.",
+        "Incorrecto: «incidentally» presenta algo secundario, no el punto clave.",
+        "Incorrecto: «in passing» presenta algo dicho de paso, no el punto clave."
+      ],
+      "q2": [
+        "Correcto: es la expresión exacta, «make no mistake».",
+        "Incorrecto: la expresión lleva «mistake», no «mistaken».",
+        "Incorrecto: la expresión lleva «no», no «not»."
+      ],
+      "q3": [
+        "Correcto: el énfasis repetido pierde fuerza.",
+        "Incorrecto: repetirlas no es un error gramatical; el problema es que pierden fuerza.",
+        "Incorrecto: no hay ninguna regla que limite cuántas veces pueden abrir una oración; el problema es el efecto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

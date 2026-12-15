@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Vienes, ¿verdad?",
+    "theme": "Confirmar planes de manera informal",
+    "summary": "Aprendiste a añadir preguntas cortas al final de una afirmación. Sirven para confirmar información o acuerdos durante una conversación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una «question tag» es una pregunta breve al final de una oración, como «isn't it?». Sirve para comprobar información o pedir que alguien esté de acuerdo. Usa el mismo verbo auxiliar que la oración y un pronombre para el sujeto; después de una oración afirmativa, la pregunta es negativa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes verlo en estos casos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "después de una afirmación con «you are» para comprobar o confirmar algo. Como la afirmación es positiva, la pregunta corta es negativa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "confirmas o compruebas información. Usa «isn't it» después de una afirmación con «it is», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Usa «haven't we» después de «we have» más participio pasado, es decir, del presente perfecto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Lucy, que vive en tu edificio, para hablar de los planes del fin de semana.",
+        "userGoal": "Confirma con Lucy los planes que tienen para el fin de semana usando preguntas cortas al final de las afirmaciones.",
+        "personaRole": "persona que vive en tu edificio"
+      },
+      "work": {
+        "scenario": "David y tú hablan sobre la próxima reunión del equipo en la cocina de la oficina.",
+        "userGoal": "Confirma con David la hora y los detalles de la reunión usando preguntas cortas al final de las afirmaciones.",
+        "personaRole": "colega de trabajo"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción del hotel hablando con Sophie sobre la salida y la reserva del taxi.",
+        "userGoal": "Confirma los detalles de la salida y del taxi usando preguntas cortas al final de las afirmaciones.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Tom y tú salen de clase y hablan sobre la próxima reunión del grupo de estudio.",
+        "userGoal": "Confirma la hora y el lugar de la sesión de estudio usando preguntas cortas al final de las afirmaciones.",
+        "personaRole": "integrante del grupo de estudio"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral y la señora Green te pregunta por tu rutina diaria.",
+        "userGoal": "Usa preguntas cortas al final de las afirmaciones para confirmar información sobre tu rutina con quien te examina.",
+        "personaRole": "responsable del examen"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «aren't you» corresponde a una afirmación con «you are».",
+        "«Isn't it» se usa con una afirmación que contiene «it is», no «you are».",
+        "«Haven't we» se usa después de «we have» más participio pasado, no de «you are»."
+      ],
+      "q2": [
+        "«Haven't we» corresponde a «we have» más participio pasado, no a «it is».",
+        "«Aren't you» corresponde a una afirmación con «you are», no con «it is».",
+        "Correcto: «isn't it» corresponde a una afirmación con «it is»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

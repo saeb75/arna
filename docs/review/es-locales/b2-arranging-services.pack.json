@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Contratar y dar seguimiento a servicios",
+    "theme": "Llamar a un profesional para encargar un trabajo",
+    "summary": "Aprendiste a contratar un servicio y preguntar por la disponibilidad. También aprendiste a consultar el precio antes de aceptar el trabajo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La forma habitual de pedir que un profesional vaya a tu domicilio es"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Aquí «come out» significa desplazarse hasta donde está el cliente, no salir de un edificio:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes preguntar si hay alguien disponible:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para preguntar por la disponibilidad sin presionar. «Fit someone in» significa encontrar un hueco en una agenda llena:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes preguntar directamente cuándo podría ir alguien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Pregunta por el precio antes de aceptar el trabajo, no después, con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Añadir «roughly», que significa «aproximadamente», hace que la pregunta sea más fácil de responder:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Una «call-out charge» es la tarifa que se cobra solo por desplazarse hasta donde estás:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Llamas por un problema que tienes en casa.",
+        "userGoal": "Concierta la visita y pregunta por el precio.",
+        "personaRole": "quien atiende la llamada en una empresa de fontanería"
+      },
+      "work": {
+        "scenario": "Hay que contratar un trabajo para la oficina y solicitar un presupuesto.",
+        "userGoal": "Organiza la visita y pregunta por el precio.",
+        "personaRole": "una empresa contratista de mantenimiento"
+      },
+      "travel": {
+        "scenario": "Hay que reparar algo en el lugar donde te alojas.",
+        "userGoal": "Organiza la reparación y pregunta cuándo se realizará.",
+        "personaRole": "la persona responsable del mantenimiento del hotel"
+      },
+      "academic": {
+        "scenario": "En clase están representando llamadas para contratar servicios.",
+        "userGoal": "Concierta una visita y pregunta por el precio.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina representa el papel de un profesional de reparaciones.",
+        "userGoal": "Contrata el trabajo y haz las preguntas adecuadas.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: es una petición cortés para saber si alguien puede desplazarse hasta donde estás esta semana.",
+        "Incorrecto: esta oración afirma que la visita ya ocurrió; no sirve para solicitarla.",
+        "Incorrecto: esta oración informa de una visita prevista, pero no pregunta por la disponibilidad."
+      ],
+      "q3": [
+        "Correcto: pregunta por una estimación del precio antes de aceptar el trabajo.",
+        "Incorrecto: pregunta por el momento de la visita, no por el precio.",
+        "Incorrecto: pregunta qué persona irá, no cuánto costará el trabajo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

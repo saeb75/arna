@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo que haría de otra manera",
+    "theme": "Aconsejar a alguien que está por tomar la misma decisión",
+    "summary": "Practicaste cómo hablar de un error y de lo que harías de otra manera. También aprendiste a distinguir entre una intención suave y un plan firme.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "pones la lección al principio de la frase; la estructura completa empieza con «what I'd change is». Así suenas como alguien que ha reflexionado, no como alguien que se defiende."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "suavizas una intención: dices lo que harías si volvieras a estar en esa situación. Para un plan firme, usa «next time I'll» con el verbo en su forma base."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y el plan firme:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cierras la reflexión con firmeza; la frase completa termina en «again». Esa palabra es la que indica que hablas de repetirlo, no del hecho original."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades se dan cuenta de que cometieron errores parecidos.",
+        "userGoal": "Di qué cambiarías.",
+        "personaRole": "una amistad que cometió el mismo error"
+      },
+      "work": {
+        "scenario": "Una conversación de mentoría después de que algo salió mal.",
+        "userGoal": "Explica la lección y el plan.",
+        "personaRole": "la persona que te orienta en el trabajo"
+      },
+      "travel": {
+        "scenario": "Alguien que conociste cometió un error de viaje que le costó caro.",
+        "userGoal": "Comparte tu propia lección.",
+        "personaRole": "una persona de viaje que perdió dinero"
+      },
+      "academic": {
+        "scenario": "La clase reflexiona sobre errores y lecciones.",
+        "userGoal": "Di qué harías de otra manera.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por lo que has aprendido de la experiencia.",
+        "userGoal": "Explica el cambio y el plan.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «what I'd change is» presenta la lección que sacaste.",
+        "Incorrecto: cuenta un cambio que ya hiciste, no una lección.",
+        "Incorrecto: describe un cambio en general, no lo que tú aprendiste."
+      ],
+      "q3": [
+        "Correcto: «I'd never do that again» cierra la reflexión con firmeza.",
+        "Incorrecto: solo cuenta un hecho pasado; no cierra la reflexión.",
+        "Incorrecto: «might» deja la puerta abierta, no cierra con firmeza."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

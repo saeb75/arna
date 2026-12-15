@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Retirarse sin acuerdo",
+    "theme": "Cerrar una negociación que no se puede cerrar",
+    "summary": "Practicaste cómo terminar sin acuerdo y conservar intacta la relación. Aprendiste a rechazar el trato y no a la persona, y a dejar la puerta abierta solo si lo dices en serio.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con una frase como esta rechazas el trato, no a la persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Al situar el fracaso en la distancia entre las posturas, reduces la culpa directa y mantienes la atención en las posturas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En un intercambio de verdad cordial,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "puede marcar que la negativa no es personal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Después de un conflicto real puede sonar poco sincera o pasivo-agresiva, así que encaja en un desacuerdo limpio."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "mantienes abierta la relación para un futuro en el que las condiciones sean otras:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Solo vale la pena decirlo si lo dices en serio; una versión vacía se recuerda cuando llamas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te ofrecen unas condiciones que debes rechazar.",
+        "userGoal": "Recházalas con limpieza.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una negociación ha fracasado por el precio.",
+        "userGoal": "Retírate sin culpar a nadie.",
+        "personaRole": "tu contraparte en una negociación fallida"
+      },
+      "travel": {
+        "scenario": "No puedes pagar el precio que te piden.",
+        "userGoal": "Rechaza la oferta y deja la puerta abierta.",
+        "personaRole": "una persona que vende y cuyo precio no vas a pagar"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las negociaciones fallidas.",
+        "userGoal": "Rechaza sin culpar.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Vas a rechazar la propuesta de una amistad.",
+        "userGoal": "Recházala con limpieza y conserva la amistad.",
+        "personaRole": "una amistad cuya propuesta vas a rechazar"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: una versión vacía se recuerda cuando vuelves a llamar.",
+        "Incorrecto: no pasa inadvertida como una simple formalidad; la otra persona la recuerda.",
+        "Incorrecto: lo que ocurre no es que endurezca la negativa, sino que se recuerda cuando llamas."
+      ],
+      "q3": [
+        "Correcto: rechaza el trato, no a la persona.",
+        "Incorrecto: la frase no rechaza la relación; apunta solo al trato.",
+        "Incorrecto: no pone en duda la capacidad de la otra parte; sitúa el problema en la distancia entre las posturas."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

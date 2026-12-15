@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Tras terminar, se marchó",
+    "theme": "Narrar una secuencia con concisión",
+    "summary": "Aprendiste a comenzar una oración con «having» y un participio pasado. Esta estructura presenta una acción terminada antes de la acción principal.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "indica que la primera acción ya había terminado antes de la segunda. El sujeto implícito del participio debe coincidir con el de la oración principal; de lo contrario, la construcción queda mal conectada. En estos ejemplos, el sujeto es el mismo en las dos partes:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión fija"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa «a pesar de lo que acabo de decir». Sirve para enlazar dos afirmaciones que contrastan, no para indicar tiempo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "es propia del inglés escrito y del habla cuidada:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". En una conversación cotidiana, suele expresarse la misma idea de una manera más sencilla, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere conocer toda la secuencia de acontecimientos de un día ajetreado.",
+        "userGoal": "Describe la secuencia de forma concisa.",
+        "personaRole": "Una amistad que pregunta por tu día"
+      },
+      "work": {
+        "scenario": "Una actualización escrita es demasiado larga y repetitiva.",
+        "userGoal": "Condensa la secuencia en menos oraciones.",
+        "personaRole": "Una persona del equipo que lee tu resumen"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan comparan sus días llenos de actividades.",
+        "userGoal": "Describe tu secuencia de forma concisa.",
+        "personaRole": "Una persona que compara itinerarios contigo"
+      },
+      "academic": {
+        "scenario": "En clase están uniendo pares de oraciones.",
+        "userGoal": "Une dos acciones en una sola oración.",
+        "personaRole": "Tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te piden un relato conciso.",
+        "userGoal": "Une acciones con «having».",
+        "personaRole": "La persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Es correcta porque «having» va seguido del participio pasado «finished».",
+        "Es incorrecta porque después de «having» se necesita «finished», no «finish».",
+        "Es incorrecta porque la estructura debe comenzar con «having», no con «have»."
+      ],
+      "q3": [
+        "Es correcta porque «Having said that» es la expresión fija que introduce una afirmación contrastante.",
+        "Es incorrecta porque «Having arrived» presenta una acción anterior, pero no significa «a pesar de lo que acabo de decir».",
+        "Es incorrecta porque «Having eaten» presenta una acción anterior, pero no funciona como enlace entre afirmaciones contrastantes."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

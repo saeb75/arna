@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Fuentes y cautela",
+    "theme": "Transmitir información que no puedes verificar",
+    "summary": "Aprendiste a atribuir una información a su fuente sin responder tú por ella. También viste cómo presentar algo que se acaba de saber.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras la fuente; en el uso estándar no va seguida de «me». Para tu propia opinión di «in my opinion», no «according to me». Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con una persona como fuente:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "atribuyes una afirmación a personas a las que no se nombra. Es una convención de las noticias, así que en una conversación cotidiana suena formal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "seguida de «that» introduce una información que se acaba de conocer. La presenta como recién descubierta o recién hecha pública:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Circula una noticia local y ni tú ni la otra persona saben si es cierta.",
+        "userGoal": "Atribuye lo que has oído a su fuente.",
+        "personaRole": "alguien del vecindario que oyó algo"
+      },
+      "work": {
+        "scenario": "Un comunicado interno no debe afirmar más de lo que se sabe.",
+        "userGoal": "Atribuye las afirmaciones con cuidado.",
+        "personaRole": "alguien del trabajo que prepara un comunicado"
+      },
+      "travel": {
+        "scenario": "Varias personas que viajan comparten noticias sin confirmar sobre una huelga.",
+        "userGoal": "Atribuye lo que has oído a su fuente.",
+        "personaRole": "otra persona que viaja y repite noticias locales"
+      },
+      "academic": {
+        "scenario": "La clase está transmitiendo noticias con cuidado.",
+        "userGoal": "Atribuye la afirmación con claridad.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por una noticia.",
+        "userGoal": "Atribuye la información y exprésala con la cautela adecuada.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «According to» nombra a otra persona como fuente.",
+        "Incorrecto: en el uso estándar, «according to» no va seguida de «me»; para tu opinión se dice «in my opinion».",
+        "Incorrecto: falta «to» después de «according»."
+      ],
+      "q3": [
+        "Correcto: «It has emerged that» introduce una información que se acaba de conocer.",
+        "Incorrecto: habla de algo que ocurre siempre, no de algo recién conocido.",
+        "Incorrecto: habla de cómo eran las cosas antes, no de algo recién conocido."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

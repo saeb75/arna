@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Reírte de ti",
+    "theme": "Admitir una debilidad con ligereza",
+    "summary": "Aprendiste a hacer de ti el motivo de la broma sin que parezca que buscas que te tranquilicen. También viste los límites: qué pasa si exageras o si la otra persona necesita una explicación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "funciona con algo pequeño y comprobable, donde nadie necesita tranquilizarte. Dicha sobre algo central para tu competencia, invita a que te tranquilicen en vez de a reír. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "afirmas que hay un patrón, y así el fallo suena familiar en lugar de grave. Si abusas de ella, empieza a describir a alguien de verdad poco fiable, y eso ya no es una broma. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "evitas dar explicaciones, y eso mantiene ligero un fallo pequeño. Pero cierra el tema, así que no ayuda cuando la otra persona de verdad necesita saber la razón. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te preguntan por una debilidad.",
+        "userGoal": "Ríete de ti sin buscar que te tranquilicen.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo cubrió un pequeño error tuyo.",
+        "userGoal": "Mantén un tono ligero sin dar una imagen poco fiable.",
+        "personaRole": "alguien del trabajo que cubrió tu error"
+      },
+      "travel": {
+        "scenario": "Subiste al tren equivocado y tuviste que volver.",
+        "userGoal": "Haz de ti el motivo de la broma.",
+        "personaRole": "otra persona que viaja y notó tu error"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el humor a costa propia.",
+        "userGoal": "Mantén la broma pequeña.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Llegaste tarde y al lugar equivocado.",
+        "userGoal": "Ríete de ti sin buscar que te tranquilicen.",
+        "personaRole": "una amistad que te espera"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: usada en exceso, empieza a describir a alguien de verdad poco fiable.",
+        "Incorrecto: el exceso no transmite modestia; describe a alguien poco fiable.",
+        "Incorrecto: usada en exceso deja de tener gracia y describe a alguien poco fiable."
+      ],
+      "q3": [
+        "Correcto: la frase cierra el tema, y eso no ayuda cuando la otra persona necesita la razón.",
+        "Incorrecto: con un fallo pequeño es justo cuando funciona, porque lo mantiene ligero.",
+        "Incorrecto: su posición en la frase no importa; el problema aparece cuando la otra persona necesita la razón."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

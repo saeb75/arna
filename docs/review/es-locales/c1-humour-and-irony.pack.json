@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Humor e ironía",
+    "theme": "Un intercambio ligero donde el tono lleva el significado",
+    "summary": "Aprendiste a indicar que hablas con ironía. También aprendiste a notar cuándo esa señal puede pasar inadvertida.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Esta frase dice lo contrario de lo que dicen sus palabras, y eso lo transmite el tono:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otra del mismo estilo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Por escrito el tono no está, así que ahí la ironía necesita una marca más clara."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es irónica cuando lo que llega claramente no es bienvenido:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "La ironía la pone la situación, así que solo funciona cuando la situación es evidente."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras una presión evidente justo al negarla:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Y ten presente esto: si hay que explicar la ironía, es que en ese contexto no logró comunicar."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te comunican algo poco agradable.",
+        "userGoal": "Reacciona con ironía y de forma adecuada.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una reunión salió mal y sales de ella junto a alguien del trabajo.",
+        "userGoal": "Reacciona con ironía, pero con discreción.",
+        "personaRole": "alguien del trabajo tras una mala reunión"
+      },
+      "travel": {
+        "scenario": "Acaban de anunciar un tercer retraso.",
+        "userGoal": "Reacciona con ironía.",
+        "personaRole": "alguien que viaja contigo tras un retraso"
+      },
+      "academic": {
+        "scenario": "En un seminario sobre la ironía, te plantean situaciones para que reacciones.",
+        "userGoal": "Marca la ironía con claridad.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Se ha acumulado una serie de pequeños desastres.",
+        "userGoal": "Reacciona con ironía.",
+        "personaRole": "una amistad que tiene un mal día"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: por escrito falta el tono, que es lo que transmite la ironía.",
+        "Incorrecto: la gramática no cambia por escribir la frase.",
+        "Incorrecto: sí se puede escribir; lo que falta es el tono."
+      ],
+      "q3": [
+        "Correcto: si hay que explicarla, la ironía no logró comunicar en ese contexto.",
+        "Incorrecto: explicar la ironía no la hace más graciosa; muestra que falló.",
+        "Incorrecto: explicarla no la vuelve más formal."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

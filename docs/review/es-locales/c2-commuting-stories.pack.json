@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Historias del trayecto diario",
+    "theme": "Hacer que el trayecto de cada día suene a aventura",
+    "summary": "Practicaste cómo convertir una experiencia cotidiana en una historia que vale la pena escuchar. Viste qué aportan las imágenes hechas y qué detalle puede sostener un relato corriente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "es una imagen hecha: se entiende al instante y no sorprende en absoluto. Funciona como atajo junto a un detalle concreto, y sola resulta plana. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas el momento en que la rutina se rompió, una de las cosas que pueden sostener una historia corriente. También puede sostenerla una observación aguda o un detalle de un personaje, pero algo tiene que hacerlo. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "habla de una hora poco razonable, y así consigue compasión a bajo costo. Esa compasión fácil está bien en una charla ligera, pero cansa si es toda la historia. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas que viajan cada día al trabajo comparan sus mañanas.",
+        "userGoal": "Haz que valga la pena escuchar lo cotidiano.",
+        "personaRole": "una amistad que también hace un trayecto diario"
+      },
+      "work": {
+        "scenario": "Tú y otra persona llegan tarde al trabajo por el mismo motivo.",
+        "userGoal": "Cuéntalo bien.",
+        "personaRole": "alguien del trabajo que llega al mismo tiempo que tú"
+      },
+      "travel": {
+        "scenario": "Una conversación ha derivado hacia las rutinas diarias.",
+        "userGoal": "Dale relieve a lo cotidiano.",
+        "personaRole": "alguien que viaja contigo y compara ciudades"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo se vuelve interesante un material cotidiano.",
+        "userGoal": "Elige el detalle que sostiene la historia.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por tu rutina.",
+        "userGoal": "Haz que valga la pena escucharla.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: al hablar de una hora poco razonable, la expresión busca compasión a bajo costo.",
+        "Incorrecto: no da una hora exacta; solo indica que era exageradamente temprano.",
+        "Incorrecto: no invita a cambiar de tema, sino a que te compadezcan."
+      ],
+      "q3": [
+        "Correcto: una imagen hecha se entiende al instante, pero no sorprende.",
+        "Incorrecto: precisamente por ser tan conocida, sola no resulta viva ni memorable.",
+        "Incorrecto: no confunde; al contrario, se entiende de inmediato."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

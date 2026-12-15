@@ -1,0 +1,155 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo que no sabían",
+    "theme": "Contar una historia cuyo final cambia el sentido del principio",
+    "summary": "Aprendiste a abrir una historia con una inversión que anticipa lo que viene. También viste otras dos formas de revelar lo que los personajes no saben.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "le cuentas a quien te escucha algo que los personajes no saben:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Así se crea ironía dramática: quien escucha va ahora por delante de la historia."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cumple la misma función en un registro más literario:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "La variante «unbeknownst» es una forma aceptada de la misma palabra."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «was» retrasa la revelación hasta el final:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Como es una oración con «what», no necesita inversión."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden el comienzo de una historia.",
+        "userGoal": "Crea ironía dramática.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "En una reunión de retrospectiva se describe lo que nadie sabía en su momento.",
+        "userGoal": "Señala lo que estaba oculto.",
+        "personaRole": "alguien del trabajo en una retrospectiva"
+      },
+      "travel": {
+        "scenario": "Varias personas que viajan cuentan historias durante una larga velada.",
+        "userGoal": "Empieza con ironía dramática.",
+        "personaRole": "alguien que viaja contigo y cuenta historias"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la técnica narrativa.",
+        "userGoal": "Empieza con ironía dramática.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "A una amistad le gustan las historias que van creciendo poco a poco.",
+        "userGoal": "Empieza con ironía dramática.",
+        "personaRole": "una amistad que disfruta cuando la intriga va creciendo"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la expresión crea ironía dramática, porque quien escucha va por delante de la historia.",
+        "Incorrecto: la expresión no crea un cambio de tiempo verbal.",
+        "Incorrecto: lo que crea no es un registro formal, sino ironía dramática."
+      ],
+      "q2": [
+        "Correcto: la forma es «unbeknown» seguida de «to».",
+        "Incorrecto: la expresión lleva «to», no «for».",
+        "Incorrecto: «unbeknowing» no es la forma de esta expresión; la palabra es «unbeknown»."
+      ],
+      "q3": [
+        "Correcto: es una oración con «what», así que no necesita inversión.",
+        "Incorrecto: esta frase sí lleva inversión, con «did» delante del sujeto.",
+        "Incorrecto: esta frase sí lleva inversión, con «had» delante del sujeto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -132,13 +132,23 @@ export function templateGreeting(opts: {
    * vurgulanır, ses İngilizce okur. Yoksa çekirdeğin konu tarifine düşülür.
    */
   lessonTitle?: string;
+  /**
+   * DERSİN GİRİŞ CÜMLESİ (dil paketi `intro`, ana dilde tam cümle). Varsa ve chrome
+   * `greetingIntro` taşıyorsa selamlama dersin ADINI söylemez, bugün ne yapılacağını söyler
+   * (15 Ara 2026, kullanıcı kararı — 4 Kas kararını selamlamada değiştirir; ders kartı ve
+   * ders yolu İngilizce adı göstermeye devam eder). Yalnız native modda: İngilizce modda paket yok.
+   */
+  intro?: string;
 }): RichText {
   const isNative = opts.tutorLanguage === "native" && opts.chrome.language !== "en";
   const cb = (opts.callback ?? "").trim();
   const title = opts.lessonTitle?.trim() || opts.topic;
-  const runs = interpolateRuns(opts.chrome.script.greeting, {
+  const intro = opts.intro?.trim();
+  const withIntro = isNative && intro && opts.chrome.script.greetingIntro;
+  const runs = interpolateRuns(withIntro ? opts.chrome.script.greetingIntro! : opts.chrome.script.greeting, {
     name: speakableName(opts.displayName, opts.chrome.language),
     topic: [{ lang: "en", text: title, emphasis: true }],
+    intro: intro ?? "",
     callback: cb ? `${cb} ` : "",
   });
   return retag(runs, isNative ? "l1" : "en");
@@ -159,8 +169,10 @@ export interface RenderScriptOptions {
   tutorName?: string;
   userId: string;
   sessionId: string;
-  /** Dersin İngilizce adı (katalog `title`) — selamlamada okunur */
+  /** Dersin İngilizce adı (katalog `title`) — `intro` yokken selamlamada okunur */
   lessonTitle?: string;
+  /** Dil paketinin giriş cümlesi — varsa selamlamada ders adının yerini alır */
+  intro?: string;
 }
 
 /**
@@ -213,6 +225,7 @@ async function buildSessionScript(opts: RenderScriptOptions): Promise<SessionScr
                 tutorLanguage: opts.tutorLanguage,
                 topic: opts.core.topic,
                 lessonTitle: opts.lessonTitle,
+                intro: opts.intro,
                 displayName: opts.displayName,
               })
             : template(c.askQuestions);
@@ -283,6 +296,7 @@ async function buildSessionScript(opts: RenderScriptOptions): Promise<SessionScr
         tutorLanguage: opts.tutorLanguage,
         topic: opts.core.topic,
         lessonTitle: opts.lessonTitle,
+        intro: opts.intro,
         displayName: opts.displayName,
         callback,
       });

@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La historia detrás del titular",
+    "theme": "Dos personas que leen la misma noticia de forma distinta",
+    "summary": "Practicaste cómo separar los hechos comprobados de las afirmaciones en una noticia. También aprendiste a expresar dudas y a preguntar por la fuente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "separas los hechos comprobados de la forma en que se presentan; la frase empieza con «what's actually happened is». Aquí «actually» corrige una impresión, no expresa sorpresa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Esta expresión te permite mostrar duda sin llamar a nadie mentiroso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es una expresión fija y normalmente se acorta a «a pinch of salt»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con la pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "pones en duda la fuente, no la afirmación. Preguntar por la fuente suele ser más útil que discutir el contenido."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad repite un titular dramático como si fuera un hecho.",
+        "userGoal": "Separa los hechos de la forma en que se presentan.",
+        "personaRole": "una amistad que se cree el titular"
+      },
+      "work": {
+        "scenario": "Un resumen no debe repetir afirmaciones sin verificar.",
+        "userGoal": "Decide qué se puede afirmar.",
+        "personaRole": "alguien del trabajo que prepara un resumen"
+      },
+      "travel": {
+        "scenario": "Una noticia local se está compartiendo mucho.",
+        "userGoal": "Valora hasta qué punto es fiable.",
+        "personaRole": "una persona que viaja contigo y lee las noticias locales"
+      },
+      "academic": {
+        "scenario": "La clase comenta cómo leer las noticias con sentido crítico.",
+        "userGoal": "Separa los hechos de las afirmaciones.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por la fiabilidad de los medios.",
+        "userGoal": "Comenta una noticia con sentido crítico.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «a pinch of salt» expresa duda sin llamar a nadie mentiroso.",
+        "Incorrecto: decir que es una mentira total es una acusación directa, no una duda cortés.",
+        "Incorrecto: acusa a las personas de mentir en lugar de expresar duda."
+      ],
+      "q3": [
+        "Correcto: pregunta quién da la noticia, es decir, por la fuente.",
+        "Incorrecto: pregunta por el momento, no por la fuente.",
+        "Incorrecto: pregunta por el lugar, no por la fuente."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

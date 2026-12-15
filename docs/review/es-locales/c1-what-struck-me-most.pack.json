@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo que más me llamó la atención",
+    "theme": "Contar una experiencia que te marcó",
+    "summary": "Aprendiste a empezar por tu reacción en lugar de por los hechos. También viste tres maneras de hacerlo, de la más marcada a la más neutra.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", cuentas una impresión, no dictas un veredicto. Así invitas a que estén de acuerdo contigo con más facilidad que con un juicio tajante:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O con más énfasis:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "destacas el detalle que más se notó, sin calificarlo de bueno ni de malo. Funciona bien cuando no quieres resumirlo todo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y en versión más personal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "De las tres,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "es la más neutra. Cuenta lo que observaste sin afirmar que esa observación sea importante:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Fuiste a un evento al que una amistad no pudo ir.",
+        "userGoal": "Cuéntaselo a través de tus reacciones.",
+        "personaRole": "una amistad que se perdió el evento"
+      },
+      "work": {
+        "scenario": "Tú y alguien del trabajo asistieron al mismo congreso.",
+        "userGoal": "Empieza por tus impresiones.",
+        "personaRole": "alguien del trabajo después de un congreso"
+      },
+      "travel": {
+        "scenario": "Tú y otra persona que viaja visitaron el mismo lugar.",
+        "userGoal": "Cuenta lo que notaste.",
+        "personaRole": "alguien que viaja contigo tras una visita compartida"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo se presenta una observación.",
+        "userGoal": "Empieza por la reacción y no por el hecho.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por un acontecimiento memorable.",
+        "userGoal": "Empieza por tu reacción.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «what I noticed was» solo cuenta lo observado, sin afirmar que sea importante.",
+        "Incorrecto: «what struck me» transmite una impresión más marcada; no es la más neutra.",
+        "Incorrecto: «extraordinary» es un juicio tajante, no una observación neutra."
+      ],
+      "q3": [
+        "Correcto: una reacción invita al acuerdo con más facilidad que un veredicto.",
+        "Incorrecto: no es una exigencia gramatical de ningún nivel.",
+        "Incorrecto: la razón no es acortar la frase, sino facilitar el acuerdo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

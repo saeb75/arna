@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Ya has terminado?",
+    "theme": "Comprobar qué está hecho y qué sigue pendiente",
+    "summary": "Aprendiste a elegir entre el presente perfecto y el pasado simple según el período de tiempo. Practicaste «have you finished», «I did that» y «not yet» en situaciones reales.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ": usa el presente perfecto para acciones dentro de un período que todavía no ha terminado, como hoy, esta semana o este año:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "No lo uses con un momento pasado ya terminado, como ayer o la semana pasada."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ": usa el pasado simple cuando la acción pertenece a un período ya terminado, como ayer, la semana pasada o 2010. Si añades ese momento concreto a tu respuesta, emplea el pasado simple:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Observa el mismo uso aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ": usa «not yet» con el presente perfecto para indicar que algo sigue sin terminar en el período actual:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En preguntas y oraciones negativas, «yet» va al final, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en la cocina con la persona con quien compartes casa, hablando de las tareas domésticas de hoy.",
+        "userGoal": "Explica qué tareas domésticas has terminado y cuáles todavía no has hecho.",
+        "personaRole": "persona con quien compartes casa"
+      },
+      "work": {
+        "scenario": "Estás en tu escritorio y la persona que dirige tu equipo quiere saber cómo van tus tareas de esta semana.",
+        "userGoal": "Informa qué tareas de trabajo has terminado y cuáles siguen pendientes.",
+        "personaRole": "responsable del equipo"
+      },
+      "travel": {
+        "scenario": "Estás registrándote en la recepción de un hotel y el personal está revisando tus documentos.",
+        "userGoal": "Di qué pasos del registro has completado y cuáles todavía no has hecho.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Estás en un seminario y la persona que lo imparte comprueba si todo el grupo ha hecho la tarea.",
+        "userGoal": "Explica qué trabajos has terminado y cuáles todavía no están hechos.",
+        "personaRole": "responsable del seminario"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y la persona examinadora te pregunta por tus actividades recientes.",
+        "userGoal": "Responde preguntas sobre las tareas que has terminado y las que todavía no has hecho.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «in 2015» indica un período terminado, así que corresponde el pasado simple.",
+        "Incorrecto: el presente perfecto no se usa con un tiempo pasado terminado como «in 2015».",
+        "Incorrecto: «in 2015» exige el pasado simple, no el presente perfecto."
+      ],
+      "q3": [
+        "Incorrecto: esta respuesta dice que la acción se realizó, no que sigue pendiente.",
+        "Correcto: «Not yet» indica que la tarea todavía no está terminada.",
+        "Incorrecto: esta respuesta afirma que la acción se realizó ayer, mientras que se necesita indicar que sigue pendiente."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

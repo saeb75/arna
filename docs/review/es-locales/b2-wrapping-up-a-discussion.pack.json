@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cerrar una conversación",
+    "theme": "Poner fin a una conversación larga",
+    "summary": "Practicaste cómo resumir lo que se dijo en una conversación. También aprendiste a cerrarla con claridad y sin forzar el acuerdo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando dices"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "avisas de que vas a condensar lo dicho, no a añadir nada. Si después metes ideas nuevas, confundes a quien te escucha. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las preguntas que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "invitan a la otra persona a ayudarte a cerrar. Como es una pregunta, le pasas el turno en vez de terminar por tu cuenta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes preguntar por algo concreto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cierras sin obligar a nadie a estar de acuerdo. Si añades «for now», suena todavía más suave y el tema queda abierto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes plantearlo como pregunta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una conversación larga ya ha dado todo lo que podía dar.",
+        "userGoal": "Resume lo que se dijo y cierra la conversación.",
+        "personaRole": "una amistad después de una larga conversación"
+      },
+      "work": {
+        "scenario": "Una reunión tiene que terminar sin que se haya tomado una decisión.",
+        "userGoal": "Resume lo que se dijo y cierra la reunión.",
+        "personaRole": "alguien del trabajo que dirige la reunión"
+      },
+      "travel": {
+        "scenario": "Un debate ha sido agradable, pero tiene que terminar.",
+        "userGoal": "Resume lo que se dijo y cierra con calidez.",
+        "personaRole": "alguien que conociste en un debate"
+      },
+      "academic": {
+        "scenario": "La clase está terminando un debate largo.",
+        "userGoal": "Resume lo que se dijo y cierra el debate.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen llega el momento de terminar una discusión larga.",
+        "userGoal": "Resume lo que se dijo y cierra con claridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «to sum up» avisa de que vas a condensar lo que ya se dijo.",
+        "Incorrecto: «in addition» anuncia una idea nueva, no un resumen.",
+        "Incorrecto: «furthermore» añade otro punto en lugar de resumir."
+      ],
+      "q3": [
+        "Correcto: cierra la conversación sin forzar el acuerdo, y «for now» deja el tema abierto.",
+        "Incorrecto: da por hecho que la otra persona está de acuerdo contigo, así que fuerza el acuerdo.",
+        "Incorrecto: presenta el asunto como totalmente resuelto y no deja espacio a la otra persona."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

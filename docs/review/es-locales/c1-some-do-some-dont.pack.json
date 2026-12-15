@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Unos sí, otros no",
+    "theme": "Mostrar acuerdo y desacuerdo con pocas palabras",
+    "summary": "Aprendiste a sustituir una idea completa con «do», «so» y «neither». Así puedes responder sin repetir lo que ya se dijo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La palabra «do» puede ocupar el lugar de todo un grupo verbal, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ": unas personas viajan y otras no. El auxiliar lleva el significado y lo demás se omite."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí pasa lo mismo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "muestras acuerdo con una afirmación positiva e inviertes el orden; «neither do I» hace lo mismo con una negativa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "El auxiliar coincide con el de la primera frase: si alguien dice «I enjoyed it», respondes «So did I»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de una afirmación negativa, usa «neither» o «nor» con inversión, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En el habla informal, el equivalente es «me neither»."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad hace una serie rápida de afirmaciones.",
+        "userGoal": "Responde a cada una con pocas palabras.",
+        "personaRole": "una amistad que hace una serie de afirmaciones"
+      },
+      "work": {
+        "scenario": "Varias personas del trabajo comparan su manera de trabajar.",
+        "userGoal": "Responde usando la sustitución.",
+        "personaRole": "alguien del trabajo que compara hábitos"
+      },
+      "travel": {
+        "scenario": "Una conversación muy ágil durante una cena.",
+        "userGoal": "Responde con pocas palabras.",
+        "personaRole": "otra persona invitada a la cena"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo responder con economía de palabras.",
+        "userGoal": "Responde sin repetir.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te hacen varias afirmaciones.",
+        "userGoal": "Responde con pocas palabras.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: tras «neither», el auxiliar «had» va antes del sujeto.",
+        "Incorrecto: falta la inversión; el auxiliar «had» debe ir antes del sujeto.",
+        "Incorrecto: sobran auxiliares; basta con «had» antes del sujeto, sin «did»."
+      ],
+      "q3": [
+        "Correcto: «do» ocupa el lugar de todo un grupo verbal que ya se dijo.",
+        "Incorrecto: «do» no sustituye al sujeto, sino al grupo verbal.",
+        "Incorrecto: «do» no sustituye al tiempo verbal, sino a todo el grupo verbal ya dicho."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

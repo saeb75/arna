@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Anunciar el recorrido de tu respuesta",
+    "theme": "Exponer el plan de una respuesta antes de darla",
+    "summary": "Aprendiste a trazar el mapa de una respuesta larga para que quien escucha pueda seguirla. También viste que anunciar el orden te compromete a respetarlo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras la primera parte, y así quien escucha sabe qué esperar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Además, anunciar el orden te compromete en público, de modo que cambiarlo a mitad de camino se nota."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras la parte siguiente antes de llegar a ella."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Anunciar las partes por adelantado es lo que distingue un mapa de una simple lista."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas la última parte, así quien escucha sabe que se acerca el final."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Decir «finally» y después añadir otra parte te cuesta la confianza de quien escucha."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te ha preguntado algo que tiene varias partes.",
+        "userGoal": "Traza el mapa de la respuesta antes de darla.",
+        "personaRole": "una amistad que hace una pregunta complicada"
+      },
+      "work": {
+        "scenario": "Hay que poder seguir una sesión informativa sin tomar notas.",
+        "userGoal": "Anuncia las partes de tu exposición.",
+        "personaRole": "alguien del trabajo en una sesión informativa"
+      },
+      "travel": {
+        "scenario": "Guías un recorrido a pie por tu ciudad.",
+        "userGoal": "Explica con claridad el plan del recorrido.",
+        "personaRole": "turista en tu recorrido a pie"
+      },
+      "academic": {
+        "scenario": "En la tutoría te piden presentar el plan de tu ensayo.",
+        "userGoal": "Anuncia las partes y márcalas al llegar a cada una.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te hacen una pregunta amplia.",
+        "userGoal": "Traza el mapa de la respuesta por adelantado.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: anunciar el orden te compromete en público, y por eso un cambio a mitad de camino se nota.",
+        "Incorrecto: anunciar el orden no acorta la respuesta; te compromete en público.",
+        "Incorrecto: los ejemplos siguen haciendo falta; lo que ocurre es que te comprometes en público."
+      ],
+      "q3": [
+        "Correcto: decir «finally» y añadir después otra parte te cuesta la confianza de quien escucha.",
+        "Incorrecto: trazar el mapa por adelantado ayuda a quien escucha; no le hace perder confianza.",
+        "Incorrecto: marcar la última parte ayuda a quien escucha a saber que se acerca el final."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

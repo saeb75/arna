@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Por mucho que quisiera",
+    "theme": "Rechazar algo que de verdad querías",
+    "summary": "Aprendiste a conceder primero y a rechazar después con amabilidad. También viste que la negativa debe ser breve y clara.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «to» reconoces que la propuesta te atrae antes de rechazarla. Después va una coma y luego la negativa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "sigue el mismo esquema de concesión, con un adjetivo al principio. Otros adjetivos funcionan igual: «hard as it is», «strange as it sounds»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con otro adjetivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de la concesión, la negativa en sí debe ser breve y clara. Una explicación larga después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "la debilita."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te ha hecho una propuesta que te encantaría aceptar.",
+        "userGoal": "Reconoce su atractivo y recházala con claridad.",
+        "personaRole": "una amistad que te hace una propuesta generosa"
+      },
+      "work": {
+        "scenario": "En el trabajo surge una oportunidad que no encaja con tu situación.",
+        "userGoal": "Reconoce su valor y recházala.",
+        "personaRole": "la persona responsable que te ofrece una oportunidad"
+      },
+      "travel": {
+        "scenario": "Quien te hospeda insiste en que alargues tu estancia.",
+        "userGoal": "Reconoce el atractivo de la invitación y recházala con amabilidad.",
+        "personaRole": "quien te hospeda y te invita a quedarte más tiempo"
+      },
+      "academic": {
+        "scenario": "La clase practica negativas amables.",
+        "userGoal": "Concede primero y rechaza después.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te hacen una propuesta atractiva.",
+        "userGoal": "Reconoce su atractivo y recházala con claridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «much as I'd like» va «to» y el verbo, luego la coma y la negativa.",
+        "Incorrecto: después de «I'd like» va «to» con el verbo en forma base, no la forma «-ing».",
+        "Incorrecto: falta «as»; la expresión es «much as I'd like to»."
+      ],
+      "q3": [
+        "Correcto: es una negativa breve y clara.",
+        "Incorrecto: es vaga y no llega a rechazar con claridad.",
+        "Incorrecto: deja la respuesta abierta; no es una negativa."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

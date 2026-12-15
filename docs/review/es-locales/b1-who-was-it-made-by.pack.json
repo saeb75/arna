@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Quién lo hizo?",
+    "theme": "Preguntar por el origen de algo",
+    "summary": "Aprendiste a preguntar quién hizo algo mediante preguntas pasivas. También viste cómo nombrar a la persona responsable con «made by» y preguntar por alguien concreto con «was it done by».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando ves el resultado y quieres saber quién hizo algo, usa esta pregunta pasiva:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "La cosa ocupa el lugar de sujeto y «by», al final, pregunta por la persona que realizó la acción. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes mencionar la cosa concreta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir quién hizo o creó algo. En esta expresión, «by» introduce a la persona o al grupo que realizó la acción:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para preguntar si una persona concreta realizó la acción. Es una pregunta pasiva centrada en quién la hizo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes preguntar si fue otra persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "En la cocina de un apartamento compartido, hay un pastel recién hecho sobre la encimera.",
+        "userGoal": "Pregunta quién hizo el pastel y di quién lo hizo usando las expresiones de la lección.",
+        "personaRole": "persona con quien compartes apartamento"
+      },
+      "work": {
+        "scenario": "Durante una reunión matutina en la oficina, hay un informe terminado sobre la mesa.",
+        "userGoal": "Pregunta quién hizo el informe y nombra a la persona usando las expresiones de la lección.",
+        "personaRole": "responsable del equipo"
+      },
+      "travel": {
+        "scenario": "En la recepción de un hotel, alguien pregunta por una cesta de fruta que encontró en su habitación.",
+        "userGoal": "Pregunta quién puso allí la cesta y explica quién lo hizo usando las expresiones de la lección.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "En el pasillo de la escuela, hay un cartel colorido expuesto para la feria de ciencias.",
+        "userGoal": "Pregunta quién hizo el cartel y di quién lo hizo usando las expresiones de la lección.",
+        "personaRole": "docente de química"
+      },
+      "exam": {
+        "scenario": "En una sala de examen oral, la persona examinadora habla de una caja de madera hecha a mano que tiene en casa.",
+        "userGoal": "Pregunta quién hizo el objeto y di quién lo hizo usando las expresiones de la lección.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q2": [
+        "Es correcta porque pregunta por la persona que arregló el automóvil.",
+        "No es correcta porque pregunta por el lugar, no por la persona que hizo la acción.",
+        "No es correcta porque pregunta por el momento, no por la persona que hizo la acción."
+      ],
+      "q3": [
+        "Es correcta porque pregunta si una persona concreta realizó la acción.",
+        "No es correcta porque pregunta si la imagen pertenece a esa persona, no si realizó la acción.",
+        "No es correcta porque pregunta por un gusto, no por quién realizó la acción."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

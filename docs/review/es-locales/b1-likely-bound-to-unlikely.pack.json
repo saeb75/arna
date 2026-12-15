@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Probable, seguro o poco probable",
+    "theme": "Predecir cómo saldrá un plan",
+    "summary": "Aprendiste tres expresiones para indicar la probabilidad de que algo ocurra. Ahora puedes usarlas para predecir resultados con distintos grados de certeza.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando creas que algo probablemente ocurrirá. Después va un verbo en su forma base; también puedes comenzar con la persona o cosa sobre la que haces la predicción."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "con un verbo en su forma base cuando tengas casi la seguridad de que algo sucederá. En el segundo ejemplo, la idea es que los errores ocurrirán casi con total certeza."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando creas que algo probablemente no ocurrirá. Puedes usarla en una estructura seguida de «that» y una oración, o colocarla después de un sustantivo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando en un parque con Sophie, una amistad tuya, sobre el plan del grupo de hacer un pícnic el sábado.",
+        "userGoal": "Di qué probabilidad crees que hay de que se haga el pícnic y de que haga buen tiempo.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás en la sala de descanso de la oficina hablando con tu colega Paul sobre la fecha límite del proyecto del equipo.",
+        "userGoal": "Di qué probabilidad crees que hay de que el proyecto esté terminado para el viernes.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel preguntándole a Linda si tu habitación estará lista antes de la hora de entrada.",
+        "userGoal": "Di qué probabilidad crees que hay de que tu habitación esté lista antes de tiempo.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con Patel, la persona que te brinda orientación académica, para hablar de tus posibilidades de aprobar un examen importante.",
+        "userGoal": "Di qué probabilidad crees que hay de que apruebes el examen.",
+        "personaRole": "quien te da orientación académica"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral con el señor Green, quien te pregunta tu opinión sobre acontecimientos futuros.",
+        "userGoal": "Di qué probabilidad crees que hay de que ciertos planes o acontecimientos ocurran.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "«It's likely to» indica que algo probablemente ocurrirá, así que no expresa poca probabilidad.",
+        "«Bound to happen» indica una certeza casi total, así que es demasiado fuerte.",
+        "«Not very likely» es correcta porque indica que algo probablemente no ocurrirá."
+      ],
+      "q3": [
+        "Es correcta porque «It's likely to» expresa que crees que algo probablemente saldrá bien.",
+        "No encaja: dice que probablemente no saldrá bien, lo contrario de lo que esperas después de estudiar mucho.",
+        "No encaja: presenta el desastre como casi seguro, lo contrario de lo que esperas después de estudiar mucho."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

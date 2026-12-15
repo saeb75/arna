@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mi lugar favorito",
+    "theme": "Mostrar tu lugar favorito",
+    "summary": "Practicaste cómo describir un lugar y decir qué hay en él. También explicaste por qué te gusta.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para guiar a alguien por un lugar. Para describir una habitación con claridad, también puedes usar «in the corner» o «in the middle», que indican que algo está en una esquina o en el centro."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para explicar la razón por la que te gusta un lugar. Usa «because» antes de una oración y «because of» antes de una cosa; a este nivel, una sola razón es suficiente para mejorar mucho tu respuesta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad visita tu casa por primera vez.",
+        "userGoal": "Muéstrale la casa y describe las habitaciones.",
+        "personaRole": "Una amistad que ve tu casa por primera vez"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo te pregunta por tu oficina en casa durante una videollamada.",
+        "userGoal": "Describe tu espacio de trabajo y explica por qué te gusta.",
+        "personaRole": "Una persona que se incorpora a tu equipo remoto"
+      },
+      "travel": {
+        "scenario": "Le cuentas a una persona de la ciudad cuál es tu lugar favorito en casa.",
+        "userGoal": "Describe el lugar y explica por qué es importante para ti.",
+        "personaRole": "Una persona anfitriona que te muestra la ciudad"
+      },
+      "academic": {
+        "scenario": "En clase, describes un lugar que te gusta.",
+        "userGoal": "Describe el lugar con detalles y razones.",
+        "personaRole": "Tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen, te preguntan por un lugar que te gusta.",
+        "userGoal": "Describe el lugar, di qué hay en él y explica por qué te gusta.",
+        "personaRole": "La persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «in the corner» indica que algo está en una esquina de la habitación.",
+        "Incorrecto: «because of it» expresa una razón, no una posición dentro de la habitación.",
+        "Incorrecto: «very often» habla de frecuencia, no de la ubicación de algo."
+      ],
+      "q3": [
+        "Correcto: «because» va antes de la oración que explica la razón.",
+        "Incorrecto: después de «because of» debe ir una cosa, no la oración «it's near the sea».",
+        "Incorrecto: «why» no se usa aquí para introducir la razón; necesitas «because»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

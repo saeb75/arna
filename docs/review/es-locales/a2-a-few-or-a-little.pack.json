@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿A few o a little?",
+    "theme": "Pequeñas cantidades de tiempo y dinero",
+    "summary": "Aprendiste a usar «a few» con cosas que se pueden contar y «a little» con las que no se pueden contar. También viste cómo destacar cantidades pequeñas o bastante grandes.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "con cosas que puedes contar, como días o personas. La palabra «just» hace que la cantidad pequeña parezca intencional, no decepcionante. Fíjate en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "con cosas que no puedes contar por unidades, como el tiempo o el dinero. Con «only» se destaca que la cantidad es pequeña:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "indica una cantidad bastante grande y sirve tanto con nombres contables como incontables. «A few» y «a little» son positivas; «few» y «little» solas suenan negativas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad está organizando una reunión pequeña y necesita una opinión realista.",
+        "userGoal": "Di cuánto tiempo y dinero hará falta.",
+        "personaRole": "una amistad que organiza una fiesta"
+      },
+      "work": {
+        "scenario": "Una tarea pequeña necesita una estimación sincera.",
+        "userGoal": "Calcula el tiempo y los recursos necesarios.",
+        "personaRole": "colega que define el alcance de una tarea"
+      },
+      "travel": {
+        "scenario": "Estás preguntando por los aspectos prácticos de un viaje.",
+        "userGoal": "Pregunta por el tiempo y el precio.",
+        "personaRole": "guía que calcula el precio de un viaje"
+      },
+      "academic": {
+        "scenario": "La clase está calculando el tiempo y el dinero que requieren varios planes.",
+        "userGoal": "Describe correctamente cantidades pequeñas.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por uno de tus planes.",
+        "userGoal": "Describe las cantidades con precisión.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «salt» no se cuenta por unidades, así que se usa «a little».",
+        "Incorrecto: «a few» se usa con cosas que se pueden contar, pero «salt» es incontable.",
+        "Incorrecto: el orden correcto es «a little» antes de «salt»."
+      ],
+      "q3": [
+        "Correcto: «people» se puede contar y concuerda con «are», así que «a few» es adecuado.",
+        "Incorrecto: «people» se puede contar, por lo que necesita «a few», no «a little».",
+        "Incorrecto: «people» es plural, así que debe ir con «are», no con «is»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

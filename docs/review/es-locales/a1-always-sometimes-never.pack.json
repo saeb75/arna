@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Siempre, a veces, nunca",
+    "theme": "La frecuencia de las actividades cotidianas",
+    "summary": "Aprendiste palabras para expresar con qué frecuencia haces algo. También aprendiste dónde colocarlas en la oración.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usamos"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir con qué frecuencia ocurre algo. Estas palabras van antes del verbo principal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Con el verbo que significa «ser» o «estar», van después:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": "Recuerda: «never» ya expresa una negación, así que no añadas «don't»."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar cuántas veces haces algo: una vez, dos veces o un número seguido de «veces». Estas expresiones van al final de la oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Para preguntar con qué frecuencia ocurre algo, usa esta pregunta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere comenzar contigo una actividad habitual.",
+        "userGoal": "Di con qué frecuencia haces distintas cosas y acuerda un plan.",
+        "personaRole": "una amistad que planea ponerse en forma contigo"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo te pregunta con qué frecuencia realizas ciertas tareas.",
+        "userGoal": "Di con qué frecuencia haces cada tarea.",
+        "personaRole": "alguien del trabajo que compara hábitos laborales"
+      },
+      "travel": {
+        "scenario": "Conversas con otra persona viajera sobre sus hábitos de viaje.",
+        "userGoal": "Di con qué frecuencia viajas y qué haces siempre.",
+        "personaRole": "otra persona alojada en el hostal"
+      },
+      "academic": {
+        "scenario": "La clase habla sobre los hábitos y la frecuencia con que las personas hacen distintas cosas.",
+        "userGoal": "Di con qué frecuencia haces varias cosas.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan sobre tus hábitos.",
+        "userGoal": "Responde colocando las palabras de frecuencia en el lugar correcto.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la palabra de frecuencia va después del verbo que significa «ser» o «estar».",
+        "Incorrecto: aquí la palabra de frecuencia debe ir después del verbo que significa «ser» o «estar».",
+        "Incorrecto: la palabra de frecuencia está en una posición equivocada."
+      ],
+      "q3": [
+        "Correcto: «never» va antes del verbo principal y ya expresa la negación.",
+        "Incorrecto: «never» ya expresa la negación, así que no debes añadir «don't».",
+        "Incorrecto: «never» debe ir antes del verbo principal."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Voy a mudarme",
+    "theme": "Contar una decisión importante",
+    "summary": "Aprendiste a usar «am», «is» y «are» con «going to» para hablar de planes ya decididos. También aprendiste a añadir el momento para dejar el plan más claro.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "usas «am», «is» o «are» con «going to» y después la forma base del verbo. Así expresas una decisión que ya está tomada, no algo que todavía estás considerando:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", solo «am», «is» y «are» cambian según la persona; «going to» nunca cambia. El verbo que viene después se mantiene en su forma base y nunca lleva «-s» ni «-ing»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También ocurre aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Expresiones como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "hacen que el momento del plan quede más claro. Normalmente, esta información aparece al final de la oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Has tomado una decisión importante y una amistad cercana todavía no lo sabe.",
+        "userGoal": "Explica tu decisión y lo que vas a hacer.",
+        "personaRole": "una amistad cercana"
+      },
+      "work": {
+        "scenario": "El equipo está hablando sobre lo que cada persona asumirá este año.",
+        "userGoal": "Di qué vas a hacer y cuándo.",
+        "personaRole": "quien dirige tu equipo"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan hablan sobre el resto de sus viajes.",
+        "userGoal": "Di adónde vas a ir y qué vas a hacer allí.",
+        "personaRole": "una persona que conoces en el tren"
+      },
+      "academic": {
+        "scenario": "La clase está hablando sobre sus objetivos para el próximo año.",
+        "userGoal": "Describe dos planes que ya has decidido.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen, te preguntan por tus planes para el futuro cercano.",
+        "userGoal": "Describe tus planes con claridad.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: usa «are» y después «going to» con el verbo en su forma base.",
+        "Incorrecto: después de «going to», el verbo debe ir en su forma base, no en gerundio.",
+        "Incorrecto: falta «are» antes de «going to»."
+      ],
+      "q3": [
+        "Correcto: esta forma presenta la búsqueda de empleo como un plan ya decidido.",
+        "Incorrecto: esta opción habla de una acción pasada, no de un plan decidido.",
+        "Incorrecto: esta opción expresa una acción habitual, no un plan para el futuro."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

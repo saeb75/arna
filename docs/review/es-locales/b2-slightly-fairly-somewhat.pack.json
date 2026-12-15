@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un poco, bastante, algo",
+    "theme": "Dar una valoración mesurada de algo",
+    "summary": "Aprendiste a suavizar una descripción con «slightly», «fairly» y «somewhat». Viste qué grado marca cada una y cuál es más formal.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Slightly» marca una diferencia o un grado muy pequeño, y es muy común con comparativos. Por eso"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "significa un poco mejor, con una diferencia pequeña:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Fairly», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", suele dar una valoración moderada; su fuerza exacta depende del adjetivo y del tono. En inglés británico, «quite» puede expresar un sentido moderado parecido, aunque su fuerza varía según el contexto. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Somewhat», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", es más formal que «fairly» y es común en textos escritos. Sus equivalentes informales son «a bit» y «a little». Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere tu valoración sincera, pero amable.",
+        "userGoal": "Suaviza tus opiniones en la medida adecuada.",
+        "personaRole": "una amistad que te pide una opinión sincera"
+      },
+      "work": {
+        "scenario": "Unos comentarios escritos suenan más duros de lo que querías.",
+        "userGoal": "Suaviza las descripciones.",
+        "personaRole": "alguien del trabajo que revisa tus comentarios"
+      },
+      "travel": {
+        "scenario": "La persona que te aloja ha cocinado algo poco habitual.",
+        "userGoal": "Reacciona con sinceridad, pero con delicadeza.",
+        "personaRole": "quien te aloja y pregunta por la comida"
+      },
+      "academic": {
+        "scenario": "La clase está graduando opiniones.",
+        "userGoal": "Suaviza las opiniones con precisión.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una valoración equilibrada.",
+        "userGoal": "Gradúa tu opinión con cuidado.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «slightly» marca una diferencia muy pequeña.",
+        "Incorrecto: «fairly» da una valoración moderada, no la diferencia más pequeña.",
+        "Incorrecto: «considerably» indica una diferencia grande."
+      ],
+      "q3": [
+        "Correcto: «somewhat» es la más formal y es común en textos escritos.",
+        "Incorrecto: «a bit» es uno de los equivalentes informales.",
+        "Incorrecto: «pretty» es propia del habla informal."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

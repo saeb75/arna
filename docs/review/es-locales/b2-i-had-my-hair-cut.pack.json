@@ -1,0 +1,145 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Me corté el pelo… ¿o me lo cortaron?",
+    "theme": "Servicios que encargas y pagas",
+    "summary": "Aprendiste a expresar que otra persona hizo un trabajo por ti. Para ello, usaste la estructura «have something done».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura sigue este orden: «have», la cosa sobre la que se realiza el trabajo y el participio pasado, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Si usas la forma simple, das a entender que lo hiciste tú; esta estructura deja claro que lo hizo otra persona."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Esta estructura funciona en todos los tiempos verbales, como muestran estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Normalmente no se menciona quién realiza el trabajo. En el habla cotidiana, «get» puede sustituir a «have»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          },
+          {
+            "kind": "l1",
+            "text": "La forma básica de este punto es"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Solo añades «by» y la persona o entidad responsable cuando importa quién hizo el trabajo, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". La mayoría de las veces, lo importante es el resultado y no quién lo hizo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Esta distinción responde a la pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Se nota claramente que han hecho obras o mejoras en tu casa.",
+        "userGoal": "Explica qué trabajo encargaste.",
+        "personaRole": "alguien del vecindario que notó el trabajo"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo necesita encargar varias tareas.",
+        "userGoal": "Describe qué trabajo encargaste y quién lo hizo.",
+        "personaRole": "una persona del trabajo que se muda a un apartamento nuevo"
+      },
+      "travel": {
+        "scenario": "Necesitas que limpien o reparen algo durante tu estancia.",
+        "userGoal": "Pide que se realice el trabajo.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "La clase está describiendo trabajos que sus integrantes encargaron.",
+        "userGoal": "Describe correctamente un trabajo encargado.",
+        "personaRole": "docente de la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina pregunta por los servicios que utilizas.",
+        "userGoal": "Describe con precisión trabajos que encargaste.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la cosa aparece antes del participio pasado, siguiendo la estructura estudiada.",
+        "Incorrecto: ese orden expresa una acción anterior y no un servicio encargado.",
+        "Incorrecto: aquí necesitas el participio pasado, no la forma base del verbo."
+      ],
+      "q3": [
+        "Correcto: esta opción indica que tú realizaste la acción.",
+        "Incorrecto: esta opción indica que otra persona realizó el servicio por ti.",
+        "Incorrecto: esta opción también presenta la acción como un servicio realizado por otra persona."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

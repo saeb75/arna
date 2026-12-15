@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El sarcasmo y sus riesgos",
+    "theme": "Un comentario que puede entenderse de dos maneras",
+    "summary": "Aprendiste cuándo funciona el sarcasmo y cuándo hace daño de verdad. También viste que importa a qué apunta: a una situación compartida o al trabajo de una persona.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si diriges"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "a una situación, es frustración compartida; si lo diriges al trabajo de una persona, es desprecio. Apuntar a una situación compartida suele ser más seguro, pero el tono, la responsabilidad, el público y el poder siguen contando. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de una serie de pequeños desastres,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "se entiende como una exageración cómica. Después de una pérdida real se oye como amargura, porque la magnitud ya no sostiene la broma. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "sigues dentro del fracaso solo si se ve que es compartido; «our presentation went well» lo deja explícito. Dicho sobre algo que hizo solo la otra persona, es una acusación disfrazada de broma. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te describen un contratiempo compartido.",
+        "userGoal": "Dirige el sarcasmo a la situación.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una reunión que prepararon en conjunto salió muy mal.",
+        "userGoal": "Mantén el sarcasmo como algo compartido.",
+        "personaRole": "alguien del trabajo tras un fracaso compartido"
+      },
+      "travel": {
+        "scenario": "Una serie de pequeños desastres ha afectado tu viaje.",
+        "userGoal": "Usa la exageración cómica.",
+        "personaRole": "alguien que viaja contigo en una racha de mala suerte"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el sarcasmo y sus blancos.",
+        "userGoal": "Distingue la frustración compartida del desprecio.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Tú y otra persona están en la misma situación absurda.",
+        "userGoal": "Dirige el sarcasmo a la situación.",
+        "personaRole": "una amistad en la misma mala situación"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: tras una pérdida real, la magnitud ya no sostiene la broma y suena a amargura.",
+        "Incorrecto: tras una serie de pequeños desastres se entiende como exageración cómica.",
+        "Incorrecto: el volumen de la voz no es lo que decide; lo decisivo es la magnitud de lo ocurrido."
+      ],
+      "q3": [
+        "Correcto: dicho sobre algo que hizo solo la otra persona, es una acusación disfrazada de broma.",
+        "Incorrecto: solo es frustración compartida cuando el fracaso es de ambas partes.",
+        "Incorrecto: no es exageración cómica, porque señala a la otra persona."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

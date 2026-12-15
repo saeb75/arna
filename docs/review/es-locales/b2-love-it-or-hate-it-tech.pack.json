@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Tecnología: la amas o la odias",
+    "theme": "Debatir qué tecnologías ayudan y cuáles solo distraen",
+    "summary": "Practicaste cómo sopesar lo que la tecnología te da frente a lo que te quita. Viste expresiones para hablar de dependencia, de lo que te molesta y de la mayor ventaja o desventaja.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir «I couldn't live without it» es una afirmación fuerte sobre la dependencia; no habla de sobrevivir de verdad. En frases con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "nombrar una cosa concreta convence más que una afirmación general."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «it drives me crazy» nombras con fuerza algo concreto que te molesta. La versión con «mad» es la más común en inglés británico. Fíjate en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y la versión británica:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «the best thing about it is» eliges una sola ventaja en lugar de enumerar varias. «The worst thing about it is» hace lo mismo con las desventajas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con una desventaja:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad desconfía de la tecnología.",
+        "userGoal": "Da una opinión equilibrada.",
+        "personaRole": "una amistad a quien no le gusta la tecnología"
+      },
+      "work": {
+        "scenario": "En el trabajo se han introducido herramientas nuevas.",
+        "userGoal": "Sopesa lo que dan y lo que quitan.",
+        "personaRole": "alguien del trabajo que comenta las herramientas nuevas"
+      },
+      "travel": {
+        "scenario": "Una persona viaja sin teléfono inteligente y se las arregla.",
+        "userGoal": "Compara y sopesa.",
+        "personaRole": "una persona que viaja contigo sin teléfono inteligente"
+      },
+      "academic": {
+        "scenario": "La clase habla sobre la tecnología.",
+        "userGoal": "Sopesa las dos caras.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por la tecnología.",
+        "userGoal": "Da una opinión equilibrada.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I couldn't live without» es una afirmación fuerte sobre la dependencia.",
+        "Incorrecto: «sometimes» describe un uso ocasional, no una dependencia.",
+        "Incorrecto: solo dice que existen; no expresa ninguna dependencia."
+      ],
+      "q3": [
+        "Correcto: «the best thing about it is» elige una sola ventaja.",
+        "Incorrecto: habla de muchas cosas buenas en general; no elige una.",
+        "Incorrecto: menciona varias ventajas sin escoger una en concreto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

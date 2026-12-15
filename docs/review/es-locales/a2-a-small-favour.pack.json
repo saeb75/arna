@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un pequeño favor",
+    "theme": "Favores entre personas conocidas",
+    "summary": "Practicaste cómo pedir pequeños favores con educación. También aprendiste a aceptarlos de manera natural y cordial.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con personas que conoces,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sigue siendo una forma educada de pedir algo. Explicar primero el motivo facilita que la otra persona acepte el favor:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También funciona en el trabajo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es una petición directa, pero educada, entre personas que se conocen. La palabra de cortesía puede ir justo después de las dos primeras palabras:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O puede ir al final:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "y «sure» sirven para aceptar un favor de manera sencilla y natural:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Después de aceptar, puedes añadir «any time» para dar calidez:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Vas a estar fuera durante una semana y necesitas ayuda.",
+        "userGoal": "Pide dos pequeños favores.",
+        "personaRole": "la persona que vive enfrente"
+      },
+      "work": {
+        "scenario": "Estás de permiso y hace falta que alguien se encargue de algunas tareas.",
+        "userGoal": "Pide a una persona del trabajo que se encargue de ellas.",
+        "personaRole": "una persona del trabajo que te sustituye"
+      },
+      "travel": {
+        "scenario": "Necesitas un pequeño favor de alguien que se aloja cerca.",
+        "userGoal": "Pide el favor con educación y da las gracias.",
+        "personaRole": "una persona de tu alojamiento"
+      },
+      "academic": {
+        "scenario": "En clase están representando situaciones de favores entre vecinos.",
+        "userGoal": "Pide un favor y responde cuando te pidan otro.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pide que formules una petición.",
+        "userGoal": "Pide algo con educación y responde de manera natural.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Es correcta porque después de «would you mind» se usa la forma terminada en «-ing».",
+        "Es incorrecta porque «would you mind» no va seguido de «to» más verbo.",
+        "Es incorrecta porque el verbo necesita la terminación «-ing» después de «would you mind»."
+      ],
+      "q3": [
+        "Es correcta porque acepta el favor con naturalidad y añade calidez.",
+        "Es incorrecta porque suena como si aceptaras el favor a disgusto.",
+        "Es incorrecta porque expresa poca disposición y no acepta el favor con naturalidad."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

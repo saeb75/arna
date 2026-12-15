@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Been o gone?",
+    "theme": "Viajes y ubicación de colegas",
+    "summary": "Aprendiste que «been to» indica que alguien visitó un lugar y regresó. «Gone to» indica que todavía está allí o va de camino.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usamos"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando la persona visitó un lugar y ya regresó. También sirve para hablar de experiencias de la vida, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "normalmente indica que la persona va de camino al lugar o todavía está allí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Por eso, normalmente no usamos esta forma para hablar de nosotros mismos si estamos aquí."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", «been to» se centra en una visita terminada, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". «Been in» se centra en la permanencia en un lugar y suele aparecer con una duración, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Alguien busca a una persona de su equipo que no está en su escritorio.",
+        "userGoal": "Explica dónde están las personas y qué lugares han visitado.",
+        "personaRole": "una persona del equipo que busca a alguien"
+      },
+      "work": {
+        "scenario": "Varias personas están de viaje y la gerencia necesita saber la situación.",
+        "userGoal": "Informa quién está fuera y quién ya regresó.",
+        "personaRole": "la persona responsable del equipo"
+      },
+      "travel": {
+        "scenario": "Estás dejando un mensaje para alguien que ha salido.",
+        "userGoal": "Explica adónde ha ido esa persona.",
+        "personaRole": "la persona de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "La clase está describiendo dónde están varias personas.",
+        "userGoal": "Usa correctamente las dos formas.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En un examen oral te preguntan por personas que conoces.",
+        "userGoal": "Distingue claramente las dos formas.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «gone to» indica que todavía está en las tiendas o va de camino allí.",
+        "No es correcto: «been to» indica que ya regresó, así que no puede seguir allí.",
+        "No es correcto: esta opción habla de una acción habitual, no de alguien que está fuera ahora."
+      ],
+      "q3": [
+        "Correcto: «gone to» indica que fueron al aeropuerto y todavía no han regresado.",
+        "No es correcto: «been to» indica que visitaron el aeropuerto y ya regresaron.",
+        "No es correcto: «they've go» no es la forma indicada; aquí corresponde «they've gone» para decir que no están aquí."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

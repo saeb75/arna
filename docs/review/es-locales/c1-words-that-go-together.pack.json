@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Palabras que van juntas",
+    "theme": "Pulir un texto correcto que suena raro",
+    "summary": "Aprendiste que las palabras se combinan por costumbre y no solo por gramática. También viste que un mismo adjetivo cambia de pareja según el sustantivo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La combinación habitual es"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", mientras que «strong rain» es gramatical, pero no suena natural. Estas combinaciones son cuestión de costumbre, así que hay que aprenderlas par por par. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con otro sustantivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En cambio, se dice"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "porque «strong» se combina con «argument», «opinion» y «coffee», y «heavy» no. El mismo adjetivo cambia de pareja según el sustantivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "ves que «deeply» se combina con palabras de sentimiento, como «grateful», «concerned» y «regret»; con un adjetivo corriente como «tall» no funciona. «Very grateful» también es correcto; «deeply» eleva el registro:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos estudiantes de inglés comparan las palabras que eligen.",
+        "userGoal": "Elige las combinaciones esperadas.",
+        "personaRole": "una amistad que también estudia inglés"
+      },
+      "work": {
+        "scenario": "Un texto es gramaticalmente correcto, pero suena extraño.",
+        "userGoal": "Corrige las combinaciones de palabras.",
+        "personaRole": "alguien del trabajo que revisa tu texto"
+      },
+      "travel": {
+        "scenario": "La reseña de hotel de otra persona que viaja necesita una redacción más natural.",
+        "userGoal": "Elige las combinaciones que usaría un hablante nativo.",
+        "personaRole": "alguien que viaja contigo y escribe una reseña de hotel"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las combinaciones habituales de palabras.",
+        "userGoal": "Elige las combinaciones esperadas.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden describir cosas.",
+        "userGoal": "Elige combinaciones que suenen naturales.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «heavy» es la pareja habitual de «traffic», igual que de «rain».",
+        "Incorrecto: «strong» no es la pareja habitual de «traffic»; se dice «heavy traffic».",
+        "Incorrecto: «deep» no se combina con «traffic»; la pareja habitual es «heavy»."
+      ],
+      "q3": [
+        "Correcto: es cuestión de costumbre y no de reglas, por eso se aprende par por par.",
+        "Incorrecto: la gramática no cambia con cada sustantivo; lo que cambia es la pareja habitual.",
+        "Incorrecto: las palabras no cambian por completo de significado; simplemente se combinan por costumbre."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

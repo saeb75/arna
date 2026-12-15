@@ -1,0 +1,146 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Es poco probable que acepte",
+    "theme": "Ajustar las expectativas antes de una reunión difícil",
+    "summary": "Aprendiste a expresar que algo es poco probable sin decir que no de forma tajante. Viste tres maneras de hacerlo, de la más suave a la que casi no deja esperanza.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "más un verbo en forma base haces una predicción negativa suave. Es más diplomático que «won't», porque deja margen para equivocarte:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "más una oración, la duda es personal, no un hecho:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Además, «I doubt it» puede usarse sola como respuesta completa."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "y «of» va un sustantivo o una forma en «-ing»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con un sustantivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Ojo: «little chance» significa casi ninguna posibilidad; «a small chance» suena más esperanzador."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad tiene esperanzas en algo poco probable.",
+        "userGoal": "Dile la verdad sin ser tajante.",
+        "personaRole": "una amistad que espera buenas noticias"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo quiere un compromiso que no puedes dar.",
+        "userGoal": "Expresa con diplomacia que es poco probable.",
+        "personaRole": "alguien del trabajo que insiste en una fecha de entrega"
+      },
+      "travel": {
+        "scenario": "Preguntas por una disponibilidad que probablemente no existe.",
+        "userGoal": "Responde a una negativa suave e insiste con delicadeza.",
+        "personaRole": "la persona que gestiona las reservas"
+      },
+      "academic": {
+        "scenario": "La clase está practicando negativas suaves.",
+        "userGoal": "Expresa con diplomacia que algo es poco probable.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden algo poco probable.",
+        "userGoal": "Responde con diplomacia.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «unlikely to» es una predicción negativa suave, que deja margen para equivocarse.",
+        "Incorrecto: «will not» es una negativa tajante, sin margen de error.",
+        "Incorrecto: «refuse» afirma un rechazo directo; no suaviza nada."
+      ],
+      "q3": [
+        "Correcto: «little chance» significa casi ninguna posibilidad.",
+        "Incorrecto: con «a», la frase suena más esperanzadora: hay alguna posibilidad.",
+        "Incorrecto: «every chance» significa que es muy probable, justo lo contrario."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

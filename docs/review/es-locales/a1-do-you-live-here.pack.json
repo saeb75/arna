@@ -1,0 +1,97 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Vives aquí?",
+    "theme": "Conocer a alguien nuevo en el vecindario",
+    "summary": "Aprendiste a preguntar sobre la vida diaria. También aprendiste a responder de forma breve.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "Empieza la pregunta con el primer auxiliar para «yo», «tú», «nosotros» y «ellos», y con el segundo para «él», «ella» y «eso». Después del auxiliar, el verbo va sin «-s»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "Para responder brevemente, usa el mismo auxiliar de la pregunta en forma afirmativa o negativa. No necesitas repetir toda la oración, salvo que quieras añadir información."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "En la entrada de tu edificio, conoces a una persona que acaba de mudarse.",
+        "userGoal": "Hazle preguntas sobre su vida cotidiana.",
+        "personaRole": "una persona nueva en el vecindario"
+      },
+      "work": {
+        "scenario": "Trabajas por primera vez con una persona de otra oficina.",
+        "userGoal": "Pregunta sobre sus hábitos de trabajo.",
+        "personaRole": "una persona del trabajo a quien ves pocas veces"
+      },
+      "travel": {
+        "scenario": "Te alojas con una familia anfitriona y quieres conocer sus hábitos.",
+        "userGoal": "Haz preguntas sobre la rutina del hogar.",
+        "personaRole": "una persona de la familia anfitriona"
+      },
+      "academic": {
+        "scenario": "En clase, te piden entrevistar a otra persona del grupo.",
+        "userGoal": "Haz preguntas con do y does.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "En el examen, entrevistas a la persona que te evalúa.",
+        "userGoal": "Haz tres preguntas con do o does.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con they se usa do y el verbo queda sin -s.",
+        "Incorrecto: después de do, el verbo debe ir sin -s.",
+        "Incorrecto: con they se usa do, no does."
+      ],
+      "q3": [
+        "Correcto: es una respuesta afirmativa breve con do.",
+        "Incorrecto: do debe aparecer directamente después de I en esta respuesta breve.",
+        "Incorrecto: la pregunta necesita una respuesta breve con do, no con am."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

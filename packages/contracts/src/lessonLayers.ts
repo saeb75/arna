@@ -402,8 +402,25 @@ export type LocaleRun = z.infer<typeof localeRunSchema>;
 
 const l1Text = z.string().trim().min(1);
 
+/** Sahnenin ana-dil tarifi (ekran rozetleri + hocanın okuduğu sahne cümlesi) */
+const localeSceneTextSchema = z.object({
+  scenario: l1Text.max(240),
+  userGoal: l1Text.max(240),
+  personaRole: l1Text.max(80),
+});
+export type LocaleSceneText = z.infer<typeof localeSceneTextSchema>;
+
 export const lessonLocalePackSchema = z.object({
   l10nFormat: z.literal(L10N_FORMAT),
+  /**
+   * DERSİN GİRİŞ CÜMLESİ (15 Ara 2026, kullanıcı kararı): hoca selamlamada dersin İngilizce
+   * adını değil, bugün NE yapılacağını ana dilde söyler ("Bugün bir şeyin tam olarak nerede
+   * olduğunu söylemeyi öğreneceğiz."). Ders adları bilerek ilgi çekici ("Pet Peeves",
+   * "Closing the Loop") — öğrenciye ne öğreneceğini söylemiyor, cümle ortasında dil de
+   * değiştiriyordu. Tek tam cümle, çekirdeğin `communicationGoal`'ından; İngilizce kalıp
+   * anmaz. OPSİYONEL: yoksa selamlama eski hâliyle (İngilizce ad) kurulur — eski paket geçerli.
+   */
+  intro: l1Text.max(200).optional(),
   /** Ders listesinde ve ders kartında görünen ana-dil başlık */
   title: l1Text.max(120),
   theme: l1Text.max(160),
@@ -413,16 +430,33 @@ export const lessonLocalePackSchema = z.object({
   /** track → sahnenin ana-dil tarifleri (ekran rozetleri) */
   scenes: z.record(
     z.string(),
-    z.object({
-      scenario: l1Text.max(240),
-      userGoal: l1Text.max(240),
-      personaRole: l1Text.max(80),
+    localeSceneTextSchema.extend({
+      /**
+       * ROLÜ OYNAYAN ÖĞRETMENİN CİNSİYETİNE GÖRE SÜRÜM (15 Ara 2026, kullanıcı kararı).
+       * Karakteri öğretmen kendi adıyla oynar; gramer cinsiyeti olan dilde nötr tarif yapay
+       * ("una amistad"), tek cinsiyetli tarif ise yanlış duruyordu (Kai → "una amiga").
+       * Üstteki üç alan NÖTR yedektir (öğretmen kaydı yokken ve bu alan boşken servis edilir);
+       * cinsiyeti olmayan dil (tr) bu alanı hiç yazmaz. Seçim servis anında: `localeSceneFor`.
+       */
+      byGender: z.object({ male: localeSceneTextSchema, female: localeSceneTextSchema }).optional(),
     }),
   ),
   /** quizItem.id → şık sırasına HİZALI ana-dil geri bildirimleri */
   quizFeedback: z.record(z.string(), z.array(l1Text.max(200))).optional(),
 });
 export type LessonLocalePack = z.infer<typeof lessonLocalePackSchema>;
+
+/** Öğretmenin cinsiyetine göre sahne tarifi; sürüm yoksa (ya da cinsiyet verilmediyse) nötr. Saf. */
+export function localeSceneFor(
+  pack: LessonLocalePack | null,
+  track: string,
+  gender: "male" | "female" | null,
+): LocaleSceneText | null {
+  const scene = pack?.scenes[track];
+  if (!scene) return null;
+  const v = gender ? scene.byGender?.[gender] : undefined;
+  return v ?? { scenario: scene.scenario, userGoal: scene.userGoal, personaRole: scene.personaRole };
+}
 
 // ---------------------------------------------------------------------------
 // CHROME — statik arayüz metinleri (repo'da, dil başına bir dosya, LLM'siz)
@@ -454,6 +488,9 @@ export const chromeBundleSchema = z.object({
   /** Script şablonları — {name}/{topic}/{scenario} enterpolasyonlu */
   script: z.object({
     greeting: z.string(),
+    /** Dil paketi `intro` taşıyorsa kullanılan selamlama: {name}/{callback}/{intro} — ders adı YOK.
+     *  Opsiyonel: yoksa `greeting`'e düşülür. */
+    greetingIntro: z.string().optional(),
     teachIntro: z.string(),
     askQuestions: z.string(),
     exercisesAnnounce: z.string(),

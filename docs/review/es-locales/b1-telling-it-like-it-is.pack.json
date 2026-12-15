@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Decir lo que piensas",
+    "theme": "Dar una opinión sincera con respeto",
+    "summary": "Aprendiste a dar una opinión sincera, aunque resulte incómoda. Practicaste frases corteses para expresar lo que realmente piensas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para introducir una opinión sincera, especialmente si puede ser negativa. Prepara a la otra persona para un comentario directo y muestra que hablas con franqueza, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar que dices la verdad, aunque sea difícil. Ayuda a que tu comentario suene menos duro y deja claro que compartes lo que realmente piensas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para avisar de que lo siguiente puede sonar crítico, suavizar un comentario negativo y mostrar que no quieres herir los sentimientos de la otra persona. Aun así, puede sonar descortés, así que úsala solo con personas que conozcas bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en casa de Lucy y te ofrece una porción de un pastel que preparó personalmente.",
+        "userGoal": "Da una opinión respetuosa pero sincera sobre el pastel usando las frases de la lección.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Después de una reunión de equipo, Mark te pide comentarios sobre la presentación de su proyecto.",
+        "userGoal": "Comparte tu opinión sincera sobre la presentación de Mark de manera respetuosa.",
+        "personaRole": "miembro del equipo"
+      },
+      "travel": {
+        "scenario": "Estás dejando un hotel y Sophie te pregunta cómo fue tu experiencia.",
+        "userGoal": "Da una opinión sincera sobre tu estancia, aunque algunas cosas no hayan sido perfectas.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Al final de un seminario, la persona a cargo, de apellido Patel, te pide tu opinión sobre la sesión.",
+        "userGoal": "Da una opinión sincera y respetuosa sobre el seminario.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "exam": {
+        "scenario": "En un examen oral, la persona que te examina, de apellido Carter, te pide una opinión sincera sobre la presentación de alguien de tu clase.",
+        "userGoal": "Demuestra que sabes dar comentarios sinceros pero respetuosos usando las frases de la lección.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta frase avisa de que el comentario siguiente puede sonar crítico.",
+        "Incorrecto: esta frase sirve para saludar a alguien por primera vez, no para introducir una crítica.",
+        "Incorrecto: esta frase sirve para despedirse, no para dar una opinión delicada."
+      ],
+      "q3": [
+        "Correcto: la frase introduce una opinión sincera y prepara a la otra persona para escucharla.",
+        "Incorrecto: la frase presenta una opinión, no hace una pregunta.",
+        "Incorrecto: la frase introduce un comentario sincero, no termina una conversación."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

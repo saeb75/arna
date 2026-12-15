@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cuánto tiempo y qué distancia",
+    "theme": "Planificar un viaje y comprobar los detalles",
+    "summary": "Aprendiste a preguntar por la duración, la distancia y el tamaño. También aprendiste a dar respuestas aproximadas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usamos"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para preguntar por la duración, no por la longitud. Mira esta pregunta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La respuesta suele comenzar con «it takes» y un periodo de tiempo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usamos"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para preguntar por la distancia, que normalmente se expresa en metros, kilómetros o millas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "«How big» y «how deep» siguen el mismo patrón:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Palabras como «about», «around» o «roughly» indican que la respuesta no es exacta. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En una conversación cotidiana, normalmente no necesitas dar cifras exactas."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás planificando un viaje a un lugar que una amistad conoce bien.",
+        "userGoal": "Haz las preguntas prácticas que necesitas resolver.",
+        "personaRole": "una amistad que conoce la zona"
+      },
+      "work": {
+        "scenario": "Hay que planificar un viaje de negocios y sus horarios.",
+        "userGoal": "Pregunta por los tiempos y las distancias.",
+        "personaRole": "una persona del trabajo que organiza el viaje"
+      },
+      "travel": {
+        "scenario": "Estás en un taxi y quieres conocer los detalles del trayecto.",
+        "userGoal": "Pregunta por la duración y la distancia.",
+        "personaRole": "quien conduce el taxi"
+      },
+      "academic": {
+        "scenario": "La clase está planificando viajes en parejas.",
+        "userGoal": "Pregunta por el tiempo y la distancia.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En un examen, te piden que planifiques un viaje.",
+        "userGoal": "Haz preguntas prácticas y claras.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta opción usa la estructura adecuada para preguntar por la duración.",
+        "Incorrecto: falta el auxiliar necesario en la pregunta.",
+        "Incorrecto: después del auxiliar, el verbo debe ir sin la terminación de tercera persona."
+      ],
+      "q3": [
+        "Correcto: da una distancia aproximada de forma natural.",
+        "Incorrecto: da una cifra exacta, no una respuesta aproximada.",
+        "Incorrecto: no da ninguna medida aproximada; solo dice que no está lejos."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una película que vale la pena",
+    "theme": "Convencer a alguien para ver o leer algo",
+    "summary": "Practicaste cómo recomendar una película o un libro. También aprendiste a resumir de qué trata y explicar por qué vale la pena.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para presentar el tema en una o dos frases. Haz un resumen breve, porque demasiados detalles pueden arruinar la historia."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "hace una recomendación directa; puedes usarla para una película o cambiar el verbo al recomendar un libro. Para expresar la misma idea de manera más suave, puedes decir que algo vale la pena."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "puede usarse sola o seguida de «to» y la persona a quien haces la recomendación. Añade una condición sobre sus gustos para ayudarle a decidir."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad no sabe qué ver esta noche.",
+        "userGoal": "Recomienda algo y explica por qué.",
+        "personaRole": "una amistad sin nada que ver"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo busca algo para leer durante un viaje largo.",
+        "userGoal": "Recomienda algo y da razones.",
+        "personaRole": "una persona del trabajo con un trayecto largo"
+      },
+      "travel": {
+        "scenario": "Varias personas intercambian libros en un hostal.",
+        "userGoal": "Recomienda uno y explica por qué.",
+        "personaRole": "otra persona viajera que intercambia libros"
+      },
+      "academic": {
+        "scenario": "La clase está recomendando libros y películas.",
+        "userGoal": "Recomienda algo con un resumen y una razón.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pide una recomendación.",
+        "userGoal": "Haz una recomendación clara y da una razón.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcta: usa la estructura adecuada para decir que leerlo vale la pena.",
+        "Incorrecta: esta combinación con «to read» no corresponde a la estructura presentada.",
+        "Incorrecta: después de «worth» no se usa aquí la forma «read»."
+      ],
+      "q3": [
+        "Correcta: recomienda la obra y añade una condición relacionada con los gustos de la otra persona.",
+        "Incorrecta: solo dice dónde viste la película; no hace una recomendación.",
+        "Incorrecta: solo indica la duración; no recomienda la película."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

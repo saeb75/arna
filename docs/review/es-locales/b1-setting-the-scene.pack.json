@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Preparar la escena",
+    "theme": "Dónde estabas cuando recibiste una noticia",
+    "summary": "Aprendiste a combinar el pasado continuo y el pasado simple en una historia. Ahora puedes describir qué estaba ocurriendo cuando sucedió otra acción.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "se forma con «was» o «were» más un verbo terminado en «-ing» y muestra una acción en progreso en el pasado. Usa «was» con I, he, she e it, y «were» con you, we y they:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "usa la forma pasada del verbo para mostrar una acción terminada en el pasado. En una historia, suele interrumpir la acción que estaba en progreso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ": usa el pasado continuo para la acción de fondo y el pasado simple para la acción que la interrumpe. «While» suele introducir la acción de fondo más larga, y «when» suele introducir la acción corta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Sophie, una amistad tuya, en un parque sobre una noticia sorprendente que escuchaste ayer.",
+        "userGoal": "Describe dónde estabas y qué estabas haciendo cuando escuchaste la noticia, usando las expresiones objetivo.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás tomando café con tu colega David en la sala de descanso de la oficina y conversan sobre un anuncio reciente de la empresa.",
+        "userGoal": "Explica qué estabas haciendo cuando te enteraste de la noticia de la empresa, usando las expresiones objetivo.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás registrándote en un hotel y conversas con la persona de recepción sobre algo interesante que escuchaste ese mismo día.",
+        "userGoal": "Describe qué estabas haciendo y dónde estabas cuando escuchaste la noticia, usando las expresiones objetivo.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Estás en clase y tu docente, el Sr. Carter, te pide que describas dónde estabas cuando escuchaste una noticia de la escuela.",
+        "userGoal": "Cuenta qué estabas haciendo y dónde estabas cuando escuchaste la noticia, usando las expresiones objetivo.",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y la persona que te examina te pregunta por una ocasión en la que escuchaste una noticia importante.",
+        "userGoal": "Describe dónde estabas y qué estabas haciendo cuando escuchaste la noticia, usando las expresiones objetivo.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el pasado continuo presenta la acción de fondo y el pasado simple indica la acción que la interrumpe.",
+        "Incorrecto: aquí los tiempos verbales invierten la acción de fondo y la acción breve que la interrumpe.",
+        "Incorrecto: la acción de fondo debe estar en pasado continuo, no en presente continuo."
+      ],
+      "q3": [
+        "Correcto: el pasado simple muestra una acción terminada en el pasado.",
+        "Incorrecto: aquí se necesita el pasado simple para presentar la acción como terminada.",
+        "Incorrecto: esta es la forma presente, pero se necesita la forma pasada."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

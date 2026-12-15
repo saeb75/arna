@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Ya lo has terminado?",
+    "theme": "Comprobar tareas pendientes",
+    "summary": "Aprendiste a preguntar y responder sobre cosas que todavía están pendientes. Practicaste cómo usar «yet» en preguntas y oraciones negativas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En la estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", «yet» suele ir al final de la pregunta o de una oración negativa. Significa «hasta ahora» y da a entender que esperas que la acción ocurra."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "puede funcionar como una respuesta completa. Si añades que será pronto, la respuesta suena más suave y aporta información."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar la negativa completa, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ": «I haven't», la tercera forma del verbo y «yet». «Already» se usa en oraciones positivas; en una pregunta, muestra sorpresa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas que comparten casa acordaron hacer varias tareas, pero una lleva retraso.",
+        "userGoal": "Pregunta qué falta y admite qué tareas no están hechas.",
+        "personaRole": "una persona que comparte casa contigo y está esperando"
+      },
+      "work": {
+        "scenario": "Había que completar tres tareas y todavía no se ha confirmado ninguna.",
+        "userGoal": "Pregunta por las tareas e informa con sinceridad sobre su estado.",
+        "personaRole": "la persona responsable de tu proyecto"
+      },
+      "travel": {
+        "scenario": "El grupo tiene que salir dentro de una hora y aún quedan cosas por terminar.",
+        "userGoal": "Pregunta qué está hecho y admite qué sigue pendiente.",
+        "personaRole": "una persona del grupo de viaje"
+      },
+      "academic": {
+        "scenario": "La clase está comprobando qué deberes siguen pendientes.",
+        "userGoal": "Haz y responde preguntas usando «yet».",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora pregunta por planes que todavía no se han completado.",
+        "userGoal": "Usa «yet» correctamente en preguntas y oraciones negativas.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la negativa está bien formada y «yet» aparece al final.",
+        "Incorrecto: «yet» y «already» están colocados juntos de una forma que no corresponde.",
+        "Incorrecto: esta oración mezcla una forma de pasado con una estructura verbal incorrecta."
+      ],
+      "q3": [
+        "Correcto: «Not yet» es una respuesta completa para indicar que algo sigue pendiente.",
+        "Incorrecto: esta respuesta afirma que la acción ya está hecha, en vez de decir que sigue pendiente.",
+        "Incorrecto: esta respuesta afirma que la acción ocurrió esta mañana, así que no expresa que aún esté pendiente."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,159 @@
+# İngilizce çekirdekte görülen sorunlar (İspanyolca tam okuması, 15 Ara 2026)
+
+- **a1-around-my-neighbourhood** — Quiz q3 tests "There's a good cafe…" vs "There have…", but there is/are is not in this lesson's claims (near / far / around the corner); the Spanish feedback can only be generic.
+- **a1-can-you-help-me** — p3 form ⟦Of course / Sorry, I can't⟧ joins two opposite answers (accept / refuse) in one label, so any "use ⟦form⟧ to…" sentence is wrong in every locale.
+- **a1-hello-im** — Work scene hard-codes the character's name ("David's first morning") and "he"; the Spanish scenario keeps "David". Confirm the cast name replacement covers the localized scenario.
+- **a1-how-much-is-it** — p1 claims teach "How much are they?" and "How much does it cost?", but the examples are "How much is it?" and "How much are these?"; no example shows "does it cost" or "are they".
+- **a1-how-old-are-you** — p2 form label ⟦numbers up to one hundred⟧ is a meta description, not an English form; it cannot be woven into a sentence (I dropped the point-ref in the Spanish pack).
+- **a1-how-old-are-you** — p1 claim "Do not add 'years' unless you say 'years old'" has only "years old" examples; no example shows the bare "I'm thirty".
+- **a1-i-love-cooking** — p1 claim "After enjoy, the next verb takes -ing" leads a point whose form and title are about like/love/hate; minor claim/form mismatch.
+- **a1-im-not-from-here** — p2 form label ⟦No, but...⟧ does not match its own examples ("I'm not Spanish. I'm Italian."), neither of which uses "No, but"; the claims do not mention it either.
+- **a1-last-weekend** — Form label 'and then / it was great' joins two unrelated things (a linker and an opinion); it cannot be woven into a sentence.
+- **a1-last-weekend** — Quiz q3 ('It was a really nice day') tests was/tense mixing rather than a claim of the lesson.
+- **a1-lost-found** — Quiz q1 distractor 'loosed' is a real English word (past of 'loose'), which makes it a slightly unfair distractor.
+- **a1-my-morning** — Quiz q3 tests the position of 'usually', which no teaching point in this lesson covers.
+- **a1-on-in-under** — p2 claims 'in front of' but has no example for it.
+- **a1-one-book-two-books** — Form label '-s and -es' is a meta label with English 'and'. The claim 'one fish, two fish' has no example.
+- **a1-people-in-my-life** — Quiz q3 ('Nice to meet you' as a reaction to an introduction) is not covered by either teaching point.
+- **a1-she-works-at-night** — Form label '-es and has' is a meta label. Claims mention 'he goes, she does' but the only -es example is 'watches'.
+- **a1-some-bread-any-milk** — Form label 'countable and uncountable' is a meta label, not a form. The p2 claim about offers/requests ('Would you like some tea?') has no example, though quiz q1 tests it.
+- **a1-this-that-these-those** — Quiz q1 wrong option 'Those shoes is new' has two errors at once (distance and verb agreement). The 'mine' claim sits under the this/these point, unrelated to its form.
+- **a1-what-are-you-doing** — Form label 'now versus every day' is a meta label. The p3 claim's comparison ('I usually work at home' / 'I'm working at the office today') differs from the example given.
+- **a1-what-does-she-look-like** — p3 claim contrasts with 'What is she like?' but has no example of it; the wrong quiz option 'She has got green eyes are' uses 'has got', which is not taught.
+- **a1-what-time-is-it** — p1 claims 'o'clock only for a full hour: it's six o'clock' but no example uses o'clock; the form 'It's half past six' duplicates example p1e2. 'quarter past' has no example, yet quiz q1 tests it.
+- **a1-whats-your-job** — Scene objectives use gendered pronouns for the character ("ask her about hers", "ask about his job"); the same pattern appears in a1-where-are-you-from and a2-how-about-this. The Spanish is neutral.
+- **a2-a-few-or-a-little** — The p1 and p2 forms ("just a few", "only a little") carry the modifier while the first claim is about plain "a few" / "a little"; p1e1 "It only takes a few minutes" has no "just" and p2e2 has no "only".
+- **a2-a-friend-needs-help** — Travel scene: the scenario says the person "has lost their documents" but the character role is "a fellow traveller who lost his bag" (documents vs bag, and a gendered "his").
+- **a2-absolutely-freezing** — Quiz q1 stem is "Which sentence sounds natural?" but the claim says we do not "usually" say "very freezing", so that distractor is unusual rather than strictly wrong.
+- **a2-as-soon-as-i-arrive** — The p2 claim cites the instruction "Call me when you get home" but no example shows an imperative.
+- **a2-bigger-and-better** — The p2 form label "y becomes -ier" is a meta label, not a phrase the learner says.
+- **a2-dont-burn-yourself** — Quiz q3 distractor "I did it myself proud." is a nonsense sentence.
+- **a2-have-you-done-it-yet** — Quiz q1 distractor "I haven't yet sent already." is artificial and tests nothing taught. The p2 claim "Not yet, but soon" has no example containing "soon".
+- **a2-have-you-ever-been** — The p3 form label "no time expression" is a meta label; p1 "have you ever + past participle" is a formula.
+- **a2-he-drives-carefully** — The p3 form label "where the adverb goes" is a meta label. Quiz q3 distractor "He politely answered politely the question" is artificial.
+- **a2-how-long-how-far** — Quiz q3 distractor "It's not far at all, exactly." is odd, and "It's ten kilometres and forty metres" is a valid sentence that is only "wrong" pragmatically.
+- **a2-i-came-here-to-learn** — p2 form 'to get better' does not match its claims (in order to / for + noun); p3 form 'I came here to' is a truncated fragment.
+- **a2-i-prefer-this-one** — p2 claims 'that one' avoids repetition, but no example contains 'that one' (examples use 'this one' and 'the smaller one').
+- **a2-i-used-to-play-football** — p3 form is the meta label 'now versus then', not an English form; the claim says a 'but now' half often follows, yet example 1 is 'I used to smoke, but I stopped years ago' (no 'but now').
+- **a2-ill-get-it** — p2 claims 'Shall we' suggests doing something together, but neither example uses 'shall we'.
+- **a2-im-meeting-sam-at-six** — p3 form is the meta label 'arrangement or intention'.
+- **a2-it-happened-while** — Quiz q3 marks 'I was reading while the phone rang' as wrong; it is unusual but not strictly ungrammatical, so the distractor is borderline.
+- **a2-ive-already-finished** — p3 form is the meta label 'why the present perfect'; it renders badly as a point-ref in any language.
+- **a2-ive-never-tried-that** — p3 mixes 'in my life' emphasis with 'I still haven't', which is not a 'never' structure and is not covered by the form 'I've never ... in my life'.
+- **a2-packing-for-a-trip** — p1 claims 'That should do it' and 'I won't take', and p2 claims 'Shall we take ...?', but no example shows any of them; quiz q3's correct answer 'That should do it' is therefore tested without ever being shown.
+- **a2-something-anything-nothing** — p2 claim says 'Would you like anything else?' is the standard shop question, but the example is 'Is there anything else?' (claim/example mismatch).
+- **a2-tell-me-more** — p2 claim cites 'How long have you been there?' but the example is 'How long have you known each other?' (minor claim/example mismatch).
+- **a2-the-other-one** — p1 form is "another one" while claim 1 says 'another' "is written as one word"; the form and claim clash when rendered together. p2 form "the other" versus the claim about 'the other one'.
+- **a2-tomorrow-next-week** — p1 form "tomorrow / next week" is a slash-joined pair, while the claims are about 'next' + week/month/year and about no preposition.
+- **a2-too-small-not-big-enough** — p3 form "too expensive" is a truncated label for a point about "too ... to" / "enough to".
+- **a2-what-do-you-think** — p3 form is "I don't agree", but the claims are about softening with 'I'm not sure' / 'I see what you mean, but'; example 1 ('I don't agree, I'm afraid.') is only loosely covered by the claims.
+- **a2-what-were-you-doing** — p3 form is a meta label ("short answers and 'just'"), not a phrase the learner says; it cannot be woven into a sentence.
+- **a2-whats-the-matter** — p1 claim 2 is about 'I feel sick', but no example shows it (the examples are 'I don't feel well today' and 'I feel tired all the time'). p3 claim mentions 'try to' with no example.
+- **a2-you-should-rest** — p3 claim mentions 'Why don't you' but no example shows it.
+- **b1-a-nice-old-wooden-table** — p1 form "adjective order before a noun" is a meta label. p2 form "what is it made of" does not match its claims, which are about material words coming last, and no example contains that phrase.
+- **b1-although-however-despite** — Quiz q1 and q3 use the lesson's fixed chunks as options ("Although it was", "Even though", "Despite that"), so the distractors are wrong only because they are ungrammatical in the stem ("Even though raining", "Although it was I studied hard"), not because of meaning. Title promises 'However', which appears in a single claim and has no example.
+- **b1-apparently-it-turns-out** — Quiz q3 ("___ we have a meeting at 3 pm"): distractor "Apparently he" is excluded only by grammar; plain 'Apparently' would be equally correct, so the item does not test the meaning difference. p2 form "apparently he" is an arbitrary chunk, while the claim is about 'apparently'.
+- **b1-by-the-time-i-got-there** — Form label 'already and just' is a meta label. Quiz q1 distractor 'We already ate when he arrived' is acceptable in informal or American English.
+- **b1-english-is-spoken-here** — p2 claim 'Compare: known as + a name, known for + the reason' has no 'known for' example; the first example uses 'famous for'.
+- **b1-enough-too-much-plenty** — Quiz q1 ('We invited ten people and cooked for twenty. We have ___ food for everyone.'): the distractor 'too much' is also a defensible answer. Only 'for everyone' tips it towards 'plenty of'.
+- **b1-have-you-finished-yet** — All three form labels are descriptions, not forms ('present perfect for unfinished time', 'past simple for finished time', 'not yet with present perfect'). The app renders them as highlighted English.
+- **b1-he-said-he-was-tired** — Quiz q1 ('Which is correct for reported speech?') gives no direct-speech original. The distractor 'She told me she helps.' is acceptable under the lesson's own claim that the present may stay when still true.
+- **b1-he-said-he-was-tired** — Quiz q3 ('They said they'd ___ the documents by Monday.'): 'sent' is also grammatical, with 'd = had.
+- **b1-he-said-he-was-tired** — p2's claims include they'd = they would, but neither p2 example contains a contraction. The form label 'shifting the words back in time' is a meta label, not a form.
+- **b1-i-wish-things-were-different** — p1 claim 'I wish I could' and p3 claim 'if only it were' have no example. Both p3 examples use 'were', so the informal 'was' is not illustrated.
+- **b1-ill-have-finished-by-then** — Scene objectives say 'when you will have moved by next month', which is odd English. The travel objective asks about 'moving out' at a hotel reception.
+- **b1-im-getting-used-to-it** — Quiz q3 ('After a few weeks, I am ___ my new job.'): the distractor 'used to' gives a correct, plausible sentence ('I am used to my new job'). 'not used to' is grammatical too.
+- **b1-in-case-it-rains** — p1 claim about 'just in case' standing alone at the end has no example sentence.
+- **b1-it-cant-have-been-him** — The exam scene's learner objective mentions 'a missing classmate', while the scene only says 'what might have happened last night'.
+- **b1-it-had-already-started** — Form label 'already, never, by then + past perfect' is a list, not a form.
+- **b1-it-looks-like-rain** — p1 claim says 'it looks like' takes a clause or a noun (It looks like rain), but both examples are clauses. Only the title shows the noun pattern.
+- **b1-its-worth-trying** — Academic scene: the character is the study group leader who invites, but the learner objective is 'Encourage the student to join the session' — roles look inverted.
+- **b1-ive-lived-here-for-years** — Point forms are meta labels ('present perfect with for', 'present perfect with since'), not renderable phrases.
+- **b1-look-up-look-after** — Everyday role is 'older sister' — a gendered role that any tutor, including a male one, has to play.
+- **b1-might-may-could** — Everyday, work, travel and academic scenes: the scenario leaves the character unnamed while the objective says 'Help Sophie/Mark/Lucas/Priya discuss…' — an odd objective for a chat between equals.
+- **b1-my-brother-who-lives-abroad** — p1 form 'commas around extra information' is a meta label.
+- **b1-on-the-one-hand** — English summary typo: 'You learned you how to use three key phrases'.
+- **b1-passing-on-a-message** — Travel scene: the character is the hotel receptionist, yet she asks whether the learner has a message for her from her colleague — roles are muddled. Everyday scene needs a female character with 'her husband', which clashes with a male tutor playing the role.
+- **b1-setting-the-scene** — Forms 'past continuous', 'past simple' and 'using both tenses together' are meta labels.
+- **b1-she-asked-where-i-lived** — Point p2 is labelled 'word order in reported questions' but its claims are about do/does/did and if/whether. Both point forms are meta labels, not phrases. Quiz q3's correct answer 'She asked me where I live' has no backshift, although the title is 'where I lived'.
+- **b1-she-must-be-tired** — Quiz q3 distractor 'He might be right' changes the subject from 'It' to 'He', so it is not a clean contrast with the other options.
+- **b1-so-tired-such-a-long-day** — Quiz q3 distractor 'It was so long a day.' is grammatical (formal) English, yet it is marked wrong; the Spanish feedback has to call it incorrect.
+- **b1-then-and-now** — Quiz q4 distractors ("So much have changed", "So many has changed") test agreement that the lesson never teaches; the Spanish feedback can only say "the fixed phrase is So much has changed".
+- **b1-unless-you-ask** — Form labels "unless you" and "provided that you" are fragments, while the claims are about "unless" and "provided that".
+- **b1-we-would-spend-summers-there** — p2 form label is a meta description ("would for repeated actions, not states"), not a form.
+- **b1-what-did-they-tell-you** — p2 form and claim teach "apparently she" as if it were a fixed phrase; the real item is "apparently".
+- **b1-what-would-you-do** — English summary switches person mid-text: "You learned asking… Learners used set phrases…".
+- **b1-who-was-it-made-by** — Travel scene says "the guest asks about a fruit basket in their room" while the learner objective is to ask who put it there AND explain who did it — unclear who the guest is. Exam scene fixes the examiner's gender ("she has at home").
+- **b1-youre-coming-arent-you** — p1 form label is a meta description ("short check question at sentence end"). The claims say "question tag" while the title and focus avoid the term.
+- **b2-an-alternative-life** — p1 form label is truncated: "I might have ended" (should be "I might have ended up"). p2 "who knows where" and p3 "things would be" are also fragments.
+- **b2-both-of-which-were-late** — p1 form "both of which" sits with a claim about "of which"; one p1 example uses "all of which" and one p2 example uses "none of whom" under the form "all of whom".
+- **b2-despite-being-tired** — Quiz q3 stem "Which sentence needs a full clause?" is oddly worded (all three options are grammatical; it means "which one uses a full clause"). p1 form "despite being" sits with a claim about what follows "despite".
+- **b2-having-finished-she-left** — p3 (form 'having done that') has as its second example 'After she finished, she left.', which is the contrast, not the form.
+- **b2-how-sure-are-you** — p2/p3 form labels 'I wouldn't bet on' / 'I'd put money on' are open fragments, while the claims discuss the full '... on it'.
+- **b2-i-am-writing-to-enquire** — p2 claim says the formula is followed by 'could' + base verb, but example 2 ('I would be grateful for any information.') uses 'for' + noun.
+- **b2-i-had-my-hair-cut** — p3 form label 'who did it' is a meta label, not a taught form (the point is about 'by' + person).
+- **b2-i-need-this-sorted** — p1 form label 'I need this' is truncated (the pattern is 'I need this sorted'); alone it names no result.
+- **b2-i-should-have-listened** — Travel scene role is gendered in English ('a fellow traveller who lost her documents'); the Spanish is neutral.
+- **b2-if-i-had-known** — p3 form label 'if only I'd' is a truncated fragment.
+- **b2-if-i-had-known** — Travel scene says 'while she took a fast one' — gendered character in English; the Spanish is neutral.
+- **b2-if-i-had-studied-id-be-rich-now** — p3 form label 'we would be now' is an odd fragment (only natural inside 'where we would be now').
+- **b2-it-was-meant-to-be** — p3 form label 'as luck would have' is truncated (fixed phrase is 'as luck would have it'); the Spanish pack already avoids the point-ref.
+- **b2-its-bound-to-happen** — p3 form label 'it's only a matter' is truncated ('...of time'); the pack avoids the point-ref.
+- **b2-looking-back** — p3 form label 'at the time I' is a truncated fragment; the pack avoids the point-ref.
+- **b2-presumably-allegedly** — p1–p3 form labels ('presumably he', 'allegedly she', 'supposedly it') are adverb plus an arbitrary pronoun, not real forms.
+- **b2-pros-and-cons** — p2 form label 'downside is' is a truncated fragment of 'the downside is'. The Spanish pack already avoids weaving it in.
+- **b2-remember-to-do-remember-doing** — Quiz q1 distractor 'I forgot locking the door' is marginal English, though it is still not the intended answer.
+- **b2-rumour-has-it** — Quiz q3 distractor 'apparently' can also go at the end of a claim in real usage; it is wrong only by the lesson's framing.
+- **b2-same-thing-two-ways** — p1–p3 form labels ('formally you'd say', 'but you'd tell a friend', 'same thing really') are meta frames, not the language the claims describe. The p3 claims never mention 'same thing really'.
+- **b2-sorting-out-the-house** — p2 claim quotes 'get the bathroom done' while the example says 'redone'. p1 and p3 claims are call-strategy advice, not really about the forms 'I'm calling about' / 'when can you start'.
+- **b2-standing-your-ground** — p3 claims are about 'That doesn't change the fact that...', but neither example uses 'the fact that' ('That doesn't change the deadline / what we agreed').
+- **b2-the-story-behind-the-headline** — p2 form label 'I'd take that with' is a truncated fragment (the pack does not reference it). The claim 'usually shortened to a pinch of salt' is also loosely worded.
+- **b2-the-turning-point / b2-if-that-hadnt etc.** — Several form labels are truncated fragments ("that's when everything", "if that hadn't", "it still isn't", "if it's not too much", "I would draw attention" where the claim says "draw your attention to", "from what little I", "so where does that leave"). The Spanish packs handle them acceptably ("Con … / Las frases que empiezan con …" or by quoting the full phrase in «»), so nothing was changed.
+- **b2-what-i-need-is-time** — Quiz q3 "Which sentence puts the key point last?": the distractor "I need time." also ends with the key word "time", so the stem does not strictly exclude it. The Spanish feedback copes by saying it does not use «what» to delay the key information.
+- **b2-whats-for-dinner** — Point p2 (form "eating out") has the example "We only go out for special occasions.", which does not contain the form "eat out". Also, "ordering in" and "takeaway" are claimed but have no example.
+- **c1-anticipating-objections** — Everyday scene objective "Raise the objections before she does" assigns a gender to the character, who is played by the tutor (possibly male). The Spanish is neutral («antes de que lo haga la otra persona»).
+- **c1-between-the-lines** — Form label "what she really meant" and its examples are fixed to "she"; harmless, but the pattern is taught only with a feminine third person.
+- **c1-delivering-bad-news** — Truncated form labels: p2 'this wasn't easy' and p3 'I want to be straight' are shorter than the phrases the claims discuss. The Spanish quotes the full phrases.
+- **c1-had-it-not-been-for-you** — Truncated form labels: p1 'had it not been' and p2 'but for your'. The Spanish avoids weaving them in as complete phrases, so there is no learner-facing problem.
+- **c1-i-would-if-i-could** — Truncated form labels: p1 'I would if' and p2 'I'd love to but'. The Spanish does not use these point-refs.
+- **c1-i-would-if-i-could** — p1 claim is about 'would' and 'could', but its second example ('She hasn't, but she will.') illustrates has/will. Minor claim/example mismatch; the Spanish bridges it with 'Pasa lo mismo aquí'.
+- **c1-idioms-worth-knowing** — Truncated form label: p3 'off the top of'. The Spanish quotes the full phrase instead of using the point-ref.
+- **c1-institutional-language** — Track mismatch in scenes: everyday is 'a regulator requesting information' and travel is 'a housing officer' with a formal application; neither fits its track.
+- **c1-it-is-precisely-this-that** — The travel scene ('A paper's central claim is being lost among details' / 'an academic contact discussing a paper') has nothing to do with travel; it reads like an academic scene.
+- **c1-it-was-agreed-that** — The travel scene ('A regulated record must be worded impersonally' / 'a compliance officer') is not a travel context.
+- **c1-its-time-you-decided** — The focus names "suppose" but no teaching point, example or quiz item covers it. The travel scene (a family member avoiding a conversation) has nothing to do with travel. The quiz has only q1 and q3 in the dump.
+- **c1-negotiating-position** — Truncated form labels: "there's room on" and "that's not something we". The Spanish already avoids weaving the second one into the sentence.
+- **c1-not-that-id-mind** — The p2 claim embeds a full example sentence ('It wasn't worse; if anything it was better') that is not among the point's examples, so the Spanish has to quote it inline in «».
+- **c1-on-the-assumption-that** — The travel scene is not a travel setting ("An argument is being examined for hidden premises" with an academic). The form label "on the assumption" is truncated (no "that").
+- **c1-pacing-a-story** — The form label "for weeks nothing" is a truncated fragment. The form "and then out of nowhere" has no comma, while the claim and the first example do ("And then, out of nowhere").
+- **c1-presenting-to-a-board** — The p1 claim is about "I'd like to begin by...", but the second example uses "begin with" ("I'd like to begin with the numbers."). The travel scene (a funding panel) is not travel.
+- **c1-retelling-for-effect** — The form label "short version is" is truncated (missing "The"); the Spanish works around it with «Una frase con …».
+- **c1-should-you-require-assistance** — The form label "were you to need" is narrower than the claim ("were you to"); the second example, "Were the situation to change", does not match the label. The everyday scene (drafting a formal notice for a customer service manager) is not an everyday setting.
+- **c1-supposing-that-were-true** — The travel scene is a seminar discussion with an academic contact, not travel, and nearly duplicates the academic scene. The form label "supposing that were" is truncated.
+- **c1-sustaining-a-long-turn** — Truncated form labels: "coming back to my" and "before I get to".
+- **c1-the-committee-recommends** — The second p3 example, "Implementation will follow approval.", does not contain the form "consideration was given". The everyday and travel scenes are institutional (committee secretary, legal officer).
+- **c1-were-i-to-suggest** — Form label 'were it not' covers two patterns ('were it not for' and 'were it not so late'); the Spanish handles it with «seguido de for».
+- **c1-what-not-to-say** — Form label 'safer to say' is a fragment of 'It's safer to say'; likewise 'that could be taken'.
+- **c2-a-salary-conversation** — Quiz q3 correct option 'It is not something the employer can act on' does not match the claim, which says need is 'usually less relevant' and that contribution is what the employer 'can check'. The Spanish feedback follows the claim, not the option wording.
+- **c2-an-interview-at-senior-level** — The travel-track scene is a board member testing your claims, which is not a travel setting.
+- **c2-appeals-that-work** — Truncated form labels 'you know as well' and 'evidence points to'.
+- **c2-banter** — Truncated form label 'takes one to know'.
+- **c2-being-interviewed** — Truncated form label 'I suppose the honest'.
+- **c2-briefing-and-being-briefed** — Truncated form label 'three things you need'.
+- **c2-defining-the-undefinable** — Truncated form labels: p2 "closest I can get" (the phrase is "The closest I can get is X") and p3 "we'd know it when".
+- **c2-devils-advocate** — Truncated form label: p2 "someone has to say" (the phrase is "someone has to say it").
+- **c2-digression-and-return** — Truncated form label: p1 "but I'm getting ahead" (the phrase is "...ahead of myself").
+- **c2-disagreeing-about-values** — Truncated form labels: p1 "we start from different" and p2 "I don't expect to".
+- **c2-ethics-and-trade-offs** — Truncated form label: p3 "I'd weigh it as".
+- **c2-framing-the-question** — Truncated form labels: p1 "before we start let's" and p2 "what exactly do we mean".
+- **c2-guilty-pleasures** — Truncated form label: p3 "I'm not proud of".
+- **c2-holding-an-audience** — Truncated form label: p2 "this is the part".
+- **c2-humour-in-a-serious-setting** — Truncated form label: p3 "we could all use".
+- **c2-multi-party-negotiation** — Quiz q1 and q3 test the same single claim (silence is ambiguous) with near-identical correct answers.
+- **c2-pitching-an-idea** — Quiz q1: the correct option says swapping 'you' for 'we' "describes your project instead of their gain", but the p2 claim says 'we' "frames the same benefit as shared, or as your own". The option is stronger than and different from the claim. The Spanish feedback follows the option.
+- **c2-public-speaking** — Truncated form labels: p1 "thank you for having" and p2 "I want to leave you". The Spanish pack avoids both by using the example refs only.
+- **c2-questions-under-scrutiny** — Truncated form labels: p2 "I'd push back on" and p3 "let me address that".
+- **c2-self-deprecation / c2-small-talk-at-altitude / others** — Several form labels are truncated fragments: 'I'm hopeless at', 'how do you know', 'I've only heard', 'it starts years before', 'but first you need', 'and here's where', 'what I'm asking of', 'I don't think we', 'ask me again in', 'if you can do', 'for me it comes down', 'you're right to question', 'that carries a suggestion', 'more accurate to say'. The Spanish handles them acceptably ('Las frases que empiezan con…', or the form ref dropped in favour of the example).
+- **c2-someone-elses-story** — Quiz q3: the correct option is 'the account as second-hand', while the claim says 'second-hand or unconfirmed'. The Spanish feedback for the distractor 'as certain' leans on 'unconfirmed'. Consistent, only a slight narrowing in the option.
+- **c2-trading-and-conceding** — Quiz q3: the correct option says naming the item in play implies the unnamed items are not in play, but the p2 claim says you must add 'not on scope' if you want the other items to stay fixed. The quiz overstates the claim.
+- **c2-what-makes-a-good-life** — Quiz q1: the distractor 'a generalisation' is nearly synonymous with the correct option 'a claim about everyone', so the item has no clean single answer. No Spanish feedback can honestly explain why it is wrong.

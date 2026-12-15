@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Fui y vi",
+    "theme": "Contar una excursión de un día",
+    "summary": "Aprendiste las formas irregulares de pasado más comunes: went, saw, had, ate y got. También aprendiste a ordenar los acontecimientos de tu día.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "son las formas de pasado de «go», «see» y «have»: algunos verbos muy comunes no usan la terminación «-ed». Otros verbos comunes también cambian: «eat» pasa a «ate», «get» a «got» y «take» a «took»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí se cuenta adónde fue la persona."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí se dice lo que vieron."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí se cuenta lo que hicieron junto al mar."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para unir los acontecimientos de tu día en orden. La expresión «after that» funciona igual y hace que tu historia sea fácil de seguir."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Primero fueron al museo y después almorzaron."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Luego regresaron a casa en tren."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Fuiste de excursión por el día, pero tu amistad se quedó en casa.",
+        "userGoal": "Cuenta adónde fuiste y qué viste.",
+        "personaRole": "una amistad que se quedó en casa"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo está pensando en hacer el mismo viaje que tú hiciste.",
+        "userGoal": "Describe qué hiciste y qué viste.",
+        "personaRole": "una persona del trabajo que planea el mismo viaje"
+      },
+      "travel": {
+        "scenario": "Tu guía quiere saber qué viste ayer.",
+        "userGoal": "Di adónde fuiste y qué hiciste.",
+        "personaRole": "tu guía, que pregunta por el día de ayer"
+      },
+      "academic": {
+        "scenario": "En clase cuentas historias cortas sobre viajes.",
+        "userGoal": "Cuenta una historia corta con verbos irregulares.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan sobre un viaje reciente.",
+        "userGoal": "Cuenta la historia con las formas de pasado correctas.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «went» es la forma de pasado irregular de «go».",
+        "Incorrecto: «go» no forma el pasado añadiendo «-ed»; la forma correcta es «went».",
+        "Incorrecto: para una acción terminada ayer necesitas «went», no «gone yesterday»."
+      ],
+      "q3": [
+        "Correcto: «took» es la forma de pasado irregular de «take».",
+        "Incorrecto: «take» no forma el pasado como «taked»; cambia a «took».",
+        "Incorrecto: «yesterday» indica pasado, así que necesitas «took», no «take»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo siento, no puedo",
+    "theme": "Rechazar una invitación con amabilidad",
+    "summary": "Aprendiste a rechazar una invitación educadamente y a dar una razón breve. También aprendiste a proponer otro momento.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", «I'm afraid» suaviza una mala noticia; aquí no habla de miedo. Normalmente va antes del rechazo, no después, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una razón breve hace que el rechazo sea más fácil de aceptar, y puedes acompañarla con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". No tienes que dar detalles ni contar algo privado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decirlo en este orden:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "mantiene abierta la relación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Proponer otro día muestra que el problema es el momento, no la persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te ha invitado a un lugar al que no puedes ir.",
+        "userGoal": "Rechaza la invitación con amabilidad y propón otro momento.",
+        "personaRole": "una amistad que te invita a salir"
+      },
+      "work": {
+        "scenario": "Se está organizando una reunión social del trabajo para una tarde en la que tienes otros planes.",
+        "userGoal": "Rechaza la invitación con amabilidad y da una explicación breve.",
+        "personaRole": "una persona del trabajo que organiza una actividad después de la jornada"
+      },
+      "travel": {
+        "scenario": "El grupo va a realizar una actividad a la que no puedes unirte.",
+        "userGoal": "Rechaza la invitación con amabilidad.",
+        "personaRole": "la persona anfitriona que ofrece una actividad"
+      },
+      "academic": {
+        "scenario": "La clase está practicando cómo decir que no con amabilidad.",
+        "userGoal": "Rechaza una invitación educadamente.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te invita a una actividad.",
+        "userGoal": "Rechaza la invitación con amabilidad y da una razón.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I'm afraid» suaviza el rechazo y aparece antes de la respuesta negativa.",
+        "Incorrecto: esta opción suena tajante y no suaviza el rechazo.",
+        "Incorrecto: esta opción rechaza la propuesta sin una fórmula que suavice la respuesta."
+      ],
+      "q3": [
+        "Correcto: propones otro momento y muestras que el problema es la fecha.",
+        "Incorrecto: esta opción da una razón, pero no propone otro momento.",
+        "Incorrecto: esta opción cierra la relación y suena poco amable."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

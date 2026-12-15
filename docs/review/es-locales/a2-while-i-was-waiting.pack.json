@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mientras estaba esperando",
+    "theme": "Durante un corte de luz",
+    "summary": "Aprendiste a usar was y were con un verbo terminado en -ing. Así puedes decir qué estaba ocurriendo en un momento del pasado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", usa «was» con «I», «he», «she» e «it», y «were» con «you», «we» y «they». Añade «-ing» al verbo: así muestras que la acción estaba en pleno desarrollo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar la negativa, coloca «not» después de «was» o «were», como muestran las contracciones"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". El verbo conserva «-ing» y nunca cambia."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una expresión de tiempo pasado, como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", puede señalar un momento concreto o un periodo. Puede aparecer al principio o al final de la oración."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Anoche se apagaron las luces de todo el edificio y todo el mundo está hablando de lo ocurrido.",
+        "userGoal": "Di qué estabas haciendo cuando se fue la luz.",
+        "personaRole": "una persona que vive en el piso de abajo"
+      },
+      "work": {
+        "scenario": "Ayer por la tarde, la oficina se quedó sin electricidad durante una hora.",
+        "userGoal": "Describe qué estaban haciendo tú y el equipo en ese momento.",
+        "personaRole": "una persona del equipo que estaba fuera de la oficina"
+      },
+      "travel": {
+        "scenario": "Anoche, el hotel estuvo dos horas sin electricidad.",
+        "userGoal": "Explica qué estabas haciendo en tu habitación en ese momento.",
+        "personaRole": "la persona de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "La clase está contando dónde estaba cada persona durante una tormenta de la semana pasada.",
+        "userGoal": "Describe qué estabas haciendo durante la tormenta.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen, te preguntan por una tarde normal de tu semana.",
+        "userGoal": "Describe qué estaba ocurriendo a tu alrededor en ese momento.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con we se usa were y el verbo lleva -ing.",
+        "Incorrecto: con we se usa were, no was.",
+        "Incorrecto: después de were, el verbo debe llevar -ing."
+      ],
+      "q3": [
+        "Correcto: heating es singular, por eso la forma negativa es wasn't, y el verbo conserva -ing.",
+        "Incorrecto: con un sujeto singular se usa wasn't, no weren't.",
+        "Incorrecto: aquí la negativa se forma con wasn't y el verbo conserva -ing."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

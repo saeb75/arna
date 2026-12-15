@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cómo se hace",
+    "theme": "Explicar tu trabajo a alguien ajeno a tu campo",
+    "summary": "Aprendiste a explicar un proceso paso a paso. También practicaste frases de enlace claras para ordenar cada etapa.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para presentar el primer paso y dejar claro dónde comienza el proceso. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para describir lo que ocurre en el paso siguiente y mostrar un cambio o desarrollo. Fíjate en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para explicar el resultado o la etapa que sigue a la anterior. Te ayuda a terminar la explicación o a pasar al último paso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando en el jardín con una persona que vive cerca de ti, y te pregunta cómo preparas tu comida favorita.",
+        "userGoal": "Explica el proceso de preparación paso a paso a alguien que nunca ha hecho ese plato.",
+        "personaRole": "persona del vecindario"
+      },
+      "work": {
+        "scenario": "Una persona que acaba de incorporarse a la oficina te pide que expliques cómo realizas una tarea habitual del trabajo.",
+        "userGoal": "Explica tu principal proceso de trabajo paso a paso a alguien de otro departamento.",
+        "personaRole": "colega que acaba de incorporarse"
+      },
+      "travel": {
+        "scenario": "En el extranjero, una persona de la recepción del hotel te pide que expliques cómo funciona la lavadora porque no sabe utilizarla.",
+        "userGoal": "Explica el proceso de lavado paso a paso a alguien que nunca ha utilizado la máquina.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Una persona de tu clase te pide que expliques cómo imprimir un documento en la biblioteca de la universidad.",
+        "userGoal": "Explica el proceso de impresión paso a paso a alguien que nunca lo ha hecho.",
+        "personaRole": "alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y la persona que te evalúa te pide que expliques un proceso sencillo que conoces bien.",
+        "userGoal": "Explica un proceso básico paso a paso para demostrar tu capacidad de expresión oral.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «First it's» introduce el primer paso de un proceso.",
+        "«Then it gets» corresponde a un paso posterior en el que ocurre un cambio.",
+        "«After that it's» presenta un resultado o una etapa posterior, no el comienzo."
+      ],
+      "q3": [
+        "«First it's» se usa para iniciar el proceso, no para presentar el resultado posterior.",
+        "Correcto: «After that it's» introduce el resultado o la etapa que sigue al paso anterior.",
+        "«Then it gets» describe el cambio que ocurre en el siguiente paso."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

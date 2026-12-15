@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Solo entonces me di cuenta",
+    "theme": "Contar algo que entendiste tarde",
+    "summary": "Aprendiste a invertir el orden después de «only» y «not until». También viste por qué esa inversión retrasa lo importante de la frase.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando «only then» u «only later» van al principio, el sujeto y el auxiliar cambian de lugar, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si no hay auxiliar, «did» ocupa ese lugar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "u «only when» seguidos de una oración, la inversión va en la oración principal, no en la que sigue a «only». Se dice así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Nunca se invierte la primera parte; no digas «did she leave I understood». Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "pasa lo mismo que con «not until» en general: la inversión va en la oración principal."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "El efecto es hacer esperar a quien escucha antes de llegar a lo importante, y justo para eso sirve:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Entendiste algo de una situación del pasado mucho tiempo después.",
+        "userGoal": "Cuenta cómo te diste cuenta tan tarde.",
+        "personaRole": "una amistad cercana"
+      },
+      "work": {
+        "scenario": "En una reunión de balance se analiza lo que nadie vio venir.",
+        "userGoal": "Describe lo que solo quedó claro después.",
+        "personaRole": "alguien del trabajo que revisa un proyecto fallido"
+      },
+      "travel": {
+        "scenario": "Un malentendido cultural tardó en salir a la luz.",
+        "userGoal": "Describe cómo lo entendiste con retraso.",
+        "personaRole": "una persona que viaja contigo y cuenta un malentendido"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo el orden de las palabras dirige la atención.",
+        "userGoal": "Retrasa lo importante a propósito.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por algo que entendiste tarde.",
+        "userGoal": "Usa la inversión para retrasar lo importante.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: tras «only later» al principio, «did» va antes del sujeto.",
+        "Incorrecto: el sujeto «we» está antes de «did»; falta la inversión.",
+        "Incorrecto: «did» no puede ir al final; debe ir antes del sujeto."
+      ],
+      "q3": [
+        "Correcto: la inversión hace esperar a quien escucha antes de llegar a lo importante.",
+        "Incorrecto: la inversión no acorta la frase; cambia el orden para retrasar lo importante.",
+        "Incorrecto: la inversión no cambia el tiempo verbal, solo el orden."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

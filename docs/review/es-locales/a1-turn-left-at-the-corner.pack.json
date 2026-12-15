@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Gira a la izquierda en la esquina",
+    "theme": "Cómo llegar a la estación",
+    "summary": "Aprendiste a pedir indicaciones sencillas en una ciudad. También aprendiste a dar instrucciones claras para llegar a un lugar.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para dar indicaciones, usa el verbo en su forma simple, sin indicar una persona, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Puedes unir dos pasos con «then»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir dónde aparecerá un lugar, indica que está a la izquierda o a la derecha de la persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". También puedes decir que está enfrente de otro lugar o al lado de él:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para preguntar cómo llegar, puedes usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "o preguntar dónde está el lugar. Si detienes a una persona desconocida, empieza con «Excuse me»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes preguntar por el lugar más cercano:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una persona te detiene en la calle porque necesita encontrar la estación.",
+        "userGoal": "Da indicaciones paso a paso.",
+        "personaRole": "una persona que no encuentra el camino"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo va a tu oficina por primera vez.",
+        "userGoal": "Explica el camino desde la estación de metro.",
+        "personaRole": "una persona de tu trabajo que va a la oficina"
+      },
+      "travel": {
+        "scenario": "Una persona turista con un mapa de papel te pide ayuda.",
+        "userGoal": "Da indicaciones y describe puntos de referencia.",
+        "personaRole": "una persona turista con un mapa de papel"
+      },
+      "academic": {
+        "scenario": "En clase, das indicaciones con un mapa sencillo.",
+        "userGoal": "Da indicaciones para ir de un lugar a otro.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "Quien te examina pide indicaciones para llegar a un lugar.",
+        "userGoal": "Da indicaciones claras en varios pasos.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: usa el verbo en su forma simple y coloca el lugar después de la indicación.",
+        "Incorrecto: el orden de las palabras no permite dar la indicación correctamente.",
+        "Incorrecto: para dar esta instrucción necesitas la forma simple del verbo, no «Turning»."
+      ],
+      "q3": [
+        "Correcto: «Excuse me» es una forma cortés de empezar al detener a una persona desconocida.",
+        "Incorrecto: esta expresión no es una manera cortés de detener a una persona desconocida.",
+        "Incorrecto: esta orden no sirve como inicio cortés para pedir ayuda."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

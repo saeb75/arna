@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Interpretar las señales",
+    "theme": "Descifrar entre dos qué significa realmente una decisión",
+    "summary": "Practicaste cómo sacar conclusiones a partir de indicios sin afirmar más de lo que sabes. También aprendiste a leer entre líneas y decirlo en voz alta.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "unes un indicio con una conclusión sin afirmar que sea seguro. Después va una oración completa, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "va un sustantivo, no una oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «it all points to» resumes varios indicios a la vez:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "significa deducir lo que se dio a entender sin decirlo. Es una frase fija y normalmente abre la oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Ha llegado un mensaje ambiguo y ni tú ni la otra persona saben bien qué quiere decir.",
+        "userGoal": "Saca conclusiones en voz alta.",
+        "personaRole": "una amistad a quien el mensaje desconcierta"
+      },
+      "work": {
+        "scenario": "El correo de un cliente es amable, pero no se compromete a nada.",
+        "userGoal": "Interpreta el mensaje.",
+        "personaRole": "alguien del trabajo que lee el correo de un cliente"
+      },
+      "travel": {
+        "scenario": "Un aviso en la estación es ambiguo.",
+        "userGoal": "Interprétalo en voz alta.",
+        "personaRole": "otra persona que viaja y lee el aviso"
+      },
+      "academic": {
+        "scenario": "La clase está interpretando situaciones ambiguas.",
+        "userGoal": "Saca conclusiones a partir de los indicios.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te describen una situación ambigua.",
+        "userGoal": "Saca conclusiones con cuidado.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «That suggests» une el indicio con la conclusión sin afirmar que sea seguro.",
+        "Incorrecto: «proves» presenta la conclusión como algo demostrado, sin ninguna cautela.",
+        "Incorrecto: «obviously» da la conclusión por evidente, sin ninguna cautela."
+      ],
+      "q3": [
+        "Correcto: «Reading between the lines» significa deducir lo que se dio a entender sin decirlo.",
+        "Incorrecto: «Taking it at face value» es aceptar lo que se dice tal cual, sin buscar lo implícito.",
+        "Incorrecto: «Reading it aloud» es simplemente leer en voz alta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

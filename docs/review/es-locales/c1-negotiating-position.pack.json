@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Tu posición al negociar",
+    "theme": "La fase intermedia de una negociación",
+    "summary": "Aprendiste a indicar en qué puedes ceder y en qué no. También aprendiste a proponer una concesión mutua.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando dices"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "y nombras un punto, como el precio, indicas flexibilidad solo en ese punto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Nombrar un solo punto flexible puede dar a entender que los demás son fijos, sin que tengas que decirlo."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con esta frase marcas un límite sin terminar la conversación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con otro verbo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Decir «we» en lugar de «I» hace que el límite sea institucional y no personal."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "propones una concesión mutua en lugar de una de un solo lado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Una propuesta mutua presenta el acuerdo como recíproco, porque las dos partes ceden algo."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te presionan sobre un punto concreto.",
+        "userGoal": "Indica dónde tienes flexibilidad y dónde están tus límites.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Tu cliente quiere más por el mismo dinero.",
+        "userGoal": "Deja claro qué es negociable.",
+        "personaRole": "cliente que renegocia el alcance del trabajo"
+      },
+      "travel": {
+        "scenario": "Estás acordando las condiciones para pasar un mes en un apartamento vacacional.",
+        "userGoal": "Indica dónde tienes flexibilidad y dónde están tus límites.",
+        "personaRole": "quien te alquila un apartamento vacacional"
+      },
+      "academic": {
+        "scenario": "En un ejercicio de negociación del seminario, quien lo dirige representa a la otra parte.",
+        "userGoal": "Indica tu posición con precisión.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Alguien de tu vecindario quiere tu automóvil viejo, pero presiona mucho con el precio.",
+        "userGoal": "Indica tus límites y propón que ambas partes cedan.",
+        "personaRole": "alguien del vecindario que quiere comprar tu automóvil viejo"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «we» hace que el límite sea institucional y no personal.",
+        "Incorrecto: «we» no es más gramatical que «I».",
+        "Incorrecto: la razón no es que suene más cortés en cualquier contexto."
+      ],
+      "q3": [
+        "Correcto: presenta el acuerdo como recíproco, porque ambas partes ceden algo.",
+        "Incorrecto: la ventaja no es que sea más corta.",
+        "Incorrecto: no se trata de evitar el condicional."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

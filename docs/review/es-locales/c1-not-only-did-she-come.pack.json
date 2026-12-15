@@ -1,0 +1,147 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No solo vino…",
+    "theme": "Contar algo que superó todas las expectativas",
+    "summary": "Aprendiste a invertir el orden después de una negación colocada al principio. También viste cuándo vale la pena hacerlo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando una negación va al principio, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", el auxiliar pasa delante del sujeto. Si no hay auxiliar, lo aportan «do», «does» o «did»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con un auxiliar que ya estaba en la frase:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "lleva el pasado perfecto en la primera mitad y se completa con «than»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí la pareja estándar es «than», no «when»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de «not once» o «never» al principio, la inversión es obligatoria; la verdadera decisión es si los pones al principio o no. Mira"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "en acción:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «never»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Como llama la atención, repetirla varias veces seguidas debilita el efecto."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden un relato impactante.",
+        "userGoal": "Usa la inversión con precisión y con moderación.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Le cuentas un episodio difícil a alguien del trabajo.",
+        "userGoal": "Dales peso retórico a los puntos clave.",
+        "personaRole": "alguien del trabajo que repasa contigo un relato difícil"
+      },
+      "travel": {
+        "scenario": "Varias personas que viajan comparan experiencias extraordinarias.",
+        "userGoal": "Destaca las partes más impactantes.",
+        "personaRole": "alguien que viaja contigo e intercambia historias extremas"
+      },
+      "academic": {
+        "scenario": "El seminario estudia el énfasis en la argumentación oral.",
+        "userGoal": "Usa la inversión donde de verdad aporte algo.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Ocurrió algo realmente extraordinario y una amistad tuya solo conoce fragmentos.",
+        "userGoal": "Cuéntalo con énfasis donde importa.",
+        "personaRole": "una amistad que escucha un relato extraordinario"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: tras la negación inicial, el auxiliar «was» va delante del sujeto.",
+        "Incorrecto: falta la inversión; «was» debe ir delante de «it».",
+        "Incorrecto: el orden es incorrecto; «was» debe ir justo delante del sujeto «it»."
+      ],
+      "q2": [
+        "Correcto: lleva el pasado perfecto con inversión y se completa con «than».",
+        "Incorrecto: la pareja estándar de «no sooner» es «than», no «then».",
+        "Incorrecto: falta la inversión; «had» debe ir delante de «it»."
+      ],
+      "q3": [
+        "Correcto: poner la negación al principio llama la atención y da más peso a la afirmación.",
+        "Incorrecto: el orden normal también es correcto; ponerla al principio es una elección.",
+        "Incorrecto: el tiempo verbal no lo exige; es una elección para dar énfasis."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -189,7 +189,7 @@ export async function openSession(userId: string, catalogLessonId: string) {
   // Öğretmen oturuma pinlenir; karakteri o oynar (içerik paylaşımlı, ad servis anında değişir)
   const tutor = await resolveTutorById(profile?.tutorId ?? null);
   const pin = pinOf(tutor);
-  const content = castLessonContent(resolved.content, castNameFor(pin));
+  const content = castLessonContent(resolved.content, castNameFor(pin), resolved.sceneByGender?.[pin.gender]);
 
   // Hocanın bu öğrenciye söyleyeceği cümleler burada üretilir: içerik kullanıcıdan
   // bağımsızdır, kişiselleştirme (ad + hafıza + geçen ders) bu adımda girer.
@@ -218,6 +218,8 @@ export async function openSession(userId: string, catalogLessonId: string) {
     sessionId,
     // Ders adı İNGİLİZCE (katalog başlığı) — kullanıcı kararı 4 Kas 2026
     lessonTitle: content.titleEn,
+    // Dil paketinin giriş cümlesi — varsa selamlama ders adını değil bugünün işini söyler
+    intro: resolved.intro ?? undefined,
   });
 
   await db
@@ -302,7 +304,11 @@ export async function resumeLesson(
       startedAt: open.startedAt.toISOString(),
       position: pos.data,
       script: state.script,
-      lesson: castLessonContent(resolved.content, castNameFor(state.tutor)),
+      lesson: castLessonContent(
+        resolved.content,
+        castNameFor(state.tutor),
+        state.tutor ? resolved.sceneByGender?.[state.tutor.gender] : null,
+      ),
       tutor: { avatarId: pinned.avatarId, name: pinned.name },
       transcript: rows.map((r) => ({
         id: r.id,

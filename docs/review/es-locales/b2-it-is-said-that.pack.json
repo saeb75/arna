@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Se dice que…",
+    "theme": "Resumir lo que la gente suele afirmar",
+    "summary": "Aprendiste a contar lo que se cree en general sin nombrar la fuente, con «it is said» e «it is believed». También viste que usar estas fórmulas no significa que tú des la afirmación por cierta.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "cuentas una afirmación sin decir quién la hace. El esquema es siempre el mismo: «it», luego «is», el participio pasado, «that» y la oración. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "sigue el mismo esquema, igual que «it is thought» e «it is reported». Son muy frecuentes en las noticias, cuando la fuente se protege o no se conoce:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «reported»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al hablar, lo normal es la forma contraída:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "Y recuerda que, al usarla, no te comprometes a que la afirmación sea verdad:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Alguien de tu vecindario te cuenta las leyendas del lugar.",
+        "userGoal": "Cuenta lo que se dice sin darlo por cierto.",
+        "personaRole": "alguien del vecindario que repite las historias del lugar"
+      },
+      "work": {
+        "scenario": "En el trabajo circula una noticia sin confirmar.",
+        "userGoal": "Cuéntala de forma impersonal.",
+        "personaRole": "alguien del trabajo que informa sobre un rumor"
+      },
+      "travel": {
+        "scenario": "Durante una visita guiada te describen un lugar de historia incierta.",
+        "userGoal": "Cuenta de forma impersonal lo que se afirma sobre el lugar.",
+        "personaRole": "quien guía la visita y cuenta la historia local"
+      },
+      "academic": {
+        "scenario": "La clase comenta creencias muy extendidas.",
+        "userGoal": "Presenta una afirmación de forma impersonal.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por las creencias de tu región.",
+        "userGoal": "Cuéntalas sin darlas por ciertas.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: sigue el esquema completo, con «that» y el verbo en pasado.",
+        "Incorrecto: «give» debería estar en pasado, porque se habla de algo que ya ocurrió.",
+        "Incorrecto: «it says» no es la fórmula impersonal; se necesita «is» más el participio «said»."
+      ],
+      "q3": [
+        "Correcto: «it's thought that» cuenta la afirmación sin comprometerte a que sea verdad.",
+        "Incorrecto: «I know» presenta el hecho como seguro; no es una forma impersonal.",
+        "Incorrecto: «definitely» afirma el hecho con total certeza, justo lo contrario de lo que se busca."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

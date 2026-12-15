@@ -1,0 +1,134 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Es precisamente esto lo que…",
+    "theme": "Corregir una mala interpretación de tu postura",
+    "summary": "Aprendiste a señalar un elemento concreto con una estructura enfática más afilada. También viste cómo apuntar hacia algo que ya se dijo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las palabras «precisely» y «exactly» afilan la estructura enfática para que el foco no pase inadvertido. Su posición neutra y más común es entre «it is» y el elemento destacado, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "y en este ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate también en este:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una oración que empieza con «what» retrasa el elemento clave hasta el final de la frase:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es frecuente al argumentar, porque quien escucha oye la idea central en último lugar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "apunta hacia atrás, hacia algo que ya se dijo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Apuntar hacia atrás es justo lo que la distingue de la estructura enfática que apunta hacia adelante."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen malinterpretan tu argumento a propósito.",
+        "userGoal": "Señala con precisión el elemento que importa.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una revisión se centró en el detalle equivocado.",
+        "userGoal": "Aísla lo que de verdad importa.",
+        "personaRole": "alguien del trabajo en una revisión de diseño"
+      },
+      "travel": {
+        "scenario": "La afirmación central de un artículo se pierde entre los detalles.",
+        "userGoal": "Señala con precisión esa afirmación.",
+        "personaRole": "un contacto académico que comenta un artículo"
+      },
+      "academic": {
+        "scenario": "El seminario estudia cómo se marca el foco.",
+        "userGoal": "Señala un elemento con precisión.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad insiste en responder a algo que tú no estás diciendo.",
+        "userGoal": "Señala el elemento exacto.",
+        "personaRole": "una amistad que no capta lo que quieres decir"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «exactly» va entre «it was» y el elemento destacado, y la frase sigue con «that».",
+        "Incorrecto: sobran «when» y «which»; tras el elemento destacado va «that».",
+        "Incorrecto: «exactly» debe ir después de «was», y falta «that»."
+      ],
+      "q3": [
+        "Correcto: «this is exactly what» apunta hacia algo que ya se dijo.",
+        "Incorrecto: la oración con «what» retrasa el elemento clave hasta el final; no apunta hacia atrás.",
+        "Incorrecto: esta estructura enfática apunta hacia adelante, no hacia lo ya dicho."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

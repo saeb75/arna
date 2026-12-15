@@ -1,0 +1,145 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ya ha sido reparado",
+    "theme": "Un problema antiguo ya resuelto",
+    "summary": "Aprendiste a comunicar resultados recientes con la pasiva del presente perfecto. Esta forma permite destacar que algo ya está hecho sin decir quién lo hizo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un participio pasado para indicar que algo ya está hecho, sin decir quién realizó la acción. Es la forma pasiva del presente perfecto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarla para comunicar una decisión:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para resultados en plural, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un participio pasado, sin mencionar quién hizo la acción. Esta también es la pasiva del presente perfecto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "«They've been» es la forma corta de «they have been»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para señalar que algo ya está terminado, sin decir quién lo hizo. Fíjate en que «already» va entre «has» y «been»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Lo mismo ocurre cuando se menciona directamente el trabajo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Linda, que vive en tu edificio, en el pasillo después de varias semanas de problemas con el ascensor.",
+        "userGoal": "Dile a Linda que el problema del ascensor ya está resuelto usando las expresiones objetivo.",
+        "personaRole": "persona que vive en el edificio"
+      },
+      "work": {
+        "scenario": "Estás en la oficina y Paul, responsable de tu equipo, quiere saber cómo van los problemas técnicos que retrasaron el proyecto.",
+        "userGoal": "Informa a Paul de que los problemas técnicos ya están resueltos usando las expresiones objetivo.",
+        "personaRole": "responsable del equipo"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción del hotel después de haberte quejado del aire acondicionado y del wifi de tu habitación.",
+        "userGoal": "Dile a Sophie que los problemas de tu habitación ya se han solucionado usando las expresiones objetivo.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona que te orienta en el curso después de que el alumnado informara de errores en el horario.",
+        "userGoal": "Informa a Patel de que los problemas del horario ya están resueltos usando las expresiones objetivo.",
+        "personaRole": "persona responsable de la orientación académica"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y la persona que te examina te pregunta por un problema reciente de tu centro educativo.",
+        "userGoal": "Explícale a Clark que el problema ya está resuelto usando las expresiones objetivo.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: expresa un resultado actual sin indicar quién realizó la reparación.",
+        "Esta opción menciona quién realizó la acción y no usa la forma pasiva objetivo.",
+        "Esta opción habla de una acción habitual o presente, no de un resultado ya conseguido."
+      ],
+      "q3": [
+        "Correcto: indica que la tarea ya está terminada sin mencionar quién la hizo.",
+        "Esta opción identifica a quien hizo la acción y no usa la forma pasiva objetivo.",
+        "Esta opción menciona quién hizo la acción y no presenta el resultado con la forma objetivo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Aquí se habla inglés",
+    "theme": "Cómo funcionan las cosas donde vives",
+    "summary": "Aprendiste a usar la pasiva en presente simple para describir hábitos y hechos sin decir quién realiza la acción. Practicaste expresiones como «is spoken», «are sold» y «it's known as».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa la pasiva en presente simple para hablar de hábitos y hechos cuando no se sabe quién realiza la acción o ese dato no es importante. La estructura es"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ": «am», «is» o «are» más el participio pasado. Usa «is» con un sujeto singular y «are» con un sujeto plural:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es una forma habitual de presentar el nombre o título de algo. «Known as» va seguido de un nombre, mientras que «known for» va seguido de la razón por la que algo es famoso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Sophie, que vive en tu vecindario, en el jardín compartido.",
+        "userGoal": "Explica hábitos y hechos locales usando las expresiones de la lección.",
+        "personaRole": "persona del vecindario"
+      },
+      "work": {
+        "scenario": "Estás tomando un café con David en la sala de descanso de la oficina.",
+        "userGoal": "Describe rutinas y hechos de la oficina usando las expresiones de la lección.",
+        "personaRole": "colega que acaba de incorporarse"
+      },
+      "travel": {
+        "scenario": "Estás registrándote en un hotel y conversando con la persona de recepción.",
+        "userGoal": "Describe costumbres y hechos locales usando las expresiones de la lección.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Estás en clase y Brown, tu docente, te pregunta por tu país.",
+        "userGoal": "Explica cómo funcionan las cosas en tu zona usando las expresiones de la lección.",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y Carter, que te examina, te pregunta por tu zona.",
+        "userGoal": "Usa las expresiones de la lección para explicar cómo se hacen las cosas donde vives.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: usa la pasiva en presente simple y no menciona quién vende las manzanas.",
+        "Esta oración nombra a quienes realizan la acción, así que no está en pasiva.",
+        "Esta opción describe una acción en progreso, no un hábito o hecho en pasiva."
+      ],
+      "q3": [
+        "Correcto: combina la forma singular de «ser» en presente con el participio pasado.",
+        "Esta forma está en voz activa y no sigue la estructura de la pasiva.",
+        "Esta forma describe una acción en progreso y no usa el participio pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

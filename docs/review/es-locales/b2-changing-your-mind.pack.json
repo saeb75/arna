@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cambiar de opinión",
+    "theme": "Una conversación que transforma tu punto de vista",
+    "summary": "Practicaste cómo reconocer con naturalidad que alguien te ha hecho cambiar de opinión. También aprendiste a distinguir entre una concesión total y una parcial.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "te permite conceder todo el argumento de forma muy breve."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si añades el aspecto concreto que te convenció, la concesión resulta más creíble:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "señala el punto específico que cambió tu opinión sin dar a entender que antes pensabas de manera absurda."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes nombrar directamente ese punto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para aceptar una parte del argumento sin concederlo por completo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es una concesión parcial, a diferencia de «you've convinced me»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha defendido un punto de forma convincente.",
+        "userGoal": "Reconoce con elegancia que te ha convencido.",
+        "personaRole": "una amistad que ha argumentado bien"
+      },
+      "work": {
+        "scenario": "Una persona del equipo ha planteado una objeción que no puedes responder.",
+        "userGoal": "Concede el argumento y menciona el punto concreto.",
+        "personaRole": "una persona del equipo que cuestionó tu plan"
+      },
+      "travel": {
+        "scenario": "Los acontecimientos han resuelto un desacuerdo sobre qué ruta seguir.",
+        "userGoal": "Reconoce con elegancia que la otra persona tenía razón.",
+        "personaRole": "una persona que viaja contigo y tenía razón"
+      },
+      "academic": {
+        "scenario": "La clase está practicando cómo cambiar de opinión.",
+        "userGoal": "Concede el argumento y menciona el punto concreto.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora defiende una postura con buenos argumentos.",
+        "userGoal": "Reconócelo con elegancia si te convence.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta opción reconoce claramente que la otra persona te ha convencido.",
+        "Esta opción solo concede un punto y mantiene el desacuerdo.",
+        "Esta opción no admite que la otra persona haya cambiado tu opinión."
+      ],
+      "q3": [
+        "Correcto: esta opción concede una parte concreta del argumento sin aceptarlo por completo.",
+        "Esta opción concede todo el argumento, no solo una parte.",
+        "Esta opción admite un error total, así que va más allá de una concesión parcial."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

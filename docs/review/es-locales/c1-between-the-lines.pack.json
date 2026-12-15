@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Entre líneas",
+    "theme": "Descifrar un anuncio ambiguo con alguien del trabajo",
+    "summary": "Practicaste cómo sopesar dos lecturas del mismo mensaje ambiguo. Aprendiste a respaldar con pruebas lo que crees que alguien quiso decir.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "afirmas que conoces la intención de alguien, así que necesitas pruebas. Si ofreces las pruebas junto con la afirmación, la otra persona puede responderla. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas una interpretación rival de las mismas palabras. Mantener dos lecturas a la vez es más útil que decidirse demasiado pronto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "dices que la lectura superficial está incompleta. Funciona como una apertura, no como una conclusión:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad se ha tomado mal un mensaje.",
+        "userGoal": "Ofrece otras lecturas posibles.",
+        "personaRole": "una amistad a quien le ha molestado un mensaje"
+      },
+      "work": {
+        "scenario": "Unos comentarios por escrito resultan ambiguos.",
+        "userGoal": "Sopesa las distintas lecturas.",
+        "personaRole": "alguien del trabajo que interpreta los comentarios"
+      },
+      "travel": {
+        "scenario": "Dos personas han entendido una respuesta de manera distinta.",
+        "userGoal": "Sopesa las interpretaciones.",
+        "personaRole": "alguien que intenta entender una diferencia cultural"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza la ambigüedad.",
+        "userGoal": "Ofrece dos lecturas y sopésalas.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te presentan una afirmación ambigua.",
+        "userGoal": "Sopesa las distintas lecturas.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «there's more to it» dice que la lectura superficial está incompleta.",
+        "Incorrecto: afirma que la lectura superficial es exacta, justo lo contrario.",
+        "Incorrecto: da por buena la lectura superficial en vez de decir que está incompleta."
+      ],
+      "q3": [
+        "Correcto: mantener dos lecturas evita decidirse demasiado pronto.",
+        "Incorrecto: no es una exigencia del inglés formal; se trata de no decidirse antes de tiempo.",
+        "Incorrecto: no busca acortar la discusión, sino evitar una conclusión precipitada."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

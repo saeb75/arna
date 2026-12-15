@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Preguntas bajo la lupa",
+    "theme": "La ronda de preguntas después de un anuncio difícil",
+    "summary": "Practicaste cómo responder preguntas imprevistas de una sala escéptica. También viste cómo ganar un segundo, rechazar una premisa y comprometerte con la pregunta tal como se hizo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "te da un segundo para pensar, y es tan convencional que pasa inadvertido. Pero si lo dices ante cada pregunta se vuelve relleno, y una sala escéptica lo oye como una manera de ganar tiempo. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "y la palabra «premise», rechazas el supuesto de la pregunta, no a quien la hace. Después tienes que responder la pregunta que esa premisa escondía; si no, es una evasiva con nombre técnico. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otra versión:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "te comprometes con la pregunta tal como te la hicieron. Es la opción que más te compromete, y una sala que espera una evasiva es la que más lo nota. También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te hacen una pregunta hostil.",
+        "userGoal": "Entra en la pregunta y corrige la premisa.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una sala escéptica te hace preguntas imprevistas.",
+        "userGoal": "Entra en las preguntas y corrige la premisa.",
+        "personaRole": "una parte interesada escéptica presente en la sala"
+      },
+      "travel": {
+        "scenario": "Una reunión pública ha pasado a examinar tu trayectoria.",
+        "userGoal": "Responde sin evadir.",
+        "personaRole": "alguien del vecindario en una reunión pública"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las preguntas hostiles.",
+        "userGoal": "Responde de frente.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad ensaya contigo preguntas hostiles.",
+        "userGoal": "Responde de frente.",
+        "personaRole": "una amistad que hace el papel de quien pregunta con hostilidad"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la frase te compromete con la pregunta tal como te la hicieron.",
+        "Incorrecto: no te obliga a dar una respuesta más larga, sino a responder exactamente lo preguntado.",
+        "Incorrecto: no significa estar de acuerdo con quien pregunta; solo te obliga a responder esa pregunta."
+      ],
+      "q3": [
+        "Correcto: la sala esperaba una evasiva, y por eso nota más el compromiso.",
+        "Incorrecto: no se nota por durar más; se nota porque la sala esperaba una evasiva.",
+        "Incorrecto: la razón no es que no pueda retirarse, sino que la sala esperaba una evasiva."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

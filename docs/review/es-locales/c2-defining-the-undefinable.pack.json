@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Definir lo indefinible",
+    "theme": "Dos personas intentan definir algo que todo el mundo usa sin precisión",
+    "summary": "Practicaste cómo precisar un concepto que se resiste a una definición limpia. Viste cómo intentarlo de todos modos, ofrecer una aproximación y reconocer sus límites.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "afirmas que la dificultad está en el concepto y no en tu vocabulario. Solo se sostiene si después lo intentas: dicha en lugar de intentarlo, es una excusa. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "ofreces una definición y a la vez admites que es aproximada. Aquí la aproximación es honesta, porque una definición muy segura de un concepto discutido invita a contraejemplos fáciles. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "afirma que hay un reconocimiento compartido allí donde falta una definición compartida. Pero el reconocimiento no da un criterio común, y falla cuando dos personas reconocen cosas distintas. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una conversación a altas horas ha llegado a una palabra que ninguna de las dos personas sabe definir.",
+        "userGoal": "Intenta la definición de todos modos.",
+        "personaRole": "una amistad en una conversación a altas horas"
+      },
+      "work": {
+        "scenario": "Una declaración de valores necesita que se defina una palabra.",
+        "userGoal": "Da la definición más cercana que tengas.",
+        "personaRole": "alguien del trabajo que redacta una declaración de valores"
+      },
+      "travel": {
+        "scenario": "Un viaje largo ha dado lugar a una pregunta conceptual.",
+        "userGoal": "Intenta una definición.",
+        "personaRole": "alguien que viaja contigo y se ha puesto a filosofar"
+      },
+      "academic": {
+        "scenario": "El seminario analiza conceptos discutidos.",
+        "userGoal": "Intenta una definición y señala su límite.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te nombran un concepto discutido.",
+        "userGoal": "Intenta una definición y señala su límite.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: afirma que la dificultad está en el concepto, no en el vocabulario de quien habla.",
+        "Incorrecto: no dice que el concepto carezca de sentido, sino que es difícil de definir.",
+        "Incorrecto: no critica la pregunta; sitúa la dificultad en el concepto mismo."
+      ],
+      "q3": [
+        "Correcto: decirla en lugar de intentar una definición la convierte en una excusa.",
+        "Incorrecto: usarla con un sustantivo abstracto no la vuelve una excusa; lo decisivo es si luego lo intentas.",
+        "Incorrecto: decirla primero está bien, siempre que después intentes la definición."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

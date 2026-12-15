@@ -1,0 +1,143 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Supongamos que fuera cierto",
+    "theme": "Explorar una idea sin darla por buena",
+    "summary": "Aprendiste a plantear una hipótesis sin admitir que sea cierta. También viste cómo dejar claro que aceptas una premisa solo de forma provisional.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «true» abres una hipótesis usando una forma de pasado irreal."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Usar «were» en lugar de «is» marca más distancia con la premisa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "deja explícito que la premisa es provisional."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Así te proteges de que después te citen como si estuvieras de acuerdo con ella."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "aceptas la premisa solo mientras dura el argumento."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La parte «that's so» remite a lo que la otra persona acaba de afirmar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha afirmado algo que te parece poco probable.",
+        "userGoal": "Explora la idea sin darla por buena.",
+        "personaRole": "una amistad que afirma algo dudoso"
+      },
+      "work": {
+        "scenario": "Un plan se apoya en un supuesto que vale la pena poner a prueba.",
+        "userGoal": "Explóralo de forma hipotética.",
+        "personaRole": "alguien del trabajo que propone un supuesto arriesgado"
+      },
+      "travel": {
+        "scenario": "El debate de un seminario gira en torno a una premisa discutida.",
+        "userGoal": "Explora la premisa sin aceptarla.",
+        "personaRole": "un contacto académico que debate una afirmación"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el razonamiento provisional.",
+        "userGoal": "Plantea una hipótesis sin darla por buena.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te plantean una afirmación discutible.",
+        "userGoal": "Explórala sin darla por buena.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «were» abre la hipótesis irreal y «would» expresa lo que se seguiría de ella.",
+        "Incorrecto: «will» no encaja con una hipótesis irreal; aquí corresponde «would».",
+        "Incorrecto: «is» no marca distancia con la premisa y, después de «would», el verbo va en forma base, no «needed»."
+      ],
+      "q2": [
+        "Correcto: la expresión está bien formada, con el apóstrofo en «argument's» y «sake» en singular.",
+        "Incorrecto: el apóstrofo va en «argument's», no en «sake».",
+        "Incorrecto: la expresión no lleva «the» y «sake» va en singular."
+      ],
+      "q3": [
+        "Correcto: «were» indica que marcas distancia con la premisa.",
+        "Incorrecto: «were» aquí no sitúa el hecho en el pasado; es una forma de pasado irreal.",
+        "Incorrecto: «were» no afirma que la idea sea falsa; solo marca distancia con ella."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

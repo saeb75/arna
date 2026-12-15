@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿De dónde eres?",
+    "theme": "Conversación entre viajeros en un aeropuerto",
+    "summary": "Aprendiste a decir de dónde eres y dónde vives. También aprendiste a preguntar esa información a otras personas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un país o una ciudad para decir de dónde vienes. En inglés, los nombres de países empiezan con mayúscula."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para saber el país o la ciudad de origen de una persona, pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". La palabra que pregunta por el lugar va primero; después, el verbo y la persona."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de una ciudad o un país para indicar dónde está tu hogar. Puedes ser de un lugar y vivir en otro; para preguntar dónde vive alguien, usa la pregunta del último ejemplo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una pequeña fiesta de tu barrio y conoces a alguien.",
+        "userGoal": "Di de dónde eres y dónde vives, y pregunta lo mismo a la otra persona.",
+        "personaRole": "una persona en una fiesta del barrio"
+      },
+      "work": {
+        "scenario": "Tu empresa tiene personal de muchos países y conoces a alguien del trabajo durante el almuerzo.",
+        "userGoal": "Habla de dónde eres y dónde vives ahora.",
+        "personaRole": "colega de una oficina internacional"
+      },
+      "travel": {
+        "scenario": "Tu vuelo está retrasado y la persona que está a tu lado empieza a hablar contigo.",
+        "userGoal": "Habla de tu país y tu ciudad, y pregunta por los de la otra persona.",
+        "personaRole": "una persona que viaja y espera en la puerta de embarque"
+      },
+      "academic": {
+        "scenario": "El primer día, la persona que imparte el curso pregunta al grupo sobre su procedencia.",
+        "userGoal": "Di de dónde eres y dónde vives ahora.",
+        "personaRole": "la persona que imparte el curso"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te hace algunas preguntas sencillas sobre ti.",
+        "userGoal": "Di de dónde eres y dónde vives usando oraciones completas.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I'm from» se usa antes del país de origen.",
+        "Incorrecto: para indicar el país de origen se usa «from», no «of».",
+        "Incorrecto: falta el verbo «am» entre «I» y «from»."
+      ],
+      "q3": [
+        "Correcto: esta pregunta sirve para saber el país o la ciudad de origen de alguien.",
+        "Incorrecto: en esta pregunta se usa el verbo «are», no «do».",
+        "Incorrecto: para preguntar por un lugar se usa «where», no «what»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

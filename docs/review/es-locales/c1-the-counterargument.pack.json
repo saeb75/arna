@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El contraargumento",
+    "theme": "Presentar las dos posturas antes de elegir una",
+    "summary": "Aprendiste a exponer con justicia la postura contraria antes de responderla. También viste cómo marcar el momento en que empieza tu respuesta.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas la postura contraria con un lenguaje neutro. Ojo: si la expones en una versión débil, se nota enseguida y pierdes credibilidad. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "atribuye la objeción a un grupo opositor en general. Eso sí, para no caer en un hombre de paja, tiene que ser una objeción que esos críticos hagan de verdad:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas el punto en que empieza tu respuesta. No respondas antes de que la objeción esté expuesta por completo, porque parece que la esquivas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro caso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad sospecha que estás caricaturizando a quienes piensan distinto.",
+        "userGoal": "Expón con justicia la postura contraria.",
+        "personaRole": "una amistad que pone a prueba tu imparcialidad"
+      },
+      "work": {
+        "scenario": "Se acerca una reunión en la que habrá una oposición fuerte.",
+        "userGoal": "Ensaya la postura contraria.",
+        "personaRole": "alguien del trabajo que se prepara para una reunión difícil"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan juntas deben elegir entre el tren nocturno y un vuelo.",
+        "userGoal": "Expón los argumentos de la opción que rechazas y luego respóndelos.",
+        "personaRole": "alguien que viaja contigo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo representar con justicia una postura ajena.",
+        "userGoal": "Expón la postura contraria en su versión más sólida.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden argumentar en contra de tu propia postura.",
+        "userGoal": "Expón el contraargumento con justicia.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «against that» marca el punto en que empieza tu respuesta.",
+        "Incorrecto: «one might argue» presenta la postura contraria, no tu respuesta.",
+        "Incorrecto: «critics would say» atribuye la objeción a un grupo opositor; no abre tu respuesta."
+      ],
+      "q3": [
+        "Correcto: una versión débil se detecta con facilidad y daña tu credibilidad.",
+        "Incorrecto: la razón no es alargar el argumento, sino conservar la credibilidad.",
+        "Incorrecto: no es una exigencia gramatical; es una cuestión de credibilidad."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

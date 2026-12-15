@@ -1,0 +1,122 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cambiar de tiempo para dar efecto",
+    "theme": "Revivir un momento como si ocurriera ahora",
+    "summary": "Aprendiste a moverte entre el pasado y el presente dentro de una historia para darle más intensidad. También viste cómo mantener el presente dentro de una escena y cómo saltar un intervalo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El presente dentro de una narración en pasado pone a quien escucha en el momento mismo, no después. El cambio marca la escena que más quieres que vea; por eso, si cambias en todas partes, el efecto desaparece. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una vez que cambiaste, las acciones que siguen se quedan en presente dentro de esa escena. Mezclar tiempos sin motivo en una misma escena se lee como un error; un cambio controlado sí puede marcar antecedentes o comentarios. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "saltas un intervalo sin narrarlo y sigues en el presente narrativo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En cambio, «next thing I knew» hace el mismo salto en la narración en pasado, y es una manera de salir de la escena intensificada:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te invitan a contar una historia dramática.",
+        "userGoal": "Cambia de tiempo verbal en la escena clave.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo quiere saber cómo salió la reunión.",
+        "userGoal": "Pon a esa persona en el momento.",
+        "personaRole": "alguien del trabajo que escucha sobre una reunión difícil"
+      },
+      "travel": {
+        "scenario": "Un grupo de personas de viaje intercambia momentos dramáticos.",
+        "userGoal": "Dale más intensidad a la escena clave.",
+        "personaRole": "otra persona que viaja e intercambia historias dramáticas"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el presente narrativo.",
+        "userGoal": "Cambia de tiempo en una sola escena y vuelve al pasado.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad escucha tu historia más dramática.",
+        "userGoal": "Cambia de tiempo verbal en la escena clave.",
+        "personaRole": "una amistad que escucha una historia dramática"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: mezclar tiempos sin motivo en una escena se lee como un error, no como un recurso.",
+        "Incorrecto: sin un motivo, la mezcla no se percibe como un efecto buscado.",
+        "Incorrecto: no indica que cambie quien narra; se lee como un error."
+      ],
+      "q3": [
+        "Correcto: «next thing I knew» hace el salto dentro de la narración en pasado.",
+        "Incorrecto: «next thing I know» se queda en el presente narrativo.",
+        "Incorrecto: «am knowing» no es una forma que se use para este salto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,147 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Parece que va a llover",
+    "theme": "Comentar situaciones inciertas",
+    "summary": "Aprendiste a usar «it looks like», «seems to be» y «sounds like». Estas expresiones te ayudan a comentar situaciones cuando no tienes total seguridad.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hacer una suposición a partir de lo que ves. Después puede ir una oración o un sustantivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarlo para interpretar una situación visible:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir lo que crees que es cierto según lo que sabes. Va seguido de un sustantivo o un adjetivo y sirve para expresar lo que deduces al notar algo, como los sentimientos de alguien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede indicar que has notado un posible problema:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir lo que piensas después de oír algo. Va seguido de una oración o un sustantivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "«That sounds like» también sirve para reaccionar ante una idea que alguien te cuenta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Lucy, que vive cerca de ti, te llama y te cuenta lo que puede ver y oír fuera de su casa.",
+        "userGoal": "Ayuda a Lucy a adivinar qué está pasando usando las expresiones de la lección.",
+        "personaRole": "persona del vecindario"
+      },
+      "work": {
+        "scenario": "Estás con tu colega David junto a una impresora averiada en la oficina.",
+        "userGoal": "Ayuda a David a describir cuál podría ser el problema usando las expresiones de la lección.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción del hotel hablando con Maria sobre un ruido que oíste en tu habitación.",
+        "userGoal": "Explica a Maria qué podría ser el ruido usando las expresiones de la lección.",
+        "personaRole": "personal de recepción"
+      },
+      "academic": {
+        "scenario": "Estás con Tom, alguien de tu clase, intentando entender una pregunta difícil de la tarea.",
+        "userGoal": "Habla con Tom sobre lo que podría significar la pregunta usando las expresiones de la lección.",
+        "personaRole": "alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y Carter te describe una situación.",
+        "userGoal": "Di qué crees que está ocurriendo en la situación usando las expresiones de la lección.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «sounds like» indica que llegas a esa conclusión por lo que oyes.",
+        "No es la mejor opción porque «looks like» expresa una suposición basada en lo que ves.",
+        "Incorrecto: después de «sounds like» hace falta una oración bien formada, con «are having»."
+      ],
+      "q2": [
+        "Correcto: «There seems to be» tiene la forma completa y concuerda con el sujeto singular.",
+        "Incorrecto: aquí corresponde «seems», no «seem».",
+        "Incorrecto: falta «to» entre «seems» y «be»."
+      ],
+      "q3": [
+        "Correcto: «looks like» expresa una suposición basada en lo que ves y «might rain» está bien formado.",
+        "No es la mejor opción porque «sounds like» se usa para una conclusión basada en lo que oyes.",
+        "Incorrecto: después de «might» se usa «rain», no «raining»."
+      ],
+      "q4": [
+        "Correcto: «sounds like» es la forma adecuada con un sujeto singular.",
+        "Incorrecto: con un sujeto singular corresponde «sounds», no «sound».",
+        "Incorrecto: aquí se necesita «sounds like», no la forma «sounding» sin un verbo auxiliar."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

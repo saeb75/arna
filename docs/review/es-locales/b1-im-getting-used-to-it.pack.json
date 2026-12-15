@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Me estoy acostumbrando",
+    "theme": "Adaptarse a un gran cambio en la vida",
+    "summary": "Aprendiste a usar «be used to» para lo que ya es normal y «get used to» para lo que se está volviendo normal. También viste cómo expresar que algo todavía no resulta normal con «not used to».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un sustantivo o una forma terminada en -ing para decir que algo ya es normal para ti. El verbo «be» cambia según el sujeto, y no debes poner después un verbo en su forma base; no la confundas con «used to» seguido del verbo en forma base, que habla de algo que hacías antes; «be used to» indica que algo es normal para ti ahora."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un sustantivo o una forma terminada en -ing para hablar del proceso por el que algo se vuelve normal. «Get» cambia según el sujeto y el tiempo verbal, y después de esta estructura no se usa el verbo en su forma base."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir que algo todavía no es normal o cómodo para ti. La negación va antes de «used to», y después debes usar un sustantivo o una forma terminada en -ing."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Conoces a Lucy, que acaba de mudarse al vecindario, mientras sacas la basura.",
+        "userGoal": "Describe cómo te estás adaptando a vivir en un vecindario nuevo.",
+        "personaRole": "persona recién llegada al vecindario"
+      },
+      "work": {
+        "scenario": "Daniel, responsable de tu equipo, conversa contigo durante una pausa para el café en tu nuevo trabajo.",
+        "userGoal": "Explica cómo te estás adaptando al nuevo entorno laboral.",
+        "personaRole": "responsable del equipo"
+      },
+      "travel": {
+        "scenario": "Estás registrándote en un hostal y conversas con Sophie en la recepción.",
+        "userGoal": "Habla de cómo te estás adaptando a la vida en un país nuevo.",
+        "personaRole": "personal de recepción del hostal"
+      },
+      "academic": {
+        "scenario": "Te reúnes con Carter, la persona que te orienta, para tu primera sesión de seguimiento en la universidad.",
+        "userGoal": "Describe cómo te estás adaptando a las rutinas y los estudios universitarios.",
+        "personaRole": "responsable de orientación universitaria"
+      },
+      "exam": {
+        "scenario": "Estás haciendo una prueba oral con Green, que te examina.",
+        "userGoal": "Describe cómo te has adaptado o te estás adaptando a un gran cambio en tu vida.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «be used to» se usa aquí la forma terminada en -ing.",
+        "Incorrecto: después de «be used to» no debes usar el verbo en su forma base.",
+        "Incorrecto: además de usar la forma base, esta opción cambia el significado al omitir «early»."
+      ],
+      "q3": [
+        "Correcto: esta estructura expresa el proceso de que algo se vuelva normal.",
+        "Incorrecto: esta estructura indica que algo todavía no es normal o cómodo.",
+        "Incorrecto: esta opción no expresa el proceso de adaptación indicado."
+      ],
+      "q4": [
+        "Correcto: «be» concuerda con el sujeto plural y va seguido de «used to».",
+        "Incorrecto: falta la forma de «be» necesaria para expresar que algo es normal ahora.",
+        "Incorrecto: la forma correcta es «used», no «use»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

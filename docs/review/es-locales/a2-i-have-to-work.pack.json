@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Tengo que trabajar",
+    "theme": "Las reglas del trabajo y del hogar",
+    "summary": "Aprendiste a expresar una necesidad presente con «have to» y «has to», y a hacer preguntas sobre ella. También aprendiste a usar «had to» para hablar de una necesidad pasada.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "va seguido del verbo en su forma base e indica que algo es necesario. Con «he», «she» e «it» se usa «has to»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Observa ahora el cambio con ella:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hacer preguntas, como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", coloca «do» o «does» antes de la persona; «have to» no cambia. Normalmente se responde de forma breve, afirmativa o negativa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En el pasado, se usa la misma forma con todas las personas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Indica que algo era necesario en ese momento, no ahora."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una persona de tu vecindario sigue invitándote y tú siempre respondes que no.",
+        "userGoal": "Explica qué tienes que hacer.",
+        "personaRole": "una persona del vecindario con curiosidad por tu semana"
+      },
+      "work": {
+        "scenario": "Una persona que acaba de incorporarse al equipo quiere saber cómo funcionan las cosas.",
+        "userGoal": "Explica las reglas del trabajo.",
+        "personaRole": "una persona recién incorporada al equipo"
+      },
+      "travel": {
+        "scenario": "Te alojas con una familia anfitriona y comparan sus reglas.",
+        "userGoal": "Explica las reglas del lugar donde vives.",
+        "personaRole": "una persona de la familia anfitriona"
+      },
+      "academic": {
+        "scenario": "La clase compara sus obligaciones diarias.",
+        "userGoal": "Describe lo que tienes que hacer.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina pregunta por tus responsabilidades.",
+        "userGoal": "Descríbelas usando «have to».",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con «he» se usa «has to» y después va el verbo en su forma base.",
+        "Incorrecto: con «he» debe usarse «has to», no «have to».",
+        "Incorrecto: después de «has to», el verbo debe estar en su forma base, «leave»."
+      ],
+      "q3": [
+        "Correcto: «had to» expresa que esperar una hora fue necesario en el pasado.",
+        "Incorrecto: «have to» expresa una necesidad presente, no pasada.",
+        "Incorrecto: «will have to» sitúa la necesidad en el futuro, no en el pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

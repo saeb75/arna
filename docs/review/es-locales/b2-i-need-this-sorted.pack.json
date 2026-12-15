@@ -1,0 +1,145 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Necesito que esto quede resuelto",
+    "theme": "Exigir que algo se resuelva",
+    "summary": "Aprendiste a expresar de forma breve el resultado que necesitas. También practicaste cómo fijar un plazo concreto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un participio pasado, nombras el resultado que quieres, no el trabajo necesario para conseguirlo. La estructura es: «need» + la cosa + participio pasado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí el resultado debe estar listo para el viernes."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En este caso, el resultado requerido es que el informe esté terminado hoy."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "funciona igual, pero con «want» la petición suena más exigente que con «need»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La versión con «I'd like» expresa la misma petición de manera cortés."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El patrón de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "es habitual en el trabajo porque centra la atención en el resultado. Añade «by» y un momento concreto para dejar claro el plazo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí el lunes marca el límite."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Este ejemplo también se centra en el resultado que debe obtenerse primero."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás dando instrucciones sobre varios trabajos.",
+        "userGoal": "Indica los resultados que necesitas.",
+        "personaRole": "la persona contratista que recibe tus instrucciones"
+      },
+      "work": {
+        "scenario": "Se está traspasando el trabajo antes de un permiso.",
+        "userGoal": "Indica qué debe terminarse y para cuándo.",
+        "personaRole": "la persona responsable de tu equipo que delega tareas"
+      },
+      "travel": {
+        "scenario": "Necesitas organizar varias cosas con muy poca antelación.",
+        "userGoal": "Expresa tus requisitos con claridad.",
+        "personaRole": "la persona responsable del hotel que atiende tu solicitud"
+      },
+      "academic": {
+        "scenario": "La clase está practicando cómo hacer peticiones claras.",
+        "userGoal": "Indica el resultado requerido.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pide que delegues.",
+        "userGoal": "Expresa requisitos con un plazo.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: sigue la estructura «need» + la cosa + participio pasado.",
+        "Incorrecto: la cosa va justo después de «need» y luego el participio pasado; aquí el verbo va antes y en forma base.",
+        "Incorrecto: aquí corresponde el participio pasado, no la forma base del verbo."
+      ],
+      "q3": [
+        "Correcto: «want» expresa el resultado deseado con un tono más exigente.",
+        "Esta frase expresa la misma petición, pero de una manera más cortés.",
+        "Esta opción formula una pregunta cortés y no usa el patrón exigente con «want» que se busca aquí."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

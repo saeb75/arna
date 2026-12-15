@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una anécdota que funciona",
+    "theme": "La historia que siempre cuentas en las reuniones",
+    "summary": "Practicaste cómo contar una anécdota para conseguir la reacción que buscabas. Aprendiste a cerrarla y a invitar a la risa sin explicarla.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "reconoces que volver a contar algo no puede captar el momento tal como fue. Si lo dices antes de terminar, suele indicar que no confías en tu historia; si lo dices después, suele sonar afectuoso. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "le dice a quien te escucha que la historia fue importante para ti. Dicha al final, cierra la historia en su punto emotivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes concretar qué es lo que no olvidas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las frases con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "invitan a la reacción sin exigirla. En cambio, explicar por qué algo fue gracioso suele debilitarlo, sobre todo después del remate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha tenido un mal día y necesita una buena historia.",
+        "userGoal": "Cuenta la anécdota buscando que se ría.",
+        "personaRole": "una amistad que necesita que le levanten el ánimo"
+      },
+      "work": {
+        "scenario": "Un almuerzo informal se presta a contar anécdotas.",
+        "userGoal": "Cuenta la historia y consigue que funcione.",
+        "personaRole": "alguien del trabajo en un almuerzo informal"
+      },
+      "travel": {
+        "scenario": "En la mesa de una cena esperan que cuentes una historia.",
+        "userGoal": "Apunta a una reacción y consíguela.",
+        "personaRole": "otra persona invitada a una cena larga"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza la estructura de las anécdotas.",
+        "userGoal": "Cuenta la historia y consigue que funcione sin explicarla.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una anécdota divertida.",
+        "userGoal": "Consigue que funcione sin explicarla.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: explicar por qué algo fue gracioso suele debilitar el humor.",
+        "Incorrecto: la explicación no aporta claridad a la historia; le quita gracia.",
+        "Incorrecto: ocurre lo contrario, porque la explicación debilita la gracia."
+      ],
+      "q3": [
+        "Correcto: dicho antes de terminar, suele indicar que no confías en tu historia.",
+        "Incorrecto: dicho al final suele sonar afectuoso, no debilita la historia.",
+        "Incorrecto: el efecto depende del momento en que lo dices, no del tiempo verbal."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

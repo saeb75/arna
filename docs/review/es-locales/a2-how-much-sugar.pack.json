@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Cuánta azúcar?",
+    "theme": "Comprobar qué queda en la cocina",
+    "summary": "Aprendiste a usar «much» con cosas que no puedes contar y «many» con cosas que sí puedes contar. También aprendiste a hablar de cantidades grandes y pequeñas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "según el tipo de cosa: la primera opción para cosas que no puedes contar, como azúcar, agua, tiempo o dinero; la segunda, para cosas que sí puedes contar, como manzanas, huevos o personas. Mira estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve con los dos tipos de cosas y es muy común en oraciones afirmativas, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": ". En preguntas y negativas, «much» y «many» suenan más naturales."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En negativo,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "mantiene la misma elección: una forma con cosas que no puedes contar y la otra con cosas que sí puedes contar. «None» significa cero y puede ir sola como respuesta. Observa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas que comparten casa revisan los armarios antes de ir de compras.",
+        "userGoal": "Di de qué hay mucha cantidad y qué se está acabando.",
+        "personaRole": "una persona que comparte casa y prepara la lista de compras"
+      },
+      "work": {
+        "scenario": "Hay que pedir comida para un almuerzo de equipo.",
+        "userGoal": "Di qué cantidad se necesita de cada cosa.",
+        "personaRole": "una persona del trabajo que organiza un almuerzo"
+      },
+      "travel": {
+        "scenario": "Estás cocinando con la persona que te hospeda y revisan los ingredientes.",
+        "userGoal": "Pregunta y responde sobre cantidades.",
+        "personaRole": "la persona anfitriona en una cocina compartida"
+      },
+      "academic": {
+        "scenario": "La clase describe lo que hay en sus cocinas.",
+        "userGoal": "Describe las cantidades correctamente.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pregunta por tus hábitos de compra.",
+        "userGoal": "Describe cantidades usando «much» y «many».",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «time» no se puede contar, así que se usa «how much».",
+        "Incorrecto: «time» no se puede contar, por lo que no corresponde «how many».",
+        "Incorrecto: aquí «time» no lleva plural y la pregunta correcta usa «how much time»."
+      ],
+      "q3": [
+        "Correcto: «a lot of» puede usarse con «water» en una oración afirmativa.",
+        "Incorrecto: falta «of» después de «a lot».",
+        "Incorrecto: «water» no se puede contar, así que aquí corresponde «there is», no «there are»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

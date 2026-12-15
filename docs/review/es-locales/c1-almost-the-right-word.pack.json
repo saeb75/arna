@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Casi la palabra exacta",
+    "theme": "Acercarte hablando a una palabra que no recuerdas",
+    "summary": "Practicaste cómo acercarte poco a poco a la palabra exacta sin perder la conversación. Aprendiste a descartar las que casi sirven, a comparar y a decir en voz alta que sigues buscando.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "descartas una palabra que casi sirve sin despreciar la ayuda. Así la otra persona sigue proponiendo en vez de dejar de hacerlo. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "te acercas a lo que buscas comparando, no definiendo. Cuando estás buscando una palabra, comparar suele ser más rápido que definir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras la búsqueda misma y ganas tiempo. Nombrar la búsqueda es mejor que quedarte a mitad de la frase:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te cuesta nombrar algo con precisión.",
+        "userGoal": "Descarta las palabras que casi sirven y sigue buscando.",
+        "personaRole": "una amistad que te ayuda a encontrar una palabra"
+      },
+      "work": {
+        "scenario": "Un documento necesita exactamente el término adecuado.",
+        "userGoal": "Acércate al término en voz alta.",
+        "personaRole": "alguien del trabajo que redacta el texto contigo"
+      },
+      "travel": {
+        "scenario": "Una persona que interpreta para ti necesita el matiz preciso de lo que quieres decir.",
+        "userGoal": "Acércate poco a poco al matiz exacto.",
+        "personaRole": "una persona que interpreta para ti y te ayuda"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza la precisión del vocabulario.",
+        "userGoal": "Busca la palabra en voz alta sin detenerte.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por algo difícil de nombrar.",
+        "userGoal": "Sigue hablando mientras buscas la palabra.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: nombrar la búsqueda es mejor que quedarte a mitad de la frase.",
+        "Incorrecto: no es una exigencia gramatical; sirve para no quedarte a mitad de la frase.",
+        "Incorrecto: no termina la conversación; te permite seguir hablando mientras buscas."
+      ],
+      "q3": [
+        "Correcto: mantiene a la otra persona dispuesta a seguir proponiendo palabras.",
+        "Incorrecto: no tiene que ver con el sujeto gramatical, sino con que la otra persona siga ayudando.",
+        "Incorrecto: no se trata del grado de formalidad, sino de que la ayuda continúe."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

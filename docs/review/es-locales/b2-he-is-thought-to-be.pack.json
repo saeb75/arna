@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Se cree que es",
+    "theme": "Hablar de una figura pública según fuentes indirectas",
+    "summary": "Aprendiste a comunicar creencias poniendo a la persona como sujeto de la oración. También practicaste cómo referirte a acciones anteriores con esta estructura.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La persona pasa a ser el sujeto y después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "se usa «to be». Esta estructura expresa lo mismo que la construcción impersonal con «it is thought that», pero con menos palabras:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede usarse con otros sujetos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "funciona igual que la de «is believed to»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si la acción ocurrió antes, se usa «to have» y el participio pasado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El verbo concuerda con la persona o entidad que funciona como sujeto, como se ve en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ":"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Este patrón es muy común en noticias sobre personas concretas y también puede aparecer con otros sujetos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una noticia está dando de qué hablar, pero nadie en la conversación conoce los hechos.",
+        "userGoal": "Expresa lo que se cree.",
+        "personaRole": "una amistad que sigue las noticias"
+      },
+      "work": {
+        "scenario": "Hay que redactar con cuidado una sesión informativa sobre una persona.",
+        "userGoal": "Comunica las creencias con precisión.",
+        "personaRole": "alguien del trabajo que prepara la sesión informativa"
+      },
+      "travel": {
+        "scenario": "Durante una visita guiada te hablan de una figura cuya biografía es objeto de debate.",
+        "userGoal": "Comunica las afirmaciones poniendo a la persona como sujeto.",
+        "personaRole": "quien guía la visita y describe a una figura histórica"
+      },
+      "academic": {
+        "scenario": "La clase está presentando información sobre figuras conocidas.",
+        "userGoal": "Usa la estructura personal.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que examina te pregunta por una figura pública.",
+        "userGoal": "Informa poniendo a la persona como sujeto.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la obra es el sujeto y la estructura va seguida de «to be».",
+        "Incorrecto: esta estructura personal no admite una oración introducida por «que» después del verbo de información.",
+        "Incorrecto: la obra no realiza la acción de pensar; se informa de lo que otras personas creen sobre ella."
+      ],
+      "q3": [
+        "Correcto: el infinitivo perfecto indica que la mudanza ocurrió antes de lo que se afirma ahora.",
+        "Incorrecto: el infinitivo simple no presenta la mudanza como una acción anterior.",
+        "Incorrecto: esta opción expresa lo que ella cree, no lo que otras personas creen sobre ella."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

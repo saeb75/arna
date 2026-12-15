@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Informar de un incidente",
+    "theme": "Daños en un edificio",
+    "summary": "Aprendiste a describir un incidente cuando no sabes quién fue responsable. También aprendiste a informar de los hechos sin culpar a nadie.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para informar de que falta un objeto cuando no sabes quién se lo llevó. La voz pasiva permite evitar nombrar a la persona responsable, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para explicar lo que crees que ocurrió basándote en indicios. Así muestras que no tienes total seguridad y evitas culpar a alguien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir que todas las personas están a salvo después de un incidente. La frase se centra en el resultado y no en quién hizo algo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en el vestíbulo de tu edificio de apartamentos hablando con la administración sobre un incidente.",
+        "userGoal": "Informa de un incidente en el pasillo usando un lenguaje neutral y las frases objetivo.",
+        "personaRole": "responsable del edificio de apartamentos"
+      },
+      "work": {
+        "scenario": "Estás en el trabajo hablando con la supervisión de las instalaciones sobre algo que ocurrió en la cocina del personal.",
+        "userGoal": "Describe el incidente de la cocina usando un lenguaje neutral y las frases objetivo.",
+        "personaRole": "responsable de las instalaciones de la oficina"
+      },
+      "travel": {
+        "scenario": "Estás en un hotel hablando con la gerencia de recepción sobre un incidente en la sala común.",
+        "userGoal": "Informa de lo ocurrido en la sala común del hotel usando un lenguaje neutral y las frases objetivo.",
+        "personaRole": "responsable de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Estás en la universidad hablando con la coordinación del edificio sobre un incidente en una sala de estudio.",
+        "userGoal": "Describe lo ocurrido en la sala de estudio usando un lenguaje neutral y las frases objetivo.",
+        "personaRole": "responsable de coordinación del edificio universitario"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y te piden que describas un incidente ocurrido en un edificio.",
+        "userGoal": "Usa un lenguaje neutral y las frases objetivo para describir lo ocurrido.",
+        "personaRole": "responsable del examen oral"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la frase informa de que falta algo sin decir quién se lo llevó.",
+        "Esta opción dice que tú realizaste la acción, así que sí identifica a la persona responsable.",
+        "Esta es una pregunta sobre la identidad de la persona responsable, no un informe neutral del hecho."
+      ],
+      "q3": [
+        "Correcto: la frase indica claramente que todas las personas están a salvo.",
+        "Esta opción afirma lo contrario: que una persona sufrió daños.",
+        "Esta opción expresa incertidumbre y sugiere que una persona sufrió daños, en vez de confirmar que todo el mundo está a salvo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

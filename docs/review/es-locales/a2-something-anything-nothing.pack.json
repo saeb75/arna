@@ -1,0 +1,133 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Algo, cualquier cosa y nada",
+    "theme": "Buscando comida en una nevera vacía",
+    "summary": "Aprendiste cuándo usar «something», «anything» y «nothing». También viste por primera vez formas relacionadas como «somebody» y «somewhere».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "aparece «something», que se usa en oraciones afirmativas y en ofrecimientos. La misma regla se aplica a «somebody» y «somewhere»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "aparece «anything», que es habitual en preguntas y después de un verbo negativo. En una tienda, es muy habitual una pregunta como esta para saber si necesitas algo más:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También aparece después de un verbo negativo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "aparece «nothing», que ya contiene la idea negativa; por eso, el verbo se mantiene en forma afirmativa. Di:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "No uses un verbo negativo junto con «nothing»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas que comparten casa miran una nevera vacía.",
+        "userGoal": "Di qué hay y qué no hay.",
+        "personaRole": "una persona con quien compartes casa y que busca comida"
+      },
+      "work": {
+        "scenario": "La reunión está terminando y queda tiempo para tratar los últimos puntos.",
+        "userGoal": "Di si queda algo por plantear.",
+        "personaRole": "una persona del equipo al final de una reunión"
+      },
+      "travel": {
+        "scenario": "Estás en el mostrador terminando una compra.",
+        "userGoal": "Responde y pregunta qué más necesitas.",
+        "personaRole": "personal de una tienda"
+      },
+      "academic": {
+        "scenario": "En clase están describiendo lo que hay y lo que no hay.",
+        "userGoal": "Usa «something», «anything» y «nothing» correctamente.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen oral, te preguntan qué guardas en casa.",
+        "userGoal": "Descríbelo usando las palabras compuestas correctas.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después del verbo negativo se usa «anything».",
+        "Incorrecto: «nothing» ya expresa negación, así que no se combina aquí con un verbo negativo.",
+        "Incorrecto: la forma del verbo en pasado negativo no es correcta."
+      ],
+      "q3": [
+        "Correcto: es una oración afirmativa y «somebody» indica que una persona dejó el mensaje.",
+        "Incorrecto: en esta oración afirmativa corresponde «somebody», según la regla aprendida.",
+        "Incorrecto: «nobody» y «somebody» expresan ideas contradictorias en esta oración."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

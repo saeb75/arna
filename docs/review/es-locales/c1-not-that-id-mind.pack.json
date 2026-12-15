@@ -1,0 +1,139 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No es que me importe",
+    "theme": "Matizar una afirmación después de hacerla",
+    "summary": "Aprendiste a ajustar una afirmación con un breve matiz añadido después. También viste que matizar no es lo mismo que retractarse.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «not that I'd mind» añades un matiz cuando la afirmación ya está completa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Ajusta lo que dijiste sin retirarlo. Funciona igual con otro verbo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce una corrección en la dirección contraria a la esperada. Decir «It wasn't worse; if anything it was better» muestra ese giro. Fíjate en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "le restas fuerza a tu propia afirmación sin retractarte:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Es una reserva añadida después, no un cambio de postura."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden una predicción.",
+        "userGoal": "Formúlala y matízala.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo quiere tu opinión sincera sobre un cambio probable.",
+        "userGoal": "Afirma y luego matiza.",
+        "personaRole": "alguien del trabajo que tantea tu opinión"
+      },
+      "travel": {
+        "scenario": "Durante la cena se intercambian predicciones.",
+        "userGoal": "Haz una predicción y matízala.",
+        "personaRole": "alguien que comparte la cena y hace predicciones"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las afirmaciones matizadas.",
+        "userGoal": "Matiza una afirmación después de hacerla.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad intenta averiguar cuál es tu postura real.",
+        "userGoal": "Matiza tus afirmaciones sobre la marcha.",
+        "personaRole": "una amistad que intenta leer tu estado de ánimo"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «though I doubt it» le resta fuerza a la afirmación sin retirarla.",
+        "Incorrecto: afirma con total certeza y no añade ninguna reserva.",
+        "Incorrecto: niega con total certeza; no hay una afirmación matizada."
+      ],
+      "q2": [
+        "Correcto: la expresión es «if anything».",
+        "Incorrecto: «if something» no es la expresión; la forma es «if anything».",
+        "Incorrecto: «if any» no es la expresión; la forma es «if anything»."
+      ],
+      "q3": [
+        "Correcto: ajusta la afirmación sin retirarla.",
+        "Incorrecto: no retira la afirmación por completo; solo la matiza.",
+        "Incorrecto: no le hace ninguna pregunta a quien escucha."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una conversación larga",
+    "theme": "Una velada que se alarga mucho más de lo previsto",
+    "summary": "Practicaste cómo sostener una conversación sin prisa durante mucho tiempo. Aprendiste a pasar de un tema a otro por asociación y a comentar con calidez el tiempo que ha pasado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "enlazas un tema nuevo con el anterior, y así el cambio se siente como una continuación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "El vínculo debe ser real; si es falso, el tema nuevo parece impuesto. Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "afirma un vínculo más estrecho que «that reminds me»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Esa afirmación más fuerte se rompe con más facilidad: si la conexión es floja, la propia expresión lo pone en evidencia. Mira este otro caso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Dicha con calidez, la frase"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "comenta el tiempo que ha pasado como algo bueno y no como una señal para irse:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La diferencia está en el tono: dicha con tono plano, la misma frase insinúa que ya es hora de irse. Con calidez suena así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad llevan horas conversando.",
+        "userGoal": "Cambia de tema por asociación.",
+        "personaRole": "una amistad cercana con la tarde y la noche libres"
+      },
+      "work": {
+        "scenario": "Una cena de trabajo ha resultado realmente agradable.",
+        "userGoal": "Cambia de tema con naturalidad.",
+        "personaRole": "alguien del trabajo en una cena larga"
+      },
+      "travel": {
+        "scenario": "A un viaje nocturno todavía le quedan horas.",
+        "userGoal": "Mantén viva la conversación.",
+        "personaRole": "alguien que viaja contigo durante la noche"
+      },
+      "academic": {
+        "scenario": "El seminario analiza los cambios de tema.",
+        "userGoal": "Cambia de tema por asociación.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen mantienen abierta la conversación.",
+        "userGoal": "Cambia de tema por asociación.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: un vínculo falso hace que el tema nuevo parezca impuesto.",
+        "Incorrecto: un vínculo falso no acorta la conversación; hace que el cambio parezca forzado.",
+        "Incorrecto: no cierra bien el tema anterior; hace que el nuevo parezca impuesto."
+      ],
+      "q3": [
+        "Correcto: el tema nuevo queda enlazado con el anterior, por eso parece una continuación.",
+        "Incorrecto: no se trata de anunciar el cambio con claridad, sino de enlazarlo con lo anterior.",
+        "Incorrecto: no depende de usar una pregunta, sino del vínculo con el tema anterior."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

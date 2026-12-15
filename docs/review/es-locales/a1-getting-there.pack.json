@@ -1,0 +1,109 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cómo llegar",
+    "theme": "Cómo dos personas van al trabajo",
+    "summary": "Aprendiste a decir cómo viajas. También aprendiste a indicar cuánto dura el trayecto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar el medio de transporte, sin añadir «a» ni «the»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Para ir caminando, la forma es distinta: se dice «on foot» o se usa el verbo «walk»."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir cuánto dura un trayecto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes añadir el trayecto después de la duración."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una persona de tu vecindario hablan sobre cómo llegar al centro de la ciudad.",
+        "userGoal": "Di cómo viajas y cuánto tarda el trayecto.",
+        "personaRole": "una persona del vecindario que hace la misma ruta"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo está pensando en mudarse y te pregunta por tu trayecto diario.",
+        "userGoal": "Describe tu trayecto y cuánto tarda.",
+        "personaRole": "una persona del trabajo que está pensando en mudarse"
+      },
+      "travel": {
+        "scenario": "Necesitas llegar al aeropuerto y preguntas qué opciones hay.",
+        "userGoal": "Pregunta por los medios de transporte y la duración de los trayectos.",
+        "personaRole": "recepción del hotel"
+      },
+      "academic": {
+        "scenario": "En clase hablan sobre cómo viajan las personas.",
+        "userGoal": "Explica tu trayecto diario.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por tu forma de viajar cada día.",
+        "userGoal": "Describe tu trayecto y cuánto tarda.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «by car» indica el medio de transporte sin «a» ni «the».",
+        "Incorrecto: después de «by» no se usa «the» en este caso.",
+        "Incorrecto: para indicar el medio de transporte se usa «by», no «with»."
+      ],
+      "q3": [
+        "Correcto: para decir que vas caminando, puedes usar el verbo «walk».",
+        "Incorrecto: caminar es diferente y no se dice «by walk».",
+        "Incorrecto: para expresar esta idea se usa el verbo «walk» o la expresión «on foot»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

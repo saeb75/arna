@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La pregunta retórica",
+    "theme": "Un discurso persuasivo construido con preguntas",
+    "summary": "Aprendiste a usar preguntas que afirman algo en lugar de pedir una respuesta. También viste en qué casos esas preguntas le regalan el argumento a la otra persona.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "da por hecho el acuerdo, así que discrepar significa quedarse fuera de «todo el mundo»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Falla cuando una persona razonable contestaría «yo no», porque entonces le regalas el argumento."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "conviertes una objeción en un apoyo para tu propia postura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Solo funciona si la objeción de verdad te favorece; forzada, suena a truco."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "afirma que no existe ninguna razón, sin que tengas que demostrarlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Cuanto más fuerte sea la razón real de quien te escucha, peor cae, porque esa persona la va a dar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te invitan a defender una postura.",
+        "userGoal": "Usa preguntas retóricas.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien con cargo de dirección duda ante una propuesta.",
+        "userGoal": "Usa preguntas que dejen claro tu argumento.",
+        "personaRole": "alguien con cargo de dirección que sopesa una propuesta"
+      },
+      "travel": {
+        "scenario": "Un viaje largo se ha convertido en una discusión amistosa.",
+        "userGoal": "Usa bien las preguntas retóricas.",
+        "personaRole": "una persona que viaja contigo y debate"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las preguntas retóricas.",
+        "userGoal": "Úsalas y nombra su riesgo.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad argumenta en contra de tu postura.",
+        "userGoal": "Usa preguntas retóricas.",
+        "personaRole": "una amistad que defiende la postura contraria"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: afirma que no existe ninguna razón, sin tener que demostrarlo.",
+        "Incorrecto: no dice que la razón sea evidente, sino que no hay ninguna.",
+        "Incorrecto: no expresa duda; presenta como un hecho que no existe razón alguna."
+      ],
+      "q3": [
+        "Correcto: cuando quien escucha da la respuesta que tú habías descartado, le regalas el argumento.",
+        "Incorrecto: la brevedad no es el problema; el riesgo está en la respuesta real de quien escucha.",
+        "Incorrecto: repetirla no es lo que regala el argumento, sino que quien escucha tenga una respuesta real."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

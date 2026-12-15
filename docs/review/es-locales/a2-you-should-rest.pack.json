@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Deberías descansar",
+    "theme": "Aconsejar a una amistad agotada",
+    "summary": "Aprendiste a dar consejos con «should» y «shouldn't». También aprendiste a expresarlos de una manera más suave.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "se usa para dar un consejo, no una orden: la otra persona puede decidir. Después va el verbo en su forma base, sin «to»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para aconsejar que no se haga algo. Es más suave que «mustn't», que expresa reglas y no consejos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Añadir «maybe» o «I think» antes de «you should», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", hace que el consejo suene más amable. «Why don't you» es otra manera amistosa de sugerir lo mismo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad lleva semanas trabajando hasta tarde todas las noches.",
+        "userGoal": "Dar un consejo amistoso.",
+        "personaRole": "una amistad agotada"
+      },
+      "work": {
+        "scenario": "Una persona de tu equipo ha aceptado demasiado trabajo.",
+        "userGoal": "Aconsejar sin dar órdenes.",
+        "personaRole": "una persona del equipo bajo presión"
+      },
+      "travel": {
+        "scenario": "Recibes consejos sobre un problema de salud leve.",
+        "userGoal": "Hacer preguntas y repetir el consejo recibido.",
+        "personaRole": "personal médico de una clínica sin cita previa"
+      },
+      "academic": {
+        "scenario": "La clase practica cómo aconsejar sobre problemas comunes mediante juegos de rol.",
+        "userGoal": "Dar un consejo sobre un problema.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora describe un problema y pide consejo.",
+        "userGoal": "Dar un consejo claro y amable.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «shouldn't» se usa el verbo en su forma base, sin «to».",
+        "Incorrecto: después de «shouldn't» no se usa «to».",
+        "Incorrecto: la forma negativa correcta es «shouldn't», no «not should»."
+      ],
+      "q3": [
+        "Correcto: esta oración da un consejo claro con «should».",
+        "Incorrecto: «mustn't» expresa una prohibición, no un consejo.",
+        "Incorrecto: «have to» expresa una obligación, no un consejo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

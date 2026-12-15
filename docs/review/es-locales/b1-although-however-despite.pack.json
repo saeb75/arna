@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Aunque, sin embargo y a pesar de eso",
+    "theme": "Presentar las dos caras de una decisión",
+    "summary": "Aprendiste a usar «although it was», «even though» y «despite that» para contrastar dos ideas. Estas expresiones te ayudan a presentar ambos lados de una decisión de forma clara.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para unir dos hechos que contrastan. Esta parte puede ir al principio —con una coma después— o al final de la oración."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Después de esta forma puedes usar un adjetivo, un sustantivo o un verbo terminado en «-ing» para una acción en curso."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "funciona como la forma anterior, pero expresa un contraste más fuerte. Va antes del hecho, mientras que la otra parte presenta el resultado sorprendente; puede aparecer al principio o al final."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "retoma lo dicho en la oración anterior e introduce una acción o un resultado que contrasta y sorprende. El primer enunciado presenta el hecho y esta expresión comienza el segundo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "«However» también puede comenzar la segunda oración de la misma manera."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Lucy, una amistad, en una cafetería sobre una decisión que tomaste recientemente.",
+        "userGoal": "Explica las dos caras de tu decisión usando expresiones de contraste.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás en la sala de descanso de la oficina hablando con tu colega James sobre una decisión relacionada con un proyecto.",
+        "userGoal": "Presenta las dos caras de una decisión laboral usando expresiones de contraste.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel explicándole tus decisiones de viaje a Sophie, que trabaja allí.",
+        "userGoal": "Describe las dos caras de tu decisión de viaje usando expresiones de contraste.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona que te asesora académicamente, el Dr. Patel, para hablar sobre tu elección de cursos.",
+        "userGoal": "Explica las dos caras de tu selección de cursos usando expresiones de contraste.",
+        "personaRole": "quien te asesora académicamente"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y el Sr. Harris te pregunta por una decisión que tomaste recientemente.",
+        "userGoal": "Presenta las dos caras de tu decisión usando expresiones de contraste.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «Although it was» une dos hechos que contrastan y encaja en esta estructura.",
+        "«Despite that» retoma una afirmación anterior y comienza una segunda oración, así que aquí no corresponde.",
+        "Incorrecto: después de «even though» falta «it was» antes de «raining»."
+      ],
+      "q3": [
+        "Correcto: «Even though» presenta el hecho y destaca un contraste más fuerte.",
+        "«Despite that» se usa para retomar el hecho de una oración anterior, no para unir estas partes de este modo.",
+        "Incorrecto: «Although it was» no encaja porque lo que sigue, «I studied hard», ya tiene su propio sujeto y verbo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

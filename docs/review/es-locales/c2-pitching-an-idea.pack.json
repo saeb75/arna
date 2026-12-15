@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Presentar una idea",
+    "theme": "Dos minutos para convencer a alguien con poco tiempo",
+    "summary": "Practicaste cómo presentar una idea con una petición clara. También viste cómo empezar por la oportunidad y expresar el beneficio desde el punto de vista de quien te escucha.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "empiezas por el hueco que existe, no por tu solución. Si presentas la solución antes que el problema, quien te escucha puede verse obligado a reconstruir el problema por su cuenta. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otra manera:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "expresas el beneficio en los términos de quien escucha, no de quien construyó la idea. «You» pone primero lo que gana la otra persona; «we» presenta ese mismo beneficio como compartido o como tuyo. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "invita a imaginar el resultado antes de juzgar el método. Pero si después no haces una petición concreta, la presentación queda agradable y sin nada sobre lo que actuar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te invitan a presentar una idea.",
+        "userGoal": "Presenta la idea con una petición clara.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una persona con poder de decisión te ha dado diez minutos.",
+        "userGoal": "Presenta la idea con una petición clara.",
+        "personaRole": "alguien que decide y solo tiene diez minutos"
+      },
+      "travel": {
+        "scenario": "Un encuentro casual se ha convertido en la ocasión de presentar tu idea.",
+        "userGoal": "Presenta la idea y haz tu petición.",
+        "personaRole": "alguien que invierte y a quien conoces en un congreso"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la estructura de una presentación de ideas.",
+        "userGoal": "Empieza por el hueco y termina con la petición.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Ensayas tu presentación con una amistad.",
+        "userGoal": "Empieza por la oportunidad y termina con la petición.",
+        "personaRole": "una amistad con quien pruebas tu presentación"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con «we» pasas a describir tu proyecto en lugar de lo que gana quien escucha.",
+        "Incorrecto: el cambio no tiene que ver con la cortesía, sino con de quién parece ser el beneficio.",
+        "Incorrecto: la frase no se acorta; lo que cambia es de quién es el beneficio."
+      ],
+      "q3": [
+        "Correcto: sin una petición concreta, queda agradable y sin nada sobre lo que actuar.",
+        "Incorrecto: el problema no es la duración, sino que no hay nada que hacer después.",
+        "Incorrecto: no suena agresiva; resulta agradable, pero no lleva a ninguna acción."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

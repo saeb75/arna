@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Él, ella y ellos",
+    "theme": "Presentar a otras personas en la oficina",
+    "summary": "Aprendiste a usar he, she, it, we y they. También aprendiste a combinarlos con la forma correcta de be.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "así: «he» para un hombre, «she» para una mujer, «it» para una cosa o un lugar, «we» para ti junto con otras personas y «they» para dos o más personas o cosas. Después de decir un nombre una vez, usa estas palabras para no repetirlo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las formas cortas"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significan «él es», «ella es» y «ellos o ellas son». La última se usa para más de una persona."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Le estás contando a una amistad sobre personas de tu vida diaria.",
+        "userGoal": "Habla de dos o tres personas usando he, she y they.",
+        "personaRole": "una amistad en una cafetería"
+      },
+      "work": {
+        "scenario": "Una persona que trabaja contigo acaba de llegar a tu oficina y no conoce a nadie.",
+        "userGoal": "Dile quiénes son las personas que están a tu alrededor.",
+        "personaRole": "una persona nueva en el edificio"
+      },
+      "travel": {
+        "scenario": "Estás en una excursión en grupo y otra persona te pregunta por los demás.",
+        "userGoal": "Di quiénes son las otras personas del grupo.",
+        "personaRole": "otra persona de tu grupo de viaje"
+      },
+      "academic": {
+        "scenario": "En clase, estás hablando de las personas que están a tu alrededor.",
+        "userGoal": "Describe a dos personas usando he, she o they.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina muestra una imagen de un grupo de personas.",
+        "userGoal": "Describe a las personas usando he, she y they.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «She» se usa aquí para hablar de una mujer.",
+        "Incorrecto: «Her» no es el pronombre sujeto que necesitas aquí.",
+        "Incorrecto: «Hers» no es el pronombre sujeto que necesitas aquí."
+      ],
+      "q3": [
+        "Correcto: «He's» incluye la forma corta de «he is».",
+        "Incorrecto: falta la forma de be después de «He».",
+        "Incorrecto: «His» no es el pronombre sujeto ni incluye la forma de be."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

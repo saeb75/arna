@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Es cierto, pero…",
+    "theme": "Discutir con alguien que en parte tiene razón",
+    "summary": "Aprendiste a conceder un punto de verdad para reforzar el tuyo. También aprendiste a volver a tu argumento después de la concesión.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "aceptas un punto sin aceptar la conclusión que se saca de él. Eso sí: una concesión que no te cuesta nada suele notarse como una simple táctica."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "concedes un punto abiertamente; que eso debilite de verdad tu argumento depende de lo que concedas. Conceder una debilidad real hace más creíble el resto de tu argumento."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "vuelves a tu argumento después de la concesión. Es una expresión formal; en el habla corriente, «even so» cumple la misma función."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate en este otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha encontrado una debilidad real en tu postura.",
+        "userGoal": "Concédela y vuelve a tu argumento.",
+        "personaRole": "una amistad que detectó un fallo"
+      },
+      "work": {
+        "scenario": "Alguien de la junta directiva quiere comprobar si vas a exagerar las ventajas.",
+        "userGoal": "Concede la debilidad real.",
+        "personaRole": "integrante de la junta directiva que duda de tu propuesta"
+      },
+      "travel": {
+        "scenario": "En la agencia de viajes detectaron una debilidad en tu plan de viaje por carretera.",
+        "userGoal": "Concédela y vuelve a tu plan.",
+        "personaRole": "agente de viajes que revisa tu plan"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza la argumentación concesiva.",
+        "userGoal": "Concede de verdad y vuelve a tu argumento.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina cuestiona una postura.",
+        "userGoal": "Concede con justicia y vuelve a tu argumento.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «that notwithstanding» vuelve a tu argumento después de la concesión.",
+        "Incorrecto: «granted that» acepta un punto; no vuelve a tu argumento.",
+        "Incorrecto: «I'll admit that» concede un punto; no vuelve a tu argumento."
+      ],
+      "q3": [
+        "Correcto: conceder una debilidad real hace más creíble el resto del argumento.",
+        "Incorrecto: no acorta el argumento; lo que gana es credibilidad.",
+        "Incorrecto: el inglés formal no lo exige; es una forma de ganar credibilidad."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

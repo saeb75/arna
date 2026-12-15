@@ -1,0 +1,141 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hagamos un plan",
+    "theme": "Dos personas ocupadas buscan una tarde libre",
+    "summary": "Practicaste cómo organizar un encuentro desde la primera propuesta hasta la confirmación final. Aprendiste a acordar el día, la hora y el lugar paso a paso.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para proponer un detalle cada vez: primero el día, después la hora y finalmente el lugar. Una propuesta clara es más fácil de responder que tres detalles juntos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Luego puedes proponer el lugar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Antes de continuar, comprueba si la otra persona está de acuerdo con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Una pregunta como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "permite que la otra persona diga que no de forma educada."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para cerrar el acuerdo, repite el detalle acordado y usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Puedes cerrar brevemente así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Repetir el día y la hora evita malentendidos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Llevan meses diciendo que deberían verse, pero todavía no han concretado nada.",
+        "userGoal": "Acuerda un día, una hora y un lugar.",
+        "personaRole": "una amistad que no ves desde hace meses"
+      },
+      "work": {
+        "scenario": "Esta semana tiene que celebrarse una reunión breve, pero ambas agendas están llenas.",
+        "userGoal": "Propón horarios y acuerda los detalles.",
+        "personaRole": "cliente con quien necesitas reunirte"
+      },
+      "travel": {
+        "scenario": "Dos personas que están de viaje quieren verse una vez más antes de terminar sus viajes.",
+        "userGoal": "Organiza el encuentro con día, hora y lugar.",
+        "personaRole": "una persona que conociste durante el viaje"
+      },
+      "academic": {
+        "scenario": "La clase practica en parejas cómo organizar encuentros mediante un juego de roles.",
+        "userGoal": "Organiza un encuentro con tu pareja de actividad.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te pide organizar un encuentro.",
+        "userGoal": "Propón los detalles y confirma el acuerdo.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «See you then» sirve para cerrar un acuerdo ya confirmado.",
+        "Incorrecto: «How about Friday?» propone un día, pero no cierra el acuerdo.",
+        "Incorrecto: «Does that work?» comprueba si la propuesta funciona, pero todavía no confirma el cierre."
+      ],
+      "q3": [
+        "Correcto: «How about half past six?» propone una hora para el encuentro.",
+        "Incorrecto: esta opción cuenta cuándo viste a otra persona; no propone una hora.",
+        "Incorrecto: esta opción expresa una duración; no propone una hora para verse."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

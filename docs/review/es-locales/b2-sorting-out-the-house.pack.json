@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Poner la casa en orden",
+    "theme": "Coordinar una pequeña reforma",
+    "summary": "Practicaste cómo organizar varios trabajos por teléfono. Aprendiste a abrir la llamada, a enumerar los trabajos y a acordar cuándo empezarán.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Abre la llamada con el motivo antes de enumerar los trabajos; para eso sirve"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Nombrar pronto la vivienda o el número del trabajo ahorra tiempo. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas el trabajo como un resultado, no como una tarea. Es la misma estructura causativa que se usa para un solo trabajo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Acuerda la fecha de inicio antes de hablar de los detalles de cada trabajo. Puedes preguntarlo así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y esta otra pregunta pide lo mismo de manera más formal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Hay varios trabajos por hacer en una misma vivienda.",
+        "userGoal": "Enumera los trabajos y acuerda una fecha de inicio.",
+        "personaRole": "quien se encarga de la obra y atiende la llamada"
+      },
+      "work": {
+        "scenario": "Hay que programar varios oficios en el orden correcto.",
+        "userGoal": "Explica los trabajos y acuerda el orden.",
+        "personaRole": "la persona que coordina la reforma de la oficina"
+      },
+      "travel": {
+        "scenario": "Hace falta hacer trabajos en una vivienda en otro país.",
+        "userGoal": "Explica los trabajos y acuerda las fechas.",
+        "personaRole": "la persona propietaria de una vivienda en el extranjero"
+      },
+      "academic": {
+        "scenario": "La clase está representando una llamada de servicio más larga.",
+        "userGoal": "Coordina varios trabajos en una sola llamada.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen, quien te examina hace el papel de contratista.",
+        "userGoal": "Abre la llamada, enumera los trabajos y acuerda las fechas.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I'm calling about» abre la llamada con el motivo.",
+        "Incorrecto: está en pasado; habla de una llamada anterior y no abre esta.",
+        "Incorrecto: es una orden para que la otra persona llame; no abre la llamada con el motivo."
+      ],
+      "q3": [
+        "Correcto: pregunta por los plazos, de manera más formal.",
+        "Incorrecto: pregunta por el tipo de azulejos, no por los plazos.",
+        "Incorrecto: pregunta por la forma de pago, no por los plazos."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

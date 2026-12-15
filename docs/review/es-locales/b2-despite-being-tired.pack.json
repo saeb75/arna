@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "A pesar del cansancio",
+    "theme": "logros contra todo pronóstico",
+    "summary": "Aprendiste a usar «despite» e «in spite of» con un sustantivo o una forma en -ing. También practicaste cómo hablar de algo ya completado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de «despite» se usa un sustantivo o una forma en -ing, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", nunca una oración completa con «that». Por eso decimos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede ir seguido directamente de un sustantivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa lo mismo que «despite» y sigue la misma regla. Tanto el significado básico como la gramática son iguales; la elección es principalmente una cuestión de estilo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un participio pasado se refiere a algo que ya se había completado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si quieres usar una oración completa, cambia a «although» o «even though»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Terminaste algo difícil en condiciones desfavorables.",
+        "userGoal": "Describe la concesión.",
+        "personaRole": "una amistad impresionada por lo que lograste"
+      },
+      "work": {
+        "scenario": "Un periodo complicado terminó mejor de lo esperado.",
+        "userGoal": "Describe lo que se logró a pesar de las condiciones.",
+        "personaRole": "alguien del equipo que repasa un trimestre difícil"
+      },
+      "travel": {
+        "scenario": "Un viaje salió bien a pesar de muchos problemas.",
+        "userGoal": "Describe la concesión.",
+        "personaRole": "alguien que compartió contigo un viaje difícil"
+      },
+      "academic": {
+        "scenario": "La clase está hablando de logros alcanzados contra todo pronóstico.",
+        "userGoal": "Usa «despite» e «in spite of» correctamente.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por un logro difícil.",
+        "userGoal": "Usa las formas con precisión.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «despite» va seguido del sustantivo «the rain».",
+        "Incorrecto: después de «despite» no puede ir una oración completa.",
+        "Incorrecto: «despite» no se construye con una oración completa introducida por «that»."
+      ],
+      "q3": [
+        "Correcto: «although» permite introducir la oración completa «he had agreed».",
+        "La estructura es gramatical, pero no es la opción buscada porque reformula la idea con «despite» y una forma en -ing.",
+        "La estructura puede expresar la concesión, pero no es la opción buscada porque usa un sustantivo en vez de la oración completa con «although»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

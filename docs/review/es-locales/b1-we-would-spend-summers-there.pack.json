@@ -1,0 +1,127 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Así pasábamos los veranos",
+    "theme": "recuerdos de las rutinas de la infancia",
+    "summary": "Aprendiste a usar «would» para hablar de acciones que se repetían en el pasado. También aprendiste su forma y su uso para describir rutinas pasadas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de acciones que sucedían una y otra vez en el pasado. Para acciones repetidas, esta estructura se parece a «used to», pero no se emplea para estados; además, el verbo que va después de «would» mantiene su forma base, sin «-s» ni «-ed»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí se describe una rutina de la infancia."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En este caso, se recuerda una actividad que se repetía cada verano."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La regla es esta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Usa «would» principalmente para acciones y acontecimientos que se repetían en el pasado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "No uses «would» para estados pasados con verbos como «be», «have» con el sentido de poseer, «know» o «like»; usa «used to» o el pasado simple."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Este ejemplo expresa correctamente un estado pasado."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en un banco del parque con una amistad de hace años, hablando de cómo fueron sus infancias.",
+        "userGoal": "Describe tus rutinas de la infancia con «would» para compartir recuerdos.",
+        "personaRole": "amistad de hace años"
+      },
+      "work": {
+        "scenario": "Estás tomando café con una persona del trabajo durante una pausa y conversan sobre hábitos de la infancia.",
+        "userGoal": "Habla de tus rutinas y hábitos del pasado usando «would».",
+        "personaRole": "persona del trabajo"
+      },
+      "travel": {
+        "scenario": "Te alojas en un hostal en el extranjero y conversas con la persona que comparte tu habitación sobre los veranos de la infancia.",
+        "userGoal": "Comparte tus rutinas de la infancia y describe lo que hacían tú y tu familia.",
+        "personaRole": "persona que comparte la habitación"
+      },
+      "academic": {
+        "scenario": "Estás en clase y, como parte de un ejercicio oral, quien imparte el curso te pregunta por tus rutinas de la infancia.",
+        "userGoal": "Describe tus hábitos de la infancia usando «would» en tu respuesta.",
+        "personaRole": "responsable de la clase"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y quien te evalúa te pregunta por tus rutinas de la infancia.",
+        "userGoal": "Usa «would» para describir acciones que repetías en el pasado.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «would» va seguido de la forma base del verbo y expresa una acción repetida.",
+        "Incorrecto: después de «would» debe ir la forma base, no «was».",
+        "Incorrecto: «know» expresa un estado y aquí no debe usarse con «would»."
+      ],
+      "q2": [
+        "Correcto: «we'd» es la contracción adecuada de «we would».",
+        "Incorrecto: después de «we'd» necesitas la forma base, no «went».",
+        "Incorrecto: no se añade «to» después de «we'd»."
+      ],
+      "q3": [
+        "Correcto: cenar juntos los domingos es una acción que se repetía.",
+        "Incorrecto: «know» expresa un estado y, además, después de «would» no se usa «knew».",
+        "Incorrecto: «be» expresa un estado y, además, después de «would» no se usa «was»."
+      ],
+      "q4": [
+        "Correcto: «would» sirve para presentar una acción que se repetía en el pasado.",
+        "Incorrecto: «would» no lleva «to» antes del verbo base.",
+        "Incorrecto: «was» no forma la estructura indicada para acciones pasadas repetidas."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Construido en 1920, aún sigue en pie",
+    "theme": "Edificios y objetos con historia",
+    "summary": "Aprendiste a añadir contexto al principio de una oración con un participio pasado. Así puedes describir la historia de un lugar, un objeto o una organización de forma compacta.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al empezar con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", el participio pasado tiene sentido pasivo: equivale a «que fue construido». La cosa descrita debe ser el sujeto de la oración principal, como muestran estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El patrón con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es común al describir lugares, edificios y organizaciones. Permite sustituir una oración completa como «que fue fundada en 1850» por una expresión más breve:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También aparece en descripciones como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El participio puede llevar información adicional, como ocurre en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "o en «painted in oils». Una coma separa esta apertura de la oración principal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una persona del vecindario siente curiosidad por un edificio antiguo de la calle.",
+        "userGoal": "Describe el edificio incluyendo sus antecedentes.",
+        "personaRole": "una persona del vecindario aficionada a la historia local"
+      },
+      "work": {
+        "scenario": "La descripción de una empresa es demasiado larga y repetitiva.",
+        "userGoal": "Integra los antecedentes de forma compacta en la descripción.",
+        "personaRole": "una persona que redacta textos de marketing contigo"
+      },
+      "travel": {
+        "scenario": "Alguien que trabaja como guía describe un lugar histórico ante un grupo.",
+        "userGoal": "Añade sus antecedentes de forma compacta.",
+        "personaRole": "guía que describe un monumento"
+      },
+      "academic": {
+        "scenario": "En clase se están acortando varias descripciones.",
+        "userGoal": "Añade contexto mediante un participio.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora pregunta por un lugar histórico.",
+        "userGoal": "Descríbelo con antecedentes expresados de forma compacta.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el participio pasado abre la oración y aporta el contexto con sentido pasivo.",
+        "Incorrecto: esta opción usa la forma en -ing, no el participio pasado requerido.",
+        "Incorrecto: esta forma verbal no es el participio pasado necesario para esta estructura."
+      ],
+      "q3": [
+        "Correcto: el participio pasado introduce el contexto antes de la oración principal.",
+        "Incorrecto: esta opción usa la forma en -ing en lugar del participio pasado.",
+        "Incorrecto: esta opción usa la forma base, no el participio pasado requerido."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

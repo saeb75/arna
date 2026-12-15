@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Quiero ir, disfruto yendo",
+    "theme": "Deseos y actividades que disfrutas",
+    "summary": "Aprendiste qué verbos comunes van seguidos de «to» y cuáles llevan la forma en «-ing». También viste cómo hablar de tus deseos de manera cortés.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Los verbos «want», «need», «decide», «hope» y «would like» van seguidos de «to» y el verbo en su forma base, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". «Would like to» es una manera cortés de decir «want to». Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También usamos este patrón después de «decide»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Los verbos «enjoy», «finish», «mind» y «practise» van seguidos de la forma en «-ing». Por eso, con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "usamos esa forma, no «to» más el verbo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Lo mismo ocurre cuando dices que no te importa hacer algo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando después de «like» aparece otro verbo, puedes usar cualquiera de las dos formas. Sin embargo, «would like», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", lleva infinitivo con «to»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Después de una preposición, el verbo siempre lleva la forma en «-ing»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades hablan sobre el año que viene.",
+        "userGoal": "Di qué quieres hacer y qué actividades disfrutas.",
+        "personaRole": "una amistad que hace planes para el año"
+      },
+      "work": {
+        "scenario": "Tienes una conversación sobre desarrollo profesional en el trabajo.",
+        "userGoal": "Di qué quieres hacer y qué actividades disfrutas.",
+        "personaRole": "quien dirige tu equipo y habla de tu desarrollo"
+      },
+      "travel": {
+        "scenario": "Dos personas acuerdan cómo practicar juntas.",
+        "userGoal": "Di qué quieres practicar y qué disfrutas hacer.",
+        "personaRole": "alguien con quien haces intercambio de idiomas"
+      },
+      "academic": {
+        "scenario": "La clase habla sobre esperanzas y aficiones.",
+        "userGoal": "Usa correctamente los dos patrones verbales.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por tus intereses y tus planes.",
+        "userGoal": "Usa correctamente los dos patrones.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «decide» va seguido de «to» y el verbo en su forma base.",
+        "Incorrecto: después de «decide» no se usa la forma en «-ing».",
+        "Incorrecto: después de «decide» necesitas «to» antes del verbo."
+      ],
+      "q3": [
+        "Correcto: «mind» va seguido de la forma en «-ing».",
+        "Incorrecto: después de «mind» no se usa «to» más el verbo.",
+        "Incorrecto: después de «mind» el verbo debe llevar la forma en «-ing»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

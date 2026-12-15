@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un libro, dos libros",
+    "theme": "Contar objetos en un escaparate",
+    "summary": "Aprendiste a formar plurales regulares con «-s» y «-es». También aprendiste algunos plurales irregulares frecuentes.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hablar de más de una cosa, añade «-s» a la mayoría de las palabras. Después de s, sh, ch y x, añade «-es»; si una consonante va antes de y, cambia la y por «-ies»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Algunas palabras cambian por completo en plural, como los plurales de niño, hombre y mujer que ves aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Otras no cambian, como «fish». El plural de «person» es «people», y «some people» significa unas pocas personas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás de compras con una amistad en un mercado concurrido.",
+        "userGoal": "Cuenta y nombra las cosas que van a comprar.",
+        "personaRole": "una amistad en el mercado"
+      },
+      "work": {
+        "scenario": "Estás ayudando a alguien del trabajo a contar el material de oficina.",
+        "userGoal": "Cuenta las cosas y di los números en voz alta.",
+        "personaRole": "una persona que revisa las existencias"
+      },
+      "travel": {
+        "scenario": "Quien guía al grupo cuenta a las personas y las maletas antes de que salga el autobús.",
+        "userGoal": "Ayuda a contar a las personas y las cosas.",
+        "personaRole": "quien guía a un grupo turístico"
+      },
+      "academic": {
+        "scenario": "Tu docente coloca varios objetos sobre la mesa.",
+        "userGoal": "Di cuántos objetos hay de cada tipo.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te muestra una imagen de un parque.",
+        "userGoal": "Describe lo que ves usando palabras en plural.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «watches» lleva «-es» porque termina en ch.",
+        "«Watchs» es incorrecto porque después de ch se añade «-es».",
+        "Incorrecto: «Watch» es singular, pero aquí se necesita el plural."
+      ],
+      "q3": [
+        "Correcto: cuando hay una consonante antes de y, «city» cambia a «cities».",
+        "«Citys» es incorrecto porque la y debe cambiar a «-ies».",
+        "«Cityes» es incorrecto; la forma correcta cambia la y por «-ies»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

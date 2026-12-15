@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Sí, pero por otro lado…",
+    "theme": "Un debate en el que ambas partes tienen algo de razón",
+    "summary": "Aprendiste a reconocer parte de un argumento antes de exponer el tuyo. También viste expresiones que avisan de que viene una objeción.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "reconoces brevemente lo que dice la otra persona antes de responder. Eso sí, la concesión tiene que ser sincera; si no, tu respuesta suena despectiva. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce un matiz a lo que acabas de aceptar. Normalmente va al principio de una oración nueva:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cumple la misma función y es un poco más formal. Las dos avisan de que viene una objeción:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad acaba de darte un argumento realmente bueno.",
+        "userGoal": "Reconoce lo que dice y después responde con tu punto de vista.",
+        "personaRole": "una amistad que defiende bien su postura"
+      },
+      "work": {
+        "scenario": "En una discusión sobre un diseño, las dos posturas son razonables.",
+        "userGoal": "Reconoce lo que dice la otra parte y responde de forma justa.",
+        "personaRole": "alguien del trabajo en una discusión sobre un diseño"
+      },
+      "travel": {
+        "scenario": "Hay dos rutas posibles y cada una tiene sus ventajas.",
+        "userGoal": "Reconoce lo que dice la otra persona y expón tu punto de vista.",
+        "personaRole": "una persona que viaja contigo y discute sobre las rutas"
+      },
+      "academic": {
+        "scenario": "La clase practica cómo discrepar de forma equilibrada.",
+        "userGoal": "Reconoce primero el argumento y después responde.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te presentan un argumento razonable.",
+        "userGoal": "Reconoce el argumento y después responde.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: reconoce brevemente el argumento antes de responder.",
+        "Incorrecto: rechaza el argumento por completo, sin reconocer nada.",
+        "Incorrecto: descalifica el argumento en lugar de concederle algo."
+      ],
+      "q3": [
+        "Correcto: «having said that» avisa de que viene una objeción a lo que acabas de aceptar.",
+        "Incorrecto: «in the same way» añade algo parecido, no una objeción.",
+        "Incorrecto: «as a result» introduce una consecuencia, no una objeción."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

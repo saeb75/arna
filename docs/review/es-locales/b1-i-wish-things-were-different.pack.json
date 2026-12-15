@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ojalá las cosas fueran diferentes",
+    "theme": "Cambios que deseas en tu situación actual",
+    "summary": "Aprendiste a usar «wish» e «if only» para hablar de deseos sobre el presente. Estas estructuras te permiten expresar arrepentimiento o insatisfacción con tu situación actual.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de algo que quieres que sea diferente ahora; así expresas arrepentimiento o insatisfacción con tu situación presente. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Para hablar de capacidad, después de «I wish» usa «could», no «can»."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para expresar un deseo fuerte de que algo del presente sea diferente. Suele ser más intenso que «I wish». Fíjate en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En un inglés cuidado o formal, para situaciones irreales se prefiere «were» después de «I wish it», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". «Were» se usa igual después de «if only it». En el inglés informal cotidiano también es común «was». Observa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una cafetería con Lucy, una amistad, hablando sobre sus vidas.",
+        "userGoal": "Expresa lo que lamentas de tu situación actual usando «wish» e «if only».",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás tomando un descanso con tu colega Simon en la cocina de la oficina.",
+        "userGoal": "Expresa lo que lamentas de tu situación laboral usando «wish» e «if only».",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás hablando con Maria en la recepción del hotel sobre tu estancia.",
+        "userGoal": "Expresa lo que lamentas de tu situación actual durante el viaje usando «wish» e «if only».",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Tienes una reunión con la persona responsable de tu orientación académica, Carter, para hablar de tus estudios.",
+        "userGoal": "Expresa lo que lamentas de tu situación actual de estudios usando «wish» e «if only».",
+        "personaRole": "responsable de orientación académica"
+      },
+      "exam": {
+        "scenario": "Estás en la sala de un examen oral con Green, quien te hace preguntas sobre tu vida.",
+        "userGoal": "Expresa lo que lamentas de tu situación actual usando «wish» e «if only».",
+        "personaRole": "personal examinador"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «I wish I» se usa el pasado simple para expresar un deseo sobre el presente.",
+        "Incorrecto: aquí se necesita el pasado simple, no el presente.",
+        "Incorrecto: esta estructura requiere el pasado simple, no una forma de futuro."
+      ],
+      "q3": [
+        "Incorrecto: después de «if only» se usa el pasado simple para hablar de un deseo sobre el presente.",
+        "Correcto: «had» está en pasado simple y expresa que deseas que tu situación actual sea diferente.",
+        "Incorrecto: se necesita el pasado simple, no una forma de futuro."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

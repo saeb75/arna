@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una conversación que importa",
+    "theme": "Decirle a alguien algo que llevas tiempo postergando",
+    "summary": "Practicaste una conversación en la que hay mucho en juego y sentimientos de verdad. Aprendiste a anunciar lo que vas a decir, a explicar por qué te cuesta y a cerrar bien.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Antes de entrar en el contenido, anuncia su peso con una frase construida en torno a"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", como esta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Ese anuncio evita que la otra persona responda a la primera mitad de una frase que todavía no has terminado. Otra forma de hacerlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "explicas tu manera de hablar, y así tus titubeos no se interpretan como duda:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Como habla de ti, conviene que sea breve; si te extiendes, le pides a la otra persona que se haga cargo de tus sentimientos. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para terminar, con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cierras con lo que hizo la otra persona y no con el resultado. Funciona porque una conversación así muchas veces no tiene un resultado con el que cerrar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Llevas meses evitando decirle algo a una persona cercana.",
+        "userGoal": "Anúncialo y dilo.",
+        "personaRole": "una persona cercana a ti"
+      },
+      "work": {
+        "scenario": "Tienes que decirle algo difícil y cierto a quien dirige tu equipo.",
+        "userGoal": "Anuncia el peso de lo que vas a decir y dilo.",
+        "personaRole": "quien dirige tu equipo y merece tu sinceridad"
+      },
+      "travel": {
+        "scenario": "Estás a punto de fallarle a una amistad.",
+        "userGoal": "Dilo con claridad y cierra bien la conversación.",
+        "personaRole": "una amistad a la que vas a decepcionar"
+      },
+      "academic": {
+        "scenario": "El seminario analiza conversaciones en las que hay mucho en juego.",
+        "userGoal": "Anuncia antes de decir.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te invitan a decir algo difícil.",
+        "userGoal": "Anúncialo y dilo.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: una conversación así muchas veces no tiene un resultado con el que cerrar.",
+        "Incorrecto: no se trata de una convención de cortesía, sino de que a menudo no hay resultado.",
+        "Incorrecto: la razón no es acortar la conversación, sino tener algo con lo que cerrarla."
+      ],
+      "q3": [
+        "Correcto: al explicar tu manera de hablar, los titubeos no se interpretan como duda.",
+        "Incorrecto: la frase evita que los titubeos parezcan duda, no falta de sinceridad.",
+        "Incorrecto: la frase evita que los titubeos parezcan duda, no enfado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Humor en un contexto serio",
+    "theme": "Una reunión difícil que necesita un respiro",
+    "summary": "Practicaste cómo aliviar un momento tenso sin restarle importancia. También aprendiste a anunciar el cambio de tono o a pedir permiso para hacerlo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "anuncias el cambio de tono, para que nadie piense que no has captado la seriedad del momento."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Esta expresión anuncia, no pregunta: la que busca el consentimiento es «if I may»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "indicas que pides permiso para hablar, algo adecuado cuando no eres la persona de mayor rango en la sala."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es una fórmula de cortesía más que una pregunta completa; si de verdad quieres el consentimiento de la sala, haz una pausa después y deja que respondan."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "convierte la necesidad en algo colectivo, no solo tuyo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Da por hecho que hablas en nombre de la sala, así que falla si la sala en realidad no lo siente así."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una conversación dura se ha alargado mucho.",
+        "userGoal": "Aligérala sin restarle importancia.",
+        "personaRole": "una amistad en una conversación difícil"
+      },
+      "work": {
+        "scenario": "Una reunión sobre despidos se ha estancado.",
+        "userGoal": "Pide permiso antes de cambiar el tono.",
+        "personaRole": "alguien del trabajo en una reunión tensa"
+      },
+      "travel": {
+        "scenario": "Una larga interrupción del viaje ha desanimado a todo el mundo.",
+        "userGoal": "Aligera el ambiente con cuidado.",
+        "personaRole": "una persona que viaja contigo durante una larga interrupción"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el humor en contextos serios.",
+        "userGoal": "Cambia el tono con permiso.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina describe una sala en tensión.",
+        "userGoal": "Aligera el ambiente con cuidado.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: si de verdad quieres su consentimiento, haz una pausa y deja que la sala responda.",
+        "Incorrecto: si continúas enseguida, la sala no tiene ocasión de responder.",
+        "Incorrecto: repetir la fórmula más alto no da a la sala la oportunidad de consentir."
+      ],
+      "q3": [
+        "Correcto: anuncia el cambio de tono sin pedir permiso.",
+        "Incorrecto: pedir permiso es precisamente lo que hace «if I may».",
+        "Incorrecto: convertir la necesidad en algo colectivo es lo que hace «we could all use»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

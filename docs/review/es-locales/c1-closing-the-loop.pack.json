@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cerrar el círculo",
+    "theme": "Terminar una conversación que abarcó muchos temas",
+    "summary": "Practicaste cómo cerrar una discusión larga de modo que ambas partes reconozcan su postura. Aprendiste a resumir el resultado en conjunto y a detenerte sin exigir acuerdo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "cuentas el resultado, incluido lo que queda sin resolver. Decir «we» en vez de «I» lo convierte en un resumen conjunto y no en un veredicto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y cuando algo queda pendiente:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "anuncias una síntesis, no una repetición. Recuerda que un resumen que solo repite tu propia postura no es un resumen."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cierras tu intervención sin exigir que la otra parte esté de acuerdo. Detenerte sin proclamar una victoria le deja margen para cambiar de postura más adelante."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Un desacuerdo largo se ha agotado sin llegar a una solución.",
+        "userGoal": "Ciérralo de forma justa.",
+        "personaRole": "una amistad tras un largo desacuerdo"
+      },
+      "work": {
+        "scenario": "Una reunión debe terminar dejando constancia de las dos posturas.",
+        "userGoal": "Resume ambas de forma justa.",
+        "personaRole": "alguien del trabajo después de una reunión difícil"
+      },
+      "travel": {
+        "scenario": "Un largo debate nocturno tiene que terminar.",
+        "userGoal": "Ciérralo con generosidad.",
+        "personaRole": "alguien que viaja contigo y con quien has debatido toda la noche"
+      },
+      "academic": {
+        "scenario": "Al final de un debate de seminario, quien dirige tu tutoría te pide que lo cierres.",
+        "userGoal": "Resume de forma justa y cierra el debate.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina ha argumentado largamente en tu contra.",
+        "userGoal": "Resume ambas posturas de forma justa.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «we» lo convierte en un resumen conjunto y no en un veredicto.",
+        "Incorrecto: el efecto de «we» no es sonar más formal, sino compartir el resumen.",
+        "Incorrecto: la gramática no lo exige; es una elección para que el resumen sea de ambas partes."
+      ],
+      "q3": [
+        "Correcto: detenerte sin proclamar una victoria deja margen a la otra parte para cambiar más adelante.",
+        "Incorrecto: el efecto señalado no es acortar la discusión, sino dejar margen a la otra parte.",
+        "Incorrecto: detenerte así no termina la relación; al contrario, deja la puerta abierta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

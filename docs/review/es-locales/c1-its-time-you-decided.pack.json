@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ya es hora de que decidas",
+    "theme": "Empujar a alguien con suavidad hacia una decisión",
+    "summary": "Aprendiste que «it's time» y «would rather» llevan una forma de pasado con significado de presente. También viste cómo esa forma presiona sin dar órdenes.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "normalmente va una forma de pasado, pero se refiere al momento actual:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Sugiere que la decisión ya lleva retraso, sin dar una orden:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "también se usa una forma de pasado con significado de presente o de futuro:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "La distancia que crea el pasado es justo lo que hace que suene cortés."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "añade impaciencia a la misma estructura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La variante «it's high time» es igual de fuerte y lleva la misma forma de pasado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden que presiones para obtener una decisión.",
+        "userGoal": "Usa correctamente el pasado irreal.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una aprobación lleva demasiado tiempo pendiente.",
+        "userGoal": "Presiona con cortesía.",
+        "personaRole": "alguien del trabajo que retrasa una aprobación"
+      },
+      "travel": {
+        "scenario": "Se sigue evitando una conversación necesaria.",
+        "userGoal": "Ábrela sin confrontación.",
+        "personaRole": "alguien de tu familia que evita una conversación"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la cortesía que se logra con los tiempos verbales.",
+        "userGoal": "Presiona usando el pasado irreal.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad lleva meses aplazando una decisión.",
+        "userGoal": "Presiona sin dar órdenes.",
+        "personaRole": "una amistad que evita tomar una decisión"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «it's time» va una forma de pasado, «talked».",
+        "Incorrecto: después de «it's time» no va «will»; va una forma de pasado.",
+        "Incorrecto: después de «it's time» no va el presente continuo; va una forma de pasado."
+      ],
+      "q3": [
+        "Correcto: la forma de pasado se refiere al presente y añade una presión suave.",
+        "Incorrecto: aunque la forma es de pasado, no se refiere a un hecho pasado.",
+        "Incorrecto: la forma de pasado no convierte la frase en pregunta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

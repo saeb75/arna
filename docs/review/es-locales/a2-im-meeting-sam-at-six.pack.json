@@ -1,0 +1,141 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Me reúno con Sam a las seis",
+    "theme": "Comparar agendas de la próxima semana",
+    "summary": "Aprendiste a hablar de compromisos futuros con detalles ya fijados. Para ello, usaste «am», «is» o «are» más un verbo terminado en -ing.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para un compromiso futuro con detalles fijados, muchas veces con otra persona o con una reserva. Normalmente se indica la hora o el día porque el compromiso ya es real:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La misma forma sirve para preguntar qué tiene alguien ya anotado en su agenda:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "Por ejemplo,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Para comprobar de forma natural si alguien está libre, pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La elección depende de lo que quieras destacar. Usa el presente continuo para enfatizar que hay detalles fijados, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "; usa «going to» para destacar una intención o un plan, aunque quizá ya se conozca el momento:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas amigas comparan sus semanas para encontrar una tarde o noche que les venga bien.",
+        "userGoal": "Di qué compromisos ya tienes fijados durante la semana.",
+        "personaRole": "una amistad que busca una tarde o noche libre"
+      },
+      "work": {
+        "scenario": "El equipo está fijando la hora de una reunión larga.",
+        "userGoal": "Di qué compromisos ya aparecen en tu agenda.",
+        "personaRole": "una persona del equipo que reserva la sala"
+      },
+      "travel": {
+        "scenario": "Estás confirmando los planes que organizaste para el resto de la estancia.",
+        "userGoal": "Confirma tus planes y sus horarios.",
+        "personaRole": "la persona de recepción que confirma tus reservas"
+      },
+      "academic": {
+        "scenario": "La clase está comparando agendas para la próxima semana.",
+        "userGoal": "Describe lo que ya está fijado en tu semana.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "La persona que examina te pregunta por la próxima semana.",
+        "userGoal": "Describe tus compromisos e indica sus horas.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: usa «am» más el verbo terminado en -ing para un compromiso con una hora fijada.",
+        "Incorrecto: después de «am», el verbo debe terminar en -ing.",
+        "Incorrecto: falta «am» antes del verbo terminado en -ing."
+      ],
+      "q3": [
+        "Correcto: usa «are» más el verbo terminado en -ing y da una hora fijada.",
+        "Incorrecto: esta opción expresa una rutina de todos los lunes, no un compromiso futuro fijado.",
+        "Incorrecto: esta opción habla de ayer, no de un compromiso futuro."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Discrepar sobre valores",
+    "theme": "Dos personas que no se van a convencer, pero conversan igual",
+    "summary": "Practicaste un desacuerdo en el que la diferencia era de fondo, no de hechos. También aprendiste a situar esa diferencia y a cerrar bien la conversación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sitúa la diferencia antes de la discusión y no dentro de ella."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Una vez situada, puede que los datos por sí solos no la resuelvan, porque el desacuerdo es de valores y no de hechos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "quita la presión de tener que ganar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También te quita a ti la excusa para insistir, así que seguir presionando después de decirla suena poco sincero."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cierras el desacuerdo y dejas en pie las dos posturas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si la usas pronto parece una evasiva; si la usas cuando la diferencia ya está situada, es exacta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha llegado a un desacuerdo sobre valores.",
+        "userGoal": "Sitúa la diferencia y cierra bien la conversación.",
+        "personaRole": "una amistad con valores distintos de los tuyos"
+      },
+      "work": {
+        "scenario": "Dos personas del trabajo tienen prioridades realmente distintas.",
+        "userGoal": "Sitúa la diferencia.",
+        "personaRole": "alguien del trabajo con prioridades distintas"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan parten de supuestos distintos.",
+        "userGoal": "Sitúa la diferencia y cierra la conversación.",
+        "personaRole": "una persona de otro lugar que viaja contigo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el desacuerdo de fondo.",
+        "userGoal": "Sitúa las premisas.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina expresa un valor que no compartes.",
+        "userGoal": "Sitúa la diferencia y cierra bien la conversación.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: también te quita a ti la excusa para seguir insistiendo.",
+        "Incorrecto: la frase no elimina el argumento de la otra parte.",
+        "Incorrecto: no elimina la necesidad de ser amable; quita la presión de ganar y tu excusa para insistir."
+      ],
+      "q3": [
+        "Correcto: cierra el desacuerdo dejando en pie las dos posturas.",
+        "Incorrecto: no deja en pie solo una postura; las dos siguen en pie.",
+        "Incorrecto: no se refiere solo a los hechos; lo que queda en pie son las dos posturas."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

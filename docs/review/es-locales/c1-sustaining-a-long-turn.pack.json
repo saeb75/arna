@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mantener un turno largo",
+    "theme": "Responder a una gran pregunta sin perder el hilo",
+    "summary": "Aprendiste a mantener la palabra de forma coherente durante más de unas pocas frases. También viste cómo anunciar el plan, marcar un paréntesis y volver al hilo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", anuncias un número, y eso le dice a quien escucha cuánto va a durar tu turno."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Además te compromete: si anuncias tres cosas y dices dos, se nota."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «that» marcas un paréntesis como algo deliberado y no accidental."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es más probable que alguien espere durante un paréntesis si sabe que es temporal."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "retoma el hilo que habías anunciado, por ejemplo tu segundo punto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si abres un paréntesis y nunca vuelves, parece que has perdido el hilo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te ha preguntado algo que requiere una respuesta larga.",
+        "userGoal": "Anuncia el plan de tu respuesta y mantén el hilo.",
+        "personaRole": "una amistad que hizo una gran pregunta"
+      },
+      "work": {
+        "scenario": "Un panel ha hecho una pregunta amplia.",
+        "userGoal": "Mantén el turno de forma coherente.",
+        "personaRole": "un panel que espera una respuesta completa"
+      },
+      "travel": {
+        "scenario": "Seis horas de tren dejan tiempo para una respuesta larga y coherente.",
+        "userGoal": "Anuncia el plan de tu respuesta y respétalo.",
+        "personaRole": "una persona que viaja contigo en un largo trayecto en tren"
+      },
+      "academic": {
+        "scenario": "En un seminario te hacen una pregunta amplia y esperan una respuesta larga.",
+        "userGoal": "Anuncia el hilo y mantenlo.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te hacen una pregunta amplia.",
+        "userGoal": "Mantén un turno largo y coherente.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: anunciar un número te compromete a decir esa cantidad de puntos.",
+        "Incorrecto: el compromiso no es hablar durante un tiempo fijo, sino decir los puntos anunciados.",
+        "Incorrecto: el registro formal no tiene relación; te comprometes a decir los puntos anunciados."
+      ],
+      "q3": [
+        "Correcto: un paréntesis del que nunca vuelves parece una pérdida del hilo.",
+        "Incorrecto: no se percibe como una decisión formal, sino como haber perdido el hilo.",
+        "Incorrecto: no se percibe como un cambio de tema deliberado, sino como haber perdido el hilo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

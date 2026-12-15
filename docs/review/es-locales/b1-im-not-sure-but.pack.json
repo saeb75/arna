@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No lo tengo claro, pero…",
+    "theme": "Opinar con cautela en una reunión",
+    "summary": "Aprendiste tres expresiones para que tu opinión suene menos segura. También aprendiste a suavizar una suposición en reuniones o conversaciones.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando das una opinión que podría no ser correcta. Así, tu afirmación suena más suave y menos directa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Añade"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "después de tu opinión para indicar que no tienes total certeza. Te ayuda a sonar cortés y prudente."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para señalar que quizá no tienes toda la información. Con esta expresión, aclaras que hablas según tus propios conocimientos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás hablando con Sophie, que vive en tu edificio, en el pasillo sobre el horario de recogida del reciclaje.",
+        "userGoal": "Ayuda a Sophie dando tu opinión sobre cuándo se recoge el reciclaje y usa expresiones suaves.",
+        "personaRole": "persona del vecindario"
+      },
+      "work": {
+        "scenario": "Estás en una reunión de equipo en el trabajo y hablan sobre cuándo programar la próxima reunión.",
+        "userGoal": "Da tu opinión sobre cuándo podría ser la próxima reunión, pero expresa cautela y evita mostrar demasiada seguridad.",
+        "personaRole": "colega de trabajo"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel preguntando por el horario del desayuno.",
+        "userGoal": "Da tu opinión sobre la hora del desayuno, pero deja claro que no tienes total certeza.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Estás en una reunión de un grupo de estudio hablando sobre la fecha de entrega de una tarea.",
+        "userGoal": "Da tu opinión sobre la fecha límite de la tarea usando expresiones que suavicen tu respuesta.",
+        "personaRole": "persona que coordina el grupo de estudio"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y te piden tu opinión sobre un horario.",
+        "userGoal": "Expresa con cautela tu opinión sobre el horario usando frases que suavicen la respuesta.",
+        "personaRole": "personal examinador"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «As far as I know» indica que hablas según la información que tienes y que podría estar incompleta.",
+        "«I am certain» expresa seguridad completa, así que no suaviza la opinión.",
+        "«It must be true» presenta la idea como necesariamente cierta, no como una suposición prudente."
+      ],
+      "q2": [
+        "Correcto: «As far as I know» es la expresión completa que indica que tu información podría no estar completa.",
+        "«As far I know» no es la forma indicada porque le falta «as» después de «far».",
+        "«As long as I know» es una expresión distinta y no corresponde a la forma aprendida."
+      ],
+      "q3": [
+        "Correcto: «I'm not sure, but» muestra que la información podría no ser correcta y suaviza la afirmación.",
+        "«Definitely» expresa mucha seguridad, por lo que la afirmación no suena cautelosa.",
+        "«Always» indica que algo ocurre en todo momento, pero no muestra incertidumbre."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

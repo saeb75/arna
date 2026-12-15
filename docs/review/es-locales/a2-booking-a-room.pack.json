@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Reservar una habitación",
+    "theme": "Una llamada a un hotel pequeño",
+    "summary": "Aprendiste a hacer una reserva con todos los datos necesarios. También aprendiste a comprobar qué incluye el precio.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para iniciar una reserva de forma clara y educada, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Indica el tipo de habitación, las fechas y el número de huéspedes; el orden puede variar. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarla para otras reservas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar la duración de la estancia:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para dar las fechas exactas, indica desde qué día hasta qué día:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Antes de confirmar, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para comprobar qué cubre el precio:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes preguntar si un servicio se cobra aparte:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Llamas a un pequeño hotel familiar para hacer una reserva.",
+        "userGoal": "Haz la reserva y comprueba los detalles.",
+        "personaRole": "la persona propietaria de un pequeño hotel"
+      },
+      "work": {
+        "scenario": "Necesitas organizar el alojamiento para un viaje de trabajo.",
+        "userGoal": "Da los detalles y pregunta qué está incluido.",
+        "personaRole": "la persona que coordina los viajes de la empresa"
+      },
+      "travel": {
+        "scenario": "Estás reservando una cama para unas noches.",
+        "userGoal": "Haz la reserva y pregunta qué está incluido.",
+        "personaRole": "la persona de recepción de un hostal"
+      },
+      "academic": {
+        "scenario": "La clase practica reservas telefónicas mediante un juego de roles.",
+        "userGoal": "Haz una reserva completa.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora hace el papel de recepcionista.",
+        "userGoal": "Haz una reserva clara con todos los detalles.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la estructura incluye «to» antes del verbo «book».",
+        "Incorrecto: falta «to» antes del verbo «book».",
+        "Incorrecto: después de «to» se necesita «book», no «booking»."
+      ],
+      "q3": [
+        "Correcto: esta pregunta comprueba si el estacionamiento se cobra aparte.",
+        "Incorrecto: esta pregunta pide la ubicación, no comprueba si hay un cargo.",
+        "Incorrecto: esta pregunta pide indicaciones para llegar, no comprueba si hay un cargo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

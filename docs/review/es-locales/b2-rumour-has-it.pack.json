@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Corre el rumor",
+    "theme": "Chismes de oficina que pueden ser ciertos o no",
+    "summary": "Aprendiste a transmitir rumores dejando claro que no están confirmados. También viste cómo tomar distancia de lo que cuentas, antes o después de decirlo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguida de «that» es una frase fija: sus palabras no cambian. Marca lo que vas a contar como no verificado antes de que lo digas. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El equivalente informal, muy común al hablar, es"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y «apparently» al principio de la oración hace lo mismo con una sola palabra:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si al final añades"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", te distancias de lo que acabas de afirmar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "«Don't quote me on this» hace lo mismo, pero antes de la afirmación."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "En el barrio circulan rumores sobre una nueva construcción.",
+        "userGoal": "Transmite uno dejando claro que es un rumor.",
+        "personaRole": "alguien del vecindario con chismes locales"
+      },
+      "work": {
+        "scenario": "Se habló de algo a puerta cerrada.",
+        "userGoal": "Transmítelo con cuidado.",
+        "personaRole": "alguien del trabajo que sale de una reunión a puerta cerrada"
+      },
+      "travel": {
+        "scenario": "En un hostal, varias personas que viajan intercambian noticias sin confirmar.",
+        "userGoal": "Deja claro que lo que transmites no está confirmado.",
+        "personaRole": "otra persona que se aloja en el hostal"
+      },
+      "academic": {
+        "scenario": "La clase practica cómo repetir afirmaciones con cuidado.",
+        "userGoal": "Deja claro que la afirmación no está confirmada.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por una noticia sin confirmar.",
+        "userGoal": "Deja claro que se trata de un rumor.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «Rumour has it» marca la afirmación como no verificada.",
+        "Incorrecto: presenta la decisión como un hecho, sin ninguna señal de rumor.",
+        "Incorrecto: habla de una decisión propia; no transmite ningún rumor."
+      ],
+      "q3": [
+        "Correcto: «so I'm told» va al final y te distancia de lo que acabas de decir.",
+        "Incorrecto: «rumour has it» va antes de la afirmación, no al final.",
+        "Incorrecto: en esta lección, «apparently» se usa al principio de la oración."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

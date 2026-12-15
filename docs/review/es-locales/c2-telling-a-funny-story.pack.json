@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Contar una anécdota graciosa",
+    "theme": "La historia que cuentas cuando el ambiente está relajado",
+    "summary": "Practicaste cómo construir una anécdota para que la risa llegue justo donde tú quieres. Aprendiste a crear expectativa, a prometer que la historia va en aumento y a mantener el turno de palabra.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "le dices a una persona concreta que la historia va dirigida precisamente a ella:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Eso sube la expectativa, así que un final flojo sale más caro que sin esa promesa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "prometes que la historia va en aumento, y con eso ganas tiempo para otro detalle:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Pero te compromete: el siguiente detalle tiene que ser más gracioso que el anterior, o la promesa se rompe."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "te mantiene el turno de palabra justo cuando alguien podría empezar a reaccionar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si la repites, retrasas el remate; y sin una subida real, la historia empieza a parecer de relleno."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te invitan a contar una anécdota.",
+        "userGoal": "Construye la historia hasta llegar a la risa.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "En el almuerzo se ha empezado a hablar de percances graciosos.",
+        "userGoal": "Cuenta el tuyo midiendo bien los tiempos.",
+        "personaRole": "alguien del trabajo durante el almuerzo"
+      },
+      "travel": {
+        "scenario": "Un grupo de personas que viajan intercambia historias.",
+        "userGoal": "Construye bien la anécdota.",
+        "personaRole": "una persona que viaja contigo e intercambia historias"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el ritmo en el humor.",
+        "userGoal": "Retén la información y haz que la historia vaya en aumento.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad te ha pedido la historia de las llaves.",
+        "userGoal": "Construye la historia hasta llegar a la risa.",
+        "personaRole": "una amistad que disfruta de tus historias"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la promesa subió la expectativa, así que un final flojo decepciona más.",
+        "Incorrecto: la frase no hace más larga la historia; lo que cambia es la expectativa.",
+        "Incorrecto: la frase no obliga a quien escucha a responder."
+      ],
+      "q3": [
+        "Correcto: mantiene tu turno de palabra justo cuando quien escucha podría reaccionar.",
+        "Incorrecto: no sirve para conservar la simpatía de quien escucha, sino el turno de palabra.",
+        "Incorrecto: no retiene el remate en sí; de hecho, repetida lo retrasa."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,5 @@
+c2-defining-the-undefinable · teachPoints.p3.runs[0] · "La frase" → "Una frase que empieza con" · the form label "we'd know it when" is a truncated fragment; it was presented as if it were the whole phrase
+c2-devils-advocate · teachPoints.p2.runs[0] · "La fórmula" → "Una frase que empieza con" · the form label "someone has to say" is truncated (full phrase: "someone has to say it"); it was presented as the complete formula
+c2-devils-advocate · scenes.everyday.userGoal · "Pon a prueba la decisión haciendo de abogado del diablo." → "Pon a prueba la decisión defendiendo la postura contraria." · masculine noun applied to the learner (gender unknown)
+c2-deliberate-vagueness · scenes.work.scenario · "Una persona periodista quiere una fecha que aún no se ha fijado." → "Alguien de la prensa quiere una fecha que aún no se ha fijado." · "una persona periodista" is unnatural Spanish
+c2-interviewing-someone · teachPoints.p2.runs[2] · "pide lo que llevó a esa acción, ..." → "pregunta qué llevó a esa acción, ..." · "pide lo que llevó" is a mistranslation of "asks what led to"; unnatural

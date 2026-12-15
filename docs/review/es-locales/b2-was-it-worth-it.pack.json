@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Valió la pena?",
+    "theme": "Valorar años después una decisión que costó mucho",
+    "summary": "Practicaste cómo valorar una decisión del pasado y llegar a una conclusión meditada. También aprendiste a decir que no te arrepientes sin presentar la decisión como perfecta.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La pregunta «was it worth it?» sirve para saber si los beneficios superaron los costes. Después de «worth» va un nombre o un verbo en -ing, como en «worth the money» o «worth doing»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y en una respuesta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "indicas que has sopesado los dos lados antes de responder. Normalmente va antes de tu conclusión, no después."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "das tu valoración sin afirmar que la decisión fue perfecta; la frase completa es «I don't regret it». Muchas veces va seguida de una concesión que empieza con «even though»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Con la concesión:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad está a punto de tomar una decisión que tú ya tomaste.",
+        "userGoal": "Da una valoración sincera y sopesada.",
+        "personaRole": "una amistad que se plantea hacer lo mismo"
+      },
+      "work": {
+        "scenario": "El equipo revisa si un proyecto costoso estaba justificado.",
+        "userGoal": "Sopesa los costes y los beneficios.",
+        "personaRole": "alguien del trabajo que revisa una inversión"
+      },
+      "travel": {
+        "scenario": "Dos personas de viaje comparan una experiencia cara.",
+        "userGoal": "Valora si mereció la pena.",
+        "personaRole": "una persona de viaje que gastó mucho"
+      },
+      "academic": {
+        "scenario": "La clase evalúa decisiones del pasado.",
+        "userGoal": "Sopesa los dos lados y llega a una conclusión.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una valoración de una decisión pasada.",
+        "userGoal": "Sopesa los dos lados con claridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «worth» va el verbo en -ing.",
+        "Incorrecto: después de «worth» no se usa «to» con el verbo, sino la forma en -ing.",
+        "Incorrecto: después de «worth» el verbo necesita la terminación -ing."
+      ],
+      "q3": [
+        "Correcto: «even though» admite la dificultad y «I don't regret it» mantiene la valoración.",
+        "Incorrecto: aquí la valoración cambia: dice que sí se arrepiente.",
+        "Incorrecto: niega la dificultad en lugar de admitirla."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

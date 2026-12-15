@@ -193,12 +193,28 @@ function dropBlankRuns(raw: unknown): unknown {
   return raw;
 }
 
+/**
+ * Dilden bağımsız üslup notu (15 Ara 2026, İspanyolca pilotu): model aynı pakette iki bölgenin
+ * biçimini karıştırdı ("piso" + "desempacar", yalnız İspanya'nın "estáis"ı) ve rolleri eril yazdı
+ * ("un amigo") — rolü öğretmen KENDİSİ oynuyor, kadın öğretmen "un amigo" oluyordu. Canlı prompt'a
+ * (`lesson-locale.v1`) değil buraya: sürümü değişirse bütün hazır paketler bayatlar.
+ */
+const STYLE_NOTE = `
+
+STYLE (applies to every target language):
+- Address the learner in the informal SINGULAR. If the language has major regional variants, write a neutral, internationally understood standard: no words, pronouns or verb forms that belong to only one country or region, and do not mix two regional standards in one pack.
+- The learner's gender and the gender of whoever plays the role-play character are unknown (any tutor, male or female, plays it). Where the language marks gender, write scenario, userGoal and personaRole gender-neutrally when this is natural (describe the role by function or with neutral constructions); never use gendered adjectives or participles about the learner.
+
+EXTRA OUTPUT FIELD (not in the JSON shape above — add it at the top level):
+- "intro": ONE complete sentence in the target language that the tutor says when the lesson opens, between a greeting and "ready to start?". It starts with the word for "today" and tells the learner, in plain words, what they will be able to do after this lesson (and where they would use it) — the function, not the label. No English at all (no forms, no lesson title, no English grammar names), no promises or praise, inclusive "we" forms, 8–18 words, ends with a period.
+(Gendered role variants — scenes[track].byGender — are NOT written here; they are added afterwards with scripts/locale-addenda.ts.)`;
+
 async function runOne(id: string): Promise<"ok" | "fail"> {
   const job = JSON.parse(readFileSync(jobPath(id), "utf8")) as Job;
   let feedback = "";
   let lastErr = "";
   for (let attempt = 0; attempt < 2; attempt++) {
-    const prompt = `=== SYSTEM ===\n${job.system}\n\n=== USER ===\n${job.user}${feedback}\n`;
+    const prompt = `=== SYSTEM ===\n${job.system}${STYLE_NOTE}\n\n=== USER ===\n${job.user}${feedback}\n`;
     const out = join(dir!, `${id}.out${attempt}.txt`);
     try {
       await runCodex(prompt, out);
@@ -228,16 +244,27 @@ async function run() {
   const total = queue.length;
   let ok = 0, fail = 0;
   const t0 = Date.now();
+  // Art arda 5 hata = büyük ihtimalle Codex kredisi/erişimi bitti: kalan işleri boşuna
+  // hata dosyasına çevirmeden dur. Yeniden çalıştırma eksik ve hatalı işleri dener.
+  let failStreak = 0;
+  let halted = false;
   console.log(`${total} iş · ${concurrency} paralel · model ${CODEX_MODEL}`);
   await Promise.all(
     Array.from({ length: concurrency }, async () => {
       for (;;) {
+        if (halted) return;
         const id = queue.shift();
         if (!id) return;
         const r = await runOne(id);
-        if (r === "ok") ok++;
-        else {
+        if (r === "ok") {
+          ok++;
+          failStreak = 0;
+        } else {
           fail++;
+          if (++failStreak >= 5 && !halted) {
+            halted = true;
+            console.log(`  ⛔ art arda ${failStreak} hata — duruldu (Codex kredisi?). ${queue.length} iş kuyrukta kaldı.`);
+          }
           console.log(`  ❌ ${id} — ${readFileSync(errorPath(id), "utf8").slice(0, 160)}`);
         }
         if ((ok + fail) % 10 === 0) console.log(`  ${ok + fail}/${total} · ${((Date.now() - t0) / 60000).toFixed(1)} dk`);
@@ -249,12 +276,83 @@ async function run() {
 
 // ---------------------------------------------------------------------------
 
+/**
+ * ELLE YAZILAN paket (15 Ara 2026: Codex kredisi bitince kalanları Claude yazdı): `<id>.authored.json`
+ * (yalnız paket JSON'u) aynı kapıdan — şema + `lintLocale` — geçer ve `<id>.pack.json` olur.
+ * DB'ye dokunmaz. `--only id1,id2` verilmezse paketi olmayan bütün authored dosyaları denetlenir.
+ */
+function check() {
+  const model = valueOf("--model") ?? "claude";
+  const only = valueOf("--only")?.split(",").filter(Boolean);
+  let ok = 0, fail = 0;
+  for (const id of jobIds()) {
+    if (only && !only.includes(id)) continue;
+    const authored = join(dir!, `${id}.authored.json`);
+    if (!existsSync(authored)) continue;
+    const job = JSON.parse(readFileSync(jobPath(id), "utf8")) as Job;
+    let err = "";
+    try {
+      const parsed = lessonLocalePackSchema.safeParse(dropBlankRuns(JSON.parse(readFileSync(authored, "utf8"))));
+      if (!parsed.success) err = `şema: ${JSON.stringify(parsed.error.issues.slice(0, 8))}`;
+      else {
+        const report = lintLocale(parsed.data, job.core, { forbidden: [], language: job.key.language });
+        if (report.errors.length) err = `lint: ${report.errors.join("; ")}`;
+        else {
+          writeFileSync(packPath(id), JSON.stringify({ pack: parsed.data, report, model }, null, 2));
+          if (report.warnings?.length) console.log(`  ⚠️ ${id} — ${report.warnings.join("; ").slice(0, 300)}`);
+        }
+      }
+    } catch (e) {
+      err = String(e);
+    }
+    if (err) {
+      fail++;
+      console.log(`  ❌ ${id} — ${err.slice(0, 600)}`);
+    } else ok++;
+  }
+  console.log(`${ok} geçti · ${fail} hata`);
+}
+
+/**
+ * İncelemede ELLE DÜZELTİLEN `<id>.pack.json` dosyalarını yeniden doğrular (şema + lint), DB'siz.
+ * `--only id1,id2` ile daraltılır. Hata varsa çıkış kodu 1.
+ */
+function recheck() {
+  const only = valueOf("--only")?.split(",").filter(Boolean);
+  let ok = 0, fail = 0;
+  for (const id of jobIds()) {
+    if (only && !only.includes(id)) continue;
+    if (!existsSync(packPath(id))) continue;
+    const job = JSON.parse(readFileSync(jobPath(id), "utf8")) as Job;
+    let err = "";
+    try {
+      const parsed = lessonLocalePackSchema.safeParse(JSON.parse(readFileSync(packPath(id), "utf8")).pack);
+      if (!parsed.success) err = `şema: ${JSON.stringify(parsed.error.issues.slice(0, 8))}`;
+      else {
+        const report = lintLocale(parsed.data, job.core, { forbidden: [], language: job.key.language });
+        if (report.errors.length) err = `lint: ${report.errors.join("; ")}`;
+      }
+    } catch (e) {
+      err = String(e);
+    }
+    if (err) {
+      fail++;
+      console.log(`  ❌ ${id} — ${err.slice(0, 600)}`);
+    } else ok++;
+  }
+  console.log(`${ok} geçti · ${fail} hata`);
+  if (fail) process.exitCode = 1;
+}
+
+// ---------------------------------------------------------------------------
+
 async function importPacks() {
   let n = 0;
   for (const id of jobIds()) {
     if (!existsSync(packPath(id))) continue;
     const job = JSON.parse(readFileSync(jobPath(id), "utf8")) as Job;
-    const { pack, report } = JSON.parse(readFileSync(packPath(id), "utf8"));
+    const { pack, report, model: packModel } = JSON.parse(readFileSync(packPath(id), "utf8"));
+    const model = typeof packModel === "string" ? packModel : MODEL_TAG; // elle yazılan paket kendi etiketini taşır
     // Yazmadan önce bir daha doğrula — dosya elle düzenlenmiş olabilir
     const valid = lessonLocalePackSchema.parse(pack);
     const lint = lintLocale(valid, job.core, { forbidden: [], language: job.key.language });
@@ -264,7 +362,7 @@ async function importPacks() {
     }
     await db
       .insert(lessonLocales)
-      .values({ ...job.key, status: "ready", pack: valid, validationReport: report, model: MODEL_TAG })
+      .values({ ...job.key, status: "ready", pack: valid, validationReport: report, model })
       .onConflictDoUpdate({
         target: [
           lessonLocales.coreId,
@@ -274,7 +372,7 @@ async function importPacks() {
           lessonLocales.promptVersion,
           lessonLocales.sourceHash,
         ],
-        set: { status: "ready", pack: valid, validationReport: report, model: MODEL_TAG, updatedAt: new Date() },
+        set: { status: "ready", pack: valid, validationReport: report, model, updatedAt: new Date() },
       });
     n++;
   }
@@ -284,6 +382,8 @@ async function importPacks() {
 try {
   if (cmd === "dump") await dump();
   else if (cmd === "run") await run();
+  else if (cmd === "check") check();
+  else if (cmd === "recheck") recheck();
   else if (cmd === "import") await importPacks();
   else throw new Error(`bilinmeyen komut: ${cmd}`);
 } finally {

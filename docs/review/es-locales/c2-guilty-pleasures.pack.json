@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Placeres culpables",
+    "theme": "Admitir los gustos que finges no tener",
+    "summary": "Practicaste cómo confesar tus gustos y defenderlos con ironía y encanto. También viste cuándo esa ironía deja de protegerte.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "toma prestado el lenguaje de la culpa para algo trivial, y ahí está la gracia."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si se trata de algo que de verdad importa, la misma expresión aumenta la gravedad en lugar de reducirla."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "concedes con ironía que ese gusto tiene poco prestigio, y aun así lo mantienes."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Esa concesión es lo que desarma la burla: el poco prestigio ya está reconocido."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "finge vergüenza de forma ligera, de modo que quien te escucha no necesita tranquilizarte de verdad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Dicha con tono neutro sobre algo que sí defiendes, se convierte en una disculpa que no querías dar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha descubierto algo que te gusta.",
+        "userGoal": "Confiésalo con ironía controlada.",
+        "personaRole": "una amistad con opiniones firmes sobre el buen gusto"
+      },
+      "work": {
+        "scenario": "En un almuerzo relajado se empieza a hablar de gustos que dan vergüenza.",
+        "userGoal": "Confiesa con ironía.",
+        "personaRole": "alguien del trabajo en un almuerzo relajado"
+      },
+      "travel": {
+        "scenario": "Un viaje largo ha dado lugar a confesiones sinceras.",
+        "userGoal": "Asume tu gusto sin esconderlo.",
+        "personaRole": "una persona que comparte contigo un viaje largo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo hablar de uno mismo con ironía.",
+        "userGoal": "Confiesa un gusto y valora la ironía.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te pregunta por tus gustos.",
+        "userGoal": "Confiésalos con ironía controlada.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: como la vergüenza se finge de forma ligera, quien escucha no tiene que tranquilizarte de verdad.",
+        "Incorrecto: la frase no tiene que ver con que quien escucha deba estar de acuerdo.",
+        "Incorrecto: la frase no evita un cambio de tema; evita que tengan que tranquilizarte."
+      ],
+      "q3": [
+        "Correcto: dicha con tono neutro sobre algo que sí defiendes, suena a una disculpa real.",
+        "Incorrecto: dicha con ligereza es justo como funciona bien.",
+        "Incorrecto: el momento en que se dice no la convierte en disculpa; lo hacen el tono neutro y el tema."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

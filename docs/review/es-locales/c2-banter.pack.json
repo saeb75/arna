@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Bromas entre amistades",
+    "theme": "Viejas amistades que se pinchan con cariño",
+    "summary": "Practicaste un intercambio rápido y amistoso de bromas sin que se pierda el buen tono. Viste cómo devolver una broma y cómo indicar que ya fue suficiente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "te burlas con cariño de lo previsible que es la persona, no de su opinión. Necesita una confianza ya establecida entre ustedes; a alguien que no conoces le suena simplemente despectivo. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con coletilla:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "devuelve la broma insinuando que la otra persona tiene la misma cualidad. Entre amistades mantiene las bromas en las dos direcciones; en un intercambio tenso es una contraacusación y sube el tono. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "reconoces el chiste en tono neutro y devuelves el turno. También funciona como señal de alto, así que puede cerrar unas bromas que ya llegaron lo bastante lejos. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una vieja amistad ha empezado a burlarse de ti con cariño.",
+        "userGoal": "Devuelve la broma sin subir el tono.",
+        "personaRole": "una vieja amistad que bromea contigo todo el tiempo"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo hace una broma a tu costa en un ambiente relajado.",
+        "userGoal": "Devuelve la broma y mantén el buen tono.",
+        "personaRole": "alguien del trabajo con quien te llevas bien"
+      },
+      "travel": {
+        "scenario": "En un viaje largo ha surgido una rivalidad amistosa.",
+        "userGoal": "Intercambia bromas con cariño.",
+        "personaRole": "alguien con quien viajas y que ya es una amistad"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las bromas entre amistades.",
+        "userGoal": "Devuelve las bromas sin subir el tono.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te hacen una broma ligera a tu costa.",
+        "userGoal": "Devuélvela con simpatía.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con alguien que no conoces no hay una confianza establecida, y la frase suena despectiva.",
+        "Incorrecto: con una amistad cercana sí existe esa confianza, y la frase funciona como broma.",
+        "Incorrecto: terminar en pregunta no la vuelve despectiva; lo decisivo es la relación entre ustedes."
+      ],
+      "q3": [
+        "Correcto: la broma apunta a lo previsible de la persona, no ataca su opinión.",
+        "Incorrecto: no evita todo riesgo; con alguien que no conoces suena despectiva.",
+        "Incorrecto: usar o no su nombre no tiene que ver con este recurso."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

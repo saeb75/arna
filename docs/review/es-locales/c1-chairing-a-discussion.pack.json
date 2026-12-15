@@ -1,0 +1,143 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Moderar un debate",
+    "theme": "Mantener una reunión centrada y dentro del tiempo",
+    "summary": "Aprendiste a dar la palabra a alguien por su nombre y a volver a un punto que había quedado pendiente. También aprendiste a gestionar el tiempo sin culpar a nadie.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "invitas a alguien a hablar por su nombre, y eso es más difícil de rechazar que una invitación general. Además, al nombrar a la persona, es menos probable que la voz más fuerte ocupe el silencio."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate también en este caso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "regresas a un punto que se había dejado, en lugar de cortar a alguien. Así presentas el regreso como retomar algo, no como corregir a nadie."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "controlas el reloj sin culpar a quien está hablando. Nombrar la limitación, y no a la persona, mantiene la calma en la sala."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y en una versión más larga:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Moderas una reunión vecinal y una persona del vecindario está ocupando todo el tiempo.",
+        "userGoal": "Gestiona la sala.",
+        "personaRole": "alguien del vecindario que acapara la reunión vecinal"
+      },
+      "work": {
+        "scenario": "Alguien lleva veinte minutos sin decir nada.",
+        "userGoal": "Invita a esa persona a participar.",
+        "personaRole": "una persona callada que participa en la reunión"
+      },
+      "travel": {
+        "scenario": "Tu grupo de viaje está eligiendo la ruta de mañana y la conversación se alarga demasiado.",
+        "userGoal": "Gestiona el tiempo y al grupo.",
+        "personaRole": "alguien de tu grupo de viaje"
+      },
+      "academic": {
+        "scenario": "Moderas un debate de seminario y una persona no para de hablar.",
+        "userGoal": "Da la palabra a otras personas y controla el tiempo.",
+        "personaRole": "quien dirige tu tutoría, en el papel de estudiante que habla mucho"
+      },
+      "exam": {
+        "scenario": "Quien te examina hace el papel de participante difícil.",
+        "userGoal": "Modera el debate.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: una invitación con nombre es más difícil de rechazar que una general.",
+        "Incorrecto: la gramática no obliga a nombrar a nadie; es una cuestión de eficacia.",
+        "Incorrecto: nombrar a alguien no acorta la reunión; sirve para que esa persona participe."
+      ],
+      "q2": [
+        "Correcto: retoma un punto pendiente sin cortar a nadie.",
+        "Incorrecto: esta frase corta a la persona en lugar de retomar un punto.",
+        "Incorrecto: esta frase descalifica lo dicho en lugar de regresar al tema."
+      ],
+      "q3": [
+        "Correcto: nombrar la limitación y no a la persona mantiene la calma en la sala.",
+        "Incorrecto: el efecto señalado no es ahorrar tiempo, sino evitar culpar a quien habla.",
+        "Incorrecto: no se trata de sonar más formal, sino de no señalar a nadie."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

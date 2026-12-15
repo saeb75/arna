@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un correo difícil",
+    "theme": "Plantear un problema con tacto",
+    "summary": "Practicaste cómo abordar por escrito un tema incómodo. Aprendiste a introducirlo, reconocer la perspectiva de la otra persona y pedir un cambio con tacto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "te permite introducir el asunto antes de explicar los detalles. Aquí, el pasado crea distancia y suaviza el mensaje; no expresa un pasado real."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes presentar directamente una preocupación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "reconoce primero la situación o la perspectiva de la otra persona, antes de plantear tu punto. Ese reconocimiento debe ser sincero para que el mensaje no suene falso."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para pedir un cambio sin exigirlo y deja a la otra persona la posibilidad de decir que no."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha olvidado devolverte un dinero.",
+        "userGoal": "Plantea el asunto con delicadeza.",
+        "personaRole": "una amistad que te debe dinero"
+      },
+      "work": {
+        "scenario": "Los retrasos de una persona del equipo están afectando a otras personas.",
+        "userGoal": "Plantea el problema con cuidado.",
+        "personaRole": "una persona del equipo que incumple los plazos"
+      },
+      "travel": {
+        "scenario": "Te prometieron una reparación, pero aún no la han hecho.",
+        "userGoal": "Plantea el problema con educación, pero con firmeza.",
+        "personaRole": "quien te alquila la vivienda y no ha hecho una reparación"
+      },
+      "academic": {
+        "scenario": "En clase están redactando mensajes sobre temas difíciles.",
+        "userGoal": "Plantea un asunto delicado con cuidado.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden que plantees un asunto incómodo.",
+        "userGoal": "Introduce el asunto, reconoce la otra perspectiva y formula una petición.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: introduce la preocupación con tacto antes de entrar en detalles.",
+        "Es demasiado directo y presenta el problema como grave desde el principio.",
+        "Suena urgente y exigente, sin introducir el asunto con delicadeza."
+      ],
+      "q3": [
+        "Correcto: pide el cambio sin exigirlo y permite que la otra persona se niegue.",
+        "Aunque incluye «please», sigue siendo una instrucción directa.",
+        "Expresa una obligación y no deja margen para decir que no."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

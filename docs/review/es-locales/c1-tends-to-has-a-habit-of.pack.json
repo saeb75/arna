@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Suele hacerlo, tiene la costumbre de",
+    "theme": "Describir con justicia cómo se comporta alguien",
+    "summary": "Aprendiste a describir tendencias con el grado justo de compromiso. También viste qué actitud transmite cada expresión.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "describes un patrón sin afirmar que se cumpla todas las veces. Además es neutra: por sí sola no expresa aprobación ni desaprobación. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y sobre una persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En cambio,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "suele llevar una desaprobación leve:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "El mismo hecho, dicho con «tends to», suena neutro en comparación."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "significa «en la mayoría de los casos», sin precisar la proporción. Deja clara esa mayoría, mientras que «usually» lo entiende cada oyente de manera muy distinta. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás describiendo a una persona que tú y una amistad conocen.",
+        "userGoal": "Describe sus tendencias con la actitud adecuada.",
+        "personaRole": "una amistad que pregunta por alguien que tú también conoces"
+      },
+      "work": {
+        "scenario": "Una carta de referencia tiene que ser sincera sin resultar perjudicial.",
+        "userGoal": "Ajusta la actitud que transmiten tus palabras.",
+        "personaRole": "alguien con un cargo directivo que redacta una referencia"
+      },
+      "travel": {
+        "scenario": "Alguien que está de visita te pregunta, como residente, por los trenes locales.",
+        "userGoal": "Describe la tendencia con precisión.",
+        "personaRole": "alguien de visita que pregunta por los trenes locales"
+      },
+      "academic": {
+        "scenario": "El seminario analiza los distintos grados de generalización.",
+        "userGoal": "Describe tendencias con precisión.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por patrones que has observado.",
+        "userGoal": "Descríbelos con el grado justo de compromiso.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «more often than not» indica expresamente que se trata de la mayoría de los casos.",
+        "Incorrecto: «usually» lo interpreta cada oyente de manera muy distinta.",
+        "Incorrecto: «quite often» no afirma que sea la mayoría de los casos."
+      ],
+      "q3": [
+        "Correcto: «tends to» es neutra y por sí sola no aprueba ni desaprueba.",
+        "Incorrecto: la desaprobación leve es propia de «has a habit of».",
+        "Incorrecto: «tends to» no expresa aprobación; es neutra."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

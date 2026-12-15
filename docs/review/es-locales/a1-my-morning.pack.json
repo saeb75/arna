@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mi mañana",
+    "theme": "Contarle tu rutina a una nueva amistad",
+    "summary": "Practicaste cómo describir tu mañana en orden. Usaste palabras para conectar las distintas acciones.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para presentar tus acciones en orden. En esta lección, coloca estas palabras al principio de la oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa estas expresiones para indicar cuándo ocurre una acción en relación con un evento:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad dice que sus mañanas son estresantes y te pregunta cómo son las tuyas.",
+        "userGoal": "Describe tu mañana paso a paso.",
+        "personaRole": "Una amistad que quiere cambiar su rutina"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo va a cambiar de horario y te pregunta cómo organizas tu mañana.",
+        "userGoal": "Describe tu mañana en orden.",
+        "personaRole": "Una persona que empieza un horario nuevo"
+      },
+      "travel": {
+        "scenario": "Tu familia anfitriona quiere conocer tus hábitos de la mañana.",
+        "userGoal": "Describe tu rutina de la mañana paso a paso.",
+        "personaRole": "Una persona de tu familia anfitriona"
+      },
+      "academic": {
+        "scenario": "En clase, describes tu rutina diaria en detalle.",
+        "userGoal": "Describe tu mañana con palabras de enlace.",
+        "personaRole": "Tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te pide que describas una mañana típica.",
+        "userGoal": "Describe tu mañana en orden y menciona las horas.",
+        "personaRole": "La persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «after that» presenta la acción que ocurre a continuación.",
+        "Incorrecto: «Because» expresa una causa, no el siguiente paso de una rutina.",
+        "Incorrecto: «But» presenta un contraste, no el siguiente paso de una rutina."
+      ],
+      "q3": [
+        "Correcto: «usually» está en una posición natural en esta oración.",
+        "Incorrecto: en esta opción, «usually» no está en la posición correcta.",
+        "Incorrecto: esta opción usa una estructura verbal incorrecta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

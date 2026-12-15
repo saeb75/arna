@@ -1,0 +1,113 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Por si llueve",
+    "theme": "Preparar el equipaje ante un tiempo impredecible",
+    "summary": "Aprendiste a usar «in case» para hablar de precauciones. También viste la diferencia entre «in case» e «if».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar que haces algo como precaución ante una situación posible. Realizas la acción principal antes de saber si esa situación ocurrirá:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes prepararte así para otras posibilidades:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": "«Just in case» también puede aparecer sola al final de una oración."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de lo que harás cuando una situación ocurra o después de que ocurra. La acción principal sucede solo si se da esa situación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en casa preparando el equipaje con Lucy antes de un viaje de fin de semana.",
+        "userGoal": "Explica por qué llevas ciertos objetos como precaución usando «in case» y sugiere que Lucy también lleve algo «just in case».",
+        "personaRole": "tu amistad"
+      },
+      "work": {
+        "scenario": "David y tú están a punto de salir de la oficina para un viaje de negocios.",
+        "userGoal": "Explica por qué llevas ciertos artículos de trabajo como precaución y recomienda a David que lleve algo «just in case».",
+        "personaRole": "colega de trabajo"
+      },
+      "travel": {
+        "scenario": "Estás registrándote en un hotel y Sofia te pregunta por tu equipaje y lo que llevas.",
+        "userGoal": "Explica a Sofia por qué pusiste ciertos objetos en el equipaje como precaución y menciona algo que llevaste «just in case».",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Antes de una excursión escolar, Green, tu docente, comprueba qué lleva el alumnado.",
+        "userGoal": "Explica por qué pusiste ciertas cosas en el equipaje como precaución y sugiere algo que el resto del alumnado debería llevar «just in case».",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con Carter, que te examina.",
+        "userGoal": "Explica por qué llevaste ciertos objetos para un viaje como precaución y muestra la diferencia entre «in case» e «if».",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: llevas el abrigo de antemano como precaución ante la posibilidad de que haga frío.",
+        "Esta opción indica que llevarás el abrigo solo cuando haga frío, no como precaución previa.",
+        "Esta opción presenta el frío como un hecho, no como una situación posible para la que te preparas."
+      ],
+      "q3": [
+        "Correcto: llevas el paraguas de antemano como precaución ante la posibilidad de que llueva.",
+        "Esta opción indica que tomarás el paraguas solo cuando llueva, no antes como precaución.",
+        "Esta opción presenta la lluvia como la causa actual, no como una posibilidad futura."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

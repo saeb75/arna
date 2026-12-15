@@ -1,0 +1,109 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Am, is y are",
+    "theme": "Presentar a las personas de una foto",
+    "summary": "Aprendiste cuándo usar am, is y are. También aprendiste a decir sus formas cortas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "así: la primera forma después de «yo», la segunda después de «él», «ella» o «eso», y la tercera después de «tú», «ustedes», «nosotros» o «ellos». En inglés, no puedes omitir este verbo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al hablar, puedes unir el pronombre y el verbo, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". La forma corta significa exactamente lo mismo que la forma larga."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Le muestras a una amistad las fotos de tu teléfono.",
+        "userGoal": "Di quién es cada persona y dónde está.",
+        "personaRole": "una amistad que mira tus fotos"
+      },
+      "work": {
+        "scenario": "Una persona de otra oficina visita tu lugar de trabajo y ve la foto de tu equipo.",
+        "userGoal": "Explica quiénes son las personas de tu equipo.",
+        "personaRole": "una persona de otra oficina"
+      },
+      "travel": {
+        "scenario": "Desayunas en un hotel y otra persona pregunta por tu grupo.",
+        "userGoal": "Di quiénes son las personas que están contigo.",
+        "personaRole": "otra persona alojada en el hotel"
+      },
+      "academic": {
+        "scenario": "El primer día, la persona que da la clase quiere conocer al grupo.",
+        "userGoal": "Di quién eres y quiénes son tus compañeros de clase.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "En un examen, te muestran la foto de una familia.",
+        "userGoal": "Di quiénes son las personas usando am, is y are.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de I se usa am.",
+        "Incorrecto: después de I no se usa is.",
+        "Incorrecto: después de I no se usa are."
+      ],
+      "q3": [
+        "Correcto: she's es la forma corta de she is.",
+        "Incorrecto: shes' no es la forma corta correcta.",
+        "Incorrecto: she're no es una forma válida."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

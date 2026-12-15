@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Tecnología y sociedad",
+    "theme": "Una conversación sobre un cambio que nadie entiende del todo",
+    "summary": "Practicaste cómo tratar una gran cuestión actual desde varios ángulos. Aprendiste a nombrar los efectos en ambas direcciones, a distinguir lo que ya se observa de lo que se predice y a señalar lo que sería difícil de deshacer.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando dices"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "afirmas que un mismo mecanismo produce efectos en las dos direcciones:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si esos efectos no están ya claros, nombra las dos direcciones; si no, solo es una manera de aparentar equilibrio sin tenerlo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "tu afirmación deja de ser una predicción y pasa a ser una observación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Eso es afirmar mucho más, así que falla de mala manera si la cosa todavía no se puede observar de verdad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "desplaza la atención del daño inmediato a lo que queda fijado y ya no tiene vuelta atrás:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Sirve para pedir cautela incluso cuando el efecto podría ser bueno, siempre que quede claro qué haría difícil dar marcha atrás."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te plantean una cuestión amplia.",
+        "userGoal": "Defiende las dos direcciones.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "En el trabajo se está evaluando una herramienta para la selección de personal.",
+        "userGoal": "Defiende las dos direcciones de un mismo mecanismo.",
+        "personaRole": "alguien del trabajo que evalúa una herramienta"
+      },
+      "travel": {
+        "scenario": "Una conversación de viaje ha derivado hacia cómo han cambiado las cosas.",
+        "userGoal": "Separa lo que se observa de lo que se predice.",
+        "personaRole": "una persona que viaja contigo y compara épocas"
+      },
+      "academic": {
+        "scenario": "El seminario analiza grandes cuestiones de actualidad.",
+        "userGoal": "Defiende las dos direcciones.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad ha tomado partido en una cuestión amplia.",
+        "userGoal": "Defiende las dos direcciones.",
+        "personaRole": "una amistad con una opinión firme sobre la tecnología"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: si los efectos no están claros, la expresión solo tiene contenido cuando nombras de verdad las dos direcciones.",
+        "Incorrecto: una estadística de apoyo no muestra que el mecanismo actúe en las dos direcciones.",
+        "Incorrecto: empezar con una concesión no indica cuáles son los dos efectos."
+      ],
+      "q3": [
+        "Correcto: presenta la afirmación como una observación y no como una predicción, y eso es afirmar mucho más.",
+        "Incorrecto: el problema no es gramatical, sino que se afirma algo que debería poder observarse ya.",
+        "Incorrecto: no falla porque no se pueda retirar, sino porque afirma que algo ya se observa."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Resolver un problema por teléfono",
+    "theme": "Una llamada por un pedido que no llegó",
+    "summary": "Practicaste cómo iniciar una llamada y explicar un problema. También aprendiste a confirmar la solución y cerrar la llamada con amabilidad.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir el motivo de la llamada antes de dar detalles. Después, da tu nombre y, si tienes uno, el número de referencia:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarlo para hablar de una reserva:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es lo que dice la otra persona mientras busca la información. «Bear with me» y «one moment» significan lo mismo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Antes de terminar, confirma qué ocurrirá y cuándo. Luego,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "permite cerrar la llamada con amabilidad:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Llamas por un pedido que nunca llegó.",
+        "userGoal": "Explicar el problema y llegar a una solución.",
+        "personaRole": "personal de atención al cliente"
+      },
+      "work": {
+        "scenario": "Una entrega de trabajo no ha llegado y un cliente está esperando.",
+        "userGoal": "Explicar la situación y acordar los próximos pasos.",
+        "personaRole": "responsable de cuentas de un proveedor"
+      },
+      "travel": {
+        "scenario": "Tu equipaje no llegó en tu vuelo.",
+        "userGoal": "Explicar lo ocurrido y acordar qué pasará después.",
+        "personaRole": "personal del centro de atención telefónica de una aerolínea"
+      },
+      "academic": {
+        "scenario": "En clase se representan llamadas telefónicas completas.",
+        "userGoal": "Gestionar la llamada de principio a fin.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "Quien examina representa el papel de atención al cliente.",
+        "userGoal": "Iniciar la llamada, explicar el problema y cerrarla.",
+        "personaRole": "quien examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta opción presenta directamente el motivo de la llamada.",
+        "Incorrecto: esta opción habla de una llamada pasada, no inicia la llamada actual.",
+        "Incorrecto: esta opción da una orden y no explica el motivo de la llamada."
+      ],
+      "q3": [
+        "Correcto: confirma que todo está claro y cierra la llamada con amabilidad.",
+        "Incorrecto: indica que no entiendes, así que el problema todavía no está resuelto.",
+        "Incorrecto: pregunta con quién hablas, pero no sirve para cerrar la llamada."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

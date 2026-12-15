@@ -427,6 +427,31 @@ export function lintLocale(
     }
   }
 
+  // 6b. GİRİŞ CÜMLESİ: hoca selamlamada SESLİ okur — tek satır, yer tutucusuz, İngilizce örnek yok.
+  if (pack.intro !== undefined) {
+    if (/[{}[\]\n]/.test(pack.intro)) errors.push("intro: parantez/satır sonu var — tek düz cümle olmalı");
+    if (!/[.!?…。]$/u.test(pack.intro.trim())) errors.push("intro: cümle noktalamayla bitmeli (ardından şablonun sorusu gelir)");
+    for (const t of protectedTexts) {
+      if (t.trim().split(/\s+/).length >= 3 && pack.intro.toLowerCase().includes(t.trim().toLowerCase())) {
+        errors.push(`intro: İngilizce örnek cümle yazılmış: "${t.slice(0, 50)}"`);
+      }
+    }
+  }
+
+  // 6c. CİNSİYET SÜRÜMLERİ: yedek nötr metinle aynı kurallar; iki sürüm birebir aynıysa alan gereksiz.
+  for (const [track, sc] of Object.entries(pack.scenes)) {
+    if (!sc.byGender) continue;
+    const { male, female } = sc.byGender;
+    for (const [g, v] of [["male", male], ["female", female]] as const) {
+      for (const f of ["scenario", "userGoal", "personaRole"] as const) {
+        if (/[{}|[\]]/.test(v[f])) errors.push(`scenes["${track}"].byGender.${g}.${f}: şablon işareti kalmış: "${v[f].slice(0, 50)}"`);
+      }
+    }
+    if (JSON.stringify(male) === JSON.stringify(female)) {
+      warnings.push(`scenes["${track}"].byGender: iki sürüm aynı — alan gereksiz`);
+    }
+  }
+
   // 7. Hijyen: markdown kalıntısı sesli okunur
   if (/\*\*/.test(l1Blob)) errors.push("Pakette ** kalıntısı var — vurgu TextRun.emphasis ile yapılır");
 

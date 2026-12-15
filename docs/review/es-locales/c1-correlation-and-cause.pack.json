@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Correlación y causa",
+    "theme": "Cuestionar una afirmación tajante sobre por qué ocurrió algo",
+    "summary": "Aprendiste a cuestionar una afirmación causal aceptando los datos en que se apoya. También aprendiste a ofrecer una explicación alternativa para el mismo patrón.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "rechazas la conclusión, no la observación. Separar las dos cosas mantiene el desacuerdo acotado y fácil de responder."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "ofreces una explicación rival para el mismo patrón. Una explicación alternativa muestra que el patrón es compatible con más de una causa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "nombra el error, pero no explica por qué se aplica en este caso. Una alternativa plausible sí muestra por qué el patrón, por sí solo, no demuestra la causalidad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y en otra versión:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha aceptado una afirmación causal a partir de un titular.",
+        "userGoal": "Cuestiona la conclusión, no los datos.",
+        "personaRole": "una amistad convencida por un titular"
+      },
+      "work": {
+        "scenario": "Un informe afirma una causa a partir de una correlación.",
+        "userGoal": "Cuestiónalo con cuidado.",
+        "personaRole": "alguien del trabajo que presenta resultados"
+      },
+      "travel": {
+        "scenario": "La gerencia de un hotel atribuye el aumento de reservas a un nuevo bar en la azotea.",
+        "userGoal": "Separa la correlación de la causa.",
+        "personaRole": "quien dirige el hotel"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza cómo sacar conclusiones a partir de datos.",
+        "userGoal": "Rechaza la conclusión con cuidado.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina afirma que existe una relación causal.",
+        "userGoal": "Cuestiónala sin rechazar los datos.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: rechaza la conclusión sin negar lo observado.",
+        "Incorrecto: esta frase rechaza los datos mismos, no la conclusión que se saca de ellos.",
+        "Incorrecto: esta frase descalifica la encuesta entera en lugar de cuestionar la conclusión."
+      ],
+      "q3": [
+        "Correcto: una alternativa plausible muestra que el patrón por sí solo no demuestra la causalidad.",
+        "Incorrecto: no es una exigencia de la argumentación formal; sirve para mostrar por qué el patrón no basta.",
+        "Incorrecto: no acorta la objeción; le da el motivo que le faltaba."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

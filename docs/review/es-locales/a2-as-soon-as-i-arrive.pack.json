@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "En cuanto llegue",
+    "theme": "Coordinar planes según el momento",
+    "summary": "Aprendiste a usar el presente después de «as soon as», «when», «before» y «until» al hablar del futuro. También practicaste cómo ordenar acciones futuras.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "usa el presente, aunque hables del futuro. Esta expresión indica que algo ocurre inmediatamente después, sin demora:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede aparecer al principio:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "sigue la misma regla: en esa parte usas el presente, nunca «will». La otra parte suele llevar «will», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": ", aunque también puede ser una instrucción."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "se aplica la misma regla, y también con «until». Mira el orden de las acciones en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "; «until» significa «hasta ese momento» y aparece a menudo con una forma negativa, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás de viaje y una amistad espera noticias tuyas.",
+        "userGoal": "Di qué harás y cuándo.",
+        "personaRole": "una amistad que se reunirá contigo más tarde"
+      },
+      "work": {
+        "scenario": "Una persona de tu equipo no puede empezar hasta que termines.",
+        "userGoal": "Explica el orden en que ocurrirán las cosas.",
+        "personaRole": "una persona del equipo que depende de tu trabajo"
+      },
+      "travel": {
+        "scenario": "Vas a llegar después de que cierre la recepción.",
+        "userGoal": "Explica cuándo llegarás y qué harás.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "En clase están ordenando planes futuros.",
+        "userGoal": "Di qué ocurre primero y qué ocurre después.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por tus planes para mañana.",
+        "userGoal": "Ordénalos usando expresiones de tiempo.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «as soon as» se usa el presente, aunque la acción sea futura.",
+        "Incorrecto: después de «as soon as» no se usa «will» en este patrón.",
+        "Incorrecto: después de «as soon as» no se usa «will», y la otra parte debe expresar aquí la acción futura."
+      ],
+      "q3": [
+        "Correcto: «until» va seguido del presente y aparece aquí con una forma negativa.",
+        "Incorrecto: después de «until» no se usa «will» en este patrón.",
+        "Incorrecto: después de «until» no se usa «will», y la otra parte debe expresar aquí la acción futura negativa."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

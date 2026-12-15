@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La vaguedad como estrategia",
+    "theme": "Responder antes de que se haya tomado una decisión",
+    "summary": "Aprendiste a decir muy poco y, aun así, dar la impresión de decir algo sustancial. También viste en qué punto eso se vuelve engañoso.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "el presente continuo presenta una decisión como un proceso en marcha, no como un resultado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es verdad siempre que de veras se esté trabajando en ello, y es engañoso cuando el resultado ya está fijado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "la pasiva sin agente omite o deja en segundo plano a quien decide, y así es más difícil ubicar la responsabilidad:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La frase puede ser literalmente cierta y aun así dar una impresión engañosa sobre la responsabilidad; ahí está el límite de la honestidad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "respondes a un «¿cuándo?» con una expresión que no contiene ninguna fecha:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si la repites, le dices a quien escucha que no vas a responder, y eso ya es un mensaje."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te presionan para que des un dato concreto.",
+        "userGoal": "Reserva la información sin engañar.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una reestructuración de verdad no está decidida y te llama alguien de la prensa.",
+        "userGoal": "Reserva la información sin dar a entender un resultado.",
+        "personaRole": "periodista que pregunta por una reestructuración"
+      },
+      "travel": {
+        "scenario": "Una organización asociada necesita una certeza que no tienes.",
+        "userGoal": "Responde con vaguedad y con honestidad.",
+        "personaRole": "una organización asociada que pide certezas"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la evasiva y sus límites.",
+        "userGoal": "Reserva la información sin engañar.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad que trabaja en la organización te pregunta con inquietud.",
+        "userGoal": "Di poco sin engañar.",
+        "personaRole": "una amistad que trabaja allí y siente inquietud"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: omite o deja en segundo plano a quien decide, y la responsabilidad es más difícil de ubicar.",
+        "Incorrecto: hace lo contrario; no nombra a quien decide.",
+        "Incorrecto: su efecto no está en el tiempo verbal, sino en dejar fuera a quien decide."
+      ],
+      "q3": [
+        "Correcto: repetirla le dice a quien escucha que no vas a responder.",
+        "Incorrecto: la expresión no contiene ninguna fecha, así que no indica que esté cerca.",
+        "Incorrecto: no comunica que ya se haya decidido algo, sino que no vas a responder."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

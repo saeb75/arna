@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Pros y contras",
+    "theme": "Decidir entre dos si conviene correr un riesgo",
+    "summary": "Practicaste cómo argumentar los dos lados de una cuestión. También aprendiste a llegar a una conclusión que se apoya en lo que has argumentado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "introduces las ventajas, normalmente después de haber mencionado el problema. «The upside is» significa lo mismo. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «the downside is» nombras la principal desventaja en una sola expresión. Y nombrar una desventaja clara convence más que enumerar cinco:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede ir seguida de una oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "se refiere a quien habla, así que la oración principal tiene que nombrar a esa persona. Muestra que la conclusión sale del argumento y no de una simple preferencia:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad se enfrentan a decisiones parecidas.",
+        "userGoal": "Argumenta los dos lados y llega a una conclusión.",
+        "personaRole": "una amistad que se enfrenta a la misma decisión"
+      },
+      "work": {
+        "scenario": "Una recomendación tiene que mostrar los dos lados.",
+        "userGoal": "Presenta los dos lados y llega a una conclusión.",
+        "personaRole": "alguien del trabajo que prepara una recomendación"
+      },
+      "travel": {
+        "scenario": "Dos rutas se diferencian en precio y en tiempo.",
+        "userGoal": "Sopesa las dos y llega a una conclusión.",
+        "personaRole": "otra persona que viaja y está eligiendo ruta"
+      },
+      "academic": {
+        "scenario": "La clase está argumentando los dos lados de una cuestión.",
+        "userGoal": "Presenta los dos lados y llega a una conclusión.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una discusión equilibrada.",
+        "userGoal": "Argumenta los dos lados y llega a una conclusión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «Weighing it up» muestra que la conclusión sale de lo que se ha argumentado.",
+        "Incorrecto: «On the plus side» introduce una ventaja, no una conclusión.",
+        "Incorrecto: «The downside is» nombra una desventaja, no una conclusión."
+      ],
+      "q3": [
+        "Correcto: «On the plus side» introduce una ventaja.",
+        "Incorrecto: «The problem is» presenta un problema, no una ventaja.",
+        "Incorrecto: señala una carencia, no una ventaja."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

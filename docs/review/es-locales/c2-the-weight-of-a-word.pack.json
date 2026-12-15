@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El peso de una palabra",
+    "theme": "Describir la misma conducta con generosidad o con dureza",
+    "summary": "Aprendiste a elegir entre palabras casi sinónimas por lo que sugieren, no por lo que significan. Practicaste cómo rechazar una etiqueta, proponer una palabra más ajustada y nombrar la connotación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las frases que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "rechazan una palabra, pero dejan en pie la idea de fondo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Lo que se objeta es la etiqueta, así que no sirve si en realidad discrepas del fondo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con la fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "ofreces la palabra de reemplazo en lugar de limitarte a rechazar la primera:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "«More accurate» afirma que la palabra encaja mejor, no que sea la única correcta; por eso suena a precisión y no a pedantería."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras la connotación, no el significado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Dos palabras pueden describir la misma conducta y sugerir cosas opuestas: «thrifty» la elogia y «stingy» la critica."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te proponen una palabra con mucha carga.",
+        "userGoal": "Recházala y ofrece una más ajustada.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Un informe usa una palabra que se va a interpretar mal.",
+        "userGoal": "Nombra la connotación y propón un reemplazo.",
+        "personaRole": "alguien del trabajo que redacta un informe"
+      },
+      "travel": {
+        "scenario": "Tú y otra persona describen un lugar que visitaron.",
+        "userGoal": "Elige las palabras por lo que sugieren.",
+        "personaRole": "una persona que viaja contigo y describe un lugar"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la connotación.",
+        "userGoal": "Distingue lo que una palabra sugiere de lo que significa.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad ha usado sobre tu trabajo una palabra que te parece equivocada.",
+        "userGoal": "Rechaza la palabra y ofrece una más ajustada.",
+        "personaRole": "una amistad que habla sin rodeos de tu trabajo"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: objeta la etiqueta y deja en pie la idea de fondo.",
+        "Incorrecto: no rechaza todo el argumento, solo la palabra elegida.",
+        "Incorrecto: no cuestiona la intención de quien habla, sino la etiqueta."
+      ],
+      "q3": [
+        "Correcto: afirma que la palabra encaja mejor, no que sea la única correcta.",
+        "Incorrecto: ser una forma comparativa no explica el efecto; lo explica que solo afirma un mejor ajuste.",
+        "Incorrecto: el efecto no viene de que sea más formal, sino de que no pretende ser la única palabra correcta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

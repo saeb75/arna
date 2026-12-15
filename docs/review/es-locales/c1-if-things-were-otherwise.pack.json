@@ -1,0 +1,150 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Si las cosas fueran distintas",
+    "theme": "Una conversación reflexiva sobre una historia compartida",
+    "summary": "Practicaste cómo hablar con detenimiento de la forma en que una situación real pudo haber sido distinta. También aprendiste a conectar esa alternativa con el caso real.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "abres una alternativa sin decir qué cambiaría exactamente:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Esa vaguedad es útil cuando tendrían que cambiar varias cosas a la vez."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "marca la alternativa como claramente irreal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Así indicas que no estás proponiendo esa alternativa, solo explorándola."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "conectas la alternativa de nuevo con el caso real:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Sin esa conexión, la conversación se queda en lo abstracto."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden una respuesta extensa.",
+        "userGoal": "Sostén la alternativa y conéctala con el caso real.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una reestructuración cambió varias carreras profesionales.",
+        "userGoal": "Explora la alternativa y lo que significa hoy.",
+        "personaRole": "alguien del trabajo tras una reestructuración"
+      },
+      "travel": {
+        "scenario": "Varias personas que viajan hablan de las vidas que no vivieron.",
+        "userGoal": "Sostén la alternativa durante la conversación.",
+        "personaRole": "alguien que conociste durante el viaje"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el razonamiento hipotético extenso.",
+        "userGoal": "Sostén la alternativa y conéctala con el caso real.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Tienen una conversación larga y sincera sobre los caminos que no tomaron.",
+        "userGoal": "Sostén la alternativa y conéctala con el caso real.",
+        "personaRole": "una amistad cercana, ya de madrugada"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta frase conecta la alternativa de nuevo con el caso real.",
+        "Incorrecto: marca una alternativa irreal, pero no la conecta con el caso real.",
+        "Incorrecto: solo abre una alternativa y queda incompleta; no conecta con el caso real."
+      ],
+      "q3": [
+        "Correcto: sin esa conexión, la conversación se queda en lo abstracto.",
+        "Incorrecto: la conexión no afecta a la corrección gramatical.",
+        "Incorrecto: la conexión no tiene que ver con la formación del tiempo verbal."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

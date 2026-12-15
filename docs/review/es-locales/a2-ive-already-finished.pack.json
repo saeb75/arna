@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ya he terminado",
+    "theme": "Progreso en una tarea compartida",
+    "summary": "Aprendiste a usar «already» para acciones terminadas antes de lo esperado o hasta ahora. También aprendiste a usar «just» para acciones terminadas hace muy poco.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", «already» indica que la acción ocurrió antes de lo que esperaba la otra persona. Se coloca entre «have» y la tercera forma del verbo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí, el correo ya está enviado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En este caso, la reserva de la sala ya está hecha."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", «just» indica que la acción terminó hace muy poco. Ocupa la misma posición que «already»: entre «have» y el verbo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "El informe se terminó hace muy poco."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "La salida de la oficina ocurrió hace muy poco."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Estas oraciones conectan una acción pasada con la situación actual."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí importa el resultado ahora: la persona ya comió. Si dices exactamente cuándo ocurrió la acción, usa el pasado simple."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas que comparten casa están completando una lista de tareas domésticas.",
+        "userGoal": "Explica qué tareas ya has hecho.",
+        "personaRole": "la persona que comparte casa contigo y revisa las tareas"
+      },
+      "work": {
+        "scenario": "La persona que dirige tu equipo quiere una actualización rápida sobre tres tareas.",
+        "userGoal": "Informa del progreso de cada tarea.",
+        "personaRole": "la persona que dirige tu equipo"
+      },
+      "travel": {
+        "scenario": "El grupo se está preparando para salir mañana.",
+        "userGoal": "Di qué preparativos ya has organizado.",
+        "personaRole": "la persona que coordina el viaje"
+      },
+      "academic": {
+        "scenario": "La clase está informando sobre un proyecto compartido.",
+        "userGoal": "Informa del progreso usando «already» y «just».",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina pregunta por tus avances recientes.",
+        "userGoal": "Informa de tus avances usando «already» y «just» correctamente.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «already» va entre el auxiliar y la tercera forma del verbo.",
+        "Incorrecto: «already» no se coloca después de la tercera forma del verbo en esta oración.",
+        "Incorrecto: después del auxiliar necesitas la tercera forma del verbo."
+      ],
+      "q3": [
+        "Correcto: «just» indica que la conversación ocurrió hace muy poco.",
+        "Incorrecto: «last week» señala un momento concreto y esta oración usa el pasado simple, no «just».",
+        "Incorrecto: esta oración expresa una rutina, no una acción terminada hace muy poco."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

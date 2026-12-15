@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Negó haberlo tomado",
+    "theme": "Contar cómo se manejó una acusación",
+    "summary": "Aprendiste a contar lo que alguien dijo con «deny», «admit» y «suggest» seguidos de una forma en «-ing». También viste que «admit» y «suggest» admiten una oración con «that».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de «deny» va una forma en «-ing», no «to», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Así cuentas que alguien negó algo sin citar sus palabras exactas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Admit» también lleva una forma en «-ing», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", o bien «that» más una oración. Las dos opciones son correctas: «admitted knowing» o «admitted that he knew». Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando a «suggest» le sigue directamente otro verbo, usa una forma en «-ing» o una oración con «that», no un infinitivo con «to». Se dice"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "y no «suggested to wait»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «that»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad oyeron versiones distintas de una discusión.",
+        "userGoal": "Cuenta lo que dijo cada persona.",
+        "personaRole": "una amistad que oyó otra versión"
+      },
+      "work": {
+        "scenario": "Un problema en el trabajo necesita un relato fiel a los hechos.",
+        "userGoal": "Cuenta con precisión lo que dijo cada persona.",
+        "personaRole": "la persona responsable de tu equipo, que investiga un problema"
+      },
+      "travel": {
+        "scenario": "Varias personas oyeron una disputa en un hotel.",
+        "userGoal": "Cuenta lo que se dijo.",
+        "personaRole": "otra persona alojada que presenció la disputa"
+      },
+      "academic": {
+        "scenario": "La clase está contando cómo fue un desacuerdo.",
+        "userGoal": "Usa la forma correcta después de cada verbo.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por un desacuerdo.",
+        "userGoal": "Cuéntalo con verbos precisos.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «denied» va una forma en «-ing».",
+        "Incorrecto: «deny» no va seguido de «to».",
+        "Incorrecto: después de «denied» el verbo necesita la forma en «-ing», no la forma base."
+      ],
+      "q3": [
+        "Correcto: «suggested» puede ir seguido de una oración con «that».",
+        "Incorrecto: «suggest» no admite un infinitivo con «to».",
+        "Incorrecto: después de «we» no puede ir una forma en «-ing»; la oración con «that» lleva el verbo en forma base."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

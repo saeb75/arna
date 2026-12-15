@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Conceder como estrategia",
+    "theme": "Una discusión que ganas dando primero la razón",
+    "summary": "Aprendiste a ceder terreno de forma deliberada para ganarlo después. Viste cómo delimitar lo que concedes y mostrar que tu conclusión se mantiene.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "concedes un punto abiertamente, y eso hace que el resto de tu postura parezca bien examinado. Si concedes un punto menos central, la jugada sale barata; si concedes aquel del que depende la decisión, has perdido. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "y nombrar algo concreto, indicas exactamente qué aceptas, y así la concesión no se extiende. Un «you're right» sin límites suele entenderse como estar de acuerdo con todo el planteamiento. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "muestras que tu conclusión sobrevive a la concesión. Aquí es donde la concesión rinde: sin este paso, simplemente le has dado la razón a la otra parte. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha planteado dos objeciones, y una de ellas es justa.",
+        "userGoal": "Concede una y mantén tu conclusión.",
+        "personaRole": "una amistad que plantea dos objeciones"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo tiene dos objeciones a tu propuesta.",
+        "userGoal": "Concede de forma estratégica.",
+        "personaRole": "alguien del trabajo que se opone a una propuesta"
+      },
+      "travel": {
+        "scenario": "Quien viaja contigo ha acertado con un argumento de peso.",
+        "userGoal": "Concédelo y mantén tu postura.",
+        "personaRole": "alguien que viaja contigo y te rebate"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la concesión estratégica.",
+        "userGoal": "Concede y mantén tu conclusión.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te plantean dos objeciones.",
+        "userGoal": "Concede una y mantén tu conclusión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: si concedes el punto del que depende la decisión, has perdido la discusión.",
+        "Incorrecto: tu postura parece examinada cuando concedes un punto menos central, no el decisivo.",
+        "Incorrecto: ceder el punto decisivo no hace que el otro lado ceda también."
+      ],
+      "q3": [
+        "Correcto: sin límites, suele entenderse como estar de acuerdo con todo el planteamiento.",
+        "Incorrecto: no suele oírse como sarcasmo, sino como un acuerdo total.",
+        "Incorrecto: no se entiende como pedir tiempo, sino como aceptar todo el planteamiento."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "En el mercado",
+    "theme": "Comprar frutas y verduras por cantidad",
+    "summary": "Aprendiste palabras de alimentos y a comprar productos por peso y por número en un mercado. También aprendiste a preguntar el precio total.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para comprar por peso, usa un número, la unidad de peso y el alimento, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Medio kilo equivale a quinientos gramos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": "Si compras unidades individuales, usa directamente el número:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para preguntar el precio de un kilo, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para preguntar el precio total, di:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Cuando ya tienes todo lo que necesitas, termina con:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás haciendo compras en un mercado callejero muy concurrido.",
+        "userGoal": "Compra varias cosas y pregunta el precio total.",
+        "personaRole": "una persona que vende en el mercado"
+      },
+      "work": {
+        "scenario": "Estás comprando comida con alguien del trabajo para un evento del equipo.",
+        "userGoal": "Decide las cantidades y compra la comida.",
+        "personaRole": "alguien del trabajo que compra para un almuerzo de equipo"
+      },
+      "travel": {
+        "scenario": "Estás probando comida local en un mercado durante un viaje.",
+        "userGoal": "Pregunta qué son algunos productos y compra varios.",
+        "personaRole": "una persona que atiende un puesto en un mercado local del extranjero"
+      },
+      "academic": {
+        "scenario": "En clase, participas en una representación de un mercado.",
+        "userGoal": "Compra alimentos usando cantidades y precios.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora representa a alguien que vende en un mercado.",
+        "userGoal": "Compra tres productos usando las cantidades correctas.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta opción expresa medio kilo seguido del alimento.",
+        "Incorrecto: falta el artículo y el alimento no debe aparecer en plural aquí.",
+        "Incorrecto: la expresión de cantidad y el orden de las palabras no son correctos."
+      ],
+      "q3": [
+        "Correcto: para productos individuales, se usa directamente el número con el sustantivo en plural.",
+        "Incorrecto: después de seis, el sustantivo debe estar en plural.",
+        "Incorrecto: con productos individuales, no se usa una palabra equivalente a «de» entre el número y el alimento."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un experimento mental",
+    "theme": "Poner a prueba una idea llevándola al extremo",
+    "summary": "Practicaste cómo razonar paso a paso a través de un escenario imposible. Aprendiste a plantearlo, a cambiar un solo elemento y a preguntar por la consecuencia.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "le pides a quien te escucha que deje de lado su incredulidad por un instante. La parte «for a moment» limita la petición, y por eso es más fácil aceptarla. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "sustituyes un elemento del escenario y mantienes el resto. Cambiar una sola variable cada vez es lo que hace que el experimento aporte información:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las preguntas que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "piden la consecuencia del cambio. Así le pasas el razonamiento a la otra persona en vez de concluir por tu cuenta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad se ha quedado con una sola manera de ver un problema.",
+        "userGoal": "Replantéalo como un experimento mental.",
+        "personaRole": "una amistad que piensa en términos absolutos"
+      },
+      "work": {
+        "scenario": "Hay que poner a prueba una estrategia con casos extremos.",
+        "userGoal": "Construye el experimento mental.",
+        "personaRole": "alguien del trabajo que diseña una estrategia"
+      },
+      "travel": {
+        "scenario": "Se está discutiendo una cuestión teórica.",
+        "userGoal": "Razona paso a paso el caso imposible.",
+        "personaRole": "un contacto del mundo académico"
+      },
+      "academic": {
+        "scenario": "En el seminario se utiliza el razonamiento hipotético.",
+        "userGoal": "Construye un escenario y síguelo paso a paso.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden un razonamiento abstracto.",
+        "userGoal": "Construye un escenario y síguelo paso a paso.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «for a moment» limita la petición, y eso la hace más fácil de aceptar.",
+        "Incorrecto: no pone ningún límite a la petición; pide imaginarlo sin acotarlo.",
+        "Incorrecto: presenta la situación como un hecho y no limita la petición con «for a moment»."
+      ],
+      "q2": [
+        "Correcto: «suppose instead that» va seguido directamente de la oración.",
+        "Incorrecto: «instead of that» rompe la expresión; después de «instead» va «that» y la oración.",
+        "Incorrecto: falta «that» y el verbo no puede ir en la forma «knowing»."
+      ],
+      "q3": [
+        "Correcto: cambiar una sola variable cada vez hace que el experimento aporte información.",
+        "Incorrecto: el objetivo no es acortar la discusión, sino que el experimento sea informativo.",
+        "Incorrecto: no tiene que ver con los tiempos verbales, sino con lo que el experimento permite ver."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

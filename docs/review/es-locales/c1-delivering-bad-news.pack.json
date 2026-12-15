@@ -1,0 +1,122 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Dar malas noticias",
+    "theme": "Comunicar a un equipo una decisión que no le gustará",
+    "summary": "Aprendiste a dar una mala noticia con claridad, sin esconderla ni suavizarla. También aprendiste a reconocer cómo afecta la noticia a quien la recibe.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Di la decisión pronto y explícala después: si empiezas con razones largas, la noticia puede quedar enterrada. En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", «I'm afraid» reconoce que la noticia no es bien recibida, pero sin diluir el contenido."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir «this wasn't an easy decision» indica que la decisión se pensó con cuidado, pero por sí solo no reconoce cómo afecta a quien te escucha. Para reconocer ese efecto hay que nombrarlo, así que añade lo que significará para esa persona."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «I want to be straight with you» avisas de que ya no vas a suavizar nada más. Si después añades una frase evasiva, debilitas todo el mensaje."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate en este otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tu pareja y tú decidieron dejar el apartamento compartido, y la persona con quien lo comparten aún no lo sabe.",
+        "userGoal": "Da la noticia con claridad.",
+        "personaRole": "la persona con quien compartes apartamento"
+      },
+      "work": {
+        "scenario": "Un contrato no se va a renovar.",
+        "userGoal": "Da la noticia sin rodeos.",
+        "personaRole": "una empresa proveedora que pierde el contrato"
+      },
+      "travel": {
+        "scenario": "No se puede respetar una reserva.",
+        "userGoal": "Da la noticia con claridad.",
+        "personaRole": "una persona hospedada cuya reserva falló"
+      },
+      "academic": {
+        "scenario": "Coordinas los intercambios de tu universidad y la plaza de intercambio de una persona fue cancelada.",
+        "userGoal": "Di primero la decisión.",
+        "personaRole": "estudiante cuyo intercambio coordinas"
+      },
+      "exam": {
+        "scenario": "Quien te examina hace el papel de la persona afectada.",
+        "userGoal": "Da la noticia con claridad y humanidad.",
+        "personaRole": "quien te examina, en el papel de alguien cuya solicitud rechazaste"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: empezar con razones largas puede dejar la decisión enterrada.",
+        "Incorrecto: la gramática no lo exige; es una cuestión de claridad.",
+        "Incorrecto: el motivo no es acortar la conversación, sino que la decisión no quede escondida."
+      ],
+      "q3": [
+        "Correcto: añadir después una frase evasiva debilita todo el mensaje.",
+        "Incorrecto: dar una razón después no debilita el mensaje; lo que lo debilita es una frase evasiva.",
+        "Incorrecto: decirlo después de la decisión no lo debilita; el problema es añadir una frase evasiva."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Dado que… se deduce que…",
+    "theme": "Guiar a alguien paso a paso por tu razonamiento",
+    "summary": "Aprendiste a marcar cada paso de un argumento para que se pueda seguir el razonamiento. Viste cómo presentar una premisa, una conclusión directa y una consecuencia más suave.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas una premisa que das por establecida o que asumes para el argumento. No demuestra la premisa: la deja a un lado para que el razonamiento pueda avanzar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas la conclusión como algo que se deduce directamente de lo ya establecido. Si quien te escucha puede aceptar la premisa y, aun así, rechazar razonablemente la conclusión, la expresión es demasiado fuerte: di primero la premisa que falta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "sacas una consecuencia sin afirmar que sea una necesidad lógica. Es la más suave de las dos y encaja en la mayoría de los razonamientos cotidianos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate en este otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad acepta tus datos, pero no tu conclusión.",
+        "userGoal": "Muestra los pasos que hay entre unos y otra.",
+        "personaRole": "una amistad que no comparte tu conclusión"
+      },
+      "work": {
+        "scenario": "Hay que hacer explícito el razonamiento de una propuesta.",
+        "userGoal": "Marca cada paso.",
+        "personaRole": "alguien del trabajo que revisa una propuesta"
+      },
+      "travel": {
+        "scenario": "Debes justificar paso a paso la prórroga de un visado ante una autoridad.",
+        "userGoal": "Haz visible cada paso.",
+        "personaRole": "quien tramita tu visado"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza la estructura de los argumentos.",
+        "userGoal": "Señala cada paso lógico.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te pide una postura razonada.",
+        "userGoal": "Marca cada paso con claridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «given that» presenta una premisa.",
+        "Incorrecto: «it follows that» presenta una conclusión, no una premisa.",
+        "Incorrecto: «which means that» saca una consecuencia, no presenta una premisa."
+      ],
+      "q3": [
+        "Correcto: si se puede aceptar la premisa y rechazar razonablemente la conclusión, la expresión es demasiado fuerte.",
+        "Incorrecto: la longitud de la oración no influye; importa si la conclusión se deduce de verdad.",
+        "Incorrecto: el número de premisas no es el problema; importa si la conclusión se deduce de ellas."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

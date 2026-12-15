@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Algo salió mal",
+    "theme": "Devolver un artículo defectuoso",
+    "summary": "Aprendiste a explicar un fallo con educación. También aprendiste a pedir un reembolso o un reemplazo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Empieza explicando el problema con calma, sin culpar a la persona que tienes delante. La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "es neutral y permite responder fácilmente:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarla para hablar de un pedido:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Di exactamente qué ocurre: no funciona, está roto o falta una pieza. Un fallo concreto obtiene una respuesta más rápida que una queja general. Puedes empezar con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O explica cuándo dejó de funcionar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Di claramente qué quieres: un reembolso, un reemplazo o una reparación. La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "mantiene la petición cortés aunque la situación te moleste:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También sirve para pedir un cambio:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en el mostrador de devoluciones con algo que se rompió.",
+        "userGoal": "Explica el fallo y pide una solución.",
+        "personaRole": "personal de la tienda"
+      },
+      "work": {
+        "scenario": "Un pedido de trabajo llegó dañado.",
+        "userGoal": "Explica el problema y pide que lo solucionen.",
+        "personaRole": "tu contacto de la empresa proveedora, por teléfono"
+      },
+      "travel": {
+        "scenario": "Algo de tu habitación no funciona.",
+        "userGoal": "Explícalo con educación y pide que lo reparen.",
+        "personaRole": "quien dirige el hotel"
+      },
+      "academic": {
+        "scenario": "La clase está practicando cómo presentar quejas con educación.",
+        "userGoal": "Explica un fallo y pide una solución.",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora hace de personal de una tienda.",
+        "userGoal": "Presenta una queja con educación y di qué quieres.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: explica el problema de forma neutral y sin culpar a nadie.",
+        "Incorrecto: critica toda la tienda en vez de explicar el problema concreto.",
+        "Incorrecto: acusa directamente a la tienda y no mantiene un tono tranquilo."
+      ],
+      "q3": [
+        "Correcto: expresa claramente que quieres un reembolso y mantiene la petición cortés.",
+        "Incorrecto: expresa decepción, pero no dice qué solución quieres.",
+        "Incorrecto: indica cuándo hiciste la compra, pero no pide ninguna solución."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

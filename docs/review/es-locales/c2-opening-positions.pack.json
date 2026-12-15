@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Posiciones de apertura",
+    "theme": "Los primeros minutos de una negociación",
+    "summary": "Aprendiste el lenguaje de una primera oferta y de una primera respuesta. También viste cómo presentar tu posición como un objetivo y marcar una cifra como punto de partida.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas tu posición como un objetivo, no como una exigencia. Un objetivo invita a una contraoferta; una exigencia solo admite un sí o un no. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando dices"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas la cifra como una apertura y no como un límite, aunque moverte de ella todavía puede tener un costo. Además, le avisas a la otra parte de que habrá movimiento, también por su lado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras tu mejor escenario y, a la vez, reconoces que es justo eso, el mejor escenario. Revelas tu preferencia, y ese es el precio que pagas por acelerar la negociación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y fíjate en este:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden que presentes tu posición de apertura.",
+        "userGoal": "Abre con un objetivo.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Empieza la negociación de un contrato de suministro.",
+        "userGoal": "Plantea tu objetivo y marca tu apertura.",
+        "personaRole": "quien negocia en nombre de la empresa proveedora"
+      },
+      "travel": {
+        "scenario": "Se empiezan a negociar las condiciones de un alquiler vacacional de un mes.",
+        "userGoal": "Abre sin cerrar la conversación.",
+        "personaRole": "quien alquila un apartamento vacacional por un mes"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las posiciones de apertura.",
+        "userGoal": "Abre con un objetivo y márcalo como una apertura.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Empiezas a negociar una compraventa entre particulares.",
+        "userGoal": "Abre con un objetivo, no con una exigencia.",
+        "personaRole": "una persona que vende a título particular"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: al decirlo revelas tu preferencia, y ese es el precio de acelerar la negociación.",
+        "Incorrecto: la expresión no suena poco realista; al contrario, reconoce que hablas de tu mejor escenario.",
+        "Incorrecto: nada impide retirarla; su costo es que deja ver lo que prefieres."
+      ],
+      "q3": [
+        "Correcto: «ideally» reconoce que hablas de tu mejor escenario, no de un requisito.",
+        "Incorrecto: «ideally» no habla de si una cifra es negociable; reconoce que se trata del mejor escenario.",
+        "Incorrecto: no le da la razón a la otra parte; solo admite que pides tu mejor escenario."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

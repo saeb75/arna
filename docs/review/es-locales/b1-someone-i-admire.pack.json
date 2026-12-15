@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una persona a quien admiro",
+    "theme": "Una persona que marcó tu vida",
+    "summary": "Aprendiste a describir con detalle a una persona y explicar por qué es importante para ti. Practicaste expresiones para destacar lo que admiras, describir su forma de ser y recordar sus hábitos del pasado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce una cualidad o una acción que respetas en alguien. Úsala para destacar algo especial de esa persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes resaltar lo que más admiras:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "describe qué tipo de persona es alguien. Sirve para presentar una conducta o actitud típica:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede describir cómo suele ser alguien en una relación personal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "describe un hábito o una acción que se repetía en el pasado. Úsala para hablar de algo que esa persona hacía regularmente antes:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Después de esta estructura, usa el verbo en su forma base, no en pasado ni en gerundio:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Sophie, que vive al lado, mientras riegan el jardín.",
+        "userGoal": "Describe a una persona que marcó tu vida y explica por qué es importante para ti.",
+        "personaRole": "persona del vecindario"
+      },
+      "work": {
+        "scenario": "Estás tomando un café con tu colega Daniel en la cocina de la oficina.",
+        "userGoal": "Describe a una persona que marcó tu vida y explica por qué es importante para ti.",
+        "personaRole": "colega de trabajo"
+      },
+      "travel": {
+        "scenario": "Estás descansando en la sala común de un hostal con Lucia, con quien compartes habitación y que viene de otro país.",
+        "userGoal": "Describe a una persona que marcó tu vida y explica por qué es importante para ti.",
+        "personaRole": "persona que comparte habitación"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona que te asesora en tus estudios, la doctora Patel, en su despacho.",
+        "userGoal": "Describe a una persona que marcó tu vida y explica por qué es importante para ti.",
+        "personaRole": "persona asesora de estudios"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con Harris, la persona que te examina.",
+        "userGoal": "Describe a una persona que marcó tu vida y explica por qué es importante para ti.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la estructura introduce claramente la cualidad que admiras en esa persona.",
+        "Incorrecto: falta la estructura necesaria para conectar lo que admiras con la cualidad.",
+        "Incorrecto: después de «is» necesitas presentar la cualidad, no una oración con sujeto y adjetivo."
+      ],
+      "q3": [
+        "Correcto: «used to» va seguido del verbo en su forma base y expresa un hábito del pasado.",
+        "Incorrecto: para hablar de ese hábito pasado necesitas «used to», no «use to».",
+        "Incorrecto: después de «used to» debes usar la forma base del verbo, no la forma terminada en «-ing»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

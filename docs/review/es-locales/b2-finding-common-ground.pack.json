@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Encontrar puntos en común",
+    "theme": "Resolver una discusión persistente",
+    "summary": "Practicaste cómo acercar posturas durante un desacuerdo. Aprendiste a destacar lo compartido, precisar la diferencia y proponer un compromiso concreto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Empezar con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "hace que el desacuerdo parezca menor y demuestra que has escuchado, lo que ayuda a reducir la tensión. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes centrarte en otra idea compartida:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "permite aislar con precisión el verdadero desacuerdo. Al hacerlo, muchas diferencias resultan más limitadas de lo que parecían:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "propones un compromiso específico. Una propuesta concreta hace avanzar más la conversación que una petición general:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "El mismo desacuerdo vuelve a surgir una y otra vez.",
+        "userGoal": "Encuentra un punto en común y propón un compromiso.",
+        "personaRole": "una amistad con quien discutes a menudo"
+      },
+      "work": {
+        "scenario": "Una negociación se ha estancado.",
+        "userGoal": "Señala en qué están de acuerdo y propón un compromiso.",
+        "personaRole": "alguien del trabajo en una negociación estancada"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan juntas quieren cosas distintas del viaje.",
+        "userGoal": "Encuentra un punto en común.",
+        "personaRole": "la persona que te acompaña y discrepa sobre los planes"
+      },
+      "academic": {
+        "scenario": "La clase está intentando resolver varios desacuerdos.",
+        "userGoal": "Delimita el desacuerdo y propón un compromiso.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "Quien te examina discrepa contigo deliberadamente.",
+        "userGoal": "Encuentra un punto en común y propón un compromiso.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: señala primero una preocupación compartida y ayuda a reducir el desacuerdo.",
+        "Incorrecto: es una acusación que aumenta la tensión y no identifica ningún punto en común.",
+        "Incorrecto: descarta la conversación en vez de acercar las posturas."
+      ],
+      "q3": [
+        "Correcto: propone un compromiso específico que puede hacer avanzar la conversación.",
+        "Incorrecto: rechaza cualquier posibilidad de compromiso.",
+        "Incorrecto: da el desacuerdo por irresoluble en vez de ofrecer una propuesta concreta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

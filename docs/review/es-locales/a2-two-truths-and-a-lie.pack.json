@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Dos verdades y una mentira",
+    "theme": "Un juego entre colegas nuevos",
+    "summary": "Practicaste cómo compartir experiencias poco comunes. También aprendiste a preguntar y a reaccionar ante las que parecen improbables.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una experiencia sorprendente con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "suele ser más interesante que una historia larga. Mantén la frase corta para que la otra persona pueda reaccionar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "o"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para devolver la pregunta y hablar de la experiencia de la otra persona. Así la conversación sigue avanzando entre tú y la otra persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes hacer una pregunta más concreta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "muestra mucha sorpresa, pero puede sonar brusca si no usas un tono de juego:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para expresar duda de una manera más suave, puedes reaccionar así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Un grupo de colegas nuevos juega a adivinar durante el almuerzo.",
+        "userGoal": "Comparte experiencias y haz preguntas sobre las suyas.",
+        "personaRole": "una persona nueva del equipo durante un almuerzo"
+      },
+      "work": {
+        "scenario": "El equipo está haciendo una actividad para romper el hielo.",
+        "userGoal": "Comparte experiencias y haz preguntas sobre ellas.",
+        "personaRole": "una persona del equipo en una jornada fuera de la oficina"
+      },
+      "travel": {
+        "scenario": "Varias personas que viajan comparan historias durante una cena en un hostal.",
+        "userGoal": "Comparte experiencias poco comunes.",
+        "personaRole": "una persona que viaja en una cena compartida"
+      },
+      "academic": {
+        "scenario": "La clase juega a adivinar experiencias.",
+        "userGoal": "Comparte tres afirmaciones y hazle preguntas a tu pareja.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que examina te invita a compartir experiencias poco comunes.",
+        "userGoal": "Compártelas y haz una pregunta a cambio.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «I've never» se usa aquí «travelled».",
+        "Incorrecto: «travel» no tiene la forma necesaria en esta estructura.",
+        "Incorrecto: el orden y la negación no corresponden a la estructura practicada."
+      ],
+      "q3": [
+        "Correcto: esta expresión comunica una sorpresa fuerte y muestra que dudas de lo que oyes.",
+        "Incorrecto: esta opción indica que algo parece cierto, no que dudas de ello.",
+        "Incorrecto: esta opción expresa acuerdo total, no sorpresa ni duda."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

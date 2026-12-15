@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Respaldar una opinión",
+    "theme": "Justificar una afirmación",
+    "summary": "Aprendiste a respaldar una afirmación con ejemplos y pruebas. También viste cómo elegir una expresión adecuada según el contexto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce un caso concreto, igual que «for example». Un solo ejemplo bien elegido resulta más convincente que tres ejemplos imprecisos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "o"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "coloca el propio ejemplo al principio de la oración. Funciona especialmente bien cuando ambas personas conocen el ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede usarse de forma breve:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "señala pruebas que van más allá de tu propia opinión. Es una expresión formal, propia de una discusión y no de una charla informal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "o"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad no se convence solo con opiniones.",
+        "userGoal": "Respalda tu afirmación con ejemplos.",
+        "personaRole": "una amistad que pide pruebas"
+      },
+      "work": {
+        "scenario": "En una reunión, una afirmación necesita respaldo.",
+        "userGoal": "Respáldala con ejemplos y pruebas.",
+        "personaRole": "alguien del equipo que cuestiona la afirmación"
+      },
+      "travel": {
+        "scenario": "Una conversación sobre el declive de un pueblo necesita pruebas.",
+        "userGoal": "Respalda tu punto de vista con cuidado.",
+        "personaRole": "una persona local que defiende su pueblo"
+      },
+      "academic": {
+        "scenario": "En clase se están respaldando opiniones con pruebas.",
+        "userGoal": "Respalda correctamente una afirmación.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen, te piden una opinión fundamentada.",
+        "userGoal": "Respalda la afirmación con ejemplos.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «For instance» introduce un caso concreto.",
+        "«In general» presenta una idea general, no un ejemplo concreto.",
+        "«On the whole» expresa una valoración global, no introduce un caso específico."
+      ],
+      "q3": [
+        "Correcto: la expresión coloca el ejemplo al principio de la oración.",
+        "Esta opción solo hace una afirmación sobre el año pasado; no lo presenta como ejemplo.",
+        "Esta opción describe cuándo ocurrió algo, pero no introduce el año pasado como ejemplo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

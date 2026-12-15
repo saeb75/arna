@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Preparar la maleta",
+    "theme": "Dos personas comparten una maleta",
+    "summary": "Practicaste cómo decidir qué llevar y qué dejar. También aprendiste a indicar cuándo ya hay suficiente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para decir que algo no te hace falta o que ya tienes suficiente. «I don't need» va seguido de un sustantivo o de «to» más un verbo, y al decidir con otra persona suena más suave que «I won't take»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para indicar que la cantidad basta, puedes decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "o cerrar la decisión educadamente con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": ". «That should do it» expresa la misma idea de una manera más suave."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "te permite hacer una sugerencia sin decidir por la otra persona, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Para convertir la misma idea en una pregunta, empieza con «Shall we take»."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades tienen una sola maleta y demasiadas cosas.",
+        "userGoal": "Decide con la otra persona qué llevar.",
+        "personaRole": "una amistad con quien viajas"
+      },
+      "work": {
+        "scenario": "Un viaje de negocios corto requiere preparar la maleta con cuidado.",
+        "userGoal": "Decide qué es necesario.",
+        "personaRole": "una persona del trabajo que prepara un viaje laboral"
+      },
+      "travel": {
+        "scenario": "Dos personas que hacen senderismo están reduciendo el peso de sus mochilas.",
+        "userGoal": "Decide qué dejar atrás.",
+        "personaRole": "alguien que hace senderismo contigo"
+      },
+      "academic": {
+        "scenario": "La clase está preparando una maleta imaginaria.",
+        "userGoal": "Di qué hace falta y qué no.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por tus hábitos al preparar la maleta.",
+        "userGoal": "Di qué necesitas y qué no necesitas.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «I don't need» se usa «to» más el verbo en su forma base.",
+        "Incorrecto: falta «to» antes del verbo «bring».",
+        "Incorrecto: después de «to» debe ir «bring», no «bringing»."
+      ],
+      "q3": [
+        "Correcto: esta expresión cierra la decisión de una manera suave.",
+        "Incorrecto: esta pregunta busca más opciones, así que no indica que ya sea suficiente.",
+        "Incorrecto: esta frase expresa duda y no cierra la decisión."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

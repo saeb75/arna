@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Tan barato como",
+    "theme": "Dos opciones más parecidas de lo que parecen",
+    "summary": "Aprendiste a decir que dos cosas son iguales con «as ... as». También aprendiste a indicar que no son iguales con «not as ... as».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "lleva una palabra descriptiva en su forma simple entre las dos partes, sin añadir «-er» ni usar «more». Expresa que dos cosas son iguales en ese aspecto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "indica que la primera cosa tiene menos de esa cualidad que la segunda. Por ejemplo, aquí el precio es menor de lo esperado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí la temperatura de hoy es menos fría:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "refuerza la igualdad: significa que es exactamente igual, no casi. Lo ves en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". En cambio, «almost as» indica que algo se acerca mucho, pero queda un poco por debajo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad está a punto de comprar la versión más cara de un producto.",
+        "userGoal": "Defiende que la opción más barata es igual de buena.",
+        "personaRole": "una amistad a punto de gastar demasiado"
+      },
+      "work": {
+        "scenario": "En una reunión, hay que defender al proveedor más barato.",
+        "userGoal": "Argumenta que las dos opciones tienen la misma calidad.",
+        "personaRole": "la persona responsable que revisa el presupuesto"
+      },
+      "travel": {
+        "scenario": "Hay dos formas de llegar a la misma ciudad, pero tienen precios diferentes.",
+        "userGoal": "Compara las dos opciones y argumenta que son parecidas.",
+        "personaRole": "una persona que viaja contigo y compara rutas"
+      },
+      "academic": {
+        "scenario": "La clase debate si las opciones baratas pueden estar a la altura de las caras.",
+        "userGoal": "Argumenta que dos cosas son iguales usando «as ... as».",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que examina te pide comparar dos cosas similares.",
+        "userGoal": "Explica en qué son iguales y en qué se diferencian.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «as fast as» usa la palabra descriptiva en su forma simple entre los dos «as».",
+        "Incorrecto: después del primer «as» no se usa la forma comparativa «faster».",
+        "Incorrecto: esta estructura termina con «as», no con «than»."
+      ],
+      "q3": [
+        "Correcto: «just as nice» afirma con fuerza que las dos opciones son igual de buenas.",
+        "Incorrecto: «nicer» dice que la opción barata es mejor, no que ambas son iguales.",
+        "Incorrecto: «not as nice» indica que la opción barata es menos buena."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Cuánto cuesta?",
+    "theme": "Comprar algo pequeño en una tienda concurrida",
+    "summary": "Aprendiste a preguntar precios y reaccionar ante ellos. También aprendiste a decir si vas a comprar algo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para preguntar el precio de una sola cosa, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Para varias cosas, usa «How much are they?». La pregunta «How much does it cost?» significa exactamente lo mismo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando el precio es mayor de lo que quieres pagar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si te gusta el precio, puedes decir «It's a good price» o «That's cheap»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando decides comprar algo, di"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para decir que no de manera amable, puedes indicar que lo pensarás y dar las gracias:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás mirando ropa en un puesto de mercado.",
+        "userGoal": "Pregunta precios, reacciona y decide.",
+        "personaRole": "personal de venta de un puesto de ropa"
+      },
+      "work": {
+        "scenario": "Estás comprando material de oficina con una persona del trabajo y comparando precios.",
+        "userGoal": "Pregunta precios y di qué es demasiado caro.",
+        "personaRole": "colega que compra material de oficina"
+      },
+      "travel": {
+        "scenario": "Estás comprando recuerdos y controlando tus gastos.",
+        "userGoal": "Pregunta precios y elige qué comprar.",
+        "personaRole": "personal de una tienda de recuerdos"
+      },
+      "academic": {
+        "scenario": "En clase, representas una situación en una tienda.",
+        "userGoal": "Pregunta precios y toma una decisión.",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora representa el papel de dependiente de una tienda.",
+        "userGoal": "Pregunta precios y decide si comprar.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «How much are they?» se usa para preguntar el precio de varias cosas.",
+        "Incorrecto: con «they» necesitas «are», no «is».",
+        "Incorrecto: «How many» pregunta por una cantidad, no por un precio."
+      ],
+      "q3": [
+        "Correcto: «I'll take it» indica que has decidido comprarlo.",
+        "Incorrecto: esta frase no expresa correctamente la decisión de comprar un objeto.",
+        "Incorrecto: esta construcción no se usa para decir que vas a comprar algo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

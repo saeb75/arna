@@ -1,0 +1,109 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Yo estuve allí",
+    "theme": "Explicar dónde estabas ayer",
+    "summary": "Aprendiste el pasado de «be»: «was» y «were». También aprendiste sus formas negativas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usamos"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de lugares, sentimientos y descripciones en el pasado. «Was» acompaña a I, he, she e it; «were» acompaña a you, we y they."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las formas negativas son"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En las preguntas, el verbo va primero, y la respuesta afirmativa es «Yes, I was»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te llamó varias veces ayer, pero no respondiste.",
+        "userGoal": "Explica dónde estabas y cómo fue.",
+        "personaRole": "una amistad que llamó y no recibió respuesta"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo faltó a una reunión y te pregunta por ella.",
+        "userGoal": "Di quién estaba allí y cómo fue.",
+        "personaRole": "una persona del trabajo que faltó a la reunión"
+      },
+      "travel": {
+        "scenario": "Tú y otra persona alojada en el hotel hicieron viajes diferentes ayer.",
+        "userGoal": "Di dónde estabas y cómo fue.",
+        "personaRole": "una persona del hotel que conociste ayer"
+      },
+      "academic": {
+        "scenario": "La clase habla sobre el fin de semana pasado.",
+        "userGoal": "Di dónde estabas y cómo fue.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pregunta sobre tu pasado reciente.",
+        "userGoal": "Di dónde estabas y describe cómo fue.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con «they» usamos «were» para hablar del pasado.",
+        "Incorrecto: con «they» corresponde «were», no «was».",
+        "Incorrecto: aquí solo necesitas «were»; «are were» no es la forma correcta."
+      ],
+      "q3": [
+        "Correcto: con «I» la respuesta usa «was».",
+        "Incorrecto: con «I» corresponde «was», no «were».",
+        "Incorrecto: esta pregunta se responde con «was», no con «did»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

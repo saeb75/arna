@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Dos fotos, una historia",
+    "theme": "Dos fotos de vacaciones y su historia",
+    "summary": "Practicaste cómo describir dos fotos. También aprendiste a unirlas para contar una sola historia.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Antes de describir lo que aparece, presenta cada imagen con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Así queda claro de cuál hablas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para la siguiente, evita repetir la palabra «photo» y usa «the second one»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para contar qué estaba ocurriendo alrededor del momento en que se tomó la foto. Se forma con «was» o «were» y un verbo terminado en «-ing», porque la acción estaba en progreso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "unes los dos momentos y muestras su orden: la segunda imagen corresponde a un momento posterior."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad mira las fotos de tu último viaje en el teléfono.",
+        "userGoal": "Describe dos fotos y cuenta la historia entre ellas.",
+        "personaRole": "una amistad que mira tus fotos"
+      },
+      "work": {
+        "scenario": "El equipo está preparando una presentación breve con fotos de un evento.",
+        "userGoal": "Describe dos fotos para que puedan añadirles un pie de foto.",
+        "personaRole": "una persona del equipo que prepara la presentación"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan se muestran fotos de sus recorridos.",
+        "userGoal": "Describe dos de tus fotos y cuenta qué ocurrió entre ellas.",
+        "personaRole": "otra persona alojada allí que comparte fotos de viaje"
+      },
+      "academic": {
+        "scenario": "La clase está haciendo una actividad de descripción de imágenes.",
+        "userGoal": "Describe las dos imágenes y relaciónalas.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te muestra dos fotografías de la misma ocasión.",
+        "userGoal": "Describe ambas y explica la relación entre ellas.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: incluye «were» y el verbo con «-ing» para una acción en progreso.",
+        "Incorrecto: falta «were» antes del verbo con «-ing».",
+        "Incorrecto: después de «were» necesitas la forma terminada en «-ing»."
+      ],
+      "q3": [
+        "Correcto: presenta claramente la segunda foto sin repetir la palabra «photo».",
+        "Incorrecto: habla de una costumbre y no presenta la segunda foto.",
+        "Incorrecto: habla del futuro y no describe la segunda foto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hacer y confirmar planes",
+    "theme": "Organizar una reunión por mensajes",
+    "summary": "Aprendiste tres expresiones útiles para proponer planes y comprobar si son convenientes. También aprendiste a dejar un plan acordado de manera provisional.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para proponer una posible hora, fecha o lugar de forma cortés e invitar a la otra persona a aceptar. Aquí, «say» significa «sugerir» y la hora o el lugar se coloca después."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para comprobar si el plan propuesto le resulta conveniente a la otra persona. Es una manera cortés de preguntar si tiene disponibilidad o está de acuerdo con el plan."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para aceptar un plan de manera provisional, sabiendo que todavía podría cambiar. Es decir, haces el plan, pero no lo confirmas por completo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Lucy te escribe para organizar una noche de cine con tu grupo de amistades.",
+        "userGoal": "Acuerda un día y una hora para la noche de cine y confirma los detalles.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Mark intercambia mensajes contigo y con el resto del equipo para fijar la hora de la próxima reunión del proyecto.",
+        "userGoal": "Propón una hora, comprueba si les conviene a todos y confirma la reunión.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Sophie conversa contigo por internet para organizar una visita turística para tu grupo durante el viaje.",
+        "userGoal": "Decide la fecha y la hora de la visita y confirma el plan.",
+        "personaRole": "guía de turismo"
+      },
+      "academic": {
+        "scenario": "David escribe al grupo para organizar la próxima sesión de estudio antes de los exámenes.",
+        "userGoal": "Fija una hora para que el grupo se reúna y confirma los detalles.",
+        "personaRole": "responsable del grupo de estudio"
+      },
+      "exam": {
+        "scenario": "Helen hace el papel de quien examina y te pide que organices un encuentro con un grupo de amistades.",
+        "userGoal": "Propón un plan, comprueba si resulta conveniente y confirma los detalles usando un inglés natural.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta opción propone una posible hora, fecha o lugar e invita a aceptar la sugerencia.",
+        "Incorrecto: esta opción pregunta si la otra persona va a asistir, pero no propone un plan.",
+        "Incorrecto: esta opción sirve para despedirse y dar por hecho que se verán, no para sugerir un detalle del plan."
+      ],
+      "q3": [
+        "Correcto: esta opción comprueba cortésmente si el plan propuesto le conviene a la otra persona.",
+        "Incorrecto: esta opción pregunta si la otra persona está preparada, no si el plan le resulta conveniente.",
+        "Incorrecto: esta opción pide ayuda y no comprueba la disponibilidad ni la aceptación del plan."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

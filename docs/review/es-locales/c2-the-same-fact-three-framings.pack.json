@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El mismo hecho, tres enfoques",
+    "theme": "Una misma noticia contada a tres personas distintas",
+    "summary": "Practicaste cómo presentar un mismo hecho de tres maneras sin cambiar los datos. Aprendiste a avisar de que reformulas, a cambiar el punto de vista y a ofrecer otro enfoque sin abandonar el tuyo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "avisas de que vas a reformular, así que quien escucha no oye una afirmación nueva:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Pero si la reformulación añade un dato, ya no es un nuevo enfoque, y el aviso se vuelve engañoso."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cambia el punto de vista, no el contenido:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Funciona cuando la segunda mirada de verdad se desprende de los mismos hechos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "ofreces el otro enfoque sin abandonar el tuyo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí la clave es mantener los dos: si sueltas el primer enfoque, puede sonar a que te retractas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te dan una serie de hechos.",
+        "userGoal": "Preséntalos de tres maneras, todas verdaderas.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una evaluación debe presentar con justicia un mismo conjunto de hechos.",
+        "userGoal": "Ofrece tres enfoques veraces.",
+        "personaRole": "alguien del trabajo que prepara una evaluación"
+      },
+      "travel": {
+        "scenario": "Tú y otra persona vivieron el mismo viaje difícil.",
+        "userGoal": "Cambia el enfoque sin cambiar los hechos.",
+        "personaRole": "una persona que viajó contigo y compara experiencias"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo se enfocan los hechos.",
+        "userGoal": "Cambia el enfoque sin añadir datos.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad ha oído una sola versión de lo que pasó.",
+        "userGoal": "Dale otro enfoque sin faltar a la verdad.",
+        "personaRole": "una amistad que escucha tu versión"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: cambia el punto de vista y deja el contenido igual.",
+        "Incorrecto: los hechos no cambian; solo cambia desde dónde se miran.",
+        "Incorrecto: la expresión no tiene que ver con el tiempo de los verbos."
+      ],
+      "q3": [
+        "Correcto: si sueltas el primer enfoque, puede sonar a que te retractas.",
+        "Incorrecto: el objetivo no es alargar la respuesta, sino no parecer que te retractas.",
+        "Incorrecto: mantener los dos enfoques no tiene nada que ver con evitar la primera persona."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un tema del que no sabes nada",
+    "theme": "Cuando te preguntan por algo ajeno a tu especialidad",
+    "summary": "Practicaste cómo seguir en una conversación sobre algo que no conoces. Aprendiste a admitir tu límite y a aportar algo ajustado a lo que sabes.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "admites tu límite sin salir de la conversación. Admitirlo pronto suele salir más barato que el que te descubran más tarde. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las frases que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "invitan a que te corrijan antes de que te comprometas con una afirmación. Así puedes aportar una suposición sin afirmarla:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "ajustas la afirmación al conocimiento que la respalda. Una afirmación ajustada todavía puede ser útil; una suposición sin ajustar es un riesgo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te explica la energía mareomotriz y la explicación supera tus conocimientos.",
+        "userGoal": "Admite tu límite y aporta algo a la conversación.",
+        "personaRole": "una amistad que trabaja en ingeniería"
+      },
+      "work": {
+        "scenario": "Un equipo técnico quiere tu opinión de todos modos.",
+        "userGoal": "Aporta algo a partir de un conocimiento parcial.",
+        "personaRole": "alguien de un equipo técnico"
+      },
+      "travel": {
+        "scenario": "En una visita a un viñedo, alguien experto habla de suelos y uvas.",
+        "userGoal": "Sigue en la conversación con honestidad.",
+        "personaRole": "una persona experta en vinos que acompaña la visita al viñedo"
+      },
+      "academic": {
+        "scenario": "Quien dirige tu tutoría te pregunta por un tema de otro departamento.",
+        "userGoal": "Admite tu límite y aporta algo.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen surge un tema técnico que no conoces.",
+        "userGoal": "Admite tu límite y aporta algo.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: admitirlo pronto suele salir más barato que el que te descubran más tarde.",
+        "Incorrecto: admitir el límite no termina la conversación; te permite seguir en ella.",
+        "Incorrecto: no es una cuestión de gramática, sino de lo que cuesta que te descubran después."
+      ],
+      "q3": [
+        "Correcto: una afirmación ajustada sigue siendo útil y no se convierte en un riesgo.",
+        "Incorrecto: ajustar la afirmación no busca acortarla, sino adaptarla a lo que sabes.",
+        "Incorrecto: ajustar no da certeza a la afirmación; la adapta al conocimiento que hay detrás."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

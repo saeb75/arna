@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Aunque cueste más",
+    "theme": "Mantener una decisión pase lo que pase",
+    "summary": "Aprendiste que «even if» introduce una condición que puede cumplirse o no. También viste que «even though» presenta un hecho verdadero y que «even so» significa «a pesar de eso».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce algo que puede suceder o no. En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": ", la lluvia no es segura; la misma idea de condición aparece en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce algo que sí es verdad. En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": ", sabemos con certeza que llovió; también se presenta un hecho real en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "aparece de forma independiente y significa «a pesar de eso». Retoma la oración anterior, en vez de unir dos proposiciones, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere comprobar si cambiarías de opinión.",
+        "userGoal": "Expresa qué se mantiene pase lo que pase.",
+        "personaRole": "una amistad que cuestiona tu decisión"
+      },
+      "work": {
+        "scenario": "Se está debatiendo una opción costosa.",
+        "userGoal": "Indica las condiciones bajo las que se mantiene la decisión.",
+        "personaRole": "una persona del equipo que evalúa una opción costosa"
+      },
+      "travel": {
+        "scenario": "El mal tiempo amenaza un viaje previsto.",
+        "userGoal": "Expresa qué harías pase lo que pase.",
+        "personaRole": "una persona que viaja contigo y afronta el mal tiempo"
+      },
+      "academic": {
+        "scenario": "En clase se están diferenciando las condiciones de los hechos.",
+        "userGoal": "Usa correctamente cada forma.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por una decisión firme.",
+        "userGoal": "Distingue una condición de un hecho.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «even though» presenta la disculpa como un hecho verdadero.",
+        "Esta opción usa «even if», así que presenta la disculpa como una posibilidad, no como un hecho.",
+        "Esta opción expresa una condición, pero no usa la forma que introduce un hecho verdadero."
+      ],
+      "q3": [
+        "Correcto: «even so» puede aparecer de forma independiente y retoma la oración anterior.",
+        "«Even if» introduce una condición y no aparece aquí de forma independiente con el sentido de «a pesar de eso».",
+        "«Even though» introduce un hecho y debe unirlo con otra proposición."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

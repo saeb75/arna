@@ -1,0 +1,141 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Échanos una mano",
+    "theme": "Pedir ayuda a una amistad para mover algo",
+    "summary": "Aprendiste a pedir ayuda de manera informal entre personas que se conocen. También viste cómo el tono y el contexto pueden cambiar la interpretación de una petición.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "normalmente significa «ayúdanos»; en el habla británica informal, el pronombre también puede referirse solo a quien habla:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si la ayuda es únicamente para ti, la forma estándar con «me» es la opción segura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", el verbo se usa informalmente con el sentido de traer o conseguir algo. Entre personas que se conocen bien, la estructura de pregunta es suficiente:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También sirve para pedir que te traigan algo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce una petición pequeña entre amistades:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La misma petición con «me»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Con otro tono puede expresar incredulidad, así que la voz y el contexto importan."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Hay que repartirse varias tareas pequeñas de la casa.",
+        "userGoal": "Pide ayuda de manera casual.",
+        "personaRole": "una persona con quien compartes vivienda"
+      },
+      "work": {
+        "scenario": "Necesitas ayuda rápida de alguien con quien trabajas a diario.",
+        "userGoal": "Pide ayuda de manera informal.",
+        "personaRole": "alguien de confianza del trabajo"
+      },
+      "travel": {
+        "scenario": "Una amistad te ayuda a mover muebles.",
+        "userGoal": "Dale indicaciones de manera informal.",
+        "personaRole": "una amistad que te ayuda con la mudanza"
+      },
+      "academic": {
+        "scenario": "La clase compara peticiones formales e informales.",
+        "userGoal": "Haz una petición informal.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pide que ajustes el registro.",
+        "userGoal": "Usa una petición informal cuando corresponda.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: es una petición informal adecuada entre personas que se conocen.",
+        "No es la mejor opción: suena formal y distante.",
+        "No es la mejor opción: resulta demasiado formal para una petición entre amistades."
+      ],
+      "q3": [
+        "Correcto: con alguien de confianza del trabajo encaja una petición informal.",
+        "No es lo más adecuado: con un cliente nuevo conviene mantener más distancia.",
+        "No es lo más adecuado: dirigirse así a una autoridad pública sería demasiado informal."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

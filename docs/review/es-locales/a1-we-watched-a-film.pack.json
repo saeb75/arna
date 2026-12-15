@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Vimos una película",
+    "theme": "Contar lo que hiciste anoche",
+    "summary": "Aprendiste a hablar de acciones terminadas usando la terminación -ed. También viste expresiones de tiempo para indicar cuándo ocurrieron.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar el pasado de la mayoría de los verbos, usa esta estructura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Si el verbo ya termina en e, añade solo d. La forma no cambia según la persona."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Expresiones de tiempo como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "indican que la acción ya terminó. Normalmente aparecen al final de la oración."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con una amistad al día siguiente de un día muy ocupado.",
+        "userGoal": "Cuenta lo que hiciste, en orden.",
+        "personaRole": "una amistad que quiere ponerse al día"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo estuvo fuera y pregunta qué pasó la semana anterior.",
+        "userGoal": "Cuenta lo que hicieron tú y el equipo.",
+        "personaRole": "una persona del trabajo que vuelve de vacaciones"
+      },
+      "travel": {
+        "scenario": "Comparas los planes de ayer con otra persona que está de viaje.",
+        "userGoal": "Cuenta qué hiciste y adónde fuiste.",
+        "personaRole": "otra persona viajera"
+      },
+      "academic": {
+        "scenario": "En clase hablas sobre el día de ayer.",
+        "userGoal": "Describe varias cosas que hiciste.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "La persona que examina te pregunta por tu día de ayer.",
+        "userGoal": "Describe lo que hiciste usando formas del pasado.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: como el verbo termina en e, solo se añade d.",
+        "Incorrecto: no se cambia la v por f para formar el pasado.",
+        "Incorrecto: esta es la forma básica, no la forma de pasado."
+      ],
+      "q3": [
+        "Correcto: finished expresa una acción terminada y last night indica cuándo ocurrió.",
+        "Incorrecto: finish no está en pasado, aunque la acción ocurrió anoche.",
+        "Incorrecto: el pasado regular se forma solo con finished, sin was delante."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

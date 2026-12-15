@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Decirlo con tacto",
+    "theme": "Decirle a una amistad algo que no quiere oír",
+    "summary": "Practicaste cómo dar una opinión sincera sin ofender. Aprendiste a preparar a quien te escucha antes de decir algo directo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «me saying», avisas a quien te escucha antes de que llegue la sinceridad. Prepara a la otra persona y puede suavizar lo que sigue, pero el contenido y el tono tienen que seguir siendo respetuosos. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "anuncia un desacuerdo con alguien de más rango o en público. En inglés británico puede sonar cortante, así que el tono importa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con una pregunta como esta pides permiso antes de hablar sin rodeos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Anuncia que viene una opinión directa, pero no hace aceptable un comentario poco amable. Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te ha enseñado un trabajo que necesita mejorar.",
+        "userGoal": "Prepárala y dile lo que piensas con sinceridad.",
+        "personaRole": "una amistad que te enseña su trabajo"
+      },
+      "work": {
+        "scenario": "En una reunión no estás de acuerdo con alguien de más rango.",
+        "userGoal": "Expresa tu desacuerdo con respeto.",
+        "personaRole": "una persona de más rango con quien no estás de acuerdo"
+      },
+      "travel": {
+        "scenario": "La persona que te aloja quiere tu opinión sincera sobre algo que no salió perfecto.",
+        "userGoal": "Dile lo que piensas con sinceridad, pero con amabilidad.",
+        "personaRole": "quien te aloja y pregunta por la organización"
+      },
+      "academic": {
+        "scenario": "La clase está practicando cómo dar comentarios difíciles.",
+        "userGoal": "Prepara a quien te escucha y di lo que piensas con sinceridad.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una crítica sincera.",
+        "userGoal": "Prepara a quien te escucha y di lo que piensas con sinceridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: avisa a quien escucha antes de que llegue la opinión sincera.",
+        "Incorrecto: va directo al problema, sin preparar a la otra persona.",
+        "Incorrecto: anuncia algo desagradable de forma brusca; no prepara con tacto."
+      ],
+      "q3": [
+        "Correcto: «With respect» anuncia un desacuerdo con alguien de más rango.",
+        "Incorrecto: «Obviously» presenta algo como evidente; no señala un desacuerdo respetuoso.",
+        "Incorrecto: «As you know» apela a algo que la otra persona ya sabe; no señala desacuerdo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

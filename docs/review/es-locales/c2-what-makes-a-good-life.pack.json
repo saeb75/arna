@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué hace buena una vida?",
+    "theme": "Una conversación larga y sin prisa entre personas que se tienen confianza",
+    "summary": "Practicaste una conversación de verdad abierta sobre lo que importa. Aprendiste a reducir una gran pregunta a lo que defiendes, a contar un cambio de opinión y a marcar tu respuesta como provisional.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las frases que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "reducen una gran pregunta a una sola cosa que de verdad vas a defender:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "«For me» hace que siga siendo tu punto de vista y no una afirmación sobre el de todo el mundo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuentas un cambio de opinión, y eso invita a preguntar qué lo provocó:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Lo interesante suele ser justamente qué te hizo cambiar, así que la frase pide que eso sea lo siguiente que digas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las frases que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "admiten que la respuesta es provisional, pero sin retirarla:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Dicha en lugar de responder, es una evasiva; dicha después de responder, es honesta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te hacen una pregunta abierta.",
+        "userGoal": "Comprométete con una respuesta y márcala como provisional.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo está sopesando una decisión de vida.",
+        "userGoal": "Di qué es lo que tú defenderías.",
+        "personaRole": "alguien del trabajo en un momento decisivo"
+      },
+      "travel": {
+        "scenario": "Una larga caminata ha dado lugar a una conversación de verdad.",
+        "userGoal": "Reduce la pregunta a lo esencial y cuenta qué cambió en tu forma de pensar.",
+        "personaRole": "una persona que camina contigo durante el viaje"
+      },
+      "academic": {
+        "scenario": "El seminario analiza preguntas abiertas.",
+        "userGoal": "Comprométete con una respuesta y márcala como provisional.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una vieja amistad ha llegado a una pregunta de verdad.",
+        "userGoal": "Redúcela a lo que tú crees.",
+        "personaRole": "una vieja amistad que conversa hasta tarde"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «for me» evita que se convierta en una afirmación sobre todo el mundo.",
+        "Incorrecto: «for me» no trata de si la respuesta es provisional, sino de a quién se aplica.",
+        "Incorrecto: lo que «for me» evita, en concreto, es que tu frase pase a ser una afirmación sobre el punto de vista de todo el mundo; sigue siendo solo el tuyo."
+      ],
+      "q3": [
+        "Correcto: lo que suele venir después es qué te hizo cambiar de opinión.",
+        "Incorrecto: la frase no anuncia una definición, sino la razón del cambio.",
+        "Incorrecto: lo habitual no es dar un contraejemplo, sino contar qué provocó el cambio."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

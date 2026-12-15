@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Conocer a alguien nuevo",
+    "theme": "Una primera conversación en un evento",
+    "summary": "Practicaste cómo conocer a alguien: saludar y dar información sobre ti. También aprendiste a devolver preguntas y reaccionar para mantener la conversación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de responder una pregunta, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para devolverle el turno a la otra persona. Esta pregunta corta mantiene viva la conversación sin necesitar palabras nuevas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Reacciones cortas como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "muestran que estás escuchando. Usa la segunda reacción cuando lo mismo también es verdad para ti."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en la fiesta de una amistad y no conoces a muchas personas.",
+        "userGoal": "Conoce a Julia, cuéntale cosas sobre ti y hazle preguntas.",
+        "personaRole": "otra persona invitada a la fiesta"
+      },
+      "work": {
+        "scenario": "Estás en un evento de empresa donde se reúnen personas de diferentes equipos.",
+        "userGoal": "Preséntate y mantén la conversación.",
+        "personaRole": "una persona de la empresa en el evento"
+      },
+      "travel": {
+        "scenario": "Estás cocinando en la cocina de un hostal y otra persona alojada empieza a hablar contigo.",
+        "userGoal": "Preséntate y averigua información sobre su viaje.",
+        "personaRole": "una persona alojada en el hostal"
+      },
+      "academic": {
+        "scenario": "Estás en un evento de bienvenida para estudiantes nuevos.",
+        "userGoal": "Conoce a Adam y mantén la conversación haciendo preguntas.",
+        "personaRole": "una persona que estudia y asiste al evento"
+      },
+      "exam": {
+        "scenario": "En el examen, representas una conversación con alguien que conoces por primera vez.",
+        "userGoal": "Saluda, da información sobre ti y devuelve las preguntas.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «What about you?» devuelve la pregunta a la otra persona.",
+        "Incorrecto: «Nice to meet you» sirve para expresar que te alegra conocer a alguien, pero no devuelve la pregunta.",
+        "Incorrecto: «See you later» se usa al despedirse, no para devolver la pregunta."
+      ],
+      "q3": [
+        "Correcto: «Really?» es una reacción corta que muestra que estás escuchando.",
+        "Incorrecto: «Me too!» se usa cuando lo mismo también es verdad para ti, pero aquí no se indica una coincidencia.",
+        "Incorrecto: «Goodbye!» es una despedida, no una reacción para mostrar interés."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

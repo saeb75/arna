@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mantener tu postura",
+    "theme": "Un desacuerdo en el que nadie cede fácilmente",
+    "summary": "Practicaste cómo mantener tu postura sin despreciar la de la otra persona. También aprendiste a reconocer una objeción antes de responderla.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "indicas que has escuchado la objeción y que no has cambiado de opinión. La palabra «still» es la que lleva ese significado; sin ella, la frase suena a simple repetición."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "reconoces la objeción antes de responderla. Reconocer primero hace que el desacuerdo sea más fácil de escuchar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para mantener tu postura después de haber concedido algo; la frase completa es «that doesn't change the fact that». Si la usas demasiado suena a terquedad, así que funciona mejor una sola vez en la conversación."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad se opone con fuerza a una decisión tuya.",
+        "userGoal": "Mantén tu postura con calma.",
+        "personaRole": "una amistad que te lleva la contraria con insistencia"
+      },
+      "work": {
+        "scenario": "Alguien con más experiencia en tu trabajo cuestiona tu recomendación.",
+        "userGoal": "Reconoce lo que sea justo y mantén tu postura.",
+        "personaRole": "alguien con más experiencia en el trabajo que no está de acuerdo"
+      },
+      "travel": {
+        "scenario": "Un desacuerdo amistoso empieza a subir de tono.",
+        "userGoal": "Mantén tu postura sin entrar en conflicto.",
+        "personaRole": "una persona que viaja contigo, en una discusión amistosa"
+      },
+      "academic": {
+        "scenario": "La clase practica cómo expresar desacuerdo.",
+        "userGoal": "Reconoce la objeción y mantén tu postura.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen ponen en duda tu opinión.",
+        "userGoal": "Reconoce lo que sea justo y mantén tu postura.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «that doesn't change» mantiene la postura después de una concesión.",
+        "Incorrecto: aquí le das toda la razón a la otra persona y abandonas tu postura.",
+        "Incorrecto: propone dejar el tema, no mantiene ninguna postura."
+      ],
+      "q3": [
+        "Correcto: «I take your point» reconoce la objeción, y por eso suena menos despectivo.",
+        "Incorrecto: decir que el costo es irrelevante descarta la objeción sin reconocerla.",
+        "Incorrecto: «you always» suena a reproche personal, no a reconocimiento."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

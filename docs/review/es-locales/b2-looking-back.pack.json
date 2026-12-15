@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mirando atrás",
+    "theme": "Reflexionar con sinceridad sobre una mala época",
+    "summary": "Aprendiste a abrir una reflexión con «looking back» y «with hindsight». También viste cómo contrastar lo que creías entonces con lo que piensas ahora.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "abre la oración y avisa de que viene una valoración. Normalmente va seguida de una coma y de toda la reflexión."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa que ahora sabes lo que entonces no sabías. Suena un poco más formal que «looking back»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «at the time» nombras lo que creías entonces, antes de la reflexión. Si lo combinas con «looking back», muestras el contraste entre entonces y ahora."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas amigas que pasaron juntas una época difícil reflexionan sobre ella.",
+        "userGoal": "Describe cómo ha cambiado tu punto de vista.",
+        "personaRole": "una amistad de hace muchos años"
+      },
+      "work": {
+        "scenario": "El equipo revisa un proyecto que estuvo a punto de fracasar.",
+        "userGoal": "Reflexiona sobre lo que sabes ahora.",
+        "personaRole": "alguien del trabajo en la revisión de un proyecto"
+      },
+      "travel": {
+        "scenario": "Alguien llega al final de un viaje que no salió según lo previsto.",
+        "userGoal": "Reflexiona sobre cómo cambió tu punto de vista.",
+        "personaRole": "una persona que termina un viaje largo"
+      },
+      "academic": {
+        "scenario": "La clase reflexiona sobre una experiencia difícil.",
+        "userGoal": "Contrasta el entonces y el ahora.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una reflexión sobre el pasado.",
+        "userGoal": "Contrasta lo que creías antes con lo que opinas ahora.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «looking back» abre una reflexión y avisa de que viene una valoración.",
+        "Incorrecto: «right now» habla del presente; no abre una reflexión sobre el pasado.",
+        "Incorrecto: «from now on» mira hacia el futuro, no hacia atrás."
+      ],
+      "q3": [
+        "Correcto: «at the time» nombra lo que creías entonces.",
+        "Incorrecto: «now» describe lo que sientes en el presente, no lo que creías entonces.",
+        "Incorrecto: «will» habla del futuro, no de lo que creías entonces."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

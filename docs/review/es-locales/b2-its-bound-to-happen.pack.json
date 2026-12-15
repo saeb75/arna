@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Va a pasar seguro",
+    "theme": "Predecir un resultado que consideras inevitable",
+    "summary": "Aprendiste a expresar que algo es casi seguro con «bound to» y «certain to». También viste cómo decir que algo es solo cuestión de tiempo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "más el verbo en forma base significa que algo es casi seguro, por cómo están las cosas. Normalmente describe una consecuencia natural, no un plan."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "y también «sure to» significan lo mismo que «bound to»; «certain to» suena un poco más formal. «Sure to» suele sonar más cálido o tranquilizador."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «sure to»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «it's only a matter of time» dices que el resultado es seguro, pero el momento no. Es una frase fija y normalmente forma una oración completa por sí sola."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí la ves dentro de una oración más larga:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "El cielo ha cambiado y hay que tomar una decisión.",
+        "userGoal": "Haz una predicción casi segura.",
+        "personaRole": "alguien del vecindario que predice el tiempo"
+      },
+      "work": {
+        "scenario": "El equipo predice cómo van a ir las cosas.",
+        "userGoal": "Haz predicciones seguras y da tus razones.",
+        "personaRole": "alguien del trabajo que hace previsiones del trimestre"
+      },
+      "travel": {
+        "scenario": "Las condiciones están a punto de cambiar durante un viaje.",
+        "userGoal": "Predice lo que es casi seguro.",
+        "personaRole": "quien guía el grupo y avisa de las condiciones"
+      },
+      "academic": {
+        "scenario": "La clase hace predicciones seguras.",
+        "userGoal": "Haz una predicción casi segura.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden predicciones seguras.",
+        "userGoal": "Predice y justifica.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «bound to» va el verbo en forma base, «rain».",
+        "Incorrecto: falta «to» y el verbo no debe ir en forma «-ing».",
+        "Incorrecto: «bound» no va seguido de «that»; lleva «to» y el verbo en forma base."
+      ],
+      "q3": [
+        "Correcto: indica que el resultado es seguro, pero el momento no.",
+        "Incorrecto: esta frase niega el resultado; no dice que sea seguro.",
+        "Incorrecto: esta frase habla de algo ya ocurrido, así que el momento no es una incógnita."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

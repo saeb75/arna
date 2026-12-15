@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Vas a venir?",
+    "theme": "Averiguar quién participará en un próximo evento",
+    "summary": "Aprendiste a preguntar por los planes de otras personas. También aprendiste a decir lo que no vas a hacer.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para preguntar con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", coloca «am», «is» o «are» antes de la persona. Nunca uses «do» ni «does» con esta estructura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar la negativa con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", coloca «not» justo después de «am», «is» o «are». Las formas cortas son «I'm not», «isn't» y «aren't»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En preguntas como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", la palabra interrogativa va primero; después vienen «am», «is» o «are» y luego la persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Cuando «who» es el sujeto, no necesitas ninguna palabra adicional:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad está organizando una pequeña fiesta y necesita conocer los detalles.",
+        "userGoal": "Pregunta por los preparativos y di qué vas a hacer y qué no vas a hacer.",
+        "personaRole": "una amistad que organiza una reunión"
+      },
+      "work": {
+        "scenario": "El día de convivencia del equipo necesita un plan general y todavía no ha respondido nadie.",
+        "userGoal": "Pregunta a una persona del equipo por los planes para ese día.",
+        "personaRole": "una persona del equipo que planifica el día de convivencia"
+      },
+      "travel": {
+        "scenario": "Dos personas viajan a la misma ciudad y comparan sus planes.",
+        "userGoal": "Pregunta por los planes de la otra persona y explica los tuyos.",
+        "personaRole": "una persona con quien compartes un taxi"
+      },
+      "academic": {
+        "scenario": "La clase hace entrevistas por parejas sobre las vacaciones.",
+        "userGoal": "Entrevista a tu pareja de clase sobre sus planes.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te pide que le hagas una entrevista sobre el próximo mes.",
+        "userGoal": "Haz preguntas claras sobre sus planes.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «is» va antes de la persona para formar la pregunta.",
+        "Incorrecto: no se usa «does» con «going to».",
+        "Incorrecto: después de «going to» corresponde «join», no «joins»."
+      ],
+      "q3": [
+        "Correcto: «not» aparece justo después de «am» y forma una oración negativa.",
+        "Incorrecto: esta oración es afirmativa, así que no expresa lo que no vas a hacer.",
+        "Incorrecto: esta estructura es una pregunta, no una oración negativa."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hacer cambiar de opinión",
+    "theme": "Una larga conversación sobre algo en lo que no coinciden",
+    "summary": "Practicaste un intento real de mover una opinión muy firme. Viste cómo preguntar qué convencería a la otra persona, comprobar si algo se mueve y pedir un cambio concreto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "averigua qué pruebas le harían cambiar de opinión, y así compruebas si alguna lo haría. La respuesta te dice si conviene discutir las pruebas o dejar de discutir. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "compruebas si algo se ha movido en vez de darlo por hecho. Pedir un cambio, y no un acuerdo, le deja espacio para moverse solo en parte. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras el cambio exacto que quieres, y eso evita un medio acuerdo vago. Un cambio pequeño y concreto se concede más a menudo que una petición general de reconsiderar. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad sostiene una opinión que nunca ha examinado.",
+        "userGoal": "Averigua qué le haría cambiar de opinión.",
+        "personaRole": "una amistad con una opinión fija"
+      },
+      "work": {
+        "scenario": "Quien dirige tu equipo cree que el trabajo a distancia perjudica a los equipos.",
+        "userGoal": "Pregunta qué le convencería.",
+        "personaRole": "quien dirige tu equipo y se opone al trabajo a distancia"
+      },
+      "travel": {
+        "scenario": "Un viaje largo ha dado lugar a un desacuerdo de verdad.",
+        "userGoal": "Comprueba si algo se mueve.",
+        "personaRole": "alguien que viaja contigo y tiene una opinión firme"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo cambian las creencias.",
+        "userGoal": "Averigua qué pruebas le harían cambiar de opinión.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina sostiene una opinión firme.",
+        "userGoal": "Comprueba si algo se mueve y nombra un cambio.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la respuesta te indica si conviene discutir las pruebas o dejar de discutir.",
+        "Incorrecto: la pregunta no mide la intensidad de lo que siente, sino si alguna prueba le haría cambiar.",
+        "Incorrecto: la respuesta no dice nada sobre si le caes bien."
+      ],
+      "q3": [
+        "Correcto: un cambio pequeño y concreto se concede más a menudo que una petición general.",
+        "Incorrecto: la razón no es que sea más fácil de decir, sino que es más fácil de conceder.",
+        "Incorrecto: nombrar un cambio concreto no sirve para evitar las pruebas; el ejemplo incluso pide mirar los datos."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

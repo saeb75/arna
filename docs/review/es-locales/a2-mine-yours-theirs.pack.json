@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mío, tuyo y suyo",
+    "theme": "Objetos de un viaje compartido",
+    "summary": "Aprendiste a decir que algo es tuyo, de otra persona o de varias personas. También aprendiste a preguntar a quién pertenece algo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En expresiones como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", los pronombres posesivos van solos: sustituyen al sustantivo, así que no se añade nada después."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Fíjate en la diferencia entre"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ": «my» va antes de un sustantivo y «mine» va sola, nunca delante de un sustantivo. Por eso, estas dos opciones son correctas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para preguntar quién es la persona propietaria de algo. «Whose» suena igual que «who's», pero tiene otro significado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Después de un viaje en grupo, hay varios objetos dentro de una sola bolsa.",
+        "userGoal": "Aclara a quién pertenece cada objeto.",
+        "personaRole": "una amistad con quien compartiste las vacaciones"
+      },
+      "work": {
+        "scenario": "Después de una reunión larga, quedaron varias cosas en la sala.",
+        "userGoal": "Pregunta y responde a quién pertenece cada cosa.",
+        "personaRole": "una persona del equipo que está ordenando la sala"
+      },
+      "travel": {
+        "scenario": "Han entregado varios objetos perdidos en la recepción.",
+        "userGoal": "Pregunta por los objetos y reclama los tuyos.",
+        "personaRole": "la persona de recepción del hostal"
+      },
+      "academic": {
+        "scenario": "La clase está separando varias pertenencias que se mezclaron.",
+        "userGoal": "Di qué pertenece a cada persona.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que examina pregunta por unas pertenencias compartidas.",
+        "userGoal": "Usa correctamente los pronombres posesivos.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «hers» sustituye al sustantivo y puede ir solo.",
+        "Incorrecto: «her» no funciona aquí como pronombre posesivo independiente.",
+        "Incorrecto: «hers» ya sustituye al sustantivo, así que no debe llevar «one» después."
+      ],
+      "q3": [
+        "Correcto: «ours» es un pronombre posesivo y va solo.",
+        "Incorrecto: «our» debe ir delante de un sustantivo.",
+        "Incorrecto: delante de «seats» se usa «our», no «ours»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

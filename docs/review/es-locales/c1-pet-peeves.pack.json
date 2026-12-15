@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Pequeñas manías",
+    "theme": "Intercambiar pequeñas molestias cotidianas tomando un café",
+    "summary": "Practicaste cómo quejarte de pequeñas molestias sin aburrir a quien te escucha. También viste que el tema y el tono deciden si una queja suena divertida o a enfado real.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "deja la molestia concreta para el final y así gana efecto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Ser así de específico es lo que hace que una queja pequeña resulte entretenida y no aburrida:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "expresas un rechazo fuerte, así que el tono y el contexto deciden si suena a broma o a enfado de verdad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Con un tema trivial, la gracia está en la desproporción; con un tema serio, se entiende como enfado real."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "indica una irritación intensa; con un tema trivial y un tono juguetón se entiende como una exageración deliberada."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En cambio, dicha en tono neutro sobre algo serio, se entiende como una queja real."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas amigas disfrutan quejándose de cosas sin importancia.",
+        "userGoal": "Quéjate de forma entretenida.",
+        "personaRole": "una amistad que disfruta de una buena queja"
+      },
+      "work": {
+        "scenario": "En la pausa del café, la conversación gira hacia las molestias de la oficina.",
+        "userGoal": "Quéjate con sentido de la proporción.",
+        "personaRole": "alguien del trabajo en la pausa del café"
+      },
+      "travel": {
+        "scenario": "Una fila larga invita a quejarse en compañía.",
+        "userGoal": "Quéjate de forma entretenida.",
+        "personaRole": "una persona que viaja contigo en una fila larga"
+      },
+      "academic": {
+        "scenario": "En un seminario sobre el registro, cada participante debe contar una pequeña molestia.",
+        "userGoal": "Quéjate con sentido de la proporción.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te invitan a quejarte de cosas sin importancia.",
+        "userGoal": "Quéjate con sentido de la proporción.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el detalle concreto hace que la queja resulte entretenida y no aburrida.",
+        "Incorrecto: dar detalles concretos no acorta la queja; la hace entretenida.",
+        "Incorrecto: la gramática no lo exige; es lo que hace entretenida la queja."
+      ],
+      "q3": [
+        "Correcto: el tema y la forma de decirlo deciden si suena a exageración o a queja real.",
+        "Incorrecto: el tiempo verbal no decide cómo se entiende la expresión.",
+        "Incorrecto: la longitud de la frase no decide cómo se entiende la expresión."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

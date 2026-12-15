@@ -1,0 +1,111 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Siempre quejándose",
+    "theme": "Quejas cariñosas sobre alguien cercano",
+    "summary": "Aprendiste a usar «always» con la forma en «-ing» para hablar de hábitos que te molestan. Practicaste frases como «he's always complaining».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de una acción repetida que te molesta. Con el presente simple, «always» es neutral; con el presente continuo, suele sonar a queja, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "También puedes usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "o «constantly» con la forma en «-ing» para mostrar irritación. Estas expresiones funcionan igual que «always» en esta estructura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en casa conversando con tu mejor amistad mientras toman café.",
+        "userGoal": "Describe los hábitos irritantes de alguien cercano usando las expresiones de la lección.",
+        "personaRole": "tu mejor amistad"
+      },
+      "work": {
+        "scenario": "Estás tomando un descanso en la cocina de la oficina con otra persona del equipo.",
+        "userGoal": "Habla de los hábitos irritantes de alguien del trabajo usando las expresiones de la lección.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás esperando en el aeropuerto con otra persona viajera porque el vuelo se ha retrasado.",
+        "userGoal": "Describe los hábitos irritantes de tu acompañante de viaje usando las expresiones de la lección.",
+        "personaRole": "persona viajera"
+      },
+      "academic": {
+        "scenario": "Estás preparando un proyecto grupal con alguien de tu grupo de estudio en la biblioteca.",
+        "userGoal": "Quéjate de los hábitos irritantes de alguien del grupo usando las expresiones de la lección.",
+        "personaRole": "alguien de tu grupo de estudio"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y la persona examinadora te pregunta por la gente cercana a ti.",
+        "userGoal": "Describe los hábitos irritantes de alguien que conoces usando las expresiones de la lección.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el presente continuo con «always» presenta el hábito repetido como algo molesto.",
+        "Esta opción expresa un hábito de forma neutral, no como una queja con la estructura estudiada.",
+        "Esta opción habla de un hecho pasado, no de un hábito repetido que molesta."
+      ],
+      "q2": [
+        "Correcto: «forever» puede usarse con la forma en «-ing» para mostrar irritación.",
+        "«Forevers» no es la forma correcta en esta estructura.",
+        "«Ever» no sustituye a «forever» en la estructura estudiada."
+      ],
+      "q3": [
+        "Correcto: «constantly» con la forma en «-ing» muestra irritación ante una acción repetida.",
+        "Esta opción habla de una sola ocasión pasada, no de un hábito irritante.",
+        "Esta opción se refiere al futuro, no a una acción repetida que causa irritación."
+      ],
+      "q4": [
+        "Correcto: incluye «be», «always» y la forma en «-ing».",
+        "Falta el verbo «be» antes de «always».",
+        "Después de «always» debe aparecer la forma en «-ing», no la forma base."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

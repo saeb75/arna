@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cuando hierve el agua",
+    "theme": "Cómo funciona una máquina o rutina",
+    "summary": "Aprendiste a describir cosas que siempre son ciertas usando el presente en las dos partes. También viste cómo expresar una condición o un resultado regular.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En expresiones como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", usa el presente en las dos partes cuando algo siempre es cierto. No uses «will», porque el resultado no es una predicción."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presenta el resultado como algo regular o seguro; «if» lo presenta como una condición. En las verdades generales, muchas veces puedes usar cualquiera de las dos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Palabras como «always», «usually» y «never» encajan de forma natural en este patrón, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Normalmente van antes de la mayoría de los verbos principales, pero después del verbo «be»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una persona del vecindario no entiende cómo funciona la calefacción del edificio.",
+        "userGoal": "Explica paso a paso cómo funciona.",
+        "personaRole": "una persona del vecindario con la calefacción averiada"
+      },
+      "work": {
+        "scenario": "Una persona que acaba de incorporarse al trabajo necesita usar una máquina de forma segura.",
+        "userGoal": "Explica los pasos que siempre ocurren.",
+        "personaRole": "una persona recién incorporada al trabajo"
+      },
+      "travel": {
+        "scenario": "Te alojas en un lugar y necesitas saber cómo funcionan las cosas.",
+        "userGoal": "Pregunta y explica cómo funcionan los electrodomésticos.",
+        "personaRole": "la persona anfitriona que explica el funcionamiento del apartamento"
+      },
+      "academic": {
+        "scenario": "La clase está explicando procesos cotidianos.",
+        "userGoal": "Explica un proceso que siempre es cierto.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora pregunta cómo funciona algo.",
+        "userGoal": "Explica usando el presente en las dos partes.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: usa el presente en las dos partes para expresar un resultado que siempre es cierto.",
+        "Incorrecto: aquí no se usa «will», porque el resultado no es una predicción.",
+        "Incorrecto: este patrón necesita el presente en las dos partes, no «will got»."
+      ],
+      "q3": [
+        "Correcto: el presente expresa una verdad general.",
+        "Incorrecto: esta oración habla de una predicción para mañana, no de algo que siempre es cierto.",
+        "Incorrecto: esta oración habla de un hecho pasado, no de una verdad general."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

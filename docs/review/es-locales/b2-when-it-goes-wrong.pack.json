@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cuando el trabajo sale mal",
+    "theme": "Dar seguimiento a un trabajo que no se terminó bien",
+    "summary": "Aprendiste a quejarte de un trabajo mal hecho recordando lo que se prometió. También practicaste cómo pedir un resultado concreto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "expones el problema actual sin rodeos, como en «it still isn't working». La palabra «still» es la que muestra que el problema sigue ahí después de un intento de arreglarlo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "recuerdas lo que se prometió, sin acusar a nadie. Es más eficaz que describir cuánto te molesta la situación."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Di qué resultado quieres: que lo rehagan, que te devuelvan el dinero o que lo cambien. Un ejemplo es"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Una petición concreta es más difícil de rechazar que una queja general."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otra petición concreta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "El trabajo se terminó, pero el problema continúa.",
+        "userGoal": "Quéjate y pide un resultado concreto.",
+        "personaRole": "la persona contratada que hizo el trabajo"
+      },
+      "work": {
+        "scenario": "El trabajo de una empresa proveedora ha fallado dos veces.",
+        "userGoal": "Expón el problema y lo que pides.",
+        "personaRole": "la persona responsable de la empresa proveedora"
+      },
+      "travel": {
+        "scenario": "Una reparación en tu habitación no funcionó.",
+        "userGoal": "Quéjate con cortesía y pide una solución.",
+        "personaRole": "la persona que dirige el hotel"
+      },
+      "academic": {
+        "scenario": "La clase practica quejas sobre servicios.",
+        "userGoal": "Quéjate con una petición concreta.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen, quien te examina hace el papel de una empresa de servicios.",
+        "userGoal": "Quéjate con claridad y pide un resultado.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: pide algo concreto: que alguien vuelva y termine el trabajo.",
+        "Incorrecto: es una queja general; no pide ningún resultado concreto.",
+        "Incorrecto: describe cómo te sientes, pero no pide nada concreto."
+      ],
+      "q3": [
+        "Correcto: «you said you'd» recuerda lo que se acordó.",
+        "Incorrecto: solo describe la situación actual, no lo que se acordó.",
+        "Incorrecto: habla de lo que va a pasar, no de lo que se acordó."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

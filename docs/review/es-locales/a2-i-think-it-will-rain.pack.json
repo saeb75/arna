@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Creo que lloverá",
+    "theme": "Predicciones sobre mañana y el próximo año",
+    "summary": "Aprendiste a hacer predicciones sobre el futuro con «will» y «won't». También aprendiste a expresar menor seguridad con «I think» y «probably».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir lo que piensas o imaginas sobre el futuro. «Will» no cambia según la persona."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para presentar una predicción con menos seguridad, puedes usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". «Probably» va entre «will» y el verbo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", «won't» es la forma corta de «will not» y se usa mucho al hablar. Después va el verbo en su forma base, sin cambios."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "El tiempo está cambiando y están decidiendo si salir o no.",
+        "userGoal": "Di qué crees que hará el tiempo.",
+        "personaRole": "una persona vecina que mira el cielo"
+      },
+      "work": {
+        "scenario": "El equipo está imaginando cómo irá el próximo año.",
+        "userGoal": "Predice qué ocurrirá y qué no ocurrirá.",
+        "personaRole": "una persona del equipo que revisa el plan del próximo año"
+      },
+      "travel": {
+        "scenario": "El grupo está a punto de partir y no se sabe con certeza qué tiempo hará.",
+        "userGoal": "Predice las condiciones y lo que necesitará el grupo.",
+        "personaRole": "una persona que guía y prepara al grupo"
+      },
+      "academic": {
+        "scenario": "La clase está hablando sobre cómo cambiará la vida dentro de diez años.",
+        "userGoal": "Haz predicciones sobre el futuro.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan cómo cambiarán las cosas en los próximos años.",
+        "userGoal": "Haz predicciones claras y di qué grado de seguridad tienes.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «will» se usa el verbo en su forma base.",
+        "Incorrecto: después de «will» no se añade «to» antes del verbo.",
+        "Incorrecto: después de «will» necesitas el verbo «be» para expresar cómo estará el tiempo."
+      ],
+      "q3": [
+        "Correcto: «probably» está entre «will» y el verbo, y la oración hace una predicción.",
+        "Incorrecto: esta opción habla de algo que ocurrió ayer, no hace una predicción sobre el futuro.",
+        "Incorrecto: esta opción describe lo que está ocurriendo ahora, no hace una predicción sobre el futuro."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

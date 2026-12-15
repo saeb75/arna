@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Me preguntó dónde vivía",
+    "theme": "Después de una entrevista de trabajo",
+    "summary": "Aprendiste a contar las preguntas que te hicieron en una entrevista. También practicaste el orden correcto de las palabras al transmitirlas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ": para empezar una pregunta en estilo indirecto, usa expresiones como «she asked me», «he wanted to know» o «they asked whether». No mantengas el orden de una pregunta directa: coloca el sujeto antes del verbo, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", no uses «do», «does» ni «did». Para transmitir preguntas cuya respuesta es sí o no, utiliza «if» o «whether», como muestran"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una cafetería con una amistad después de tu entrevista de trabajo.",
+        "userGoal": "Describe las preguntas que te hicieron en la entrevista usando el estilo indirecto.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Conversas con alguien de tu equipo en la cocina de la oficina sobre tu entrevista reciente.",
+        "userGoal": "Explica qué preguntas te hicieron en la entrevista usando el estilo indirecto.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Hablas con la persona con quien compartes habitación en un hostal en el extranjero sobre tu experiencia en una entrevista de trabajo.",
+        "userGoal": "Cuenta qué tipos de preguntas te hicieron en la entrevista usando el estilo indirecto.",
+        "personaRole": "persona que comparte tu habitación"
+      },
+      "academic": {
+        "scenario": "Te reúnes con el servicio de orientación profesional de tu universidad para hablar de tu entrevista de trabajo reciente.",
+        "userGoal": "Describe las preguntas que te hicieron en la entrevista usando el estilo indirecto.",
+        "personaRole": "quien te da orientación profesional"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y te preguntan por tu última entrevista de trabajo.",
+        "userGoal": "Cuenta las preguntas que te hicieron durante la entrevista usando el estilo indirecto.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «whether» introduce la pregunta de sí o no y el sujeto aparece antes del verbo.",
+        "Incorrecto: en una pregunta transmitida no se usa «did» ni el orden de una pregunta directa.",
+        "Incorrecto: después de «whether» no se usa «do» y el sujeto debe ir antes del verbo."
+      ],
+      "q3": [
+        "Incorrecto: en una pregunta transmitida no se usa «do» ni el orden de una pregunta directa.",
+        "Correcto: el sujeto «I» aparece antes del verbo «live».",
+        "Incorrecto: en una pregunta transmitida no se usa «did» ni el orden de una pregunta directa."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

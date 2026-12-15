@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Me dijeron que esperara",
+    "theme": "Explicar instrucciones recibidas",
+    "summary": "Aprendiste a comunicar peticiones, órdenes y consejos. Practicaste tres estructuras seguidas de un verbo en forma base.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "más un verbo en forma base para comunicar una petición. «Asked» es el pasado de «ask»; después de esta estructura no se usa «that»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "más un verbo en forma base para comunicar una orden o instrucción. «Told» es el pasado de «tell»; después de esta estructura no se usa «that»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "más un verbo en forma base para comunicar un consejo. «Advised» es el pasado de «advise»; después de esta estructura no se usa «that»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con tu vecina Lucy sobre cómo cuidar sus plantas mientras está fuera.",
+        "userGoal": "Explícale a Lucy lo que su hermana te dijo, te pidió o te aconsejó hacer con las plantas.",
+        "personaRole": "tu vecina"
+      },
+      "work": {
+        "scenario": "Estás en la oficina y la persona que te supervisa quiere comprobar si entendiste las instrucciones de quien dirige el equipo.",
+        "userGoal": "Explícale al señor Carter lo que la persona a cargo del equipo te dijo, te pidió o te aconsejó hacer.",
+        "personaRole": "responsable de supervisarte"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel y la persona que atiende quiere saber qué instrucciones te dio la gerencia.",
+        "userGoal": "Explícale a Sophie lo que la gerencia te dijo, te pidió o te aconsejó hacer durante tu estancia.",
+        "personaRole": "recepcionista del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona que te orienta en la universidad para hablar de tu trabajo académico.",
+        "userGoal": "Explícale a la doctora Patel lo que tu profesor te dijo, te pidió o te aconsejó hacer para el trabajo.",
+        "personaRole": "responsable de tu orientación universitaria"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y la persona que te evalúa te pregunta por unas instrucciones que recibiste.",
+        "userGoal": "Explícale al señor Lewis lo que alguien te dijo, te pidió o te aconsejó hacer en una situación reciente.",
+        "personaRole": "responsable del examen"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta estructura comunica una orden directa.",
+        "Esta estructura expresaría una petición, no una orden.",
+        "Esta estructura expresaría un consejo, no una orden."
+      ],
+      "q3": [
+        "Esta estructura expresaría una orden, no una petición.",
+        "Esta estructura expresaría un consejo, no una petición.",
+        "Correcto: esta estructura comunica una petición."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

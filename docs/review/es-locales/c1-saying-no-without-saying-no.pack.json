@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Decir que no sin decir «no»",
+    "theme": "Rechazar algo dejando la puerta abierta",
+    "summary": "Practicaste cómo rechazar algo dándolo a entender, en lugar de negarte abiertamente. También viste que, cuando la respuesta debe entenderse bien, es más amable una negativa clara.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Según el tono,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "suele entenderse como una negativa cortés y no como un aplazamiento."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "El significado lo llevan el tono y el hecho de no dar una fecha para retomar el tema."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "reconoces una propuesta sin apoyarla."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Al nombrarla como una entre varias, das a entender que las demás siguen abiertas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «to you» prometes una respuesta más adelante; sin una fecha, puede indicar un «no»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "La negativa indirecta es cortés, pero corre el riesgo de entenderse como un «quizá». Cuando la respuesta debe entenderse bien, una negativa clara es más amable."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te propone algo que no quieres hacer.",
+        "userGoal": "Recházalo de forma indirecta.",
+        "personaRole": "una amistad que te propone algo que no te gusta"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo te ha presentado una idea que no vas a apoyar.",
+        "userGoal": "Recházala sin una negativa tajante.",
+        "personaRole": "alguien del trabajo que presenta una idea"
+      },
+      "travel": {
+        "scenario": "Quien te hospeda insiste en que te quedes más tiempo.",
+        "userGoal": "Recházalo de forma indirecta pero clara.",
+        "personaRole": "quien te hospeda y te ofrece quedarte más tiempo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la negativa cortés.",
+        "userGoal": "Rechaza algo dándolo a entender.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te hacen una propuesta.",
+        "userGoal": "Recházala dándolo a entender.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: según el tono, suele entenderse como una negativa cortés.",
+        "Incorrecto: esta respuesta acepta la propuesta abiertamente.",
+        "Incorrecto: preguntar cuándo empezar da la propuesta por aceptada."
+      ],
+      "q3": [
+        "Correcto: una negativa indirecta puede entenderse como un «quizá».",
+        "Incorrecto: no es un problema de gramática; el riesgo es que se entienda como un «quizá».",
+        "Incorrecto: al contrario, es una forma cortés; el riesgo es que se entienda como un «quizá»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

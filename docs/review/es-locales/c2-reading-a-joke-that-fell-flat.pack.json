@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cuando una broma cae mal",
+    "theme": "Un comentario ligero que claramente no gustó",
+    "summary": "Practicaste cómo recuperarte cuando el humor cae mal. También viste cuándo basta con retirar el comentario en pocas palabras y cuándo hace falta una disculpa sencilla.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "señala el momento como la causa, así que sirve para una broma que solo llegó antes de tiempo. Si el problema era el tema en sí, ese diagnóstico es equivocado y lo que debes es una disculpa sencilla. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "retiras el comentario en dos palabras y devuelves la palabra a los demás. La brevedad es la clave: una disculpa larga convierte la broma fallida en el tema de la conversación. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otra opción:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "separas lo que querías decir de lo que dijiste. Solo es honesto cuando falló la manera de decirlo; si el problema era la idea misma, es una forma de esquivar. También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te cuentan que un comentario cayó mal.",
+        "userGoal": "Recupérate con brevedad.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Un comentario tuyo salió mal en una reunión.",
+        "userGoal": "Retíralo con brevedad.",
+        "personaRole": "alguien del trabajo después de tu comentario fallido"
+      },
+      "travel": {
+        "scenario": "Una broma tuya ha dejado la mesa en silencio.",
+        "userGoal": "Recupérate sin insistir en el tema.",
+        "personaRole": "otra persona invitada a la cena"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo se repara una conversación.",
+        "userGoal": "Retira el comentario con brevedad y honestidad.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Tu broma cayó mal y la sala se quedó en silencio.",
+        "userGoal": "Recupérate con brevedad y sigue adelante.",
+        "personaRole": "una amistad en una sala que se quedó en silencio"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «too soon» señala el momento como la causa.",
+        "Incorrecto: no señala la manera de decirlo, sino el momento.",
+        "Incorrecto: no señala el tema en sí; si ese era el problema, hace falta una disculpa."
+      ],
+      "q3": [
+        "Correcto: si el problema era el tema y no el momento, hace falta una disculpa sencilla.",
+        "Incorrecto: el tamaño de la sala no decide si basta con retirar el comentario.",
+        "Incorrecto: la duración de la broma no es lo que cuenta, sino si el problema era el tema."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

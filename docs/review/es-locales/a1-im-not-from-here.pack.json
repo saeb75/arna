@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No soy de aquí",
+    "theme": "Corregir una suposición equivocada",
+    "summary": "Aprendiste a formar oraciones negativas con el verbo «be». También aprendiste a corregir un error de manera amable y clara.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Coloca «not» después de «am», «is» o «are». Al hablar, usa estas formas cortas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". La forma corta de «I am not» es «I'm not»; «I amn't» no existe. Mira estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": ","
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si alguien se equivoca, di primero la información negativa y después la información verdadera. Así tu respuesta suena amable y clara, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una persona del vecindario cree que eres otra persona del edificio.",
+        "userGoal": "Di con amabilidad qué información no es correcta y da la información verdadera.",
+        "personaRole": "una persona del vecindario con información equivocada"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo cree que trabajas en otro departamento.",
+        "userGoal": "Corrige la información con amabilidad y di cuál es realmente tu trabajo.",
+        "personaRole": "una persona del trabajo con información equivocada"
+      },
+      "travel": {
+        "scenario": "En la recepción tienen datos incorrectos sobre tu estancia.",
+        "userGoal": "Di qué información no es correcta y da los datos correctos.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "La persona que te da tutoría te ha confundido con otra persona del curso.",
+        "userGoal": "Explica qué información no es verdadera y corrígela.",
+        "personaRole": "la persona responsable de tu tutoría"
+      },
+      "exam": {
+        "scenario": "La persona que te examina hace algunas suposiciones equivocadas sobre ti a propósito.",
+        "userGoal": "Corrige cada suposición equivocada con una oración negativa.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcta: la negación aparece después de la forma del verbo «be».",
+        "Incorrecta: necesitas una forma del verbo «be» antes de la negación.",
+        "Incorrecta: aquí debes usar la forma negativa de «be», no «doesn't»."
+      ],
+      "q3": [
+        "Correcta: primero niega la información equivocada y después da la información verdadera.",
+        "Incorrecta: faltan las formas necesarias del verbo «be».",
+        "Incorrecta: no usa la forma negativa aprendida y la información verdadera tampoco sigue el modelo correcto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

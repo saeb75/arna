@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hablar por hablar",
+    "theme": "Dos personas que conversan por puro gusto",
+    "summary": "Practicaste una conversación sin estructura y sin ningún objetivo. También aprendiste a mantenerla abierta con comodidad.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La respuesta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "es completa y cómoda cuando una respuesta fabricada sería peor."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Solo sigue siendo cómoda si la dices con tranquilidad; dicha con tensión suena a negativa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "compartes una pequeña observación e invitas solo a una respuesta ligera."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "No necesita una respuesta real, y por eso encaja en una conversación que no va a ningún lugar en particular."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "devuelves el turno sin que haga falta que el último tema haya terminado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es un reinicio suave más que un cierre, así que mantiene abierta la conversación."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades de toda la vida están juntas sin nada especial que decirse.",
+        "userGoal": "Siéntete a gusto sin un objetivo.",
+        "personaRole": "una amistad de toda la vida sin ningún tema pendiente"
+      },
+      "work": {
+        "scenario": "Tú y alguien del trabajo esperan con diez minutos por llenar.",
+        "userGoal": "Conversa sin ningún objetivo.",
+        "personaRole": "alguien del trabajo que espera una reunión"
+      },
+      "travel": {
+        "scenario": "Tú y otra persona llevan mucho tiempo esperando sin nada que hacer.",
+        "userGoal": "Siéntete a gusto con la situación.",
+        "personaRole": "una persona que viaja contigo y tiene horas de espera"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la conversación sin propósito.",
+        "userGoal": "Siéntete a gusto sin un objetivo.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina empieza sin ningún tema en particular.",
+        "userGoal": "Conversa sin ningún objetivo.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: suena a negativa cuando se dice con tensión y no con tranquilidad.",
+        "Incorrecto: que la pregunta sea personal no la convierte en negativa; lo decisivo es el tono.",
+        "Incorrecto: decirla al principio no la convierte en negativa; lo decisivo es el tono."
+      ],
+      "q3": [
+        "Correcto: una respuesta fabricada sería peor que no tener respuesta.",
+        "Incorrecto: una pausa larga no es lo que la lección señala como peor.",
+        "Incorrecto: cambiar de tema no es lo que la lección señala como peor."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

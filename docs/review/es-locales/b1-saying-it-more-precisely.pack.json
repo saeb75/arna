@@ -1,0 +1,147 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Decirlo con más precisión",
+    "theme": "Describir un problema para que lo solucionen",
+    "summary": "Aprendiste expresiones para elegir palabras más exactas al describir un problema. Ahora puedes corregir, precisar o aclarar mejor lo que quieres decir.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para proponer una palabra o descripción más cercana a lo que quieres decir. Te ayuda a corregir o ajustar la primera palabra que elegiste:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarla para precisar una característica:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para dar un detalle o una descripción más exactos. Así muestras que quieres expresarte con claridad y precisión:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate también en este ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para explicar tu idea de una manera más clara. Te permite reformular o aclarar lo que acabas de decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También sirve cuando quieres explicar mejor un punto anterior:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en casa de Sophie, que vive al lado, y le explicas un problema con el fregadero de tu cocina.",
+        "userGoal": "Explica el problema del fregadero usando palabras más precisas.",
+        "personaRole": "persona vecina"
+      },
+      "work": {
+        "scenario": "Estás en tu escritorio de la oficina y le describes un problema informático a David, del servicio de soporte técnico.",
+        "userGoal": "Describe tu problema informático con más precisión para que David pueda ayudarte.",
+        "personaRole": "personal de soporte informático"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel y le cuentas a Maria que hay algo que no funciona bien en tu habitación.",
+        "userGoal": "Describe con mayor exactitud el problema de tu habitación.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Estás en una clase de ciencias e intentas describirle al profesor Clark un problema con tu experimento.",
+        "userGoal": "Describe el problema del experimento con más precisión.",
+        "personaRole": "docente de ciencias"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y la señora Turner te pide que describas un problema que tuviste con algo que necesitaba reparación.",
+        "userGoal": "Describe el problema y haz que tu explicación sea más precisa.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «to be precise» introduce un detalle más exacto.",
+        "«By the way» cambia o añade un tema, pero no precisa la descripción.",
+        "«In my opinion» expresa una opinión, no introduce un detalle exacto."
+      ],
+      "q2": [
+        "Correcto: «What I mean is» reformula la idea y aclara exactamente cuál era el problema.",
+        "«By the way» introduce información adicional, pero no sirve para aclarar la idea anterior.",
+        "Esta opción expresa una opinión general distinta en vez de aclarar el tamaño de la porción."
+      ],
+      "q3": [
+        "Correcto: esta opción aclara qué significa exactamente que el aparato sea lento.",
+        "Esta frase expresa un deseo, pero no explica el problema con mayor claridad.",
+        "Esta frase propone una posible causa, pero no reformula ni aclara el problema."
+      ],
+      "q4": [
+        "Correcto: «To be precise» introduce el detalle exacto del problema con el agua.",
+        "«By the way» presenta la información como un comentario adicional, no como una precisión.",
+        "Esta opción expresa un deseo, pero no describe el problema con exactitud."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

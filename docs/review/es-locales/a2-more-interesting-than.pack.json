@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Más interesante que",
+    "theme": "Comparar dos ciudades visitadas",
+    "summary": "Aprendiste cuándo usar «more» en lugar de «-er». También aprendiste las formas «better», «worse» y «less».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Muchas palabras descriptivas largas usan"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "en vez de añadir «-er»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Algunas palabras de dos sílabas sí llevan «-er», especialmente si terminan en «-y»: «happy» pasa a «happier». Nunca combines las dos formas: usa «more expensive», no «more expensiver»."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "expresa lo contrario de «more» y funciona de la misma manera. «Less crowded» indica que hay menos gente que en el otro lugar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las palabras «good» y «bad» son irregulares y se convierten en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Estas dos formas nunca llevan «-er» ni se usan con «more»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas amigas comparan lugares que han visitado.",
+        "userGoal": "Compara dos ciudades que conoces.",
+        "personaRole": "una amistad que ha viajado mucho"
+      },
+      "work": {
+        "scenario": "El evento del equipo puede celebrarse en una de dos ciudades.",
+        "userGoal": "Compara las dos ciudades para el evento.",
+        "personaRole": "una persona del trabajo que organiza un viaje de empresa"
+      },
+      "travel": {
+        "scenario": "Dos personas viajeras comparan los pueblos por los que han pasado.",
+        "userGoal": "Compara los lugares que has visto.",
+        "personaRole": "otra persona viajera del hostal"
+      },
+      "academic": {
+        "scenario": "La clase está comparando ciudades y regiones.",
+        "userGoal": "Compara dos lugares usando palabras descriptivas largas.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En el examen te piden comparar dos lugares que conoces.",
+        "userGoal": "Compáralos usando palabras descriptivas largas.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con «boring» se usa «more» para hacer la comparación.",
+        "Incorrecto: «boring» no forma esta comparación añadiendo «-er».",
+        "Incorrecto: no se deben combinar «more» y «-er»."
+      ],
+      "q3": [
+        "Correcto: «less tiring» indica que la segunda ruta cansa menos.",
+        "Incorrecto: después de «less» no se añade «-er».",
+        "Incorrecto: «more» y «less» no se usan juntos en esta comparación."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

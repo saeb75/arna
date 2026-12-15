@@ -1,0 +1,109 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "He estado trabajando en ello",
+    "theme": "Lo que ha ocupado tu tiempo últimamente",
+    "summary": "Aprendiste a formar y usar el presente perfecto continuo para actividades que todavía están sucediendo. Practicaste cómo hablar de acciones recientes que siguen en curso.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de acciones que comenzaron en el pasado y continúan ahora. Usa «have» con «I», «you», «we» y «they», y «has» con «he», «she» e «it»; normalmente la acción sigue en curso o acaba de terminar y su resultado aún se ve. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "puedes preguntar cuánto tiempo lleva ocurriendo una acción que aún continúa y responder: la pregunta empieza con «how long»; en la respuesta, «for» va con una duración y «since» con el momento de inicio, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Sophie, de tu vecindario, mientras sacas la basura en tu edificio.",
+        "userGoal": "Explica qué has estado haciendo últimamente y qué has estado aprendiendo.",
+        "personaRole": "persona del vecindario"
+      },
+      "work": {
+        "scenario": "Tú y tu colega James conversan brevemente durante una pausa para tomar café en la oficina.",
+        "userGoal": "Describe el trabajo que tienes en curso y lo que tu equipo ha estado intentando terminar.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción del hotel hablando con Linda mientras tramita tu registro.",
+        "userGoal": "Cuenta qué has estado haciendo durante el viaje y qué lugares has estado intentando ver.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes en la biblioteca con Patel, que asesora a tu grupo de estudio, para darle una breve actualización sobre tu proyecto grupal.",
+        "userGoal": "Explica tus actividades académicas recientes y en qué ha estado trabajando el grupo.",
+        "personaRole": "quien asesora al grupo de estudio"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con el señor Carter, que te pregunta por tus actividades recientes.",
+        "userGoal": "Describe qué ha ocupado tu tiempo últimamente y qué has estado intentando hacer.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el presente perfecto continuo presenta una acción iniciada en el pasado que aún continúa, y «since January» indica el punto de inicio.",
+        "Incorrecto: con «since January» necesitas aquí el presente perfecto continuo para expresar que la acción comenzó entonces y sigue ahora.",
+        "Incorrecto: el futuro no expresa una acción que comenzó en enero y continúa en el presente."
+      ],
+      "q3": [
+        "Correcto: «has been» y la forma terminada en «-ing» forman correctamente el presente perfecto continuo con «she».",
+        "Incorrecto: falta «has», que es el auxiliar necesario con «she».",
+        "Incorrecto: con «she» la estructura correcta lleva «has been», no «is been»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

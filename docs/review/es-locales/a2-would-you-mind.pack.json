@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Te importaría?",
+    "theme": "Pedir un pequeño favor a una persona desconocida",
+    "summary": "Has aprendido a pedir algo con educación usando «would you mind». También has aprendido a aceptar o rechazar estas peticiones correctamente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para pedir un favor con mucha educación a una persona desconocida, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Después, el verbo lleva la terminación «-ing», no «to»; fíjate en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La pregunta quiere saber si algo te molesta, así que responder que no significa que aceptas. Puedes usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "o «of course not» para aceptar de buen grado, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para rechazar la petición, empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "y da una razón breve. Responder solo que no suena brusco en esta situación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "El tren está lleno y hay bolsas sobre los asientos.",
+        "userGoal": "Pide con educación lo que necesitas.",
+        "personaRole": "una persona desconocida en un tren concurrido"
+      },
+      "work": {
+        "scenario": "La oficina compartida está ruidosa y necesitas concentrarte.",
+        "userGoal": "Haz una petición con educación.",
+        "personaRole": "una persona que trabaja contigo en la oficina compartida"
+      },
+      "travel": {
+        "scenario": "Todas las mesas están ocupadas y necesitas un asiento.",
+        "userGoal": "Pide con educación compartir una mesa.",
+        "personaRole": "una persona desconocida en una cafetería concurrida"
+      },
+      "academic": {
+        "scenario": "En clase están practicando peticiones dirigidas a personas desconocidas.",
+        "userGoal": "Haz y responde peticiones con educación.",
+        "personaRole": "la persona que imparte tu clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina plantea una pequeña situación social.",
+        "userGoal": "Haz la petición y responde correctamente.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «would you mind» se usa un verbo terminado en «-ing».",
+        "Incorrecto: después de «would you mind» no se usa «to».",
+        "Incorrecto: el verbo necesita la terminación «-ing»."
+      ],
+      "q3": [
+        "Correcto: empiezas con una disculpa y das una razón breve.",
+        "Incorrecto: responder solo «no» suena brusco en esta situación.",
+        "Incorrecto: esta respuesta es demasiado brusca y no empieza con una disculpa."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

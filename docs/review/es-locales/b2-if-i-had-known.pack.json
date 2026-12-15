@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Si lo hubiera sabido",
+    "theme": "explicar por qué no actuaste en su momento",
+    "summary": "Aprendiste a construir la parte con «if» del tercer condicional usando el pasado perfecto. También viste la inversión formal y una forma de expresar arrepentimiento.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", la parte con la condición usa el pasado perfecto: «had» más el participio pasado. Describe una situación que no fue cierta, así que la realidad pasada fue la contraria."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "También puedes omitir la conjunción condicional y colocar el auxiliar antes del sujeto, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Esta inversión es formal y aparece más en la escritura que en el habla cotidiana."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "con el pasado perfecto expresa arrepentimiento por sí sola, sin necesidad de añadir una consecuencia. Aquí la contracción representa «I had», no «I would»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te perdiste un evento, igual que tu amistad, porque nadie transmitió el mensaje.",
+        "userGoal": "Explica qué habrías hecho de otra manera.",
+        "personaRole": "una amistad que se enteró antes que tú"
+      },
+      "work": {
+        "scenario": "No se cumplió un plazo porque la información no llegó a la persona adecuada.",
+        "userGoal": "Explica qué habrías hecho si hubieras tenido mejor información.",
+        "personaRole": "la persona responsable de supervisarte tras incumplirse el plazo"
+      },
+      "travel": {
+        "scenario": "Tú tomaste una ruta lenta, mientras que la otra persona tomó una rápida.",
+        "userGoal": "Di qué habrías hecho si hubieras tenido mejor información.",
+        "personaRole": "una persona que viaja contigo y tomó otra ruta"
+      },
+      "academic": {
+        "scenario": "La clase está hablando de decisiones tomadas sin disponer de toda la información.",
+        "userGoal": "Describe una situación pasada que cambiarías.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina pregunta por un malentendido del pasado.",
+        "userGoal": "Usa correctamente el pasado perfecto después de «if».",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «if» se usa el pasado perfecto para plantear esa situación pasada que no ocurrió.",
+        "Incorrecto: la parte con «if» debe llevar el pasado perfecto, no «would have».",
+        "Incorrecto: aquí se necesita el pasado perfecto, no el presente perfecto."
+      ],
+      "q3": [
+        "Correcto: se omite «if» y «had» aparece antes del sujeto en la inversión formal.",
+        "La oración es gramatical, pero no utiliza la inversión formal que se evalúa aquí.",
+        "Incorrecto: no plantea una situación pasada contraria a la realidad mediante la estructura condicional."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Look Up, Look After",
+    "theme": "Instrucciones cotidianas en casa",
+    "summary": "Aprendiste expresiones comunes de dos palabras y dónde colocar el objeto. Practicaste «look it up», «look after» y «pick them up».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Algunas expresiones tienen un verbo y una partícula corta, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Si el objeto es un pronombre, se coloca entre ambos; si es un sustantivo, puede ir en medio o después de la expresión. Mira estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Algunas expresiones de dos palabras, como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", no se separan: el objeto siempre va después de la partícula y nunca entre las dos palabras. Observa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En expresiones de este tipo, si el objeto es un pronombre, debe ir entre el verbo y la partícula, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Con un sustantivo, puedes usar los dos órdenes; el pronombre nunca va después de la expresión. Fíjate en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "En la sala de casa, Sophie está ordenando y necesita tu ayuda.",
+        "userGoal": "Ayuda a Sophie dando y siguiendo instrucciones con las expresiones de la lección.",
+        "personaRole": "hermana mayor"
+      },
+      "work": {
+        "scenario": "En una oficina, Daniel explica algunas tareas a una persona que acaba de incorporarse.",
+        "userGoal": "Da y sigue instrucciones sobre tareas de oficina con las expresiones de la lección.",
+        "personaRole": "responsable de la oficina"
+      },
+      "travel": {
+        "scenario": "En la recepción de un hotel, Linda explica las normas y los servicios del establecimiento.",
+        "userGoal": "Haz y responde preguntas con las expresiones de la lección para entender las instrucciones.",
+        "personaRole": "personal de recepción"
+      },
+      "academic": {
+        "scenario": "En un aula, el señor Harris da instrucciones para realizar en grupo un proyecto de ciencias.",
+        "userGoal": "Da y sigue instrucciones para la actividad grupal con las expresiones de la lección.",
+        "personaRole": "docente de ciencias"
+      },
+      "exam": {
+        "scenario": "En una sala de examen oral, la señora Brown te pregunta cómo sigues instrucciones en casa.",
+        "userGoal": "Demuestra que sabes dar y seguir instrucciones con las expresiones de la lección.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «look after» no se separa y el objeto va después de «after».",
+        "Incorrecto: no puedes colocar «the cat» entre «look» y «after».",
+        "Incorrecto: «up» no forma parte de «look after» y no debe añadirse aquí."
+      ],
+      "q3": [
+        "Correcto: el pronombre «them» va entre «pick» y «up».",
+        "Incorrecto: un pronombre como «them» no puede ir después de «pick up».",
+        "Incorrecto: «them» debe colocarse entre «pick» y «up», no después de «dinner»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

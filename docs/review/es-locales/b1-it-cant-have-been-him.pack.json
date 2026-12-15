@@ -1,0 +1,135 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No pudo haber sido él",
+    "theme": "Descubrir qué pasó anoche",
+    "summary": "Aprendiste a expresar deducciones sobre hechos pasados. Ahora puedes indicar si algo parece seguro, posible o imposible.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hacer una deducción firme sobre un hecho pasado. La estructura lleva el verbo terminado en «-ed» o su tercera forma."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando las pruebas hacen que un hecho pasado parezca imposible. La estructura lleva el verbo terminado en «-ed» o su tercera forma."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar que es posible que algo ocurriera en el pasado, aunque no tienes seguridad. La estructura lleva el verbo terminado en «-ed» o su tercera forma."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una cafetería con Lucy, hablando de la fiesta de anoche.",
+        "userGoal": "Ayuda a Lucy a deducir qué le pasó a la persona que Lucy y tú conocen y que se fue temprano de la fiesta.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás en la cocina de la oficina con David, hablando de por qué alguien de su equipo no asistió a la reunión de ayer.",
+        "userGoal": "Colabora con David para deducir por qué esa persona faltó a la reunión.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel con Monica, hablando de alguien que no regresó anoche.",
+        "userGoal": "Comenta con Monica las posibles razones de la ausencia de esa persona.",
+        "personaRole": "personal de recepción"
+      },
+      "academic": {
+        "scenario": "Estás en la biblioteca con Josh, hablando de una persona de su clase que no entregó la tarea.",
+        "userGoal": "Deduce con Josh por qué esa persona no entregó la tarea.",
+        "personaRole": "alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con Carter, quien te pide comentar qué pudo haber ocurrido anoche.",
+        "userGoal": "Usa expresiones de deducción sobre el pasado para responder sus preguntas acerca de una persona de la clase que está desaparecida.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «must have been» expresa una deducción firme basada en las pruebas.",
+        "No es correcto: «can't have been» indicaría que estar fuera era imposible.",
+        "No es correcto: esta opción habla de una posibilidad distinta y no presenta la deducción firme necesaria."
+      ],
+      "q2": [
+        "Correcto: «can't have» se usa cuando las pruebas hacen que el hecho pasado parezca imposible.",
+        "No es correcto: «must have» expresaría una deducción firme, no una imposibilidad.",
+        "No es correcto: después de «can't» se usa «have», no «has»."
+      ],
+      "q3": [
+        "No es correcto: «must have» presenta la asistencia de Tom como una deducción firme.",
+        "Correcto: «might have» indica que es posible que Tom fuera, pero no hay seguridad.",
+        "No es correcto: «can't have» indicaría que era imposible que Tom fuera."
+      ],
+      "q4": [
+        "Correcto: «must have» va seguido del participio pasado «been».",
+        "No es correcto: después de «must have» necesitas el participio «been», no «be».",
+        "No es correcto: la estructura requiere «have» antes del participio pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

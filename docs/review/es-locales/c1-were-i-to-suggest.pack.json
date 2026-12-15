@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Si me permitiera sugerir",
+    "theme": "Plantear una idea con cuidado en un contexto formal",
+    "summary": "Aprendiste a construir oraciones condicionales con inversión, sin usar «if». También viste que estas formas suenan más formales y distantes.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sustituye a la condicional con «if», como en «if I suggested», y suena claramente más formal. El esquema es: «were», el sujeto, «to» y el verbo en forma base. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con otro sujeto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «for», nombras lo único que impide un resultado. Sustituye a «if it were not for» sin cambiar el significado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Del mismo modo, esta forma sustituye a «if it were not so late»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si pones «should» al principio, una posibilidad futura suena más remota y más formal, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "dentro de esta oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí la versión con «should» sustituye a «if you need anything»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Hay que plantear una propuesta con cuidado en un contexto formal.",
+        "userGoal": "Preséntala como una hipótesis.",
+        "personaRole": "una figura de alto rango en una reunión formal"
+      },
+      "work": {
+        "scenario": "Hay que explorar una opción sin que ninguna de las partes se comprometa.",
+        "userGoal": "Plantéala de forma hipotética.",
+        "personaRole": "cliente que valora sus opciones"
+      },
+      "travel": {
+        "scenario": "Un trámite oficial exige un lenguaje hipotético cuidadoso.",
+        "userGoal": "Plantea la posibilidad de manera formal.",
+        "personaRole": "quien tramita tu caso en una oficina pública"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las estructuras condicionales formales.",
+        "userGoal": "Construye condicionales sin «if».",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una hipótesis en registro formal.",
+        "userGoal": "Usa la inversión con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: sigue el esquema «were», sujeto, «to» y verbo en forma base.",
+        "Incorrecto: falta «to» antes de «agree».",
+        "Incorrecto: después de «to» va la forma base «agree», no «agreeing»."
+      ],
+      "q3": [
+        "Correcto: la forma invertida suena más formal y más distante.",
+        "Incorrecto: la inversión sustituye a «if» sin cambiar el tiempo verbal.",
+        "Incorrecto: no aporta más certeza; al contrario, presenta la posibilidad como más remota."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

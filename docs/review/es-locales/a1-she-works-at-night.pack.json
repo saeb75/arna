@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Trabaja de noche",
+    "theme": "Profesiones y rutinas",
+    "summary": "Aprendiste a añadir -s al verbo cuando hablas de he, she o it. También viste las formas especiales con -es y has.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de he, she o it, añade -s al verbo, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Observa estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": ","
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Después de I, you, we o they, no añadas -s."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Añade -es a los verbos terminados en s, sh, ch, x u o. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". El verbo have es diferente: después de he, she o it se convierte en has, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Alguien del vecindario siente curiosidad por las personas que viven contigo.",
+        "userGoal": "Di a qué se dedican las personas de tu familia.",
+        "personaRole": "alguien del vecindario que pregunta por tu familia"
+      },
+      "work": {
+        "scenario": "Una persona de otro departamento quiere saber qué hacen los miembros de tu equipo.",
+        "userGoal": "Explica qué hace cada persona.",
+        "personaRole": "una persona de otro departamento"
+      },
+      "travel": {
+        "scenario": "Una persona que guía la visita te cuenta cómo es la vida diaria en la región.",
+        "userGoal": "Pregunta por las rutinas locales y describe las de tu país.",
+        "personaRole": "quien guía y habla de la vida local"
+      },
+      "academic": {
+        "scenario": "La clase describe los trabajos de personas que conoce.",
+        "userGoal": "Describe a qué se dedican dos personas que conoces.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "Quien te examina pregunta por una persona de tu vida.",
+        "userGoal": "Describe qué hace esa persona usando -s correctamente.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con she, teach termina en -es porque acaba en ch.",
+        "Incorrecto: después de she, el verbo necesita la terminación -es.",
+        "Incorrecto: los verbos terminados en ch añaden -es, no solo -s."
+      ],
+      "q3": [
+        "Correcto: después de it, start lleva -s.",
+        "Incorrecto: después de it, el verbo necesita -s.",
+        "Incorrecto: aquí se usa starts directamente; no se añade is."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

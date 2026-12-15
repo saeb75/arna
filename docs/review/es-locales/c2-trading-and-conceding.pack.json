@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ceder a cambio de algo",
+    "theme": "La fase intermedia de una negociación en la que ambas partes se mueven",
+    "summary": "Aprendiste a dar algo para obtener algo a cambio. Practicaste cómo condicionar una concesión, poner un elemento concreto en juego y nombrar el intercambio abiertamente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las frases que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "hacen que la concesión sea condicional en el mismo instante en que la ofreces:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Una concesión que ofreces primero y condicionas después ya se la ha quedado la otra parte."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «price», pones el precio en juego; añade «not on scope» si quieres que lo demás quede fijo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "«Could» mantiene el movimiento como hipótesis hasta que recibas algo a cambio. Y nombra el elemento: sin él, la frase significa «pasemos al siguiente tema»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "declara el intercambio abiertamente, y así un incumplimiento posterior queda a la vista:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Nombrar el intercambio también evita que la concesión se recuerde como un regalo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden una concesión.",
+        "userGoal": "Intercambia en lugar de regalar.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una empresa cliente quiere una fecha posterior sin dar nada a cambio.",
+        "userGoal": "Condiciona la concesión.",
+        "personaRole": "una empresa cliente que renegocia las condiciones"
+      },
+      "travel": {
+        "scenario": "En un mercado se está regateando un precio.",
+        "userGoal": "Plantea el intercambio de forma explícita.",
+        "personaRole": "una persona que vende en el mercado"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el intercambio de concesiones.",
+        "userGoal": "Condiciona cada concesión.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una persona interesada en comprar te presiona para que bajes el precio.",
+        "userGoal": "Intercambia en lugar de regalar.",
+        "personaRole": "una persona particular que quiere comprar"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: al declarar el intercambio, un incumplimiento posterior queda a la vista.",
+        "Incorrecto: no se nombra por cortesía, sino para que un incumplimiento sea visible.",
+        "Incorrecto: nombrar el intercambio no busca acortar la negociación."
+      ],
+      "q3": [
+        "Correcto: al nombrar el elemento en juego, se entiende que los que no nombras no están en juego.",
+        "Incorrecto: nombrar un elemento limita lo negociable; no lo abre todo.",
+        "Incorrecto: nombrar el elemento no dice que no tengas límite; señala dónde puedes moverte."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

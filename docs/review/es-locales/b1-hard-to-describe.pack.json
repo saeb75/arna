@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Difícil de describir",
+    "theme": "Pedir algo en una ferretería",
+    "summary": "Aprendiste expresiones fijas para describir algo cuando no sabes la palabra exacta. También aprendiste a pedir el término correcto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de una palabra general, como «herramienta», «comida» o «máquina», cuando no sabes el nombre exacto. Así introduces la categoría o el tipo general:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para comparar el objeto desconocido con algo familiar. Un ejemplo parecido ayuda a entender lo que describes:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para preguntar cuál es la palabra correcta cuando no la sabes. Suele aparecer antes de describir el objeto o la situación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una ferretería local buscando algo, pero no sabes la palabra exacta.",
+        "userGoal": "Describe el artículo que necesitas usando las expresiones de la lección para que Sophie pueda ayudarte.",
+        "personaRole": "personal de la tienda"
+      },
+      "work": {
+        "scenario": "Estás en el trabajo intentando explicarle a Daniel qué material de oficina necesitas, pero no recuerdas la palabra exacta.",
+        "userGoal": "Describe el artículo que necesitas para la oficina usando las expresiones de la lección.",
+        "personaRole": "responsable de la oficina"
+      },
+      "travel": {
+        "scenario": "Te alojas en un hotel en el extranjero y necesitas pedirle algo a Maria en recepción, pero no sabes cómo se dice en inglés.",
+        "userGoal": "Describe a Maria lo que necesitas usando las expresiones de la lección.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Estás trabajando en un proyecto en grupo y necesitas describir una herramienta o un material, pero no sabes la palabra exacta.",
+        "userGoal": "Explícale a James lo que necesitas usando las expresiones de la lección.",
+        "personaRole": "alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y Carter te pide que describas un objeto cuyo nombre no recuerdas.",
+        "userGoal": "Usa las expresiones de la lección para describirle el objeto a Carter.",
+        "personaRole": "responsable del examen oral"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta expresión sirve para preguntar cuál es la palabra adecuada.",
+        "Incorrecto: esta opción pregunta por el precio, no por el nombre de algo.",
+        "Incorrecto: esta opción pregunta por la ubicación, no por la palabra correcta."
+      ],
+      "q3": [
+        "Correcto: esta expresión compara algo desconocido con algo familiar.",
+        "Incorrecto: esta expresión indica simultaneidad y no establece una comparación.",
+        "Incorrecto: esta expresión añade otro elemento y no presenta un ejemplo parecido."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué ropa me pongo?",
+    "theme": "Elegir ropa según el tiempo",
+    "summary": "Aprendiste los nombres de algunas prendas. También aprendiste a preguntar y decir qué ropa ponerte.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de la ropa que llevas puesta ahora mismo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para hablar de lo que llevas normalmente, usa «I wear»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Aprende"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "como una frase completa para pedir consejo sobre qué ropa ponerte."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La respuesta suele empezar con «Wear» o «Take»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", la primera expresión significa empezar a llevar algo puesto, y la segunda, dejar de llevarlo puesto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Esta noche, una amistad y tú van al mismo evento.",
+        "userGoal": "Pide consejo y di qué ropa llevas puesta.",
+        "personaRole": "una amistad que va a la misma fiesta"
+      },
+      "work": {
+        "scenario": "Es tu primera semana de trabajo y no conoces bien el código de vestimenta de la oficina.",
+        "userGoal": "Pregunta qué ropa usar y describe lo que llevas normalmente.",
+        "personaRole": "una persona de la oficina que explica el código de vestimenta"
+      },
+      "travel": {
+        "scenario": "Mañana vas de excursión a la montaña.",
+        "userGoal": "Pregunta qué ropa ponerte y confirma qué prendas llevarás.",
+        "personaRole": "la persona que guía la excursión"
+      },
+      "academic": {
+        "scenario": "La clase describe la ropa que llevan las personas de unas imágenes.",
+        "userGoal": "Describe la ropa que aparece en las imágenes.",
+        "personaRole": "la persona docente"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por tu ropa y tus hábitos.",
+        "userGoal": "Describe lo que llevas puesto en distintos días.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I'm wearing» indica la ropa que llevas puesta ahora.",
+        "Incorrecto: esta opción habla de una costumbre diaria, no de lo que llevas puesto ahora.",
+        "Incorrecto: esta opción habla de ayer, no de lo que llevas puesto ahora."
+      ],
+      "q3": [
+        "Correcto: esta es la frase que se usa para pedir consejo sobre qué ropa ponerse.",
+        "Incorrecto: esta construcción no forma la pregunta aprendida para pedir consejo.",
+        "Incorrecto: esta frase no sirve para preguntar qué ropa debes ponerte."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

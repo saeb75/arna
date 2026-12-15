@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "En aumento",
+    "theme": "Explicar un gráfico sencillo durante una reunión",
+    "summary": "Aprendiste a describir cómo suben, bajan y se estabilizan las cifras. Viste cómo indicar la velocidad del cambio con un adverbio.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El «present perfect» conecta un cambio pasado con la situación de ahora. La forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "y «has increased» dicen lo mismo con distinto grado de formalidad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y la versión más formal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Un adverbio después del verbo indica la velocidad del cambio: «sharply», «steadily», «slightly». «Sharply» describe un cambio rápido o grande; «steadily», un cambio que continúa a un ritmo bastante constante. Fíjate en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «steadily»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "significa que no hubo cambio durante el periodo; «levelled off» significa que una subida o bajada anterior se detuvo. La diferencia importa: una describe estabilidad todo el tiempo y la otra, estabilidad después de un movimiento."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «levelled off»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Los gastos del día a día han cambiado de forma notable.",
+        "userGoal": "Describe las tendencias.",
+        "personaRole": "alguien del vecindario que comenta el costo de la vida"
+      },
+      "work": {
+        "scenario": "Hay que describir un gráfico en una reunión.",
+        "userGoal": "Describe las tendencias con precisión.",
+        "personaRole": "alguien del trabajo que presenta las cifras"
+      },
+      "travel": {
+        "scenario": "Una localidad ha cambiado de forma medible con los años.",
+        "userGoal": "Describe los cambios.",
+        "personaRole": "una persona del lugar que explica cómo ha cambiado"
+      },
+      "academic": {
+        "scenario": "La clase describe gráficos y cambios.",
+        "userGoal": "Describe una tendencia con un adverbio.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por cambios a lo largo del tiempo.",
+        "userGoal": "Describe las tendencias con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «have» concuerda con «numbers» y va con el participio «increased».",
+        "Incorrecto: después de «have» se necesita el participio «increased», no «increase».",
+        "Incorrecto: «numbers» es plural, así que lleva «have» y no «has»."
+      ],
+      "q3": [
+        "Correcto: «steadily» describe un cambio que continúa a un ritmo bastante constante.",
+        "Incorrecto: «sharply» describe un cambio rápido o grande, no constante.",
+        "Incorrecto: «suddenly» indica un cambio brusco, no un ritmo constante."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

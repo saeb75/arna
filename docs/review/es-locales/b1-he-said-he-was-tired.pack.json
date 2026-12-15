@@ -1,0 +1,113 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Él dijo que estaba cansado",
+    "theme": "Contar lo que dijo un colega",
+    "summary": "Aprendiste a comunicar afirmaciones con «said» y «told» y a desplazar el tiempo verbal hacia el pasado. Practicaste cómo contar lo que otras personas dijeron antes.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para contar lo que alguien dijo, usa «said» o «told» seguido de una oración, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Recuerda que «told» necesita una persona después y que en el estilo indirecto no se usan comillas. Mira estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ": con un verbo introductorio en pasado, el presente simple normalmente pasa al pasado simple, aunque puede mantenerse si la información todavía es cierta; «will» pasa a «would» y el pasado simple puede pasar al pasado perfecto si hace falta. Aquí, «they'd», «he'd» o «she'd» son la forma corta de «they would», «he would» o «she would». Observa el cambio de tiempo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Lucy, que vive en tu edificio, en la entrada del bloque de apartamentos.",
+        "userGoal": "Cuenta lo que otra persona del vecindario te dijo antes usando el estilo indirecto.",
+        "personaRole": "Persona del vecindario"
+      },
+      "work": {
+        "scenario": "Estás en la oficina y Mark te pregunta por una reunión a la que asististe antes.",
+        "userGoal": "Cuenta lo que una persona de tu equipo compartió en la reunión usando el estilo indirecto.",
+        "personaRole": "Responsable del equipo"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción del hotel y Olivia quiere saber de qué hablaste con la persona que guiaba la excursión.",
+        "userGoal": "Transmite la información que recibiste antes durante la visita usando el estilo indirecto.",
+        "personaRole": "Personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona que te orienta en el curso, Carter, para hablar de tu tarea.",
+        "userGoal": "Cuenta lo que tu docente te dijo antes usando el estilo indirecto.",
+        "personaRole": "Responsable de orientación académica"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con Smith, que te pregunta por una conversación anterior.",
+        "userGoal": "Demuestra que sabes usar el estilo indirecto para transmitir información.",
+        "personaRole": "Personal examinador"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "No es correcta porque, al comunicar lo dicho anteriormente, «will» cambia a «would».",
+        "Es correcta porque «will» cambia a «would» en el estilo indirecto.",
+        "No es correcta porque aquí no se ha hecho el cambio de «will» a «would»."
+      ],
+      "q3": [
+        "Correcto: «they'd» equivale aquí a «they would», y después de «would» va el verbo en forma base.",
+        "Incorrecto: después de «would» el verbo va en forma base, sin «-s».",
+        "No es la opción esperada: en esta lección «they'd» es la forma corta de «they would», y después de «would» va la forma base, no el pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

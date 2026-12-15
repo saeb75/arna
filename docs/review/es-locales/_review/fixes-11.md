@@ -1,0 +1,5 @@
+b2-the-thing-is · teachPoints.p2 · "Si la usas y luego no dices ese punto" → "Si usas esta expresión y luego no dices ese punto" · pronombre «la» sin antecedente (la frase empieza con la forma inglesa)
+b2-where-do-you-stand · teachPoints.p3 · "Si la usas demasiado pierde fuerza" → "Si usas esta expresión demasiado, pierde fuerza" · «la» se leía como «esa postura» (antecedente equivocado)
+b2-where-do-you-stand · scenes.exam.scenario · "En el examen te piden una opinión comprometida." → "En el examen te piden que te comprometas con una opinión." · «opinión comprometida» significa en español opinión delicada/comprometedora, no "committed view"
+b2-would-you-be-so-kind · scenes.work.personaRole · "una persona cliente a la que no debes ofender" → "cliente a quien no debes ofender" · «persona cliente» no es español natural; la nueva forma sigue siendo neutra en género
+c1-a-negotiation · teachPoints.p2 · "si descubren que era un farol, lo pagas" → "si no lo era y te descubren, lo pagas" · «farol» (bluff) es un uso peninsular, poco claro fuera de España

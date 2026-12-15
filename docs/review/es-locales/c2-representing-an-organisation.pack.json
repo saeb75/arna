@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Representar a una organización",
+    "theme": "Responder como la voz de una institución",
+    "summary": "Practicaste cómo hablar en nombre de otras personas y no en el tuyo. También viste cómo dar la posición de la organización, declinar lo que no te corresponde y ofrecer lo que sí se puede decir.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas la afirmación como de la organización, no tuya. Además compromete a la organización, así que tiene que ser una posición que de verdad se haya acordado. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "muchas veces declinas responder porque el asunto no es de tu competencia, no por falta de conocimiento. Es honesto cuando la pregunta le corresponde a otra persona, y evasivo cuando simplemente es incómoda. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "ofreces la parte que sí está disponible en lugar de negarte en seco. Una negativa sin nada más se lee como ocultamiento, aunque no haya esa intención:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden que hables en nombre de una entidad.",
+        "userGoal": "Da la posición y declina lo demás.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una persona de la prensa te hace preguntas para publicar.",
+        "userGoal": "Da la posición y declina lo demás.",
+        "personaRole": "periodista que pregunta para publicar"
+      },
+      "travel": {
+        "scenario": "Una organización asociada necesita conocer la posición de la tuya.",
+        "userGoal": "Habla con la voz de la organización.",
+        "personaRole": "una organización asociada que busca claridad"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo se habla en nombre de otras personas.",
+        "userGoal": "Indica de quién es la voz en cada afirmación.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad quiere tu opinión personal sobre algo que representas.",
+        "userGoal": "Separa la posición oficial de tu opinión.",
+        "personaRole": "una amistad que pregunta qué piensas de verdad"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la frase compromete a la organización, por eso la posición debe estar acordada.",
+        "Incorrecto: no es una exigencia legal; la razón es que la frase compromete a la organización.",
+        "Incorrecto: no se trata de sonar más formal, sino de que la frase compromete a la organización."
+      ],
+      "q3": [
+        "Correcto: es evasiva cuando la pregunta solo es incómoda y sí entra en tu competencia.",
+        "Incorrecto: decírsela a periodistas no la vuelve evasiva; depende de si el asunto te corresponde.",
+        "Incorrecto: el lugar que ocupa en la respuesta no la hace evasiva; depende de si el asunto te corresponde."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Objetos perdidos",
+    "theme": "Reportar una bolsa perdida",
+    "summary": "Practicaste cómo reportar un objeto perdido. Explicaste qué perdiste, dónde, cuándo y qué había dentro.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Lost» es el pasado de «lose». Para decir «perdí mi…», usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Primero di qué perdiste y después indica dónde y cuándo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir qué había en la bolsa, puedes usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "o «in it». Para enumerar el contenido, usa «there was» y «there were»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Perdiste tu bolsa y una amistad te ayuda a recordar dónde puede estar.",
+        "userGoal": "Describe qué perdiste, dónde y qué había dentro.",
+        "personaRole": "una amistad que te ayuda a recordar tus pasos"
+      },
+      "work": {
+        "scenario": "Perdiste algo en el edificio de oficinas.",
+        "userGoal": "Reporta la pérdida y describe el objeto.",
+        "personaRole": "la recepción de la oficina"
+      },
+      "travel": {
+        "scenario": "Estás en la oficina de objetos perdidos de una estación.",
+        "userGoal": "Describe el objeto, la hora y el contenido.",
+        "personaRole": "personal de objetos perdidos de la estación"
+      },
+      "academic": {
+        "scenario": "En clase, haces una representación en la que pierdes algo.",
+        "userGoal": "Reporta la pérdida con todos los detalles.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que examina representa al personal de una oficina de objetos perdidos.",
+        "userGoal": "Reporta qué perdiste y da detalles.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «lost» es el pasado de «lose».",
+        "Incorrecto: «losed» no es el pasado de «lose».",
+        "Incorrecto: «loosed» no es el pasado de «lose»; la forma correcta es «lost»."
+      ],
+      "q3": [
+        "Correcto: la frase indica claramente que lo perdiste esta mañana.",
+        "Incorrecto: «this morning» y «tomorrow» expresan momentos incompatibles aquí.",
+        "Incorrecto: para hablar de una pérdida pasada debes usar «lost» sin «am»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

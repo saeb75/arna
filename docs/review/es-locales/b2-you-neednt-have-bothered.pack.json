@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No hacía falta que te molestaras",
+    "theme": "Reaccionar ante un favor innecesario",
+    "summary": "Aprendiste que «needn't have» significa que la acción se hizo aunque no era necesaria. También viste que «didn't need to» normalmente indica que no se hizo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguida del participio pasado significa que la acción sí se hizo, pero no era necesaria. A menudo lleva un tono de agradecimiento o de crítica suave. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En cambio,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "dice que la acción no era necesaria y, normalmente, que tampoco se hizo. Las dos formas no son intercambiables, aunque ambas lleven una negación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "seguida de «to» es una manera más suave de decir que el esfuerzo fue en vano. Así evitas señalar a la persona que hizo ese esfuerzo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y otra persona se prepararon mucho para algo que resultó ser sencillo.",
+        "userGoal": "Di qué fue innecesario.",
+        "personaRole": "alguien del vecindario que se preparó demasiado"
+      },
+      "work": {
+        "scenario": "Alguien trabajó todo el fin de semana en algo que se canceló.",
+        "userGoal": "Di qué no era necesario.",
+        "personaRole": "alguien del trabajo que se quedó hasta tarde sin necesidad"
+      },
+      "travel": {
+        "scenario": "Te preparaste demasiado para un viaje.",
+        "userGoal": "Di qué preparativos fueron innecesarios.",
+        "personaRole": "quien guía el viaje y te explica qué no necesitabas"
+      },
+      "academic": {
+        "scenario": "La clase separa las acciones pasadas necesarias de las innecesarias.",
+        "userGoal": "Usa correctamente las dos formas.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por esfuerzos que resultaron en vano.",
+        "userGoal": "Distingue con claridad las dos formas.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «needn't have paid» indica que la persona sí pagó, aunque no era necesario.",
+        "Incorrecto: «didn't need to» normalmente indica que la acción no se hizo.",
+        "Incorrecto: está en presente, así que no habla de algo que ya se hizo."
+      ],
+      "q3": [
+        "Correcto: «there was no need to» lo dice con suavidad y sin señalar a la persona.",
+        "Incorrecto: señala directamente a la persona y suena a crítica.",
+        "Incorrecto: señala a la persona con «you» en vez de evitarlo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

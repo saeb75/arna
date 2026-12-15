@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Cuánta seguridad tienes?",
+    "theme": "Defender una predicción bajo presión",
+    "summary": "Practicaste cómo defender una predicción con distintos grados de confianza. También aprendiste a reconocer sus posibles límites.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "expresa confianza de forma sincera, pero sin afirmar que tienes certeza. En inglés británico, «quite confident» significa lo mismo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Puedes usarla también para mostrar confianza respecto a un aspecto concreto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "expresa duda de manera informal y, muchas veces, con un toque de humor. Transmite una duda más fuerte que decir simplemente que no tienes seguridad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede introducir aquello que consideras poco probable:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "es una afirmación informal que transmite mucha confianza en una predicción."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Al igual que la expresión anterior, es una figura retórica y no habla de una apuesta real."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere saber con sinceridad cuánta confianza tienes en tu predicción.",
+        "userGoal": "Expresa tu predicción y matiza tu grado de confianza.",
+        "personaRole": "una amistad que quiere una respuesta directa"
+      },
+      "work": {
+        "scenario": "Una decisión depende de tu predicción.",
+        "userGoal": "Expresa tu grado de confianza y sus límites.",
+        "personaRole": "una persona del equipo que depende de tu pronóstico"
+      },
+      "travel": {
+        "scenario": "Un retraso podría empeorar o mantenerse igual.",
+        "userGoal": "Expresa tu grado de confianza.",
+        "personaRole": "otra persona viajera que apuesta por que habrá más retraso"
+      },
+      "academic": {
+        "scenario": "La clase está defendiendo distintas predicciones.",
+        "userGoal": "Expresa tu grado de confianza y sus límites.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pide una predicción.",
+        "userGoal": "Expresa tu grado de confianza y admite sus límites.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta expresión presenta la predicción como una afirmación informal y muy segura.",
+        "Esta opción expresa confianza, pero reconoce que no hay certeza absoluta.",
+        "Esta opción expresa una duda fuerte, no una predicción segura."
+      ],
+      "q3": [
+        "Correcto: esta opción admite específicamente que el momento previsto podría ser incorrecto.",
+        "Esta opción afirma una certeza total y no reconoce ningún límite.",
+        "Esta opción elimina cualquier duda, por lo que no admite que la predicción pueda fallar."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

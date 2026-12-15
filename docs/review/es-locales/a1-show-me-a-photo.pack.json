@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Muéstrame una foto",
+    "theme": "Enseñar fotos a una amistad",
+    "summary": "Practicaste cómo describir una foto. Aprendiste a hablar de las personas, el lugar y lo que está pasando.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para empezar tu descripción, puedes usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "o «here». Después, di quiénes aparecen y dónde están."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir qué están haciendo las personas, usa una forma del verbo «be» más la forma terminada en -ing, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Esta estructura describe el momento captado en la foto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás enseñando a una amistad las fotos de un viaje.",
+        "userGoal": "Describe varias fotos: las personas, los lugares y las acciones.",
+        "personaRole": "Una amistad que mira tu teléfono"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo te pregunta por una foto que tienes en tu escritorio.",
+        "userGoal": "Describe la foto y las personas que aparecen en ella.",
+        "personaRole": "Una persona del trabajo durante la pausa para el café"
+      },
+      "travel": {
+        "scenario": "Una persona de tu familia anfitriona te pide ver fotos de tu familia y de tu casa.",
+        "userGoal": "Describe las fotos con detalle.",
+        "personaRole": "Una persona de tu familia anfitriona"
+      },
+      "academic": {
+        "scenario": "En clase, describes fotografías.",
+        "userGoal": "Describe una foto indicando las personas, el lugar y las acciones.",
+        "personaRole": "La persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te da una foto para que la describas.",
+        "userGoal": "Describe las personas, el lugar y lo que está pasando.",
+        "personaRole": "La persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «In this photo...» sirve para empezar a describir lo que aparece en una foto.",
+        "No es correcto: «Because of that...» introduce una consecuencia, no una descripción de una foto.",
+        "No es correcto: «At the end...» habla del final de algo, no abre una descripción de una foto."
+      ],
+      "q3": [
+        "Correcto: «On the left» indica que tu madre está en el lado izquierdo de la foto.",
+        "No es correcto: sobra «is» al final de la oración.",
+        "No es correcto: para indicar este lugar se usa «on the left», no «in the left»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

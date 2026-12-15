@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Resolver un misterio",
+    "theme": "Reconstruir un suceso extraño con una amistad",
+    "summary": "Aprendiste a proponer explicaciones seguras y posibles sobre algo que ocurrió. Practicaste cómo hacer deducciones a partir de pistas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando las pistas te permiten afirmar con seguridad qué ocurrió. Después de esta estructura, pon el participio pasado del verbo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Di"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando una posible razón que acabas de escuchar aclara algo extraño."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para adivinar qué o quién causó algo. Con esta expresión muestras que tu suposición es bastante segura."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en la cocina con una amistad y ven un gran desorden sobre la mesa.",
+        "userGoal": "Colabora para adivinar qué causó el desorden usando las pistas que describe Lucy.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás en la oficina observando unos documentos misteriosos que alguien dejó junto a la impresora.",
+        "userGoal": "Comenta las pistas y propón qué ocurrió probablemente con los documentos.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel intentando averiguar por qué tu equipaje no está en la habitación.",
+        "userGoal": "Habla de las pistas y propón qué pudo haberle ocurrido a tu equipaje.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "En el aula, intentas averiguar con alguien de tu clase por qué faltan varias tareas del escritorio de quien imparte la clase.",
+        "userGoal": "Usa las pistas para proponer qué ocurrió probablemente con las tareas.",
+        "personaRole": "alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "En la sala de un examen oral, la persona que te evalúa describe un suceso extraño y te pide que averigües qué ocurrió.",
+        "userGoal": "Escucha las pistas y propón qué ocurrió probablemente.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «must have» va seguido del participio pasado «eaten».",
+        "Incorrecto: esta opción no usa «must have» para deducir qué ocurrió.",
+        "Incorrecto: después de «must have» necesitas el participio «eaten», no «eat»."
+      ],
+      "q2": [
+        "Correcto: después de «must have» se usa el participio pasado «been».",
+        "Incorrecto: después de «must have» necesitas «been», no «be».",
+        "Incorrecto: el orden correcto es «must have» seguido del participio pasado."
+      ],
+      "q3": [
+        "Correcto: después de «would» se usa la forma base «explain».",
+        "Incorrecto: después de «would» no se usa «explains».",
+        "Incorrecto: después de «would» no se usa la forma «explaining»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Puedo pedir algo?",
+    "theme": "Peticiones en situaciones formales",
+    "summary": "Aprendiste a pedir algo o solicitar permiso con cortesía usando could, may y expresiones más suaves. También viste cómo hacer que una petición sea más fácil de aceptar.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido del verbo en forma base para pedirle a alguien que haga algo con cortesía. Suena más suave que «can you» y mucho más amable que una orden directa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarlo para pedir ayuda:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para pedir permiso de la manera más formal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "«Could I» es un poco menos formal y se usa mucho:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "suaviza una petición más importante:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede introducir otra clase de petición:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Añadir «please» y explicar el motivo hace que cualquier petición sea más fácil de aceptar."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Necesitas pedirle algo a la persona que te alquila la vivienda.",
+        "userGoal": "Haz la petición con cortesía.",
+        "personaRole": "la persona propietaria de la vivienda"
+      },
+      "work": {
+        "scenario": "Necesitas permiso de una persona con un cargo superior.",
+        "userGoal": "Pide permiso con cortesía y da una razón.",
+        "personaRole": "la persona responsable de mayor rango"
+      },
+      "travel": {
+        "scenario": "Necesitas pedir en el hotel algo que no forma parte del servicio habitual.",
+        "userGoal": "Pídelo con cortesía.",
+        "personaRole": "la persona de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "En clase están practicando peticiones formales e informales.",
+        "userGoal": "Haz la misma petición de manera cortés.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pide que hagas una petición.",
+        "userGoal": "Pide algo de manera cortés y apropiada.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «could you» se usa el verbo en forma base.",
+        "Incorrecto: no se usa «to» entre «could you» y el verbo.",
+        "Incorrecto: aquí necesitas la forma base del verbo, no la terminación «-ing»."
+      ],
+      "q3": [
+        "Correcto: «could I» pide permiso con cortesía y resulta natural en esta situación.",
+        "Incorrecto: es una orden directa y no pide permiso con cortesía.",
+        "Incorrecto: afirma que vas a usar el teléfono en vez de pedir permiso."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

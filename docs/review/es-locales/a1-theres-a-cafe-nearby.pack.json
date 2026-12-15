@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hay una cafetería cerca",
+    "theme": "Tu barrio y sus lugares",
+    "summary": "Aprendiste a decir qué hay en un lugar. También aprendiste a decir qué no hay.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de lo que hay: la primera forma se usa con una sola cosa y la segunda, con más de una. Al hablar, la forma singular suele contraerse."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir que algo no está o no existe, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Después de una forma negativa, usa «any» con nombres plurales; para cosas que no se pueden contar, usa la forma singular negativa seguida de «any»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad está pensando en mudarse a tu zona de la ciudad.",
+        "userGoal": "Describe qué hay y qué no hay en tu zona.",
+        "personaRole": "Una amistad que quizá se mude a tu zona"
+      },
+      "work": {
+        "scenario": "Una persona nueva en el trabajo quiere saber qué hay cerca de la oficina.",
+        "userGoal": "Describe las tiendas y los lugares que hay alrededor de la oficina.",
+        "personaRole": "Una persona nueva en el edificio"
+      },
+      "travel": {
+        "scenario": "Preguntas en recepción por la zona que rodea el hotel.",
+        "userGoal": "Pregunta por lugares cercanos y describe lo que necesitas.",
+        "personaRole": "Personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "En clase, estás describiendo tu ciudad natal.",
+        "userGoal": "Di qué hay y qué no hay en tu ciudad.",
+        "personaRole": "Tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te muestra una imagen de un pueblo pequeño.",
+        "userGoal": "Describe qué hay en la imagen.",
+        "personaRole": "La persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «There's» se usa porque se habla de una sola parada de autobús.",
+        "Incorrecto: «There are» se usa para más de una cosa, pero aquí hay una sola parada.",
+        "Incorrecto: delante de «bus stop» falta el artículo «a»."
+      ],
+      "q3": [
+        "Correcto: con el plural negativo se usa «there aren't any».",
+        "Incorrecto: «there isn't» es singular, pero «shops» está en plural.",
+        "Incorrecto: no se usa «a» delante de un nombre plural."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Antes y ahora",
+    "theme": "Reencuentro después de muchos años",
+    "summary": "Aprendiste a describir cómo ha cambiado tu vida con los años. Practicaste expresiones fijas para comparar el pasado con el presente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de una época del pasado, a menudo de hace muchos años, e introducir un recuerdo o explicar cómo eran las cosas entonces. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarla para describir algo que no existía en aquella época:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para contar lo que sueles hacer actualmente y mostrar que tu hábito o rutina es diferente de antes. Después de esta expresión, usa el verbo en su forma base, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para expresar que ahora muchas cosas son distintas y destacar una gran diferencia entre el pasado y el presente. Puedes decirlo al recordar el último encuentro:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "o al hablar de tu vida a lo largo de los años:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Linda en una cafetería del barrio después de muchos años sin verse.",
+        "userGoal": "Describe a Linda en qué se diferencia tu vida actual de la del pasado.",
+        "personaRole": "amistad del barrio de hace años"
+      },
+      "work": {
+        "scenario": "Te encuentras con Mark en una conferencia de negocios después de varios años sin verse.",
+        "userGoal": "Explica a Mark cómo han cambiado tu vida y tus hábitos desde la época en que trabajaban en el mismo equipo.",
+        "personaRole": "colega de un trabajo anterior"
+      },
+      "travel": {
+        "scenario": "Te encuentras por casualidad con Sophie en un aeropuerto después de varios años sin verse.",
+        "userGoal": "Cuenta a Sophie cómo ha cambiado tu vida desde el último viaje que compartieron.",
+        "personaRole": "compañía de viajes de hace años"
+      },
+      "academic": {
+        "scenario": "Te encuentras con la doctora Patel en una reunión universitaria después de muchos años.",
+        "userGoal": "Describe a la doctora Patel cómo es tu vida actual en comparación con tu época de estudiante.",
+        "personaRole": "antigua persona asesora de la universidad"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con el señor Green, que te pregunta por los cambios en tu vida.",
+        "userGoal": "Describe a quien te examina en qué se diferencia tu vida actual de la del pasado.",
+        "personaRole": "persona examinadora de expresión oral"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «back in those days» introduce una época o un recuerdo del pasado.",
+        "Esta expresión describe un hábito o una rutina actual, no una época pasada.",
+        "Esta expresión destaca que muchas cosas son diferentes ahora, pero no introduce por sí sola una época pasada."
+      ],
+      "q3": [
+        "Correcto: «so much has changed» expresa que muchas cosas son diferentes ahora.",
+        "Esta expresión sirve para hablar de lo que sueles hacer actualmente.",
+        "Esta expresión introduce un recuerdo o una descripción de cómo eran las cosas antes."
+      ],
+      "q4": [
+        "Correcto: esta es la expresión fija que indica que muchas cosas han cambiado.",
+        "Incorrecto: la expresión indicada es «So much has changed».",
+        "Incorrecto: la expresión indicada es «So much has changed»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

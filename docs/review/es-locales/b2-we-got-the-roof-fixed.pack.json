@@ -1,0 +1,146 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mandamos arreglar el techo",
+    "theme": "Hablar de los arreglos de tu casa",
+    "summary": "Aprendiste a usar «get something done» para hablar de trabajos que alguien hace para ti. También viste cuándo suena diferente de «have».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura «get something done» sigue el mismo orden que «have something done», como ves en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Es más informal y muy común al hablar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Y uno más:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El verbo «get» muchas veces sugiere que organizar el trabajo costó esfuerzo, también en formas como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Por eso «we finally got it fixed» transmite un alivio que «we had it fixed» no tiene."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí se nota el esfuerzo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El verbo «have», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", suena un poco más neutro y se prefiere en textos formales. En la mayoría de las frases cotidianas, cualquiera de los dos verbos es aceptable."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Los dos apartamentos tienen el mismo problema, que se repite.",
+        "userGoal": "Describe cómo conseguiste que lo arreglaran.",
+        "personaRole": "alguien del vecindario con el mismo problema"
+      },
+      "work": {
+        "scenario": "Una reparación en la oficina lleva semanas sin resolverse.",
+        "userGoal": "Describe cómo se organizó un trabajo parecido.",
+        "personaRole": "alguien del trabajo que se ocupa de las reparaciones de la oficina"
+      },
+      "travel": {
+        "scenario": "Algo se ha roto en el apartamento donde te alojas.",
+        "userGoal": "Explica qué hay que hacer.",
+        "personaRole": "la persona que te aloja durante tu estancia"
+      },
+      "academic": {
+        "scenario": "La clase describe reparaciones y servicios.",
+        "userGoal": "Usa «get» y «have» correctamente.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por una reparación difícil.",
+        "userGoal": "Descríbela con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el orden es «got», luego el objeto y después el participio «repaired».",
+        "Incorrecto: el objeto «my phone» debe ir antes del participio, no después.",
+        "Incorrecto: se necesita el participio «repaired», no «repair»."
+      ],
+      "q3": [
+        "Correcto: «have» suena más neutro y es el verbo preferido en un registro formal.",
+        "Incorrecto: «get» es más informal que «have».",
+        "Incorrecto: «finally got it sorted» es informal y transmite alivio."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

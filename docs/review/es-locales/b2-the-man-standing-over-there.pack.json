@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El hombre que está allí de pie",
+    "theme": "Señalar a alguien entre mucha gente",
+    "summary": "Aprendiste a identificar a una persona con una frase en -ing colocada justo después del nombre. También viste que esa frase debe ir pegada al nombre que describe.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase en -ing como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "va justo después del nombre, sin «who» y sin «is». Así, «the man who is standing there» se convierte en «the man standing there»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "funciona cuando la descripción ocurre al mismo tiempo que la oración principal. Para un sentido pasivo o de estado resultante se usa el participio pasado: «the man seated at the front»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "tiene que ir junto al nombre que describe; si no, se une a la palabra equivocada. Por ejemplo, «I saw the man waiting outside» significa que quien esperaba era el hombre, no tú."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una fiesta donde la persona que te acompaña no conoce a nadie.",
+        "userGoal": "Señala a las personas con claridad.",
+        "personaRole": "una amistad en una fiesta llena de gente"
+      },
+      "work": {
+        "scenario": "En una reunión hay muchas caras desconocidas.",
+        "userGoal": "Identifica a las personas para quien te acompaña.",
+        "personaRole": "alguien del trabajo en una reunión grande"
+      },
+      "travel": {
+        "scenario": "En una estación muy concurrida intentan reunir a un grupo.",
+        "userGoal": "Señala a las personas que ves.",
+        "personaRole": "quien guía y recibe a un grupo"
+      },
+      "academic": {
+        "scenario": "La clase describe a las personas de una imagen.",
+        "userGoal": "Identifica a las personas con frases en -ing.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden que describas una escena.",
+        "userGoal": "Identifica a las personas con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la frase en -ing va justo después del nombre, sin «who» ni «is».",
+        "Incorrecto: «play» necesita la terminación -ing para describir al niño.",
+        "Incorrecto: sobra el primer «is»; la frase en -ing va directamente después del nombre."
+      ],
+      "q3": [
+        "Correcto: «sitting next to you» va después del nombre e indica de qué persona se trata.",
+        "Incorrecto: solo dice que alguien está sentado; no identifica a una persona concreta.",
+        "Incorrecto: cuenta algo que pasó, pero no identifica a una persona entre varias."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

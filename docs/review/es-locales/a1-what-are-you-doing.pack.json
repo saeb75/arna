@@ -1,0 +1,121 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué estás haciendo?",
+    "theme": "Una llamada sobre lo que ocurre ahora",
+    "summary": "Aprendiste a hablar de acciones que están ocurriendo en este momento. Para hacerlo, usas am, is o are más un verbo terminado en -ing.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para una acción que está ocurriendo ahora, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Las dos partes son necesarias: no omitas am, is o are ni uses el verbo sin -ing; si el verbo termina en -e, quita esa letra antes de añadir -ing."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para preguntar qué está haciendo alguien en este momento, no cuál es su trabajo. Puedes añadir «right now» o «at the moment» para dejar claro el tiempo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa la forma con -ing para lo que ocurre ahora y el verbo sin -ing para lo que ocurre todos los días. Observa el contraste y otro ejemplo de una acción en curso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te llama en medio de tu día.",
+        "userGoal": "Di qué estás haciendo y pregunta qué está haciendo la otra persona.",
+        "personaRole": "una amistad que te llama"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo llama para preguntar dónde está el equipo y qué está haciendo.",
+        "userGoal": "Di qué están haciendo las personas ahora mismo.",
+        "personaRole": "alguien del trabajo que busca al equipo"
+      },
+      "travel": {
+        "scenario": "Llegas tarde y una amistad te llama para preguntar dónde estás.",
+        "userGoal": "Explica qué estás haciendo ahora mismo.",
+        "personaRole": "una amistad que te espera en una cafetería"
+      },
+      "academic": {
+        "scenario": "La persona que da tu clase llama durante una tarea en grupo.",
+        "userGoal": "Di qué están haciendo tú y tu grupo ahora mismo.",
+        "personaRole": "la persona que da tu clase en una videollamada"
+      },
+      "exam": {
+        "scenario": "La persona que te examina muestra una imagen de una calle concurrida.",
+        "userGoal": "Di qué están haciendo las personas de la imagen.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la forma con is y -ing expresa una acción que está ocurriendo ahora.",
+        "Incorrecto: esta oración habla de una rutina de todas las noches, no de una acción que ocurre ahora.",
+        "Incorrecto: esta oración habla de una acción de ayer, no de una acción que ocurre ahora."
+      ],
+      "q3": [
+        "Correcto: aparecen are y el verbo terminado en -ing.",
+        "Incorrecto: falta are; las dos partes de la estructura son necesarias.",
+        "Incorrecto: después de are, el verbo necesita la terminación -ing."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

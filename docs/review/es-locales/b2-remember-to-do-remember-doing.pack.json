@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Acordarse de hacer, recordar haber hecho",
+    "theme": "Aclarar una confusión sobre a quién se le dijo qué",
+    "summary": "Aprendiste que «remember» y «forget» cambian de significado según vayan con «to» o con «-ing». Con «to» hablas de un deber; con «-ing», de un recuerdo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "habla de un deber que viene después de acordarse. Según el tiempo verbal, la acción puede estar todavía por hacer:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O puede estar ya hecha:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En cambio,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "habla del recuerdo de algo que ya se hizo: la llamada ocurrió y tú la recuerdas. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y en negativo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "dices que no hiciste lo que tenías pensado hacer; no dice nada sobre cómo están las cosas ahora:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En cambio, con «-ing» hablas de un recuerdo, no de un deber:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Se repartieron varias tareas pequeñas y puede que alguna se haya quedado sin hacer.",
+        "userGoal": "Di qué hiciste y qué tienes todavía pendiente.",
+        "personaRole": "una amistad que comprueba cómo van los preparativos"
+      },
+      "work": {
+        "scenario": "Dos personas recuerdan una reunión de manera distinta.",
+        "userGoal": "Di qué recuerdas y qué tenías que hacer.",
+        "personaRole": "alguien del trabajo que reconstruye una conversación"
+      },
+      "travel": {
+        "scenario": "Estás a punto de salir y puede que se haya olvidado algo.",
+        "userGoal": "Di de qué te acordaste y qué olvidaste.",
+        "personaRole": "la persona que viaja contigo, justo antes de salir"
+      },
+      "academic": {
+        "scenario": "La clase está separando los deberes de los recuerdos.",
+        "userGoal": "Usa las dos formas correctamente.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por recuerdos y deberes.",
+        "userGoal": "Distingue claramente las dos formas.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «forgot to» indica que no se hizo la acción prevista.",
+        "Incorrecto: «forgot» con «-ing» habla de un recuerdo, no de una acción que quedó sin hacer.",
+        "Incorrecto: aquí la persona recuerda haber cerrado, es decir, la acción sí se hizo."
+      ],
+      "q3": [
+        "Correcto: «remember to» habla de un deber que hay que cumplir.",
+        "Incorrecto: «remember» con «-ing» es el recuerdo de algo ya hecho.",
+        "Incorrecto: solo dice que no se recuerda el formulario; no habla de ningún deber."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

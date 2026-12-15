@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La historia de otra persona",
+    "theme": "Contar algo que te dijeron en confianza",
+    "summary": "Practicaste cómo contar una historia que no es tuya sin deformarla. También viste cómo atribuir la versión a quien la cuenta y marcar los límites de lo que sabes.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "atribuyes la versión a quien la cuenta y no la presentas como un hecho. Dejas abierta la posibilidad de que la historia no sea exacta sin haber acusado a nadie de mentir. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas el relato como de segunda mano o sin confirmar. Eso no te quita la responsabilidad: tú elegiste repetirlo. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "dices hasta dónde llega lo que sabes. Decir ese límite ayuda a quien escucha a decidir cuánta confianza darle al resto. También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te preguntan por algo que oíste.",
+        "userGoal": "Cuéntalo indicando de quién viene.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo necesita contexto sobre una disputa.",
+        "userGoal": "Atribuye la versión y marca los límites.",
+        "personaRole": "alguien del trabajo que pide contexto"
+      },
+      "travel": {
+        "scenario": "Cuentas una historia que te contaron en el lugar.",
+        "userGoal": "Marca lo que es de segunda mano.",
+        "personaRole": "otra persona que viaja y escucha los rumores del lugar"
+      },
+      "academic": {
+        "scenario": "El seminario analiza los relatos de segunda mano.",
+        "userGoal": "Atribuye la versión y marca los límites.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad te pregunta por una disputa de la que solo oíste hablar.",
+        "userGoal": "Cuéntala indicando las fuentes.",
+        "personaRole": "una amistad que pregunta por una disputa"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: deja espacio para que la historia no sea exacta sin acusar a nadie de mentir.",
+        "Incorrecto: la frase no sirve para acortar el relato, sino para atribuir la versión.",
+        "Incorrecto: no nombra a la otra parte; atribuye la versión a quien la cuenta."
+      ],
+      "q3": [
+        "Correcto: marca el relato como de segunda mano.",
+        "Incorrecto: hace lo contrario; indica que el relato no está confirmado.",
+        "Incorrecto: no presenta la opinión de quien habla, sino algo que le contaron."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

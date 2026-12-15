@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El ritmo de una historia",
+    "theme": "Alargar la parte tensa y saltarse la parte aburrida",
+    "summary": "Aprendiste a resumir las partes aburridas de una historia en pocas palabras. También aprendiste a ir más despacio en el momento que importa.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "resume un periodo largo en una sola oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Recuerda que el tiempo que dedicas a una parte aburrida se lo quitas a la parte importante."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas un giro repentino; la sensación de lentitud viene del detalle que añades después."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para que el momento parezca lento, amplíalo con acciones inmediatas o detalles de los sentidos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras el punto de giro sin detallarlo todavía."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Nombrar el giro antes de describirlo te gana la atención de quien escucha:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una historia tiene una parte central larga y lenta, y un giro brusco.",
+        "userGoal": "Marca el ritmo para que el giro tenga efecto.",
+        "personaRole": "una amistad que escucha una historia larga"
+      },
+      "work": {
+        "scenario": "Una anécdota tiene que funcionar dentro de un discurso breve.",
+        "userGoal": "Marca el ritmo para lograr efecto.",
+        "personaRole": "alguien del trabajo en un discurso de despedida"
+      },
+      "travel": {
+        "scenario": "Una velada larga y una buena historia.",
+        "userGoal": "Marca el ritmo a propósito.",
+        "personaRole": "una persona que viaja contigo, junto a una fogata"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el ritmo narrativo.",
+        "userGoal": "Controla el ritmo a propósito.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una historia con buen ritmo.",
+        "userGoal": "Resume y ve más despacio a propósito.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el tiempo dedicado a la parte aburrida se le quita a la parte importante.",
+        "Incorrecto: la razón no es gramatical; se trata de no quitarle tiempo a la parte importante.",
+        "Incorrecto: resumir no evita el pasado; sirve para reservar tiempo para lo importante."
+      ],
+      "q3": [
+        "Correcto: nombrar el giro antes de describirlo te gana la atención de quien escucha.",
+        "Incorrecto: no acorta la historia; sirve para ganar la atención antes de describir el giro.",
+        "Incorrecto: el detalle sigue haciendo falta; el giro se nombra primero y se describe después."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

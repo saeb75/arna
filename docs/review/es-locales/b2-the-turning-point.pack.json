@@ -1,0 +1,126 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El punto de inflexión",
+    "theme": "Una larga conversación sobre cómo tomó forma tu vida",
+    "summary": "Practicaste cómo contar la historia de una decisión que cambió tu rumbo. También aprendiste a marcar el momento exacto del cambio y a imaginar qué habría pasado sin él.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase «that's when everything changed» marca el punto de inflexión exacto de una historia. Normalmente va después del hecho, no antes."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase «it all changed after that» resume el efecto en una sola oración corta, y las oraciones cortas pesan más después de una descripción larga. Mira cómo aparece"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "miras atrás y piensas en lo diferente que pudo haber sido todo; la frase modelo es «if that hadn't happened». Lleva el pasado perfecto, como cualquier condición irreal en el pasado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad conoce tu historia en general, pero no los detalles.",
+        "userGoal": "Cuenta la historia de tu punto de inflexión.",
+        "personaRole": "una amistad cercana"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo está pensando en un gran cambio y quiere oír una historia real.",
+        "userGoal": "Describe tu propio punto de inflexión.",
+        "personaRole": "alguien del trabajo que no sabe qué hacer"
+      },
+      "travel": {
+        "scenario": "Un viaje largo da pie a una conversación de verdad.",
+        "userGoal": "Cuenta la historia de tu momento decisivo.",
+        "personaRole": "alguien que conoces durante un viaje largo"
+      },
+      "academic": {
+        "scenario": "La clase cuenta historias sobre puntos de inflexión.",
+        "userGoal": "Cuenta tu historia con un momento claro.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una historia personal más larga.",
+        "userGoal": "Narra la decisión y sus consecuencias.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «if that hadn't happened» mira hacia el pasado alternativo, con el pasado perfecto.",
+        "Incorrecto: habla de una posibilidad futura, no de un pasado que pudo ser diferente.",
+        "Incorrecto: solo cuenta lo que pasó de verdad, sin imaginar otra versión."
+      ],
+      "q3": [
+        "Correcto: «that's when» marca el momento exacto en que todo cambió.",
+        "Incorrecto: habla de algo habitual, no de un momento concreto.",
+        "Incorrecto: no señala ningún momento de cambio."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

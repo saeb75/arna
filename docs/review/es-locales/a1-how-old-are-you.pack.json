@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Cuántos años tienes?",
+    "theme": "Completar un formulario en recepción",
+    "summary": "Aprendiste los números hasta cien. También aprendiste a preguntar y responder sobre la edad.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para preguntar la edad, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Puedes responder con «I'm» seguido del número."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "No añadas «years» sola: úsala únicamente en la expresión completa «years old»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para contar hasta cien, aprende primero las decenas: «twenty», «thirty», «forty», «fifty», «sixty», «seventy», «eighty» y «ninety»; después viene «one hundred». Al escribir una decena seguida de una unidad, únelas con un guion."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Alguien de tu vecindario habla de sus hijos en el parque infantil.",
+        "userGoal": "Pregunta sus edades y da algunos números sobre tu propia familia.",
+        "personaRole": "alguien del vecindario con hijos pequeños"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo recopila datos sencillos para un evento de la empresa.",
+        "userGoal": "Da los números que te pide y hazle una pregunta también.",
+        "personaRole": "alguien del trabajo que organiza un evento de equipo"
+      },
+      "travel": {
+        "scenario": "Te inscribes en un centro deportivo y en recepción completan un formulario.",
+        "userGoal": "Da tu edad y los demás números que te pidan.",
+        "personaRole": "la persona de recepción del centro deportivo"
+      },
+      "academic": {
+        "scenario": "Te matriculas en un curso y en secretaría necesitan tus datos.",
+        "userGoal": "Da tu edad y otros números, y comprueba los datos.",
+        "personaRole": "la persona de secretaría de la escuela"
+      },
+      "exam": {
+        "scenario": "En el examen te piden información personal sencilla.",
+        "userGoal": "Di tu edad y repite los números con claridad.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «How old are you?» es la forma adecuada de preguntar la edad.",
+        "Incorrecto: esta pregunta no tiene el orden correcto en inglés.",
+        "Incorrecto: «old» no se usa como un nombre para preguntar la edad."
+      ],
+      "q3": [
+        "Correcto: «forty» es la escritura correcta del número 40.",
+        "Incorrecto: «fourty» está mal escrito; la forma correcta no lleva «u».",
+        "Incorrecto: «fourteen» significa 14, no 40."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Grados de aprobación",
+    "theme": "Valorar algo con honestidad y sin exagerar",
+    "summary": "Aprendiste a situar una valoración con precisión en la escala de aprobación. Viste expresiones que van desde lo simplemente aceptable hasta lo realmente excelente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "significa «adecuado»; según el contexto, suele presentar algo como aceptable, pero no excepcional. En esta combinación, «perfectly» tiende a marcar el límite del elogio más que a elevarlo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate en cómo se matiza aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", la palabra «genuinely» subraya que el elogio es sincero, y es opcional. Ayuda cuando quien te escucha podría sospechar que solo hablas por cortesía."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "suele sugerir una aprobación limitada, sobre todo en evaluaciones: reconoce que hay cierto valor. Las dobles negaciones de este tipo normalmente rebajan la valoración en lugar de elevarla."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Mira cómo continúa esta otra frase:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad actuó en público y quiere saber tu opinión real.",
+        "userGoal": "Mide el elogio con honestidad.",
+        "personaRole": "una amistad que actuó en público"
+      },
+      "work": {
+        "scenario": "Hay que ordenar varias propuestas presentadas según su calidad.",
+        "userGoal": "Ajusta cada valoración con precisión.",
+        "personaRole": "alguien del trabajo que revisa las propuestas"
+      },
+      "travel": {
+        "scenario": "Alguien que viaja contigo te pide tu veredicto sobre el restaurante que probaron.",
+        "userGoal": "Sitúa tu valoración con precisión.",
+        "personaRole": "alguien que viaja contigo"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza el lenguaje valorativo.",
+        "userGoal": "Ajusta las valoraciones con precisión.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te pide una valoración.",
+        "userGoal": "Ajústala con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: en esta combinación, «perfectly» marca el límite del elogio.",
+        "Incorrecto: aquí «perfectly» no eleva mucho el elogio; tiende a limitarlo.",
+        "Incorrecto: no vuelve sarcástico el elogio; solo señala hasta dónde llega."
+      ],
+      "q3": [
+        "Correcto: «genuinely» subraya que el elogio es sincero.",
+        "Incorrecto: la gramática no lo exige delante de los adjetivos; es opcional.",
+        "Incorrecto: su función no es dar formalidad a la frase, sino mostrar sinceridad."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

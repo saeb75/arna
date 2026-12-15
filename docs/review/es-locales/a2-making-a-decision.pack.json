@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Tomar una decisión",
+    "theme": "Valorar una mudanza a otra ciudad",
+    "summary": "Practicaste cómo presentar los dos lados de una decisión. También aprendiste a anunciar tu elección final.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para presentar dos lados en orden, primero explicas uno con «on the one hand» y después introduces el otro con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí aparece el primer lado; después puedes contrastarlo con el segundo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "por sí solo para introducir ese segundo lado."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las expresiones"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "te ayudan a indicar la consecuencia de una opción y a anunciar tu conclusión. Con «if» más el presente, el resultado suele llevar «will» más la forma base del verbo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Después de valorar las opciones, anuncias tu decisión con la segunda estructura seguida de la forma base del verbo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás pensando en mudarte a otra ciudad y necesitas hablarlo con alguien.",
+        "userGoal": "Valora en voz alta los dos lados y toma una decisión.",
+        "personaRole": "una persona cercana"
+      },
+      "work": {
+        "scenario": "Esta semana hay que tomar una decisión profesional.",
+        "userGoal": "Presenta los dos lados y llega a una conclusión.",
+        "personaRole": "quien te orienta en el trabajo"
+      },
+      "travel": {
+        "scenario": "Una persona que hizo la misma mudanza te ofrece su punto de vista.",
+        "userGoal": "Valora la decisión teniendo en cuenta su opinión.",
+        "personaRole": "una persona amiga que se mudó al extranjero"
+      },
+      "academic": {
+        "scenario": "La clase está hablando sobre decisiones difíciles.",
+        "userGoal": "Presenta los dos lados y toma una decisión.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por una decisión difícil.",
+        "userGoal": "Presenta los dos lados y llega a una conclusión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta expresión introduce el segundo lado de una decisión.",
+        "Incorrecto: esta expresión sirve para dar un ejemplo, no para presentar el otro lado.",
+        "Incorrecto: esta expresión introduce una conclusión final, no el segundo lado."
+      ],
+      "q3": [
+        "Correcto: la condición está en presente y el resultado usa «will» con la forma base del verbo.",
+        "Incorrecto: esta oración habla de una acción pasada, no de la consecuencia de una opción.",
+        "Incorrecto: esta oración da una opinión, pero no indica qué ocurrirá como consecuencia."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

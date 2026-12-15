@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El lenguaje del liderazgo",
+    "theme": "Dirigirte a un equipo en un momento difícil",
+    "summary": "Aprendiste cómo habla la autoridad sin sonar autoritaria. Practicaste cómo plantear una exigencia como una petición, marcar el rumbo y asumir una responsabilidad concreta.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "presenta una exigencia como una petición, y eso invita a responder:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "No es una orden más suave: presentar como abierta a debate una decisión que ya está tomada es engañoso."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas el rumbo, y eso puede dar a la gente un primer punto de orientación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Un rumbo sin una razón que lo explique puede funcionar una vez; repetido, puede producir obediencia en lugar de compromiso."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando dices"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "y nombras la cosa concreta, es justamente eso lo que lo convierte en algo más que un gesto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Una responsabilidad sin concretar suele oírse como una manera de cerrar el tema."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden que te dirijas a un grupo.",
+        "userGoal": "Marca el rumbo y asume la responsabilidad.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Tu equipo está esperando a que hables.",
+        "userGoal": "Marca el rumbo y asume la responsabilidad.",
+        "personaRole": "tu equipo después de una decisión equivocada"
+      },
+      "travel": {
+        "scenario": "Un grupo de voluntariado necesita un rumbo y una petición clara.",
+        "userGoal": "Plantea la exigencia como una petición.",
+        "personaRole": "un grupo de voluntariado que coordinas"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el lenguaje del liderazgo.",
+        "userGoal": "Marca el rumbo sin autoritarismo.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad tiene que hablar con su equipo después de un error.",
+        "userGoal": "Muéstrale cómo suena el lenguaje de la autoridad.",
+        "personaRole": "una amistad que lidera un equipo"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: nombrar la cosa concreta es lo que lo convierte en algo más que un gesto.",
+        "Incorrecto: decirlo en público no basta si no se nombra de qué te haces responsable.",
+        "Incorrecto: decirlo antes que nadie no lo vuelve concreto; lo que cuenta es nombrar la cosa."
+      ],
+      "q3": [
+        "Correcto: una responsabilidad sin concretar suele oírse como una manera de cerrar el tema.",
+        "Incorrecto: sin nada concreto, no suele oírse como humildad sincera, sino como un modo de zanjar el asunto.",
+        "Incorrecto: al no nombrar nada concreto, no suele oírse como reconocer una falta, sino como cerrar el tema."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,146 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Se acordó que…",
+    "theme": "Redactar el acta de una reunión",
+    "summary": "Aprendiste a dejar constancia de las decisiones sin nombrar quién las tomó. También viste que quitar al autor es una elección con consecuencias.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "dejas constancia de una decisión sin atribuírsela a nadie:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Es el registro habitual de las actas, donde el mérito individual no es lo que importa."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "funciona de manera idéntica a «it was resolved», aunque «resolved» es más formal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La forma con «resolved» es frecuente en las actas de juntas directivas y consejos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "registras un punto sin respaldarlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Pero quitar al autor también puede ocultar la responsabilidad, así que es una elección que tiene consecuencias."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden un registro formal de lo acordado.",
+        "userGoal": "Deja constancia de las decisiones de forma impersonal.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Los documentos para la junta directiva exigen un registro impersonal.",
+        "userGoal": "Convierte las notas en un acta formal.",
+        "personaRole": "alguien del trabajo que redacta documentos para la junta"
+      },
+      "travel": {
+        "scenario": "Un registro sujeto a normativa debe redactarse de forma impersonal.",
+        "userGoal": "Deja constancia formal de las decisiones.",
+        "personaRole": "quien se encarga del cumplimiento normativo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la voz institucional.",
+        "userGoal": "Registra las decisiones de forma impersonal y valora el efecto.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Hay que dejar en acta las decisiones de una reunión.",
+        "userGoal": "Regístralas de forma impersonal.",
+        "personaRole": "quien preside el comité"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «resolved» es la opción más formal de las tres.",
+        "Incorrecto: «decided» funciona igual, pero es menos formal que «resolved».",
+        "Incorrecto: «we accepted» nombra a quien decide; no es la forma impersonal más formal."
+      ],
+      "q3": [
+        "Correcto: quitar al autor puede ocultar la responsabilidad.",
+        "Incorrecto: la frase sigue siendo gramaticalmente correcta.",
+        "Incorrecto: quitar al autor no cambia el tiempo verbal."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

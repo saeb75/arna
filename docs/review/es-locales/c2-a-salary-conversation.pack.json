@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una conversación sobre el sueldo",
+    "theme": "Pedirle más a quien toma la decisión",
+    "summary": "Practicaste cómo negociar tus propias condiciones sin dañar la relación. Aprendiste a justificar una cifra por lo que aportas, a nombrarla con suavidad y a preguntar si hay margen.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "justificas una cifra por tu aportación y no por tu necesidad personal. En una decisión salarial, la necesidad personal suele pesar menos que la aportación, que es algo que la empresa puede comprobar. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O de forma más completa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras una cifra con poca intensidad, y así una negativa resulta llevadera:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Lo que suaviza es el tiempo pasado; con «I want», la misma cifra se convierte en una exigencia. Otra versión:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La pregunta que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "se interesa por la limitación en lugar de presionar a la persona. Además te da información: la respuesta te indica si puede moverse la cifra o la estructura. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O más abierta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te ayuda a ensayar una conversación sobre tu sueldo.",
+        "userGoal": "Justifica tu petición por lo que aportas.",
+        "personaRole": "una amistad que ensaya la conversación contigo"
+      },
+      "work": {
+        "scenario": "Estás en plena revisión salarial.",
+        "userGoal": "Justifica tu petición por lo que aportas y pregunta si hay margen.",
+        "personaRole": "quien dirige tu equipo, durante la revisión salarial"
+      },
+      "travel": {
+        "scenario": "Se está fijando tu tarifa semanal como guía de turismo.",
+        "userGoal": "Justifícala por lo que aportas.",
+        "personaRole": "una agencia de viajes que te contrata como guía para el verano"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la negociación salarial.",
+        "userGoal": "Justifica tu petición por lo que aportas.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen, quien te examina hace el papel de tu responsable.",
+        "userGoal": "Pide y justifica tu petición.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la respuesta te indica si puede moverse la cifra o la estructura.",
+        "Incorrecto: la pregunta te da información, no una decisión inmediata.",
+        "Incorrecto: la pregunta no produce una oferta por escrito; te da información sobre el margen."
+      ],
+      "q3": [
+        "Correcto: en una decisión salarial, la necesidad personal pesa menos que la aportación, que la empresa sí puede comprobar.",
+        "Incorrecto: el problema no es que sea demasiado personal, sino que suele pesar menos que la aportación.",
+        "Incorrecto: el problema no es que no pueda cuantificarse, sino que suele pesar menos que la aportación."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

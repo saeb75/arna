@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Cuál elegirías?",
+    "theme": "Ayudar a elegir entre dos ofertas",
+    "summary": "Practicaste cómo comparar dos opciones reales. También aprendiste a explicar cuál elegirías y por qué.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un verbo en forma base para expresar tu elección sin sonar insistente:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para nombrar la opción que rechazas, añade «than»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "va un sustantivo o una palabra interrogativa. Indica que tu respuesta cambiaría si cambiara la situación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "señalas que lo que sigue es tu punto de vista y no un hecho. Normalmente aparece al principio y lleva una coma después:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad tiene que responder mañana a dos empresas.",
+        "userGoal": "Comparar las dos ofertas y decir cuál elegirías.",
+        "personaRole": "una amistad con dos ofertas de trabajo"
+      },
+      "work": {
+        "scenario": "Dos proyectos necesitan personal y alguien del trabajo puede elegir uno.",
+        "userGoal": "Comparar los proyectos y recomendar uno.",
+        "personaRole": "alguien del trabajo que elige entre dos proyectos"
+      },
+      "travel": {
+        "scenario": "Dos rutas llevan al mismo destino, pero una es más lenta y más barata.",
+        "userGoal": "Comparar las rutas y elegir una.",
+        "personaRole": "una persona que viaja contigo y tiene dos rutas"
+      },
+      "academic": {
+        "scenario": "La clase está eligiendo entre varios pares de opciones.",
+        "userGoal": "Elegir una opción y explicar bien la elección.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "La persona que examina te presenta una decisión.",
+        "userGoal": "Elegir una opción y justificarla con razones claras.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «I'd rather» se usa el verbo en forma base, y «than» introduce la opción rechazada.",
+        "Incorrecto: después de «I'd rather» no se usa «to» antes del verbo.",
+        "Incorrecto: después de «I'd rather» no se usa el verbo terminado en «-ing»."
+      ],
+      "q3": [
+        "Correcto: «In my opinion» presenta lo que sigue como tu punto de vista.",
+        "Incorrecto: «As usual» significa que algo ocurre como de costumbre, no que sea tu opinión.",
+        "Incorrecto: «At the moment» sitúa algo en el momento actual, no presenta una opinión."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

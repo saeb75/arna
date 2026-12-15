@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "A menos que lo pidas",
+    "theme": "explicar las condiciones de una oferta",
+    "summary": "Aprendiste a usar «unless», «as long as» y «provided that» para expresar condiciones. Practicaste cómo elegir la expresión adecuada según la situación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La palabra «unless», que ves en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", significa «si no». Por ejemplo, decir que no puedes participar a menos que pagues equivale a decir que no puedes participar si no pagas. Fíjate en este caso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro caso es:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa «si» o «solo si». Úsala para indicar que algo es posible o está permitido bajo una condición concreta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes verla así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión «provided that», que ves en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", también significa «si» o «solo si», igual que «as long as». Se usa en situaciones más formales para indicar una condición:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí tienes otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás hablando en el jardín de Lucy, que vive cerca, sobre la posibilidad de pedirle prestado el cortacésped.",
+        "userGoal": "Explica las condiciones para pedir prestado el cortacésped usando «unless», «as long as» y «provided that».",
+        "personaRole": "persona vecina"
+      },
+      "work": {
+        "scenario": "Estás en una reunión con la persona responsable de tu equipo para hablar sobre el trabajo desde casa.",
+        "userGoal": "Explica las condiciones para trabajar desde casa usando «unless», «as long as» y «provided that».",
+        "personaRole": "responsable del equipo"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel hablando sobre una posible mejora de habitación.",
+        "userGoal": "Indica las condiciones para obtener una mejora de habitación usando «unless», «as long as» y «provided that».",
+        "personaRole": "personal de recepción"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona que te orienta en el curso para preguntar cómo participar en un seminario especial.",
+        "userGoal": "Explica las condiciones para participar en el seminario usando «unless», «as long as» y «provided that».",
+        "personaRole": "responsable de orientación académica"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y te preguntan por las condiciones para aceptar una oferta.",
+        "userGoal": "Indica las condiciones para aceptar una oferta usando «unless», «as long as» y «provided that».",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «as long as» indica que algo es posible o está permitido si se cumple una condición.",
+        "«Unless» significa «si no», así que expresa una condición negativa y no encaja aquí.",
+        "«Because» introduce una razón, no una condición."
+      ],
+      "q3": [
+        "Correcto: «provided that» presenta una condición y es apropiado en una situación formal.",
+        "«Unless» significa «si no», por lo que cambiaría el sentido de la condición.",
+        "«While» no expresa la condición requerida en esta oración."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

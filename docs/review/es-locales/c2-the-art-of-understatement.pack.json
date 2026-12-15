@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El arte de quitar importancia",
+    "theme": "Describir un desastre en el tono más tranquilo posible",
+    "summary": "Aprendiste a rebajar una descripción para que el contraste con la realidad haga el trabajo. También viste cuándo conviene avisar de forma explícita de que estás rebajando lo que dices.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir de un problema grave que es"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "funciona porque el contraste es evidente para las dos personas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si quien te escucha no sabe lo grave que es, esas mismas palabras son simplemente inexactas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "quitas importancia, pero sigues marcando el asunto como un problema:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Quien no comparte esta costumbre de rebajar las cosas puede tomarlo al pie de la letra y no ver lo serio que es."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "avisa de forma explícita de que estás rebajando lo que dices, así que el contraste no queda al azar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es la forma más segura, aunque quien escucha quizá siga necesitando contexto para calcular la magnitud real."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te preguntan por un contratiempo.",
+        "userGoal": "Quítale importancia y avisa de que lo haces.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo necesita conocer la magnitud real, no una broma.",
+        "userGoal": "Avisa de que estás rebajando lo que dices.",
+        "personaRole": "alguien del trabajo a quien pones al día"
+      },
+      "travel": {
+        "scenario": "Una persona desconocida te pregunta por tu retraso.",
+        "userGoal": "Quítale importancia usando el aviso.",
+        "personaRole": "una persona desconocida en un tren con retraso"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la exageración y su contrario.",
+        "userGoal": "Ajusta la descripción y justifica tu elección.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad ya sabe lo mala que fue tu semana.",
+        "userGoal": "Quítale importancia para lograr el efecto.",
+        "personaRole": "una amistad que sabe lo que pasó"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: avisa de forma explícita de que estás rebajando lo que dices, así que el contraste no depende del azar.",
+        "Incorrecto: su ventaja no es ser más formal, sino avisar de que rebajas la descripción.",
+        "Incorrecto: no funciona mejor por ser más corta, sino porque hace explícito que estás rebajando lo que dices."
+      ],
+      "q3": [
+        "Correcto: funciona porque las dos personas ya conocen la magnitud real y el contraste es evidente.",
+        "Incorrecto: lo que hace que funcione no es que el adjetivo sea negativo, sino que el contraste sea evidente.",
+        "Incorrecto: el adverbio de grado por sí solo no basta; sin conocer la gravedad, las palabras son inexactas."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

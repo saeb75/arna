@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Presentar ante una junta directiva",
+    "theme": "Presentar una propuesta a quienes toman las decisiones",
+    "summary": "Practicaste cómo estructurar una presentación formal breve. También aprendiste a anunciar cada parte en voz alta y a cerrar con una petición clara.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «by» le dices al público de qué trata la primera parte."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Anunciar así el recorrido importa sobre todo cuando el público no va a interrumpir."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión «turning to», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", marca en voz alta dónde empieza una nueva parte."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Esos límites explícitos ayudan a un público que no interrumpe a seguir la estructura."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En una presentación ante una junta,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "normalmente debería llevar a la decisión que quieres, no solo a un resumen."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Una presentación sin una petición deja al público sin saber qué hacer."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tienes tres minutos ante una junta directiva.",
+        "userGoal": "Estructura la presentación y anuncia cada parte.",
+        "personaRole": "quien preside la junta"
+      },
+      "work": {
+        "scenario": "Hay que presentar una recomendación a alguien que toma las decisiones.",
+        "userGoal": "Anuncia cada parte y cierra con una petición.",
+        "personaRole": "una persona con cargo directivo en la empresa"
+      },
+      "travel": {
+        "scenario": "Un comité de financiación escucha presentaciones breves.",
+        "userGoal": "Estructura tu presentación y cierra con una petición.",
+        "personaRole": "integrante de un comité de financiación"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la presentación formal.",
+        "userGoal": "Anuncia cada parte y cierra con una petición.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una presentación breve y estructurada.",
+        "userGoal": "Anuncia cada parte y cierra con claridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el cierre lleva a la decisión que se quiere obtener de la junta.",
+        "Incorrecto: solo anuncia que no hay más; no pide ninguna decisión.",
+        "Incorrecto: dar las gracias no le dice al público qué hacer."
+      ],
+      "q3": [
+        "Correcto: un público que no interrumpe no puede preguntarte por dónde vas.",
+        "Incorrecto: el problema no son las frases largas, sino que el público no puede preguntar por dónde vas.",
+        "Incorrecto: no es una exigencia gramatical; ayuda a un público que no puede interrumpir."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

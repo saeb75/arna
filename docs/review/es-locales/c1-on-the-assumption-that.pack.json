@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Partiendo del supuesto de que…",
+    "theme": "Hacer explícitas tus premisas antes de argumentar",
+    "summary": "Aprendiste a decir abiertamente en qué se apoya tu argumento. También viste tres formas de presentar una premisa.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «that», nombras una premisa que no has demostrado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Nombrarla protege el argumento: si la premisa cae, solo cae esa rama."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "deja una premisa a un lado en lugar de defenderla:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Así indicas que esa premisa no es lo que quieres discutir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "y «that», sitúas el punto donde empieza tu razonamiento:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es menos formal que las otras dos y es frecuente en las discusiones:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden que justifiques una postura.",
+        "userGoal": "Nombra tus supuestos.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Un pronóstico se apoya en supuestos que nadie ha expresado.",
+        "userGoal": "Nombra esos supuestos.",
+        "personaRole": "alguien del trabajo que revisa un pronóstico"
+      },
+      "travel": {
+        "scenario": "Se examina un argumento en busca de premisas ocultas.",
+        "userGoal": "Expresa las premisas abiertamente.",
+        "personaRole": "una persona del ámbito académico que revisa tu argumento"
+      },
+      "academic": {
+        "scenario": "El seminario analiza los fundamentos de los argumentos.",
+        "userGoal": "Nombra un supuesto de forma explícita.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad no entiende cómo llegaste a tu conclusión.",
+        "userGoal": "Nombra tus supuestos.",
+        "personaRole": "una amistad que cuestiona tu razonamiento"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: nombra la premisa como un supuesto, sin presentarla como demostrada.",
+        "Incorrecto: afirma la premisa como un hecho seguro en lugar de nombrarla como supuesto.",
+        "Incorrecto: presenta la premisa como una verdad permanente, no como un supuesto."
+      ],
+      "q3": [
+        "Correcto: si la premisa cae, solo cae esa rama del argumento.",
+        "Incorrecto: el motivo no es alargar el argumento.",
+        "Incorrecto: no es una exigencia del inglés formal."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

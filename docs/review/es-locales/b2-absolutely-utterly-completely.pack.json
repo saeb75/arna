@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Absolutely, utterly y completely",
+    "theme": "Reaccionar con emoción ante una noticia",
+    "summary": "Aprendiste qué intensificadores combinan de forma natural con determinadas palabras descriptivas. También practicaste cómo expresar reacciones fuertes con precisión.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Absolutely» suele combinarse con significados absolutos o extremos, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Fíjate en estos casos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Con adjetivos graduables comunes, normalmente suena más natural otro intensificador."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Utterly» es fuerte y suele tener un sentido negativo, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Fíjate en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Suena formal y es menos frecuente que «completely»."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Completely» y «totally» funcionan con palabras que describen un estado total, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Observa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Con palabras graduables comunes se usa «very»."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad está haciendo afirmaciones demasiado generales.",
+        "userGoal": "Reacciona con fuerza y precisión.",
+        "personaRole": "una amistad con opiniones firmes"
+      },
+      "work": {
+        "scenario": "Una conversación de equipo se ha vuelto tensa.",
+        "userGoal": "Reacciona usando intensificadores precisos.",
+        "personaRole": "alguien del equipo en una discusión tensa"
+      },
+      "travel": {
+        "scenario": "Una velada social se convierte en un debate.",
+        "userGoal": "Reacciona con fuerza y naturalidad.",
+        "personaRole": "alguien que conoces en una velada de debate"
+      },
+      "academic": {
+        "scenario": "En clase se están practicando reacciones intensas.",
+        "userGoal": "Combina correctamente los intensificadores.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que examina expresa una opinión contundente.",
+        "userGoal": "Reacciona con un intensificador natural.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «absolutely» combina de forma natural con «certain» para expresar certeza total.",
+        "Incorrecto: no se combinan «absolutely» y «quite» de esta manera antes de «certain».",
+        "Incorrecto: este orden de palabras no es natural en inglés."
+      ],
+      "q3": [
+        "Correcto: «very» funciona con palabras graduables comunes.",
+        "Incorrecto: «absolutely» suele combinar con significados absolutos o extremos, no con una palabra graduable común en este caso.",
+        "Incorrecto: «utterly» suele ser fuerte y negativo, por lo que no es la opción natural aquí."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El comité recomienda",
+    "theme": "Resumir una decisión con lenguaje institucional",
+    "summary": "Aprendiste a convertir acciones en sustantivos para lograr un registro oficial. También viste el precio que tiene: el texto se vuelve más difícil de leer.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", seguida de «that», elimina a la vez a quien actúa y la voz personal. Después de «recommend that», el verbo suele quedarse en su forma base, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro caso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando pasas de «we recommend» a"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", conviertes una acción en una cosa. Eso es justo lo que hace que la prosa oficial resulte estática. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y lo mismo aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando se acumulan muchos sustantivos de este tipo, el texto se vuelve más difícil de leer; por eso conviene usarlos a propósito. Por ejemplo, «we considered» es más corto y más claro que esto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo del mismo estilo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Hay que redactar el acta de un comité con lenguaje formal.",
+        "userGoal": "Redacta la versión oficial.",
+        "personaRole": "quien lleva la secretaría del comité"
+      },
+      "work": {
+        "scenario": "Un informe tiene que cumplir un estándar formal.",
+        "userGoal": "Pasa la redacción a registro oficial.",
+        "personaRole": "alguien de la alta dirección que revisa un informe"
+      },
+      "travel": {
+        "scenario": "Hay que presentar un escrito redactado formalmente.",
+        "userGoal": "Redacta el texto en lenguaje formal.",
+        "personaRole": "una persona del área jurídica"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la prosa institucional.",
+        "userGoal": "Convierte acciones en sustantivos y valora el efecto.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una redacción oficial.",
+        "userGoal": "Escribe en registro oficial.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «recommended that», el verbo queda en forma base: «be taken».",
+        "Incorrecto: «is take» no es válido; aquí se usa la forma base «be» con el participio «taken».",
+        "Incorrecto: se necesita el participio «recommended», y falta «be» antes de «taken»."
+      ],
+      "q3": [
+        "Correcto: el exceso de sustantivos hace que el texto sea más difícil de leer.",
+        "Incorrecto: el texto sigue siendo gramaticalmente correcto; el costo es que se lee peor.",
+        "Incorrecto: no acorta las frases; de hecho, «we considered» es más corto que la versión con sustantivo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

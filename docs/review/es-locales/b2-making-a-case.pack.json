@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Defender una postura",
+    "theme": "Convencer a un grupo para que apoye tu propuesta",
+    "summary": "Practicaste cómo defender una idea y hacer que la parte clave llegue con fuerza. Viste cómo presentar tu tesis, señalar una prueba y convertir una objeción en un apoyo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «that» presentas tu tesis antes que las pruebas. Al decirla primero, quien te escucha puede valorar las pruebas en relación con ella."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "diriges la atención hacia una prueba concreta. Funciona mejor con un solo ejemplo fuerte que con una lista."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "convierte una objeción en un apoyo para tu postura. Solo funciona si la relación es real; si no, suena a truco."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad no está de acuerdo contigo en algo que te importa.",
+        "userGoal": "Defiende tu postura con claridad.",
+        "personaRole": "una amistad que no está de acuerdo contigo"
+      },
+      "work": {
+        "scenario": "Defiendes una propuesta ante la persona que decide.",
+        "userGoal": "Presenta tu tesis y las pruebas.",
+        "personaRole": "una persona con poder de decisión en el trabajo"
+      },
+      "travel": {
+        "scenario": "Durante la cena ha empezado un debate.",
+        "userGoal": "Defiende tu postura con claridad.",
+        "personaRole": "una persona que viaja contigo y debate durante la cena"
+      },
+      "academic": {
+        "scenario": "La clase practica cómo defender una postura.",
+        "userGoal": "Presenta la tesis, las pruebas y la respuesta a una objeción.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden que defiendas una postura.",
+        "userGoal": "Estructura el argumento con claridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «my argument is that» presenta una tesis de forma directa.",
+        "Incorrecto: «might» y «possibly» expresan duda; no presentan una tesis.",
+        "Incorrecto: es una pregunta, no una afirmación."
+      ],
+      "q3": [
+        "Correcto: «consider this» dirige la atención hacia un solo ejemplo fuerte.",
+        "Incorrecto: habla de muchas razones en general; no presenta un ejemplo concreto.",
+        "Incorrecto: apela a lo que todo el mundo sabe; no introduce un ejemplo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

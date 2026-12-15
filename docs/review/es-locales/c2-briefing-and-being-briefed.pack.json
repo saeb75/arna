@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Informar y recibir información",
+    "theme": "Un traspaso con muy poco tiempo",
+    "summary": "Practicaste cómo pasar información densa en las dos direcciones de forma eficiente. Viste cómo acotar un resumen, pedir primero la conclusión y comprobar si falta algo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al empezar con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", acotas el resumen antes de comenzar. El número es un compromiso, así que una cuarta cosa da a entender que el resumen no estaba preparado. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con la pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "pides primero la conclusión, que es la manera más rápida de entrar en el tema. Al hacerla interrumpes un relato cronológico, que suele ser la forma más lenta de informar. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "invita a que aparezca ese hueco por el que no se te ocurriría preguntar. Una invitación abierta atrapa lo que una pregunta concreta no puede, y por eso se hace al final. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad necesita que le resumas una situación complicada.",
+        "userGoal": "Acota el resumen con un número.",
+        "personaRole": "una amistad que necesita la versión corta"
+      },
+      "work": {
+        "scenario": "En un traspaso hay que pasar información densa en las dos direcciones.",
+        "userGoal": "Informa y recibe la información.",
+        "personaRole": "alguien del trabajo que te hace el traspaso"
+      },
+      "travel": {
+        "scenario": "Alguien que organiza el viaje contigo se ha perdido dos días.",
+        "userGoal": "Resume en tres puntos y comprueba si falta algo.",
+        "personaRole": "alguien que organiza contigo y se pone al día"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo dar un resumen informativo.",
+        "userGoal": "Acota y estructura el resumen.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden que resumas una situación.",
+        "userGoal": "Acota el resumen con un número.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la pregunta interrumpe un relato cronológico, que suele ser la forma más lenta de informar.",
+        "Incorrecto: una lista numerada ya está acotada; no es lo que esta pregunta interrumpe.",
+        "Incorrecto: la pregunta corta un relato hablado en orden cronológico, no un resumen escrito."
+      ],
+      "q3": [
+        "Correcto: en un relato cronológico la conclusión llega al final, y es lo que más se necesita.",
+        "Incorrecto: el problema no es la cantidad de palabras, sino que la conclusión tarda en llegar.",
+        "Incorrecto: sí se puede interrumpir; justamente eso hace quien pide primero la conclusión."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La historia de una vida",
+    "theme": "Explicar cómo llegaste hasta aquí",
+    "summary": "Practicaste cómo contar tu propia historia con detalle y con forma. Aprendiste a abrir con el entorno, a nombrar una consecuencia y a separar lo que pensabas entonces de lo que piensas ahora.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", abres con el entorno en lugar de con una fecha de nacimiento:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Normalmente, uno o dos detalles reveladores abren mejor que una cronología completa; el orden por sí solo no da forma. Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras una consecuencia. La selección, el énfasis y la consecuencia son lo que da forma a una cronología:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Eso sí, si lo afirmas de varios hechos distintos, cada afirmación pierde fuerza, así que elige uno:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "separas lo que pensabas entonces de lo que piensas ahora. La distancia entre ambas cosas suele ser la parte más interesante de la historia de una vida:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad cercana nunca ha escuchado tu historia.",
+        "userGoal": "Cuéntala dándole forma.",
+        "personaRole": "una amistad cercana que nunca la ha escuchado"
+      },
+      "work": {
+        "scenario": "En una entrevista, la conversación pasa a tu trayectoria.",
+        "userGoal": "Selecciona y da forma a tu historia.",
+        "personaRole": "quien te entrevista y pregunta por tu trayectoria"
+      },
+      "travel": {
+        "scenario": "En un tren nocturno surge una conversación de verdad.",
+        "userGoal": "Cuenta tu historia dándole forma.",
+        "personaRole": "alguien que viaja contigo en un tren nocturno"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el relato de vida.",
+        "userGoal": "Selecciona y nombra las consecuencias.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te invitan a contar tu historia.",
+        "userGoal": "Cuéntala dándole forma.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: al afirmarlo de varios hechos distintos, cada afirmación pierde fuerza.",
+        "Incorrecto: el problema no es que la historia se alargue, sino que cada afirmación se debilita.",
+        "Incorrecto: el efecto no es que dejen de creerte, sino que cada afirmación pierde fuerza."
+      ],
+      "q3": [
+        "Correcto: el orden por sí solo no da forma al relato.",
+        "Incorrecto: el orden no afecta a la exactitud; lo que no aporta es forma.",
+        "Incorrecto: el orden es precisamente la cronología; lo que no aporta es forma."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

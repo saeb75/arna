@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mi hermano, que vive en el extranjero",
+    "theme": "Añadir detalles sobre personas y cosas",
+    "summary": "Aprendiste a añadir información extra a una oración usando comas. También aprendiste a separar con comas los detalles adicionales sobre personas o cosas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las comas sirven para separar la información extra de la parte principal de la oración. Ese detalle no es necesario para identificar a la persona o cosa, y la oración sigue siendo correcta si lo eliminas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Si la información extra aparece al final, solo necesitas una coma antes de ella, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ": usa «who» para personas y «which» para cosas. No uses «that» para la información extra que va entre comas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En este ejemplo, «who happens to be» presenta un hecho que resulta ser cierto por casualidad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Sophie, una amistad tuya, en una cafetería sobre el fin de semana.",
+        "userGoal": "Describe a alguien de tu familia y algo que ocurrió, añadiendo información extra entre comas.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás tomando café con tu colega Mark y hablan sobre sus familias.",
+        "userGoal": "Describe a alguien de tu familia y un evento, añadiendo información extra entre comas.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás registrándote en un hotel y conversas con la persona de recepción.",
+        "userGoal": "Describe a alguien que viaja contigo, añadiendo información extra entre comas.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona que te orienta en la universidad para hablar de tu red de apoyo.",
+        "userGoal": "Describe a alguien de tu familia o una amistad, añadiendo información extra entre comas.",
+        "personaRole": "quien te orienta en la universidad"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y te preguntan sobre tu familia.",
+        "userGoal": "Describe a alguien de tu familia y da información extra usando comas.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Falta la coma que debe cerrar la información extra.",
+        "Correcto: la información extra está separada por una coma al principio y otra al final.",
+        "Incorrecto: la primera coma debe ir antes de «who», no después."
+      ],
+      "q3": [
+        "Correcto: el detalle adicional está bien separado por dos comas.",
+        "Falta la coma que debe cerrar el detalle adicional.",
+        "Incorrecto: la primera coma debe colocarse antes de «who», no después."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

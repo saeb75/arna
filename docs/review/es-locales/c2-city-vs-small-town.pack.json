@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ciudad o pueblo",
+    "theme": "Una discusión amistosa sobre dónde se vive mejor",
+    "summary": "Practicaste cómo discutir las ventajas y los costos de un estilo de vida con detalle y matices. Viste que los argumentos habituales solo convencen cuando los acompañas de algo concreto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "nombra una contrapartida y no una virtud, por eso pueden usarla los dos lados. Como eslogan no dice nada; lo que argumenta es el detalle concreto que viene después. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "argumentas a partir de la cercanía, un argumento típico a favor de la ciudad y también limitado. Es limitado porque la cercanía solo vale lo que de verdad usas. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "es un argumento habitual a favor del pueblo, y además vago. Necesita un caso concreto; si no, el otro lado pondrá un contraejemplo que no podrás responder. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad tomó la decisión contraria a la tuya.",
+        "userGoal": "Reconoce lo que ganó y defiende lo que ganaste tú.",
+        "personaRole": "una amistad que se mudó en la dirección contraria"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo está decidiendo si se va de la ciudad.",
+        "userGoal": "Argumenta con detalles concretos.",
+        "personaRole": "alguien del trabajo que piensa en mudarse"
+      },
+      "travel": {
+        "scenario": "Tú y otra persona vienen de lugares muy distintos.",
+        "userGoal": "Concede algo y defiende tu postura.",
+        "personaRole": "alguien que viaja contigo y viene de un pueblo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza los argumentos sobre estilos de vida.",
+        "userGoal": "Concede algo y argumenta con detalles concretos.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden que compares.",
+        "userGoal": "Concede algo y argumenta con detalles concretos.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: nombra una contrapartida y no una virtud, así que sirve a los dos lados.",
+        "Incorrecto: no es que pueda significar cualquier cosa; es que nombra algo que se gana y se pierde.",
+        "Incorrecto: que sea una expresión fija no explica por qué la pueden usar ambos lados."
+      ],
+      "q3": [
+        "Correcto: sin un caso concreto, el otro lado pone un contraejemplo que no puedes responder.",
+        "Incorrecto: sin un caso concreto el argumento no gana fuerza; se queda vago.",
+        "Incorrecto: no cierra la discusión; deja abierta la puerta a un contraejemplo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

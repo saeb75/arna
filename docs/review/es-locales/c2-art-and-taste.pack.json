@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Arte y gusto",
+    "theme": "Discrepar sobre algo que a una de las dos personas le encanta",
+    "summary": "Practicaste cómo defender un juicio que no se puede demostrar. Viste cómo hablar del efecto que algo te produce y cómo cuestionar si el gusto necesita justificación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "hablas de un efecto, que es un hecho sobre ti y no sobre la obra. Contar ese efecto se puede defender; un veredicto sobre la obra, no. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", admites que tú no puedes argumentarlo, no que no exista ninguna defensa. Admitirlo es más fuerte que dar un mal argumento, que invita a una refutación fácil. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cuestiona si el gusto necesita siquiera justificación. Es una pregunta de verdad: si respondes que no, te comprometes a aceptar los gustos de las demás personas en las mismas condiciones. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad no entiende por qué te gusta algo.",
+        "userGoal": "Habla del efecto que te produce en lugar de dar un veredicto.",
+        "personaRole": "una amistad a quien no le gusta lo que a ti sí"
+      },
+      "work": {
+        "scenario": "Una decisión de diseño depende en parte del gusto.",
+        "userGoal": "Defiende tu juicio con honestidad.",
+        "personaRole": "alguien del trabajo que comenta un diseño contigo"
+      },
+      "travel": {
+        "scenario": "Tú y otra persona están mirando la misma obra.",
+        "userGoal": "Cuenta el efecto que te produce.",
+        "personaRole": "otra persona que visita la galería"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el juicio estético.",
+        "userGoal": "Cuenta el efecto y aborda la cuestión de la justificación.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por tus gustos.",
+        "userGoal": "Defiende un juicio que no puedes demostrar.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: un mal argumento invita a una refutación fácil; por eso admitir es más fuerte.",
+        "Incorrecto: las concesiones no ganan siempre; esta es fuerte porque evita un mal argumento.",
+        "Incorrecto: la brevedad no es la razón; lo que importa es no ofrecer un argumento fácil de refutar."
+      ],
+      "q3": [
+        "Correcto: la frase habla de un efecto en quien la dice.",
+        "Incorrecto: no describe una cualidad de la obra, sino un hecho sobre quien habla.",
+        "Incorrecto: no habla de lo que opina la crítica, sino de lo que le ocurre a quien habla."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

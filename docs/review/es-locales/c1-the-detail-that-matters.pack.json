@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El detalle que importa",
+    "theme": "Contar una historia larga a alguien con poco tiempo",
+    "summary": "Aprendiste a elegir el detalle que importa y a recortar lo demás. También viste cómo avisar de un recorte y cómo dirigir la atención justo antes del desenlace.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", le indicas a quien te escucha qué detalle sostiene la historia. Y, de paso, le das permiso para olvidar todo lo demás:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O más breve:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "recortas un tramo y, a la vez, reconoces que existió. Recortar abiertamente es mejor que dejar la historia a medias:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "concentra la atención justo antes del desenlace:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O con otro final:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Funciona mejor si la usas una sola vez; a la segunda, quien te escucha deja de creerse la primera."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad tiene dos minutos y tú tienes una historia larga.",
+        "userGoal": "Recórtala y señala el detalle clave.",
+        "personaRole": "una amistad con poco tiempo"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo necesita los hechos relevantes, no todo el relato.",
+        "userGoal": "Elige el detalle que importa.",
+        "personaRole": "alguien del trabajo que necesita lo esencial"
+      },
+      "travel": {
+        "scenario": "Cuentas una anécdota de viaje durante la cena y no debe alargarse demasiado.",
+        "userGoal": "Recorta y marca el desenlace.",
+        "personaRole": "alguien que cena contigo en el hostal"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la economía narrativa.",
+        "userGoal": "Selecciona y recorta a propósito.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una historia breve.",
+        "userGoal": "Recorta abiertamente y señala el detalle clave.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: si dejas la historia a medias, quien te escucha no sabe qué te saltaste.",
+        "Incorrecto: no es una exigencia gramatical; se trata de que el recorte quede claro.",
+        "Incorrecto: recortar abiertamente acorta la historia, no la alarga."
+      ],
+      "q3": [
+        "Correcto: al usarla por segunda vez, quien te escucha duda de la primera.",
+        "Incorrecto: no es una regla de corrección; lo que se pierde es el efecto.",
+        "Incorrecto: no hay ninguna regla gramatical que lo impida; el problema es que pierde credibilidad."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

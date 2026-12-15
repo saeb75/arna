@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cuando te entrevistan",
+    "theme": "Que te pregunten por ti sin previo aviso",
+    "summary": "Practicaste cómo responder bien sin preparación y sin guion. Viste cómo ganar un momento con honestidad y comprometerte después con una respuesta.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "te da un momento en forma de cortesía, aunque en una entrevista puede sonar irónica o con un leve aire de superioridad. Donde ese riesgo importa, «let me think» es la opción más segura; y si usas cualquiera de las dos por segunda vez, se nota para qué sirve. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "avisas de que vas a decir lo menos pulido. Crea una expectativa de franqueza, así que una respuesta pulida y segura después traiciona lo que prometiste. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", pides una pausa de verdad, y eso es más honesto que rellenar el silencio. Pero después tienes que responder: una pausa seguida de rodeos es peor que no hacer ninguna pausa. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te ha preguntado algo en lo que no habías pensado.",
+        "userGoal": "Gana un momento y comprométete con una respuesta.",
+        "personaRole": "una amistad que hace una pregunta inesperada"
+      },
+      "work": {
+        "scenario": "En una entrevista se han salido del guion.",
+        "userGoal": "Gana tiempo con honestidad y responde.",
+        "personaRole": "quien te entrevista con una pregunta fuera de guion"
+      },
+      "travel": {
+        "scenario": "Una conversación que se está grabando ha llegado a una pregunta difícil.",
+        "userGoal": "Haz una pausa honesta y comprométete con una respuesta.",
+        "personaRole": "quien conduce un pódcast y graba en directo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las respuestas sin guion.",
+        "userGoal": "Gana tiempo y comprométete con una respuesta.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan algo que no has podido preparar.",
+        "userGoal": "Gana un momento y comprométete con una respuesta.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: en una entrevista puede sonar con un leve aire de superioridad.",
+        "Incorrecto: entre amistades cercanas ese riesgo no es el que señala la lección.",
+        "Incorrecto: el volumen no es el problema; lo es el contexto de una entrevista."
+      ],
+      "q3": [
+        "Correcto: pide abiertamente el tiempo que de verdad necesita, en vez de disimularlo.",
+        "Incorrecto: la honestidad no depende de que la frase sea más corta.",
+        "Incorrecto: no se trata de sonar con más confianza, sino de pedir la pausa abiertamente."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

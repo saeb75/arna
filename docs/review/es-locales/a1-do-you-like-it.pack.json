@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Te gusta?",
+    "theme": "Opinar sobre un regalo",
+    "summary": "Aprendiste a usar me, him, her, it, us y them. También aprendiste dónde colocarlos en una oración.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Estas palabras se usan después de un verbo y después de palabras como «con» y «sobre»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "Usa «it» para una sola cosa y «them» para varias cosas o personas. Después de un verbo, usa estas formas y no las que significan «yo», «él» o «ella»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando ya has mencionado una cosa, puedes sustituir su nombre por «it» o «them», como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "Así evitas repetir el nombre y tu respuesta suena más natural."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te ha dado un regalo de cumpleaños y espera tu reacción.",
+        "userGoal": "Di qué piensas usando it y them.",
+        "personaRole": "una amistad que te dio un regalo"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo te muestra las diapositivas que preparó.",
+        "userGoal": "Da tu opinión usando pronombres.",
+        "personaRole": "una persona del trabajo que hizo una presentación"
+      },
+      "travel": {
+        "scenario": "Te has probado varias prendas en una tienda.",
+        "userGoal": "Di qué piensas sobre ellas.",
+        "personaRole": "personal de la tienda"
+      },
+      "academic": {
+        "scenario": "En clase, das tu opinión sobre fotos y objetos.",
+        "userGoal": "Da opiniones usando it y them.",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "En un examen, te preguntan por cosas que has visto recientemente.",
+        "userGoal": "Da opiniones con pronombres de objeto.",
+        "personaRole": "personal examinador"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después del verbo necesitas «him» para referirte a esa persona.",
+        "Incorrecto: «he» no se usa después del verbo; aquí necesitas «him».",
+        "Incorrecto: «his» no es la forma que corresponde después del verbo en esta oración."
+      ],
+      "q3": [
+        "Correcto: «it» sustituye de forma natural el nombre de una sola cosa ya mencionada.",
+        "Incorrecto: repetir «the book» no suena natural; debes sustituirlo por «it».",
+        "Incorrecto: «she» no puede referirse al libro ni usarse así después del verbo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

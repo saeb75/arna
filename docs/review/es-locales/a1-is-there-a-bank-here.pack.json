@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Hay un banco aquí?",
+    "theme": "Preguntar en un hotel por lugares cercanos",
+    "summary": "Aprendiste a preguntar qué hay en un lugar. También aprendiste a dar respuestas cortas y añadir un detalle útil.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hacer una pregunta, coloca «is» o «are» antes de «there»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Mira esta pregunta con una palabra en singular:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". En preguntas con palabras en plural, usa «any»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Responde de forma breve con una de estas estructuras:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Puedes añadir después un detalle útil, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Si la respuesta es negativa en plural, puedes decirlo así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Para preguntar por la distancia, usa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Acabas de mudarte y conoces a una persona del vecindario que conoce bien la zona.",
+        "userGoal": "Haz preguntas sobre qué hay cerca.",
+        "personaRole": "una persona del vecindario que conoce bien la zona"
+      },
+      "work": {
+        "scenario": "Es tu primera semana y no conoces el edificio.",
+        "userGoal": "Pregunta qué hay en cada planta.",
+        "personaRole": "una persona del trabajo que te muestra el edificio"
+      },
+      "travel": {
+        "scenario": "Has llegado a un hotel en una ciudad que no conoces.",
+        "userGoal": "Pregunta por lugares cercanos al hotel.",
+        "personaRole": "la persona de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Visitas una escuela por primera vez.",
+        "userGoal": "Pregunta qué hay en el edificio de la escuela.",
+        "personaRole": "la persona de la oficina de la escuela"
+      },
+      "exam": {
+        "scenario": "En el examen, representas la llegada a una ciudad nueva.",
+        "userGoal": "Haz tres preguntas sobre qué hay.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «is» va antes de «there» para formar la pregunta.",
+        "Incorrecto: aquí «is» debe ir antes de «there».",
+        "Incorrecto: no se usa «it» entre «is» y «there» en esta pregunta."
+      ],
+      "q3": [
+        "Correcto: esta es la respuesta negativa corta para una pregunta en singular.",
+        "Incorrecto: «aren't» corresponde a una respuesta en plural.",
+        "Incorrecto: esta no es la estructura de respuesta corta con «there» para indicar que algo no está disponible."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

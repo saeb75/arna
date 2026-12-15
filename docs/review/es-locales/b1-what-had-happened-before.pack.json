@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo que había ocurrido antes",
+    "theme": "Completar la parte que falta de una historia",
+    "summary": "Aprendiste a formar y usar el pasado perfecto en preguntas y oraciones negativas. Ahora puedes preguntar o explicar qué había ocurrido antes de otro hecho pasado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hacer una pregunta en pasado perfecto, usa esta estructura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "El auxiliar va antes del sujeto y el verbo principal se mantiene en participio pasado. Así preguntas si algo ocurrió antes de otro hecho pasado, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Si hay una palabra interrogativa, va al principio; cuando esa palabra es el sujeto, no necesitas añadir otro, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar la negativa en pasado perfecto, sigue esta estructura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "Puedes usar «had not» o la contracción «hadn't» antes del participio pasado; no añadas «did» ni cambies el participio. La usamos para decir que algo no ocurrió antes de otro hecho pasado, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una cafetería con Lucy y le cuentas algo extraño que ocurrió en una fiesta.",
+        "userGoal": "Explica el orden de los hechos usando el pasado perfecto en preguntas y oraciones negativas.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás hablando con tu colega Martin en la sala de descanso sobre un proyecto que salió mal.",
+        "userGoal": "Pregunta y responde sobre hechos anteriores usando el pasado perfecto en preguntas y oraciones negativas.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel explicándole a Sophie por qué llegaste tarde y con mucho estrés.",
+        "userGoal": "Describe los hechos anteriores y responde preguntas usando el pasado perfecto en preguntas y oraciones negativas.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona encargada de tu asesoría universitaria, Dr. Patel, para hablar de por qué entregaste tarde una tarea.",
+        "userGoal": "Explica la secuencia de los hechos usando el pasado perfecto en preguntas y oraciones negativas.",
+        "personaRole": "responsable de tu asesoría universitaria"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y el señor Green te pide que hables de una experiencia sorprendente.",
+        "userGoal": "Usa el pasado perfecto en preguntas y oraciones negativas para contar la historia.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «Had» va antes del sujeto para formar una pregunta en pasado perfecto.",
+        "Incorrecto: «Did» no se usa para formar preguntas en pasado perfecto.",
+        "Incorrecto: «Have» no corresponde a la estructura del pasado perfecto."
+      ],
+      "q3": [
+        "Correcto: «had happened» expresa que el hecho ocurrió antes de otro momento pasado.",
+        "Incorrecto: «has happened» no está en pasado perfecto.",
+        "Incorrecto: «did happen» no usa la estructura del pasado perfecto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

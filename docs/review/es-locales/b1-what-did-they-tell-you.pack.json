@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué te dijeron?",
+    "theme": "Comparar dos versiones de una reunión",
+    "summary": "Aprendiste a contar una conversación en la que participaste. Practicaste expresiones para compartir y comparar lo que dijeron distintas personas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para introducir algo que alguien te dijo directamente y explicar así lo que supiste por otras personas. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarla al comunicar una fecha límite:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para presentar información que has oído, pero de la que no tienes total seguridad. Así dejas claro que cuentas lo que te dijeron, no algo que sabes con certeza:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo es:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar que tú oíste una versión diferente. Te ayuda a comparar dos versiones de una misma conversación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarla así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás charlando con Sarah en una cafetería sobre una conversación que tuvieron ayer con una amistad en común.",
+        "userGoal": "Cuéntale la conversación a Sarah, compara lo que dijo cada persona y aclara los malentendidos usando las expresiones objetivo.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás en el trabajo y James, de tu equipo, te pide que resumas la reunión de ayer.",
+        "userGoal": "Explica los puntos principales de la reunión, menciona las opiniones de otras personas y compara lo que oíste con lo que le contaron a James.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "En la recepción de un hotel, Olga te pide que expliques la conversación que tuviste con alguien de su equipo sobre la reserva de tu habitación.",
+        "userGoal": "Cuenta la conversación sobre tu reserva, compara la información y aclara cualquier confusión usando las expresiones objetivo.",
+        "personaRole": "personal de recepción"
+      },
+      "academic": {
+        "scenario": "Después de una reunión para un proyecto en grupo, la persona que te asesora, de apellido Patel, te pide que expliques lo que se habló, incluidos los desacuerdos.",
+        "userGoal": "Resume la conversación, menciona distintos puntos de vista y aclara las diferencias entre las versiones usando las expresiones objetivo.",
+        "personaRole": "persona asesora"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y el Sr. White te pide que describas una conversación en la que participaste, incluidas las diferentes opiniones.",
+        "userGoal": "Cuenta la conversación, demuestra que puedes comparar distintas versiones y usa las expresiones objetivo con naturalidad.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta expresión introduce información que alguien te comunicó directamente.",
+        "Esta expresión presenta información que has oído pero de la que no tienes total seguridad.",
+        "Esta expresión indica que tú oíste una versión diferente."
+      ],
+      "q3": [
+        "Correcto: esta expresión sirve para señalar que lo que oíste no coincide con otra versión.",
+        "Esta expresión introduce algo que alguien te dijo directamente, pero no marca una diferencia entre versiones.",
+        "Esta expresión comunica información incierta que has oído, pero no contradice directamente otra versión."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Defenderte bajo presión",
+    "theme": "Un interrogatorio sobre algo que afirmaste",
+    "summary": "Practicaste cómo mantener una postura ante un cuestionamiento directo. Aprendiste a no retroceder, a señalar una mala interpretación y a aclarar con otras palabras.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "te niegas a retroceder sin subir el tono del intercambio. Pero solo funciona si después das una razón; por sí sola suena a terquedad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "señalas una mala interpretación, no un desacuerdo. Si respondes a una mala interpretación como si fuera una objeción, cedes un terreno que nunca habías perdido."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "vuelves a exponer tu postura con otras palabras. Repetir las mismas palabras rara vez resuelve un malentendido."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te presiona con fuerza y, en parte, te interpreta mal.",
+        "userGoal": "Separa la mala interpretación de la objeción.",
+        "personaRole": "una amistad que ataca de frente tu opinión"
+      },
+      "work": {
+        "scenario": "Alguien te hace preguntas buscando un punto débil, no una respuesta.",
+        "userGoal": "Mantén tu postura y aclárala.",
+        "personaRole": "una persona hostil que te hace preguntas en el trabajo"
+      },
+      "travel": {
+        "scenario": "Quien dirige un hostal te presiona por la reseña que publicaste en internet.",
+        "userGoal": "Mantén tu postura sin subir el tono.",
+        "personaRole": "quien dirige el hostal"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza cómo argumentar ante un cuestionamiento.",
+        "userGoal": "Defiende tu postura sin subir el tono.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina ataca directamente tu postura.",
+        "userGoal": "Defiéndela con calma.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: sin una razón, la frase suena a terquedad.",
+        "Incorrecto: la frase está completa gramaticalmente; lo que le falta es una razón.",
+        "Incorrecto: la frase no cede nada; al contrario, mantiene la postura."
+      ],
+      "q3": [
+        "Correcto: tratar una mala interpretación como objeción te hace ceder un terreno que nunca habías perdido.",
+        "Incorrecto: la consecuencia señalada no es quedarte sin tiempo, sino ceder terreno.",
+        "Incorrecto: la consecuencia señalada no es repetirte, sino ceder terreno sin motivo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

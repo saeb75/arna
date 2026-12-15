@@ -1,0 +1,114 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Elegir el registro",
+    "theme": "Un mismo mensaje para tres públicos distintos",
+    "summary": "Practicaste cómo transmitir un mismo mensaje en tres niveles de formalidad. También viste que el registro intermedio es el más habitual en la comunicación profesional.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La versión formal evita las contracciones y los coloquialismos; aun así, los verbos claros siguen siendo mejores que las nominalizaciones innecesarias. Por eso se prefiere «I am unable to attend» a «I can't come»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La versión informal usa contracciones, verbos frasales («phrasal verbs») y oraciones cortas. «I can't make it» transmite la misma información, pero con un significado social distinto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Mira este otro caso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El registro intermedio es donde se sitúa en realidad la mayor parte de la comunicación profesional. Elegir un extremo cuando encaja el punto medio ya es, en sí mismo, un error de registro."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad no sabe qué nivel de formalidad usar.",
+        "userGoal": "Muestra los tres niveles.",
+        "personaRole": "una amistad que aprende inglés contigo"
+      },
+      "work": {
+        "scenario": "La misma noticia se envía a tres públicos distintos.",
+        "userGoal": "Prepara las tres versiones.",
+        "personaRole": "alguien del trabajo que redacta tres mensajes"
+      },
+      "travel": {
+        "scenario": "Quien te hospeda siente curiosidad por cómo cambia el inglés según la formalidad.",
+        "userGoal": "Muestra los tres niveles.",
+        "personaRole": "quien te hospeda y siente curiosidad por el registro en inglés"
+      },
+      "academic": {
+        "scenario": "En el seminario se está analizando el registro.",
+        "userGoal": "Transmite un mismo mensaje en tres niveles.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te pide tres versiones.",
+        "userGoal": "Expresa las tres con claridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la mayor parte de la comunicación profesional se sitúa en el registro intermedio.",
+        "Incorrecto: el extremo más formal no es donde se sitúa la mayor parte de la comunicación profesional.",
+        "Incorrecto: el extremo más informal tampoco es lo habitual en la comunicación profesional."
+      ],
+      "q3": [
+        "Correcto: elegir un extremo cuando encaja el punto medio es un error de registro.",
+        "Incorrecto: usar contracciones al hablar es propio del registro informal, no un error.",
+        "Incorrecto: usar las formas completas al escribir es propio del registro formal, no un error."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

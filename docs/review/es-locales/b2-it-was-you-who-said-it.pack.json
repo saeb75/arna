@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Fuiste tú quien lo dijo",
+    "theme": "Corregir la versión de alguien sobre lo ocurrido",
+    "summary": "Aprendiste a destacar una parte de la oración empezando con «it was». Viste cómo resaltar a una persona, una cosa, un momento o un lugar.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una estructura como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "destaca a la persona responsable. Después de «who» o «that», el resto de la oración sigue sin cambios."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con otro nombre:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para las cosas se usa «that»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí «that» es la opción más natural."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y en pasado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "También se usa «that» después de un momento o un lugar que quieres destacar, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "Si nombras un momento concreto, también es posible «when»: «it was Tuesday when we met»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con un lugar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad le ha echado la culpa de algo a quien no era.",
+        "userGoal": "Destaca quién lo hizo en realidad.",
+        "personaRole": "una amistad que culpa a la persona equivocada"
+      },
+      "work": {
+        "scenario": "Se está atribuyendo una decisión a la persona equivocada.",
+        "userGoal": "Destaca quién decidió en realidad.",
+        "personaRole": "alguien del trabajo que reconstruye una decisión"
+      },
+      "travel": {
+        "scenario": "Dos personas recuerdan de manera distinta algo que pasó en un viaje.",
+        "userGoal": "Destaca el detalle correcto.",
+        "personaRole": "una persona que recuerda un viaje que compartió contigo"
+      },
+      "academic": {
+        "scenario": "La clase corrige suposiciones equivocadas.",
+        "userGoal": "Destaca el elemento correcto.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "Durante el examen escuchas una afirmación incorrecta.",
+        "userGoal": "Corrígela destacando la parte correcta.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «it was… who» destaca a la persona responsable.",
+        "Incorrecto: es una oración normal; no destaca a la persona de forma especial.",
+        "Incorrecto: esta oración ni siquiera menciona a la persona."
+      ],
+      "q3": [
+        "Correcto: para las cosas se usa «that», que es la opción más natural.",
+        "Incorrecto: en esta estructura lo natural para las cosas es «that», no «which».",
+        "Incorrecto: «what» no puede ir después de la cosa destacada en esta estructura."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,121 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ya había empezado",
+    "theme": "Llegar tarde y explicar lo ocurrido",
+    "summary": "Aprendiste a usar el pasado perfecto para indicar que un hecho ocurrió antes que otro en el pasado. También practicaste expresiones que aclaran cuándo había sucedido.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "El pasado perfecto se forma con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Indica que un hecho ocurrió antes que otro hecho pasado; el hecho posterior suele expresarse en pasado simple."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí, terminar la tarea ocurrió primero."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En este caso, la salida ocurrió antes de la llegada."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Es frecuente encontrar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". «Already» indica que algo sucedió antes de otro hecho pasado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "«Never» significa que algo no ocurrió en ningún momento anterior a ese instante pasado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "«By then» significa que algo sucedió en ese momento pasado o antes."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Llegas tarde a la fiesta de cumpleaños de una amistad en su casa.",
+        "userGoal": "Explícale a Lucy qué había ocurrido antes de tu llegada y qué nunca habías visto antes en una fiesta.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Entras en la oficina después de que ha terminado una reunión de equipo.",
+        "userGoal": "Explícale a Martin qué nunca habías vivido antes en el trabajo y pregúntale qué se había hablado ya.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Te unes a una visita guiada a pie por la ciudad después de que ha empezado.",
+        "userGoal": "Explícale a Sofia qué nunca habías visto antes y pregúntale qué lugares ya había visitado el grupo.",
+        "personaRole": "guía de la visita"
+      },
+      "academic": {
+        "scenario": "Llegas tarde a una clase en la universidad.",
+        "userGoal": "Explícale a Patel qué nunca habías aprendido antes y pregúntale qué contenido ya se había explicado cuando llegaste.",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "Estás en una sala durante un examen oral y te preguntan por una ocasión en la que llegaste tarde.",
+        "userGoal": "Descríbele a Green qué había ocurrido ya antes de tu llegada y qué nunca habías hecho antes.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «had finished» muestra que terminaste de comer antes de que ella llegara.",
+        "Incorrecto: «finish» está en presente y no expresa el hecho anterior en el pasado perfecto.",
+        "Incorrecto: «am finishing» está en presente continuo y no indica que la comida ya había terminado antes de su llegada."
+      ],
+      "q3": [
+        "Correcto: «had never» forma el pasado perfecto y expresa que algo no ocurrió antes de ese momento pasado.",
+        "Incorrecto: en esta estructura, «never» debe colocarse después de «had».",
+        "Incorrecto: «has never» pertenece al presente perfecto, no al pasado perfecto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

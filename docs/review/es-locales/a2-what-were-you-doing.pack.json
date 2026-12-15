@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué estabas haciendo?",
+    "theme": "Una charla sobre aquella tarde",
+    "summary": "Aprendiste a hacer preguntas con «was» y «were». También aprendiste a responderlas brevemente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para preguntar con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", coloca «was» o «were» antes de la persona. El verbo mantiene la terminación «-ing» y aquí nunca se usa «did»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En preguntas como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", primero va la palabra interrogativa: «what», «where», «who» o «why». Después van «was» o «were» y luego la persona."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En las respuestas cortas, responde con «was» o «were», no con «did»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Añade «just» cuando la acción era pequeña o cotidiana."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te llamó tres veces anoche, pero no respondiste.",
+        "userGoal": "Pregúntale qué estaba haciendo también y explica qué estabas haciendo tú.",
+        "personaRole": "una amistad que no pudo comunicarse contigo"
+      },
+      "work": {
+        "scenario": "El equipo está reconstruyendo lo que hizo cada persona durante una tarde muy ocupada.",
+        "userGoal": "Haz preguntas a una persona del equipo sobre aquella tarde.",
+        "personaRole": "una persona del equipo que prepara el informe"
+      },
+      "travel": {
+        "scenario": "El grupo tuvo una tarde libre en la ciudad y vuelve a reunirse por la noche.",
+        "userGoal": "Pregunta a las demás personas qué estuvieron haciendo por la tarde.",
+        "personaRole": "quien guía el recorrido"
+      },
+      "academic": {
+        "scenario": "La clase está haciendo entrevistas sobre el fin de semana pasado.",
+        "userGoal": "Entrevista a otra persona de la clase sobre la tarde del sábado.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pide que le hagas una entrevista sobre su semana.",
+        "userGoal": "Haz preguntas sobre lo que estaba haciendo la persona examinadora.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con «you» se usa «were» antes de la persona y el verbo lleva «-ing».",
+        "Con «you» debes usar «were», no «was».",
+        "Aquí nunca se usa «did»; debes colocar «were» antes de la persona."
+      ],
+      "q3": [
+        "Correcto: la respuesta corta usa «was» en negativo.",
+        "Aquí se responde con «was», no con «did».",
+        "En la respuesta negativa, «not» se une a «was» como «wasn't»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

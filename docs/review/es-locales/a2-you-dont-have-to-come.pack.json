@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No tienes que venir",
+    "theme": "Reglas estrictas y opciones",
+    "summary": "Aprendiste que «don't have to» indica que algo es opcional. «Mustn't» indica que algo no está permitido.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "indica que algo no es necesario, aunque puedes hacerlo si quieres. No expresa una prohibición, aunque incluya una negación."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí, ir es opcional si tienes otras obligaciones."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En este caso, reservar con antelación tampoco es necesario."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "indica que algo no está permitido y que no puedes elegir hacerlo. Es lo contrario de la expresión anterior, no significa lo mismo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí se prohíbe estacionar en ese lugar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En este ejemplo, todavía no está permitido contarle nada a nadie."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "expresa una regla positiva. En el habla cotidiana, «have to» y «must» tienen significados cercanos, pero «have to» es más común cuando la regla viene de otra persona o de una situación externa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La obligación viene de las normas del edificio."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí, enseñar el billete es una regla de acceso."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad está nerviosa por un evento y no sabe bien cuáles son las reglas.",
+        "userGoal": "Explicar qué cosas son opcionales y cuáles no.",
+        "personaRole": "una amistad preocupada por el código de vestimenta"
+      },
+      "work": {
+        "scenario": "Estás visitando unas instalaciones con reglas de seguridad estrictas.",
+        "userGoal": "Repetir qué reglas son estrictas y cuáles son opcionales.",
+        "personaRole": "quien explica las reglas de las instalaciones"
+      },
+      "travel": {
+        "scenario": "Acabas de registrarte y te están explicando las reglas.",
+        "userGoal": "Comprobar qué reglas son estrictas.",
+        "personaRole": "personal de recepción de un hostal"
+      },
+      "academic": {
+        "scenario": "En clase están clasificando las reglas como opcionales o prohibidas.",
+        "userGoal": "Dar un ejemplo de cada tipo.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "Quien examina te pregunta por las reglas de un lugar que conoces.",
+        "userGoal": "Distinguir claramente entre lo opcional y lo prohibido.",
+        "personaRole": "quien realiza el examen"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: indica que quedarse hasta el final es opcional.",
+        "Incorrecto: indica que no está permitido quedarse hasta el final.",
+        "Incorrecto: indica que quedarse hasta el final es obligatorio."
+      ],
+      "q3": [
+        "Correcto: indica que reservar con antelación no es necesario.",
+        "Incorrecto: «booking» no encaja en esta estructura.",
+        "Incorrecto: para indicar que no es necesario, aquí corresponde «don't have to»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

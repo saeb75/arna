@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Sé nadar",
+    "theme": "Habilidades en un club deportivo",
+    "summary": "Aprendiste a decir lo que sabes y no sabes hacer. También aprendiste a preguntar por las habilidades de otras personas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usamos"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "de la misma manera con todas las personas. Después, el verbo va sin «to» y sin terminación «-s»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La forma negativa es «cannot»; al hablar decimos «can't», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Para hacer una pregunta, «can» va primero; la respuesta es «Yes, I can» o «No, I can't»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad está organizando un viaje de fin de semana con varias actividades.",
+        "userGoal": "Di lo que sabes y no sabes hacer.",
+        "personaRole": "una amistad que organiza el viaje"
+      },
+      "work": {
+        "scenario": "La persona responsable del equipo pregunta qué habilidades tiene cada integrante.",
+        "userGoal": "Di lo que sabes hacer y lo que todavía estás aprendiendo.",
+        "personaRole": "responsable que comprueba las habilidades del equipo"
+      },
+      "travel": {
+        "scenario": "Te inscribes en una clase y la persona que la imparte comprueba tu nivel.",
+        "userGoal": "Di lo que sabes y no sabes hacer.",
+        "personaRole": "personal instructor del centro deportivo"
+      },
+      "academic": {
+        "scenario": "La clase habla sobre habilidades y capacidades.",
+        "userGoal": "Di lo que sabes hacer y pregunta a otra persona de la clase.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pregunta por tus habilidades.",
+        "userGoal": "Di con detalles lo que sabes y no sabes hacer.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: en una pregunta con «can», «can» va primero.",
+        "Incorrecto: no usamos «do» para formar esta pregunta con «can».",
+        "Incorrecto: no usamos «are» para formar esta pregunta con «can»."
+      ],
+      "q3": [
+        "Correcto: «No, I can't» es la respuesta negativa breve.",
+        "Incorrecto: la negativa de «can» no se forma con «don't».",
+        "Incorrecto: la negativa de «can» no se forma con «am not»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

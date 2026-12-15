@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Logros y primeras veces",
+    "theme": "Comparar historias de vida con alguien nuevo en el trabajo",
+    "summary": "Aprendiste tres expresiones para hablar de logros y momentos decisivos de tu vida. Ahora puedes contar cambios recientes, indicar cuánto tiempo ha pasado y destacar una primera experiencia.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir que comenzaste algo nuevo hace muy poco. La expresión presenta ese comienzo como un logro o un cambio reciente, como en estos casos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar aproximadamente cuánto tiempo ha pasado desde un acontecimiento importante y describir así un momento decisivo de tu vida. Después de la duración, usa «since» y el pasado simple:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando haces algo que nunca habías hecho antes. Esta expresión destaca una experiencia nueva o un logro, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Conoces a Lucy, que acaba de mudarse a tu vecindario, mientras sacas la basura.",
+        "userGoal": "Conversa con Lucy sobre cambios importantes y logros de tu vida.",
+        "personaRole": "persona recién llegada al vecindario"
+      },
+      "work": {
+        "scenario": "Tomas un café con James, que acaba de incorporarse a tu equipo de trabajo.",
+        "userGoal": "Habla con James sobre tus logros y momentos decisivos en el trabajo.",
+        "personaRole": "persona recién incorporada al equipo"
+      },
+      "travel": {
+        "scenario": "Conversas con Sophia en la habitación que comparten en un hostal en el extranjero.",
+        "userGoal": "Comparte con Sophia algunos logros y momentos decisivos de tu vida mientras viajas.",
+        "personaRole": "persona que comparte tu habitación en el hostal"
+      },
+      "academic": {
+        "scenario": "Te encuentras con Michael antes de tu primer seminario en la universidad.",
+        "userGoal": "Habla con Michael sobre algunos cambios importantes y logros de tu vida académica.",
+        "personaRole": "persona de tu clase"
+      },
+      "exam": {
+        "scenario": "Estás frente a la señora Carter en una sala de examen oral.",
+        "userGoal": "Responde a las preguntas de la señora Carter sobre tus logros y momentos decisivos de tu vida.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Es correcta porque indica que algo nuevo comenzó hace muy poco.",
+        "No es correcta porque esta expresión indica aproximadamente cuánto tiempo ha pasado.",
+        "No es correcta porque esta expresión destaca una experiencia que nunca habías tenido antes."
+      ],
+      "q3": [
+        "Es correcta porque señala que hiciste algo que nunca habías hecho antes.",
+        "No es correcta porque esta expresión sirve para indicar cuánto tiempo ha pasado desde un acontecimiento.",
+        "No es correcta porque esta expresión presenta un comienzo muy reciente."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Puedes repetirlo?",
+    "theme": "Una llamada con mala conexión",
+    "summary": "Aprendiste a pedir que repitan o hablen más despacio. También aprendiste a preguntar qué significa una palabra.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "es una petición educada que puedes usar en cualquier situación. Decir solo «Sorry?» también sirve, pero únicamente para repeticiones cortas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otra forma de pedirlo es:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "indica que no oíste o entendiste algo con claridad. Si dices exactamente qué parte te faltó, la otra persona puede repetir la información correcta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para preguntar por una palabra que no conoces."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si el problema es la velocidad y no el significado, pide que hablen un poco más despacio."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "La conexión es mala y quien llama habla rápido.",
+        "userGoal": "Pide que repitan y aclaren la información.",
+        "personaRole": "una persona que llama desde una calle ruidosa"
+      },
+      "work": {
+        "scenario": "Estás anotando datos importantes durante una llamada telefónica.",
+        "userGoal": "Pide que repitan las partes que necesites.",
+        "personaRole": "una persona que llama de otra empresa"
+      },
+      "travel": {
+        "scenario": "No oíste un anuncio y necesitas que te lo expliquen.",
+        "userGoal": "Pregunta qué dijeron y qué significa.",
+        "personaRole": "la persona que hizo el anuncio y ahora atiende el mostrador"
+      },
+      "academic": {
+        "scenario": "En clase están practicando cómo pedir que repitan algo.",
+        "userGoal": "Pide aclaraciones de distintas maneras.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "Quien te examina habla rápido a propósito.",
+        "userGoal": "Pide educadamente que repitan la información.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: es una forma educada de pedir que repitan algo.",
+        "Incorrecto: es demasiado directa y no incluye una petición educada.",
+        "Incorrecto: no es una forma educada y clara de pedir que repitan la información."
+      ],
+      "q3": [
+        "Correcto: esta pregunta pide que la otra persona reduzca la velocidad.",
+        "Incorrecto: esta pregunta pide el significado, no que hablen más despacio.",
+        "Incorrecto: esta pregunta pide el deletreo, no que hablen más despacio."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

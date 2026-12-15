@@ -1,0 +1,161 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hoy hace frío",
+    "theme": "Elegir qué ponerte antes de salir",
+    "summary": "Aprendiste a hablar del tiempo y de las estaciones. También aprendiste a preguntar qué tiempo hace.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hablar del tiempo, las oraciones comienzan con «it», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Nunca omitas «it»; fíjate en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          },
+          {
+            "kind": "l1",
+            "text": "Las estaciones son primavera, verano, otoño e invierno. Para decir en qué estación ocurre algo, se usa «in», como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir que está lloviendo o nevando ahora, se usa la forma terminada en -ing:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Mira cómo aparece en contexto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para saber qué tiempo hace en un lugar, pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Puedes preguntar por hoy o por una ciudad:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te llama desde otra ciudad, donde hace un tiempo muy diferente.",
+        "userGoal": "Describe el tiempo donde estás y pregunta qué tiempo hace allí.",
+        "personaRole": "una amistad que llama desde otra ciudad"
+      },
+      "work": {
+        "scenario": "Tu equipo está organizando un evento al aire libre y el tiempo es importante.",
+        "userGoal": "Describe el pronóstico y da consejos.",
+        "personaRole": "alguien del equipo que organiza el evento"
+      },
+      "travel": {
+        "scenario": "Preguntas por el tiempo antes de pasar el día visitando lugares.",
+        "userGoal": "Pregunta qué tiempo hace y di qué vas a llevar.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "La clase habla del tiempo en las distintas estaciones.",
+        "userGoal": "Describe el tiempo en tu país.",
+        "personaRole": "la persona docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora pregunta por el tiempo y las estaciones.",
+        "userGoal": "Describe el tiempo de hoy y tu estación favorita.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la oración incluye el sujeto «it» y el verbo correspondiente.",
+        "Incorrecto: falta «it» al principio de la oración.",
+        "Incorrecto: después de «it» falta el verbo correspondiente."
+      ],
+      "q3": [
+        "Correcto: esta es la pregunta adecuada para saber qué tiempo hace.",
+        "Incorrecto: esta pregunta mezcla palabras y añade un «it» innecesario.",
+        "Incorrecto: las palabras no están en el orden correcto para formar la pregunta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

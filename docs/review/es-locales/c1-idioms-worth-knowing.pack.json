@@ -1,0 +1,134 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Modismos que conviene conocer",
+    "theme": "Una conversación llena de lenguaje figurado cotidiano",
+    "summary": "Aprendiste algunos modismos frecuentes. También aprendiste en qué situaciones encaja cada uno.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "significa que el éxito es poco probable, y se usa a menudo cuando todavía se está pensando en intentarlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Encaja con una sugerencia más que con una negativa rotunda, porque el intento sigue sobre la mesa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "dices que la oportunidad se fue para siempre:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Como cierra el tema, puede sonar despectiva si la otra persona todavía tiene esperanzas."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión «off the top of my head» indica que tu respuesta es inmediata, no investigada ni pensada con cuidado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Así avisas de que quizá haya que comprobar el dato antes de fiarse de él:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te hacen una serie de preguntas rápidas.",
+        "userGoal": "Usa los modismos con naturalidad.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo quiere retomar una idea cuyo momento ya pasó.",
+        "userGoal": "Cierra el tema sin menospreciar la idea.",
+        "personaRole": "alguien del trabajo que plantea una idea antigua"
+      },
+      "travel": {
+        "scenario": "Alguien que viaja contigo quiere saber una distancia que no has comprobado.",
+        "userGoal": "Avisa de que tu respuesta no está comprobada.",
+        "personaRole": "alguien que viaja contigo y planea la ruta"
+      },
+      "academic": {
+        "scenario": "En el seminario le lanzan preguntas rápidas al grupo.",
+        "userGoal": "Usa un modismo donde encaje.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad te pide algo poco probable.",
+        "userGoal": "Usa un modismo donde encaje.",
+        "personaRole": "una amistad que te pide un favor"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el éxito es poco probable, pero todavía se piensa en intentarlo.",
+        "Incorrecto: la expresión no indica que el intento ya fue rechazado; sigue sobre la mesa.",
+        "Incorrecto: significa lo contrario, que el éxito es poco probable."
+      ],
+      "q3": [
+        "Correcto: como cierra el tema, puede sonar despectiva si la otra persona aún tiene esperanzas.",
+        "Incorrecto: el riesgo no depende de que el tema sea formal.",
+        "Incorrecto: la expresión cierra un tema; no sirve para abrir una conversación."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

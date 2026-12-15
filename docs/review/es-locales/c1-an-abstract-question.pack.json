@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una pregunta abstracta",
+    "theme": "Una conversación filosófica entre amistades",
+    "summary": "Practicaste cómo desmontar una pregunta que no tiene una respuesta clara. Aprendiste a definir, a distinguir sentidos y a admitir el límite antes de dar tu mejor respuesta.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "y nombras el concepto, defines antes de responder en vez de esquivar la pregunta. Si lo dices y luego no respondes, suena a evasiva; si lo dices y después respondes, es precisión. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "separas dos sentidos que se estaban mezclando. Muchas preguntas abstractas se vuelven más fáciles de discutir cuando se separan los distintos sentidos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "admites el límite con honestidad en vez de inventar una respuesta. Admitirlo antes de dar tu mejor respuesta convence más que hacerlo después:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una conversación a altas horas ha derivado en una pregunta abstracta.",
+        "userGoal": "Desmonta la pregunta y respóndela.",
+        "personaRole": "una amistad que plantea una gran pregunta a altas horas de la noche"
+      },
+      "work": {
+        "scenario": "En el trabajo, una discusión sobre valores corre el riesgo de volverse vaga.",
+        "userGoal": "Define, distingue y responde.",
+        "personaRole": "alguien del trabajo en una discusión sobre valores"
+      },
+      "travel": {
+        "scenario": "Un viaje largo ha dado pie a un intercambio de ideas de verdad.",
+        "userGoal": "Desmonta la pregunta parte por parte.",
+        "personaRole": "alguien que conociste durante el viaje"
+      },
+      "academic": {
+        "scenario": "Quien dirige tu tutoría abre el seminario con una pregunta conceptual difícil.",
+        "userGoal": "Define, distingue y toma una postura.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te hacen una pregunta sin una respuesta clara.",
+        "userGoal": "Define, distingue y responde.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: si después no das una respuesta, suena a evasiva.",
+        "Incorrecto: que la pregunta sea abstracta no la convierte en evasiva; lo que importa es si luego respondes.",
+        "Incorrecto: usarla para abrir tu respuesta es precisión, siempre que después respondas."
+      ],
+      "q3": [
+        "Correcto: admitirlo antes de dar tu mejor respuesta es lo que más convence.",
+        "Incorrecto: si te niegas a responder, no hay una mejor respuesta que acompañe a esa admisión.",
+        "Incorrecto: admitirlo no sustituye a la respuesta; convence cuando va antes de ella."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

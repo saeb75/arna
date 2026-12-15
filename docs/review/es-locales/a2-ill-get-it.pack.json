@@ -1,0 +1,157 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¡Yo me encargo!",
+    "theme": "Ayudar cuando surge algo inesperado",
+    "summary": "Aprendiste a ofrecer ayuda con «I'll» y «shall I». También practicaste cómo decidir hacer algo justo en el momento de hablar.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando decides hacer algo mientras hablas, no cuando ya lo habías planeado. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": ","
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido del verbo en su forma base para preguntar si la otra persona quiere que la ayudes. Con «shall we», propones hacer algo con la otra persona. Mira estas ofertas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "primero tranquilizas a la otra persona y después haces tu ofrecimiento. Tanto «don't worry» como «leave it to me» suenan amables y naturales, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tu vecina intenta manejar varias bolsas y sus llaves en el pasillo.",
+        "userGoal": "Ofrece ayuda de más de una manera.",
+        "personaRole": "una vecina con las manos ocupadas"
+      },
+      "work": {
+        "scenario": "Llegan visitas dentro de quince minutos y todavía faltan varias cosas por preparar.",
+        "userGoal": "Ofrécete para hacer algunas de las tareas.",
+        "personaRole": "una persona del equipo que prepara la visita"
+      },
+      "travel": {
+        "scenario": "En la parada del autobús, se abre la bolsa de una viajera justo cuando se acerca el autobús.",
+        "userGoal": "Ofrece ayuda de forma rápida y clara.",
+        "personaRole": "una viajera a la que se le han caído sus cosas"
+      },
+      "academic": {
+        "scenario": "La clase practica ofrecimientos corteses en situaciones cotidianas.",
+        "userGoal": "Haz ofrecimientos en dos situaciones diferentes.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora describe un pequeño problema y espera tu reacción.",
+        "userGoal": "Ofrece ayuda de manera natural.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta pregunta ofrece ayuda para abrir la ventana.",
+        "Incorrecto: no es un ofrecimiento, sino la descripción de una acción ya terminada.",
+        "Incorrecto: no es un ofrecimiento, sino una rutina habitual."
+      ],
+      "q3": [
+        "Correcto: primero tranquiliza a la otra persona y después ofrece resolver el problema.",
+        "Incorrecto: después de «I'll» no se usa «to» antes del verbo.",
+        "Incorrecto: después de «I'll» se necesita la forma base del verbo, no la forma terminada en «-ing»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

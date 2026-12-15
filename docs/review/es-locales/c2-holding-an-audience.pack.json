@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mantener la atención",
+    "theme": "Toda la mesa escuchando a una sola persona",
+    "summary": "Practicaste cómo sostener una intervención larga que nadie quiere interrumpir. También aprendiste a pedir paciencia y a dirigir la atención de quien te escucha.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "pides paciencia de forma explícita, y eso es más fácil de conceder que de dar por supuesto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Además crea la expectativa de que pronto quedará claro por qué viene al caso lo que cuentas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "le dice a quien te escucha dónde poner su atención."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si la repites, pierde fuerza para marcar un punto concreto como el central."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "justificas un detalle cuya relevancia todavía no está clara."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es una promesa sobre el futuro cercano, así que una espera larga antes de la explicación la rompe."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad interrumpe tu explicación una y otra vez.",
+        "userGoal": "Pide tiempo para hablar y consérvalo.",
+        "personaRole": "una amistad que no deja de interrumpir"
+      },
+      "work": {
+        "scenario": "Las personas de la reunión todavía no aceptan tu decisión.",
+        "userGoal": "Mantén la palabra y dirige la atención.",
+        "personaRole": "un grupo en una reunión que no está de acuerdo contigo"
+      },
+      "travel": {
+        "scenario": "Un relato largo necesita tiempo sin interrupciones.",
+        "userGoal": "Pide ese tiempo y aprovéchalo.",
+        "personaRole": "una persona que viaja contigo y escucha un relato largo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las intervenciones largas.",
+        "userGoal": "Pide tiempo y dirige la atención.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te invita a dar una explicación larga.",
+        "userGoal": "Mantén la palabra y señala la parte clave.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la paciencia es más fácil de conceder cuando se pide que cuando se da por supuesta.",
+        "Incorrecto: no se trata de formalidad, sino de que pedir paciencia facilita que te la concedan.",
+        "Incorrecto: pedir paciencia no acorta la intervención."
+      ],
+      "q3": [
+        "Correcto: es una promesa sobre el futuro cercano, y una espera larga la rompe.",
+        "Incorrecto: una explicación breve cumple la promesa en lugar de romperla.",
+        "Incorrecto: repetir el detalle no rompe la promesa; la rompe tardar en mostrar su relevancia."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

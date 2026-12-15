@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Atacar un argumento",
+    "theme": "Cuestionar una postura que suena más sólida de lo que es",
+    "summary": "Aprendiste a ir contra el razonamiento y no contra la persona. Viste cómo sacar a la luz un supuesto, disputar una premisa y señalar que una conclusión no se sigue.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sacas a la luz una premisa que la otra parte no dijo. Solo es un ataque si ese supuesto sostiene de verdad el argumento; nombrar uno inofensivo desperdicia la jugada. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si dices"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "y añades que no la aceptas, atacas el punto de partida y no la conclusión. Disputar una premisa debilita la conclusión si esa premisa le es necesaria; si no, las demás premisas todavía pueden sostenerla. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "dices que la conclusión no tiene respaldo aunque las premisas sean ciertas. Te obliga a mostrar dónde está el hueco; dicha sin más, es solo llevar la contraria. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha sacado una conclusión que sus razones no respaldan.",
+        "userGoal": "Ataca el razonamiento, no a la persona.",
+        "personaRole": "una amistad con un argumento poco firme"
+      },
+      "work": {
+        "scenario": "La propuesta de alguien del trabajo se apoya en un supuesto que no se ha dicho.",
+        "userGoal": "Saca a la luz ese supuesto.",
+        "personaRole": "alguien del trabajo que presenta una propuesta"
+      },
+      "travel": {
+        "scenario": "El argumento de quien viaja contigo tiene un hueco.",
+        "userGoal": "Muestra dónde está el hueco.",
+        "personaRole": "alguien que viaja contigo y defiende una idea"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la estructura de los argumentos.",
+        "userGoal": "Ataca el razonamiento con precisión.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te presentan un argumento defectuoso.",
+        "userGoal": "Ataca el razonamiento.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: si el supuesto es inofensivo para el argumento, nombrarlo desperdicia la jugada.",
+        "Incorrecto: que el supuesto no se haya dicho es justo lo que esta frase saca a la luz.",
+        "Incorrecto: el ambiente de la sala no decide si la jugada vale; lo decide el peso del supuesto."
+      ],
+      "q3": [
+        "Correcto: la frase dice que la conclusión no tiene respaldo aunque las premisas sean ciertas.",
+        "Incorrecto: no afirma que las premisas sean falsas; el fallo está en el paso a la conclusión.",
+        "Incorrecto: no dice nada sobre la honestidad de la persona; va contra el razonamiento."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El año que viene",
+    "theme": "Una charla de Año Nuevo entre amistades de toda la vida",
+    "summary": "Aprendiste expresiones para hablar de tus planes, esperanzas y preocupaciones para el próximo año. Practicaste cómo expresar deseos y planes que aún no son seguros.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para hablar de algo que quieres hacer en el futuro, aunque no sabes con seguridad si ocurrirá. Después va la forma base de un verbo, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para expresar un deseo fuerte o una esperanza de futuro, especialmente un sueño o una meta importante. Puede ir seguida de «to» y un verbo en forma base, o de un sustantivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "al hablar de planes o esperanzas cuando no sabes qué ocurrirá. Indica que esperas que todo salga bien, aunque podría haber problemas, y suele aparecer al principio o al final de una oración sobre el futuro:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Sophie en una cafetería acogedora justo después del día de Año Nuevo.",
+        "userGoal": "Comparte con Sophie tus planes, esperanzas y preocupaciones para el próximo año.",
+        "personaRole": "amistad de hace años"
+      },
+      "work": {
+        "scenario": "David y tú están tomando un café en la oficina durante la primera semana de regreso tras las vacaciones.",
+        "userGoal": "Habla de tus planes, esperanzas y preocupaciones laborales para el próximo año.",
+        "personaRole": "colega de trabajo"
+      },
+      "travel": {
+        "scenario": "Vas en tren hacia otra ciudad en enero y estás junto a Linda.",
+        "userGoal": "Comenta tus planes, esperanzas y preocupaciones para el próximo año durante el viaje.",
+        "personaRole": "persona que viaja contigo"
+      },
+      "academic": {
+        "scenario": "Tom y tú conversan antes de la primera clase del nuevo semestre.",
+        "userGoal": "Comparte con Tom tus planes, esperanzas y preocupaciones académicas y personales para el año.",
+        "personaRole": "alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "Estás en la sala de un examen oral y la señora Taylor te pregunta por tus planes futuros.",
+        "userGoal": "Responde a sus preguntas describiendo tus planes, esperanzas y preocupaciones para el próximo año.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I'd really like» expresa un deseo fuerte o una meta importante.",
+        "No es la mejor opción aquí: «I'm hoping to» presenta un plan deseado que aún no es seguro.",
+        "No es correcto aquí: «If all goes well» introduce una condición sobre cómo podrían resultar las cosas."
+      ],
+      "q3": [
+        "Correcto: después de «I'm hoping to» aparece la forma base «get».",
+        "Incorrecto: falta «to» antes de la forma base del verbo.",
+        "Incorrecto: después de «I'm hoping to» debe ir la forma base, no «getting»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

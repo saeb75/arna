@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Debe de estar cansada",
+    "theme": "Adivinar qué le ocurre a alguien",
+    "summary": "Aprendiste a usar must, might y can't para deducir qué es verdad ahora. Practicaste cómo expresar una conclusión firme, una posibilidad o algo que parece imposible.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando las pruebas te hacen creer firmemente que algo es verdad ahora. Después de must no se usa to."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar que algo es posible ahora, aunque no tengas seguridad. Después de might no se usa to."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando las pruebas hacen que algo parezca imposible ahora. Después de can't no se usa to."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Lucy, que vive en tu edificio, y se preguntan por qué Anna no fue al parque como habían planeado.",
+        "userGoal": "Usa must, might y can't para deducir qué está haciendo Anna ahora mismo.",
+        "personaRole": "Persona que vive en tu edificio"
+      },
+      "work": {
+        "scenario": "Estás en una sala de reuniones con David, de tu equipo, y la persona responsable del equipo todavía no ha llegado.",
+        "userGoal": "Usa must, might y can't para deducir dónde está esa persona o qué está haciendo.",
+        "personaRole": "Miembro de tu equipo"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción del hotel con Sophie, intentando averiguar por qué la persona que viaja contigo todavía no ha regresado.",
+        "userGoal": "Usa must, might y can't para deducir qué está haciendo esa persona ahora.",
+        "personaRole": "Personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Estás en clase con el profesor Carter y hoy falta una persona del grupo.",
+        "userGoal": "Usa must, might y can't para deducir por qué esa persona no está en clase.",
+        "personaRole": "Docente"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con la examinadora Green, que describe a una mujer en una estación de tren a altas horas de la noche.",
+        "userGoal": "Usa must, might y can't para deducir qué le está ocurriendo a la mujer descrita.",
+        "personaRole": "Persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: must expresa una conclusión firme basada en las pruebas.",
+        "Incorrecto: can't indicaría que es imposible que esté contenta.",
+        "Incorrecto: might solo presenta la tristeza como una posibilidad incierta."
+      ],
+      "q3": [
+        "Incorrecto: must indicaría que crees firmemente que es verdad.",
+        "Correcto: can't expresa la conclusión firme de que eso es imposible.",
+        "Incorrecto: esta opción habla de una persona y solo expresa una posibilidad."
+      ],
+      "q4": [
+        "Correcto: must va seguido de be o de un verbo en forma base.",
+        "Incorrecto: can't expresa que algo parece imposible, no una conclusión afirmativa firme.",
+        "Incorrecto: no se usa to después de must."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

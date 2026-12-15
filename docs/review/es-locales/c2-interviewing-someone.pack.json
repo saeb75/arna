@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Entrevistar a alguien",
+    "theme": "Lograr que una persona reservada se abra",
+    "summary": "Practicaste cómo hacer hablar a una persona a la que acabas de conocer. También aprendiste a seguir sus respuestas en lugar de una lista de preguntas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "le entregas a la otra persona no solo el tema, sino también la forma de la respuesta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Falla cuando el tema es demasiado amplio para saber por dónde empezar, así que nombra algo concreto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una pregunta con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "pregunta qué llevó a esa acción, y eso suele invitar a un relato más completo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Puede sonar tendenciosa cuando da por hecho una elección voluntaria o una causa única que no se ha establecido."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La pregunta que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "pasa del hecho a la vivencia, que es donde está el material interesante."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si la haces demasiado pronto resulta invasiva; después de que te hayan dado un dato, es un paso natural."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Acabas de conocer a alguien con una historia poco común.",
+        "userGoal": "Haz que te cuente más.",
+        "personaRole": "alguien con un pasado interesante"
+      },
+      "work": {
+        "scenario": "Vale la pena conocer bien a una persona nueva en el trabajo.",
+        "userGoal": "Sigue sus respuestas, no una lista.",
+        "personaRole": "una persona nueva en el trabajo a la que empiezas a conocer"
+      },
+      "travel": {
+        "scenario": "Alguien ha dejado entrever una historia mucho más larga.",
+        "userGoal": "Haz que te la cuente.",
+        "personaRole": "una persona que viaja contigo y tiene una larga historia"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la técnica de la entrevista.",
+        "userGoal": "Sigue la respuesta que te dan.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te da un solo dato como punto de partida.",
+        "userGoal": "Haz preguntas que partan de ese dato.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: suena tendenciosa cuando da por hecho una elección o una causa única que aún no se ha establecido.",
+        "Incorrecto: la edad de la persona no tiene que ver con que la pregunta suene tendenciosa.",
+        "Incorrecto: la extensión de la respuesta no vuelve tendenciosa la pregunta."
+      ],
+      "q3": [
+        "Correcto: pasa del hecho a la vivencia.",
+        "Incorrecto: no cambia del pasado al presente; sigue hablando del mismo momento, pero de cómo se vivió.",
+        "Incorrecto: no va de lo general a lo concreto, sino del hecho a la vivencia."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

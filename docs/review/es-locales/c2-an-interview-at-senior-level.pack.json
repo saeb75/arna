@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una entrevista para un alto cargo",
+    "theme": "Una entrevista con preguntas abiertas y difíciles",
+    "summary": "Practicaste una conversación profesional muy exigente sobre tu propia trayectoria. Viste cómo afirmar lo que aportas, respaldarlo con un patrón y nombrar una primera acción.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", respondes pensando en el puesto, en vez de enumerar tu historial. El historial solo importa como prueba de lo que afirmas, así que la afirmación va primero. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "señala un patrón, no un éxito aislado. Un patrón se puede comprobar, así que la frase es un riesgo si tu trayectoria es solo un buen año. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras una primera acción, y eso informa más que una filosofía. Además deja ver tu criterio, porque una primera acción equivocada se nota de inmediato. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te hace una entrevista de práctica.",
+        "userGoal": "Presenta lo que aportas en función del puesto.",
+        "personaRole": "una amistad que te hace una entrevista de práctica"
+      },
+      "work": {
+        "scenario": "Un comité de alto nivel te está entrevistando ahora.",
+        "userGoal": "Di qué aportas, da pruebas y nombra tu primera acción.",
+        "personaRole": "quien preside el comité en una entrevista de alto nivel"
+      },
+      "travel": {
+        "scenario": "Alguien del consejo directivo pone a prueba lo que afirmas.",
+        "userGoal": "Ofrece un patrón que se pueda comprobar.",
+        "personaRole": "alguien del consejo directivo que pregunta por tu trayectoria"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo presentarse cuando hay mucho en juego.",
+        "userGoal": "Presenta lo que aportas en función del puesto.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te hacen una entrevista.",
+        "userGoal": "Di qué aportas, da pruebas y nombra tu primera acción.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: un patrón se puede comprobar, y un solo buen año no es un patrón.",
+        "Incorrecto: el riesgo no es sonar arrogante, sino que el patrón se puede comprobar.",
+        "Incorrecto: el problema no es el registro; es que la frase promete un patrón comprobable."
+      ],
+      "q3": [
+        "Correcto: nombrar una primera acción informa más que una filosofía.",
+        "Incorrecto: alargar la respuesta no la hace más informativa.",
+        "Incorrecto: enumerar puestos anteriores es repasar el historial, no decir por dónde empezarías."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

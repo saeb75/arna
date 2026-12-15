@@ -1,0 +1,143 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Sobrevalorado o vale la pena?",
+    "theme": "Decidir si un lugar o una película famosos merecen su fama",
+    "summary": "Practicaste cómo juzgar si algo estuvo a la altura de su reputación. También aprendiste a señalar en qué se queda corto sin descartarlo por completo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "juzga algo en comparación con lo que se dijo de ello, no por sí solo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Por eso algo puede ser bueno y, aun así, no estar a la altura de tanta expectativa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «its reputation» haces el mismo juicio de forma neutral."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La diferencia está en las palabras: «hype» sugiere una publicidad intensa y quizá exagerada, mientras que «reputation» es más neutral."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "señalas la distancia sin descartar la cosa por completo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Decir respecto a qué se queda corto permite que tu juicio se pueda discutir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad está decidiendo si algo famoso vale la pena.",
+        "userGoal": "Júzgalo en comparación con su reputación.",
+        "personaRole": "una amistad a punto de probar lo mismo"
+      },
+      "work": {
+        "scenario": "Se está evaluando una herramienta muy elogiada.",
+        "userGoal": "Júzgala en comparación con lo que se dice de ella.",
+        "personaRole": "alguien del trabajo que evalúa una herramienta muy elogiada"
+      },
+      "travel": {
+        "scenario": "Estás con otra persona en un lugar famoso y muy promocionado.",
+        "userGoal": "Júzgalo con sinceridad.",
+        "personaRole": "una persona que viaja contigo en un lugar famoso"
+      },
+      "academic": {
+        "scenario": "En la tutoría te preguntan por una novela famosa que tú también has leído.",
+        "userGoal": "Júzgala en comparación con lo que se dice de ella.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por algo famoso.",
+        "userGoal": "Júzgalo en comparación con su reputación.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «hype» sugiere una publicidad exagerada, mientras que «reputation» es más neutral.",
+        "Incorrecto: es al revés; la palabra más neutral es «reputation».",
+        "Incorrecto: «hype» no se limita a la escritura; la diferencia está en lo que sugiere."
+      ],
+      "q2": [
+        "Correcto: señala en qué se queda corta la obra sin descartarla por completo.",
+        "Incorrecto: esta opción descarta la obra por completo en vez de señalar la distancia.",
+        "Incorrecto: esta opción rechaza la obra entera y no dice respecto a qué se queda corta."
+      ],
+      "q3": [
+        "Correcto: al decir respecto a qué se queda corto, tu juicio se puede discutir.",
+        "Incorrecto: nombrar la referencia no acorta la frase; hace que el juicio se pueda discutir.",
+        "Incorrecto: no tiene relación con la voz pasiva; sirve para que el juicio se pueda discutir."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

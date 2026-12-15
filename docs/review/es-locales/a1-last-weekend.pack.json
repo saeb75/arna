@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El fin de semana pasado",
+    "theme": "Contar en el trabajo las novedades del fin de semana",
+    "summary": "Practicaste cómo contar una historia corta sobre tu fin de semana. Aprendiste a ordenar los hechos y terminar con una opinión.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Empieza tu historia con una expresión de tiempo, como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Así, quien te escucha sabe cuándo ocurrió todo antes de que empieces a contar los hechos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes comenzar con un día concreto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Une los hechos con «and then» o «after that» para que tu historia sea fácil de seguir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Al final, añade una opinión corta para decir si te gustó o si fue aburrido:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Es lunes por la mañana y te encuentras con alguien del trabajo en la cocina.",
+        "userGoal": "Cuenta cómo fue tu fin de semana y pregunta cómo fue el suyo.",
+        "personaRole": "alguien del trabajo el lunes por la mañana"
+      },
+      "work": {
+        "scenario": "Tu responsable conversa contigo de manera informal antes de una reunión.",
+        "userGoal": "Cuenta una historia corta sobre tu fin de semana.",
+        "personaRole": "la persona responsable que inicia una conversación informal"
+      },
+      "travel": {
+        "scenario": "Hablas por teléfono con una amistad que vive lejos.",
+        "userGoal": "Cuenta con detalle cómo fue tu fin de semana.",
+        "personaRole": "una amistad de otra ciudad"
+      },
+      "academic": {
+        "scenario": "En clase, cuentan historias sobre el fin de semana.",
+        "userGoal": "Cuenta tu historia con palabras de enlace y una opinión.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te pregunta por tu último fin de semana.",
+        "userGoal": "Cuenta la historia en orden y termina con una opinión.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta expresión sitúa la historia en el fin de semana pasado.",
+        "Incorrecto: esta opción habla del próximo fin de semana, no de algo que ya ocurrió.",
+        "Incorrecto: esta opción habla de todos los fines de semana, no de uno reciente."
+      ],
+      "q3": [
+        "Correcto: la frase expresa una opinión sobre un día que ya terminó.",
+        "Incorrecto: esta opción mezcla una opinión en pasado con una referencia al futuro.",
+        "Incorrecto: esta opción combina dos formas verbales de manera incorrecta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

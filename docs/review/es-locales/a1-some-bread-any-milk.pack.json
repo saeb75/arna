@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Pan y leche: some y any",
+    "theme": "Revisar la cocina antes de ir al supermercado",
+    "summary": "Aprendiste cuándo usar «some» y «any». También viste qué palabras de alimentos no se pueden contar directamente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "en oraciones afirmativas para una cantidad que no cuentas, como pan o agua. También se usa con palabras en plural, como manzanas o huevos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "en oraciones negativas y en la mayoría de las preguntas. En ofrecimientos y peticiones, lo normal es usar"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Recuerda que palabras como «bread», «milk», «rice» y «water» no tienen plural. Para indicar una cantidad, usa un recipiente o una medida, por ejemplo, una botella o un kilo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "La persona con quien vives y tú revisan qué falta en la cocina.",
+        "userGoal": "Di qué tienen y qué necesitan.",
+        "personaRole": "una persona que comparte casa contigo y revisa la cocina"
+      },
+      "work": {
+        "scenario": "Hay que reponer productos en la cocina de la oficina.",
+        "userGoal": "Di qué hay y qué falta.",
+        "personaRole": "una persona del trabajo que organiza los suministros de la oficina"
+      },
+      "travel": {
+        "scenario": "Ayudas a la persona que te hospeda a cocinar y revisan los ingredientes.",
+        "userGoal": "Di qué hay y qué necesitan comprar.",
+        "personaRole": "la persona anfitriona que prepara la cena"
+      },
+      "academic": {
+        "scenario": "En clase hablan sobre alimentos y listas de compras.",
+        "userGoal": "Di qué necesitas usando «some» y «any».",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina pregunta por tus hábitos de compra.",
+        "userGoal": "Habla sobre alimentos usando «some» y «any».",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «some» se usa aquí en una petición de una cantidad de agua.",
+        "Incorrecto: «some» debe ir antes de «water».",
+        "Incorrecto: en esta petición se usa normalmente «some», no «any»."
+      ],
+      "q3": [
+        "Correcto: para contar esta cantidad de agua, se usa el recipiente «bottles».",
+        "Incorrecto: «water» no lleva plural y las palabras están en un orden incorrecto.",
+        "Incorrecto: «water» no lleva plural y esta estructura no expresa correctamente la cantidad."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

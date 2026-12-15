@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Cuál es tu postura?",
+    "theme": "Un debate en el que la gente discrepa de verdad",
+    "summary": "Practicaste cómo tomar una postura clara y defenderla. También aprendiste a mostrar que un punto es realmente importante para ti.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «I come down on the side of» dices qué lado has elegido después de sopesar los dos. Da a entender que consideraste la alternativa, y eso hace más fuerte tu postura."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "expones tu postura sin rodeos ni matices. Funciona mejor después de una discusión larga, cuando la otra persona necesita una respuesta clara."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "muestras que esa postura es importante para ti, no solo que la tienes. Si usas esta expresión demasiado, pierde fuerza, así que guárdala para un solo punto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere tu postura real, no un resumen equilibrado.",
+        "userGoal": "Expón tu postura y defiéndela.",
+        "personaRole": "una amistad que insiste en conocer tu opinión"
+      },
+      "work": {
+        "scenario": "En una reunión hace falta que alguien se comprometa con una postura.",
+        "userGoal": "Expón la postura y defiéndela.",
+        "personaRole": "alguien del trabajo en una reunión de decisión"
+      },
+      "travel": {
+        "scenario": "Durante la cena ha empezado un debate de verdad.",
+        "userGoal": "Toma una postura y defiéndela.",
+        "personaRole": "una persona que viaja contigo, en un debate de verdad"
+      },
+      "academic": {
+        "scenario": "La clase debate un tema polémico.",
+        "userGoal": "Expón una postura y defiéndela.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden que te comprometas con una opinión.",
+        "userGoal": "Toma una postura y defiéndela.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I come down on the side of» da a entender que sopesaste los dos lados antes de elegir.",
+        "Incorrecto: dice que siempre has pensado así; no indica que hayas sopesado los dos lados.",
+        "Incorrecto: presenta la idea como algo sabido por todo el mundo, sin sopesar nada."
+      ],
+      "q3": [
+        "Correcto: «I feel strongly that» pierde fuerza si se usa demasiado, así que conviene reservarla.",
+        "Incorrecto: «I think that» es una forma corriente de dar una opinión.",
+        "Incorrecto: «it seems that» es una forma prudente, no una expresión fuerte que haya que reservar."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

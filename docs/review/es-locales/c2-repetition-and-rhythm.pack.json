@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Repetición y ritmo",
+    "theme": "Un discurso breve hecho para recordarse",
+    "summary": "Aprendiste a usar la repetición para que una idea se quede grabada. También viste cuándo conviene dar el número exacto y cuál es el límite de repetir.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "haces que un patrón se oiga, mientras que un número solo se cuenta. Pero si quien escucha sabe que ocurrió solo dos veces, suena exagerado y pierdes credibilidad. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fuerza de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "viene del número exacto, así que tiene que ser exacto. Es la alternativa precisa a «again and again» y funciona cuando la cuenta es pequeña:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "destacas el desgaste que produce algo, más que la cantidad de veces. Seguir repitiendo puede dar ritmo y fuerza, pero sin variación ni progresión se vuelve monótono. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te preguntan por un problema persistente.",
+        "userGoal": "Usa la repetición para dar énfasis.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una queja por escrito necesita fuerza sin exagerar.",
+        "userGoal": "Usa la repetición y mantén exactas las cifras.",
+        "personaRole": "alguien del trabajo que prepara una queja"
+      },
+      "travel": {
+        "scenario": "El mismo retraso ha ocurrido varias veces.",
+        "userGoal": "Usa la repetición para lograr efecto.",
+        "personaRole": "otra persona que viaja contigo tras varios retrasos"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la repetición.",
+        "userGoal": "Usa la repetición y señala su límite.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad te pregunta por qué al final dejaste a un proveedor.",
+        "userGoal": "Usa la repetición para dar fuerza.",
+        "personaRole": "una amistad que escucha tu queja"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: su fuerza viene del número preciso, por eso debe ser exacto.",
+        "Incorrecto: la razón no es que sea una construcción formal, sino que su fuerza depende del número.",
+        "Incorrecto: no se trata de cuántas veces puedes usarla, sino de que el número sea cierto."
+      ],
+      "q3": [
+        "Correcto: repetir sin variación ni progresión se vuelve monótono.",
+        "Incorrecto: repetir sin variar no aporta precisión; resulta monótono.",
+        "Incorrecto: repetir sin variar no da más credibilidad; resulta monótono."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

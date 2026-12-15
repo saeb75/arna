@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Dar vida a las personas",
+    "theme": "Representar una conversación mientras la vuelves a contar",
+    "summary": "Aprendiste a contar de forma vívida lo que alguien dijo y cómo reaccionó dentro de una historia. También viste cómo contar un silencio o un gesto en lugar de palabras.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "es la forma informal y oral de decir «and he said» al contar algo. El presente dentro de una historia en pasado crea inmediatez; no es un error. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con frases como las que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuentas una reacción sin ninguna palabra. El silencio a menudo transmite más que las palabras citadas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cuentas lo que se veía, no lo que se dijo. Así invitas a quien te escucha a imaginar el momento en vez de que se lo cuenten:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tienes que volver a contar una conversación que una amistad se perdió.",
+        "userGoal": "Da vida a las personas de la historia.",
+        "personaRole": "una amistad que no estuvo allí"
+      },
+      "work": {
+        "scenario": "Hay que describir una reunión tensa.",
+        "userGoal": "Cuenta de forma vívida lo que se dijo y cómo reaccionó cada persona.",
+        "personaRole": "alguien del trabajo que quiere saber cómo fue la reunión"
+      },
+      "travel": {
+        "scenario": "Varias personas que viajan cuentan encuentros memorables.",
+        "userGoal": "Da vida a las personas de tu historia.",
+        "personaRole": "una persona que viaja contigo e intercambia anécdotas"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza el discurso referido dentro de la narración.",
+        "userGoal": "Cuenta lo que se dijo de forma vívida.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden que vuelvas a contar una conversación.",
+        "userGoal": "Cuenta de forma vívida lo que se dijo y las reacciones.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el presente crea inmediatez y no es un error.",
+        "Incorrecto: «and» no exige el presente; se usa para crear inmediatez.",
+        "Incorrecto: la historia está en pasado; el presente solo aparece para darle inmediatez."
+      ],
+      "q3": [
+        "Correcto: invita a quien escucha a imaginar el momento.",
+        "Incorrecto: el objetivo no es acortar la historia, sino que el momento se pueda imaginar.",
+        "Incorrecto: no se trata de evitar reglas, sino de mostrar lo que se veía."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

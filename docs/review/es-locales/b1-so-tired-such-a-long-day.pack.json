@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un día agotador",
+    "theme": "Quejarse de un día agotador",
+    "summary": "Aprendiste a usar «so» y «such» para dar más fuerza a lo que dices. Ahora puedes expresar sentimientos y opiniones con más énfasis.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "«so» va antes de un adjetivo para intensificarlo y expresar sentimientos u opiniones fuertes. No uses «so» antes de «a» más un sustantivo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "«such» va antes de un adjetivo y un sustantivo para darles más fuerza. Con un sustantivo singular, coloca «a» o «an» después de «such»; no uses «such» delante de un adjetivo solo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Lucy, que vive en tu vecindario, mientras sacas la basura por la noche.",
+        "userGoal": "Explícale a Lucy con énfasis lo agotador que fue tu día.",
+        "personaRole": "persona del vecindario"
+      },
+      "work": {
+        "scenario": "David y tú conversan en la sala de descanso después del trabajo.",
+        "userGoal": "Describe tu agotadora jornada laboral y enfatiza lo extenuante que fue.",
+        "personaRole": "colega de trabajo"
+      },
+      "travel": {
+        "scenario": "Estás registrándote en el hotel después de un viaje largo.",
+        "userGoal": "Explícale a Maria con énfasis lo agotador que fue tu día de viaje.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Tom y tú salen de la biblioteca después de estudiar todo el día.",
+        "userGoal": "Cuéntale a Tom cuánto cansancio sientes y lo largo que fue el día.",
+        "personaRole": "alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y te preguntan por el día más agotador que recuerdes.",
+        "userGoal": "Describe ese día agotador con énfasis usando las expresiones objetivo.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «so» va antes del adjetivo para intensificarlo.",
+        "Incorrecto: «such» no se usa delante de un adjetivo solo.",
+        "Incorrecto: aquí no hay un sustantivo después del adjetivo que complete la estructura con «such»."
+      ],
+      "q3": [
+        "Incorrecto: «so» no se coloca antes de «a» más un sustantivo.",
+        "Correcto: «such» va seguido de «a», un adjetivo y un sustantivo singular.",
+        "Incorrecto: para esta estructura con un sustantivo singular se usa «such a», no «so»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

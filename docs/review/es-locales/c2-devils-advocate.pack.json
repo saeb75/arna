@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Abogado del diablo",
+    "theme": "Defender lo contrario de lo que piensas",
+    "summary": "Practicaste cómo defender una postura en la que personalmente no crees. También aprendiste a marcar que tu objeción es solo una prueba.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "pides a quien te escucha que considere una postura por ahora, sin que tú te comprometas con ella."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Sin esa marca, un argumento fuerte se te atribuye a ti, y negarlo después parece una retirada."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presenta una idea impopular como algo que es necesario plantear; no te distancia de esa idea."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Funciona cuando de verdad nadie lo ha dicho; si otras personas ya lo dijeron, suena a elogio propio."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "anuncias una objeción; hace falta añadir algo más para mostrar que es solo una prueba."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Combinada con «for the sake of argument», invita a la otra parte a reforzar su postura en lugar de defenderse."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha decidido algo sin examinarlo.",
+        "userGoal": "Pon a prueba la decisión defendiendo la postura contraria.",
+        "personaRole": "una amistad que decidió demasiado rápido"
+      },
+      "work": {
+        "scenario": "Un equipo se ha puesto de acuerdo por unanimidad en pocos minutos.",
+        "userGoal": "Argumenta en contra, dejando claro que es una prueba.",
+        "personaRole": "alguien del trabajo en una reunión que acordó demasiado rápido"
+      },
+      "travel": {
+        "scenario": "Nadie ha cuestionado un plan de viaje.",
+        "userGoal": "Plantea objeciones a modo de prueba.",
+        "personaRole": "una persona que viaja contigo y tiene un plan firme"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el papel de abogado del diablo.",
+        "userGoal": "Defiende una postura que no compartes.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina expone una opinión que en privado compartes.",
+        "userGoal": "Argumenta en contra a modo de prueba.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: por sí sola anuncia una objeción, pero no indica que sea solo una prueba.",
+        "Incorrecto: no expresa un desacuerdo definitivo; solo anuncia una objeción.",
+        "Incorrecto: no cambia de tema; responde directamente a lo que se acaba de decir."
+      ],
+      "q3": [
+        "Correcto: presenta la idea como algo que es necesario plantear.",
+        "Incorrecto: esta fórmula no distancia a quien habla de la idea.",
+        "Incorrecto: no cede en la discusión; al contrario, plantea una idea impopular."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

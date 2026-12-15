@@ -1,0 +1,97 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Por mi barrio",
+    "theme": "Recomendar lugares cercanos a casa",
+    "summary": "Practicaste cómo describir tu barrio. También aprendiste a decir a qué distancia están los lugares.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar si un lugar está cerca o lejos. Para una distancia corta, también puedes decir que no está lejos; para una larga, que está bastante lejos. Añade «desde aquí» si el punto de referencia no está claro."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa que un lugar está muy cerca, normalmente después de la próxima esquina. También puedes indicar que está cerca diciendo que se llega en cinco minutos a pie."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad se queda contigo durante el fin de semana.",
+        "userGoal": "Describe qué hay cerca de tu casa y a qué distancia está.",
+        "personaRole": "una amistad de visita el fin de semana"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo va a mudarse a tu ciudad y te pregunta por tu zona.",
+        "userGoal": "Describe tu barrio y las distancias.",
+        "personaRole": "una persona del trabajo que se muda a tu ciudad"
+      },
+      "travel": {
+        "scenario": "Una persona se queda en tu casa mientras estás fuera.",
+        "userGoal": "Explica qué hay cerca y cómo llegar.",
+        "personaRole": "una visita de intercambio de casas"
+      },
+      "academic": {
+        "scenario": "En clase, cada persona describe su barrio.",
+        "userGoal": "Describe tu zona con detalles y distancias.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "En un examen, te piden que describas tu barrio durante un minuto.",
+        "userGoal": "Describe varios lugares y di a qué distancia están.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «just around the corner» indica que algo está muy cerca.",
+        "Incorrecto: esta opción indica que el lugar está al otro lado de la ciudad, no muy cerca.",
+        "Incorrecto: estar a una hora de distancia no significa estar muy cerca."
+      ],
+      "q3": [
+        "Correcto: esta frase describe de forma natural una cafetería cerca de tu casa.",
+        "Incorrecto: esta opción no usa una estructura correcta para indicar que hay una cafetería.",
+        "Incorrecto: esta opción no usa una estructura natural para presentar la cafetería y decir dónde está."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

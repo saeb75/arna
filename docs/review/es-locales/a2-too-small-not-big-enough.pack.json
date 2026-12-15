@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Demasiado pequeño, no lo bastante grande",
+    "theme": "Explicar por qué algo no sirve",
+    "summary": "Aprendiste que «too» va antes de la palabra descriptiva y «enough» va después. Ahora puedes explicar por qué algo no encaja o no funciona.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", «too» va antes de la palabra descriptiva y expresa que algo supera lo que quieres o resulta adecuado; por eso indica un problema."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", «enough» va después de la palabra descriptiva. Sin embargo, delante de un sustantivo cambia el orden y «enough» aparece primero."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una expresión como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "seguida de «to» y una acción muestra la consecuencia del problema. La estructura con «enough» y «to» funciona de la misma manera para indicar que algo sí permite realizar esa acción."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te estás probando varias cosas en una tienda y ninguna te queda bien.",
+        "userGoal": "Explica por qué cada cosa no te sirve.",
+        "personaRole": "personal de la tienda"
+      },
+      "work": {
+        "scenario": "El equipo está considerando un nuevo espacio de oficina.",
+        "userGoal": "Di por qué el espacio sirve o no sirve.",
+        "personaRole": "colega que visita la oficina"
+      },
+      "travel": {
+        "scenario": "Tu habitación de hotel tiene un problema que necesitas explicar.",
+        "userGoal": "Explica qué problema tiene la habitación.",
+        "personaRole": "gerente del hotel"
+      },
+      "academic": {
+        "scenario": "En clase están explicando por qué ciertas cosas no encajan.",
+        "userGoal": "Explica un problema usando «too» o «enough».",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "En un examen oral te preguntan por qué decidiste no comprar algo.",
+        "userGoal": "Explica el motivo con claridad.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «too» va antes de «hot» y la estructura indica que el calor impide beber el café.",
+        "Incorrecto: «too» debe ir antes de la palabra descriptiva, no después.",
+        "Incorrecto: «enough» debe ir después de la palabra descriptiva, no antes."
+      ],
+      "q3": [
+        "Correcto: delante del sustantivo «time», «enough» aparece primero.",
+        "Incorrecto: con un sustantivo como «time», «enough» debe ir delante, no detrás.",
+        "Incorrecto: para expresar que no hay una cantidad suficiente de tiempo, se usa «enough», no «too»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

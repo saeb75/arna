@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El otro",
+    "theme": "Elegir cuando la primera opción no sirve",
+    "summary": "Aprendiste la diferencia entre «another», «the other» y «the others». Ahora puedes hablar de una opción distinta o de las opciones restantes.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", «another» significa uno más o uno diferente, y se escribe como una sola palabra. En este nivel, normalmente va antes de un sustantivo contable singular:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "se refiere al elemento que queda de un par. También evita repetir el sustantivo cuando ya conoces las dos opciones:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "se refiere a todos los elementos que quedan de un grupo. Sin el artículo definido, indica algunos más, no todos los restantes:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "El primer artículo que probaste no es adecuado.",
+        "userGoal": "Pregunta por las alternativas.",
+        "personaRole": "personal de una tienda"
+      },
+      "work": {
+        "scenario": "Hay varias opciones sobre la mesa y una ya se ha descartado.",
+        "userGoal": "Habla sobre las opciones restantes.",
+        "personaRole": "una persona del equipo que revisa las opciones"
+      },
+      "travel": {
+        "scenario": "Tu primera opción no está disponible.",
+        "userGoal": "Elige entre las alternativas.",
+        "personaRole": "personal de servicio en un restaurante"
+      },
+      "academic": {
+        "scenario": "La clase está eligiendo entre varias alternativas.",
+        "userGoal": "Usa la forma adecuada en cada situación.",
+        "personaRole": "docente de la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te ofrece varias opciones.",
+        "userGoal": "Usa correctamente «another», «the other» y «the others».",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «the other» señala el zapato restante del par.",
+        "Incorrecto: no se usa «the» delante de «another».",
+        "Incorrecto: aquí falta «the» para señalar el zapato restante del par."
+      ],
+      "q3": [
+        "Correcto: «another one» pide uno más o uno diferente.",
+        "Incorrecto: «the other one» se refiere al elemento restante de un par ya conocido.",
+        "Incorrecto: «the others» se refiere a todos los elementos restantes de un grupo, no a uno más."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

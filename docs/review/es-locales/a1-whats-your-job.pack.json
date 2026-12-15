@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿En qué trabajas?",
+    "theme": "Charlar sobre el trabajo en una fiesta",
+    "summary": "Aprendiste a hablar sobre profesiones. También aprendiste cuándo usar «a» o «an» delante de una profesión.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir la profesión de una persona con «I'm», «he's» o «she's», usa «a» o «an» delante de la profesión, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Usa «an» si la profesión empieza con sonido vocálico; también puedes decir «I work as a» seguido de la profesión."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es la forma habitual de preguntar por la profesión de alguien. Apréndela como una frase completa: no pregunta qué está haciendo la persona en este momento."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en la fiesta de cumpleaños de una amistad y empiezas a hablar con otra persona invitada.",
+        "userGoal": "Habla sobre profesiones y pregunta a la otra persona por la suya.",
+        "personaRole": "una persona invitada a la fiesta"
+      },
+      "work": {
+        "scenario": "Estás en un evento de contactos profesionales y alguien inicia una conversación.",
+        "userGoal": "Di a qué te dedicas y pregunta a la otra persona por su trabajo.",
+        "personaRole": "una persona en un evento empresarial de contactos"
+      },
+      "travel": {
+        "scenario": "Estás en el bar de un hotel y empiezas a hablar con otra persona alojada allí.",
+        "userGoal": "Habla sobre tu profesión y pregunta a la otra persona por la suya.",
+        "personaRole": "una persona alojada en el hotel"
+      },
+      "academic": {
+        "scenario": "En tu clase están hablando sobre profesiones y planes de futuro.",
+        "userGoal": "Di qué profesión tienes o quieres tener y pregunta por las profesiones de otras personas.",
+        "personaRole": "docente de orientación profesional"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por tu trabajo o tus estudios.",
+        "userGoal": "Habla sobre tu profesión o la que te gustaría tener usando «a» o «an».",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: se usa «an» porque «artist» empieza con sonido vocálico.",
+        "Incorrecto: delante de una profesión que empieza con sonido vocálico se usa «an», no «a».",
+        "Incorrecto: hace falta «a» o «an» delante de la profesión."
+      ],
+      "q3": [
+        "Correcto: esta es la pregunta habitual para saber la profesión de alguien.",
+        "Incorrecto: esta estructura no es la forma normal de preguntar por la profesión.",
+        "Incorrecto: esta no es la expresión habitual para preguntar a qué se dedica alguien."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

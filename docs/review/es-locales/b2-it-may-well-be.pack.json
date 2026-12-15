@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Puede muy bien ser",
+    "theme": "Comentar un pronóstico incierto",
+    "summary": "Aprendiste a reforzar y a suavizar una suposición con palabras pequeñas. Con «well» la suposición gana fuerza; con «just» la posibilidad se vuelve pequeña.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si pones «well» después de «may» o «might», la suposición gana mucha fuerza. Por eso «it may well be true» suena mucho más seguro que «it may be true». Aquí tienes"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "en acción:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "funciona igual y es muy común al hablar. El orden es fijo: primero el verbo modal y después «well»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas una posibilidad como pequeña, sorprendente o con una esperanza prudente. Decir «it might just work» significa que hay una posibilidad remota."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Un plan depende de varias cosas inciertas.",
+        "userGoal": "Haz suposiciones con distintos grados de seguridad.",
+        "personaRole": "una amistad que sopesa un plan incierto"
+      },
+      "work": {
+        "scenario": "Hay que evaluar un riesgo sin exagerarlo.",
+        "userGoal": "Ajusta la fuerza de tus suposiciones.",
+        "personaRole": "alguien del trabajo que evalúa un riesgo"
+      },
+      "travel": {
+        "scenario": "Tienes una conexión muy justa que puede salir bien o no.",
+        "userGoal": "Evalúa las posibilidades en voz alta.",
+        "personaRole": "una persona que viaja contigo y evalúa la conexión"
+      },
+      "academic": {
+        "scenario": "La clase gradúa cuánta seguridad transmiten sus suposiciones.",
+        "userGoal": "Ajusta con precisión tu grado de seguridad.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por un resultado incierto.",
+        "userGoal": "Gradúa con precisión tu seguridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «might just» presenta la posibilidad como pequeña, una posibilidad remota.",
+        "Incorrecto: «may well» refuerza la suposición; no indica una posibilidad pequeña.",
+        "Incorrecto: «could well» también refuerza la suposición en lugar de reducirla."
+      ],
+      "q3": [
+        "Correcto: el orden es el fijo, primero el verbo modal «could» y después «well».",
+        "Incorrecto: «well» debe ir justo después de «could», no después de «take».",
+        "Incorrecto: el verbo modal va primero; «well» no puede ir delante de «could»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

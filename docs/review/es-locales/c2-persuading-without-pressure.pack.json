@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Persuadir sin presionar",
+    "theme": "Aconsejar a una amistad sin insistir",
+    "summary": "Practicaste cómo influir en alguien dejando que la decisión siga siendo de verdad suya. También viste cómo ofrecer una opinión con poca intensidad y devolver la decisión.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "devuelves la decisión a la otra persona después de haber expuesto tus razones. Pero cuidado: si lo dices y luego sigues argumentando, se convierte en lo contrario de lo que afirma. También puedes decirlo así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "ofrece una opinión con poca intensidad, lo que va bien cuando nadie te la ha pedido. Los atenuadores sostienen todo el peso: sin ellos, el mismo contenido es un consejo que no te pidieron. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con más detalle:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "reduce el costo social de decir que no, aunque decirlo no basta por sí solo para eliminar ese costo. Y si lo repites, empiezas a llamar la atención sobre la obligación que estás negando. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te describen una decisión personal de quien te examina.",
+        "userGoal": "Ofrece tu opinión sin presionar.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo tiene que tomar una decisión que le corresponde.",
+        "userGoal": "Ofrece tu opinión sin presión.",
+        "personaRole": "alguien del trabajo que toma su propia decisión"
+      },
+      "travel": {
+        "scenario": "La persona que viaja contigo está eligiendo algo que tú no elegirías.",
+        "userGoal": "Da tu opinión y hazte a un lado.",
+        "personaRole": "alguien que viaja contigo y elige por su cuenta"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la influencia y la autonomía.",
+        "userGoal": "Expón tus razones y devuelve la decisión.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Tienes una opinión que tu amistad no te ha pedido.",
+        "userGoal": "Dila una sola vez y devuelve la decisión.",
+        "personaRole": "una amistad que no ha pedido consejo"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la frase reduce el costo social de decir que no.",
+        "Incorrecto: no elimina las razones para aceptar; solo hace más fácil negarse.",
+        "Incorrecto: no expresa la opinión de quien habla; quita presión a la respuesta."
+      ],
+      "q3": [
+        "Correcto: al repetirla, llamas la atención sobre la obligación que estás negando.",
+        "Incorrecto: repetirla no tranquiliza más; hace que la obligación se note.",
+        "Incorrecto: repetirla no la vuelve más formal; destaca la obligación que niegas."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

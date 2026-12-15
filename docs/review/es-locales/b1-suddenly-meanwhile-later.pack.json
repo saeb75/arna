@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "De repente, mientras tanto y poco después",
+    "theme": "Relatar un viaje lleno de imprevistos",
+    "summary": "Aprendiste a usar tres expresiones para conectar distintos momentos de una historia. Ahora puedes ordenar mejor los acontecimientos de un viaje.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para introducir un hecho que sucede muy rápido y de manera inesperada o sorprendente. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede aparecer después de presentar una acción que ya estaba en curso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para conectar dos hechos cercanos en el tiempo e indicar que el segundo ocurrió poco después del primero. Puede iniciar una oración subordinada, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede aparecer de forma independiente:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para contar qué sucede entre dos acontecimientos, a menudo mientras esperas otra cosa. Mira estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una cafetería con Lucy, una amistad tuya, que te pregunta por tu viaje de regreso a casa de ayer.",
+        "userGoal": "Relata los momentos clave del viaje usando expresiones para conectar la historia.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Llegas al trabajo y tu colega Martin te pregunta por qué llegaste tarde esta mañana.",
+        "userGoal": "Explica la secuencia de acontecimientos del trayecto al trabajo usando expresiones de enlace.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Por fin llegas al hotel y Sophia, en recepción, te pregunta por el retraso en tu llegada.",
+        "userGoal": "Describe la serie de acontecimientos del viaje al hotel usando expresiones de enlace.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la doctora Patel en su despacho para hablar de tu viaje reciente a una conferencia.",
+        "userGoal": "Cuenta los acontecimientos principales del viaje a la conferencia usando expresiones para conectar la historia.",
+        "personaRole": "quien te asesora en la universidad"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y el señor Harris te pide que describas un viaje memorable.",
+        "userGoal": "Relata con claridad los acontecimientos de un viaje lleno de imprevistos usando expresiones de enlace.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «All of a sudden» introduce un hecho rápido e inesperado.",
+        "«Not long after» indica que algo ocurrió poco después de otro acontecimiento, no de forma repentina.",
+        "«In the meantime» presenta lo que sucede entre dos acontecimientos, a menudo durante una espera."
+      ],
+      "q3": [
+        "Correcto: «In the meantime» introduce lo que ocurre mientras se espera otra cosa.",
+        "«All of a sudden» se usa para un hecho rápido e inesperado, no para el tiempo de espera.",
+        "«Not long after» conecta acontecimientos cercanos en el tiempo, pero no describe lo que sucede entre ellos."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

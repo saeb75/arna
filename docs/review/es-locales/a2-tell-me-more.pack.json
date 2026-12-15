@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cuéntame más",
+    "theme": "Mantener viva una conversación",
+    "summary": "Aprendiste a hacer preguntas de seguimiento cuando alguien comparte una noticia. Estas preguntas ayudan a que la conversación continúe.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "pide una descripción, no una respuesta de sí o no. Es una pregunta de seguimiento natural cuando alguien menciona un lugar o un evento:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes preguntar por un aspecto concreto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "pregunta por la duración, así que la respuesta es un periodo de tiempo. Estas preguntas se refieren a momentos diferentes:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "invita a la otra persona a seguir hablando:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Las reacciones breves también ayudan a que continúe:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad acaba de regresar y espera que le hagas preguntas.",
+        "userGoal": "Haz preguntas de seguimiento para que siga hablando.",
+        "personaRole": "una amistad que vuelve de un viaje largo"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo se ha trasladado a otro departamento.",
+        "userGoal": "Pregunta por su nuevo puesto.",
+        "personaRole": "una persona del trabajo que cambió de puesto"
+      },
+      "travel": {
+        "scenario": "Una persona del hostal lleva meses viajando.",
+        "userGoal": "Haz preguntas que la animen a seguir hablando.",
+        "personaRole": "alguien que se aloja allí y tiene historias que contar"
+      },
+      "academic": {
+        "scenario": "En clase están practicando cómo mantener vivas las conversaciones.",
+        "userGoal": "Haz preguntas abiertas de seguimiento.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora menciona algo brevemente y espera.",
+        "userGoal": "Haz preguntas de seguimiento con naturalidad.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: pide una descripción del tiempo y anima a dar más detalles.",
+        "No es la mejor opción: solo pide una valoración y puede responderse con sí o no.",
+        "No es la mejor opción: puede responderse con sí o no y no invita a describir la experiencia."
+      ],
+      "q3": [
+        "Correcto: invita directamente a la otra persona a continuar.",
+        "Incorrecto: esta respuesta cierra la conversación.",
+        "Incorrecto: esta frase indica que quieres terminar la conversación."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

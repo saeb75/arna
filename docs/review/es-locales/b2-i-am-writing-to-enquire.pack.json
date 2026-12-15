@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Escribo para solicitar información",
+    "theme": "Contactar formalmente con una organización",
+    "summary": "Has aprendido las fórmulas habituales para comenzar y cerrar un mensaje formal. También has practicado cómo expresar el propósito, formular una petición y presentar un documento adjunto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "te permite indicar el propósito desde la primera línea. En escritos muy formales se prefieren las formas completas; en correos profesionales habituales se aceptan las contracciones."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para hacer una petición formal estándar. En la estructura de petición, se usa «could» seguido de un verbo en forma base, no de «to»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "presenta un documento en un mensaje formal. La alternativa «I have attached» es más directa y suele sonar más natural en el correo profesional moderno."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Solicitas formalmente información sobre un curso.",
+        "userGoal": "Realiza la consulta de manera formal.",
+        "personaRole": "el personal de admisiones"
+      },
+      "work": {
+        "scenario": "En el trabajo necesitas hacer una solicitud formal por escrito.",
+        "userGoal": "Indica el propósito y formula la solicitud de manera formal.",
+        "personaRole": "el equipo de cuentas de un proveedor"
+      },
+      "travel": {
+        "scenario": "Una solicitud formal exige una redacción cuidadosa.",
+        "userGoal": "Indica tu propósito de manera formal.",
+        "personaRole": "el personal consular"
+      },
+      "academic": {
+        "scenario": "La clase está redactando correos formales.",
+        "userGoal": "Comienza el mensaje y formula la petición de manera formal.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En el examen te piden redactar un texto formal.",
+        "userGoal": "Utiliza las convenciones formales.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta opción indica formalmente el propósito del mensaje desde el principio.",
+        "Incorrecto: esta expresión es demasiado informal para este contexto.",
+        "Incorrecto: esta apertura resulta informal y demasiado directa para un mensaje formal."
+      ],
+      "q3": [
+        "Correcto: esta fórmula presenta formalmente la factura adjunta.",
+        "Incorrecto: esta frase no introduce ningún documento adjunto.",
+        "Incorrecto: esta frase solicita confirmar una fecha, pero no presenta un archivo adjunto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

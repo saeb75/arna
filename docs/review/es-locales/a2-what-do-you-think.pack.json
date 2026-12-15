@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué opinas?",
+    "theme": "Un desacuerdo cotidiano y amistoso",
+    "summary": "Aprendiste a dar tu opinión. También aprendiste a mostrar acuerdo o desacuerdo de manera educada.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para estar de acuerdo con lo que se acaba de decir sin repetirlo. Para expresar la idea negativa, la forma habitual es «I don't think so», no «I think not»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "y «exactly» muestran un acuerdo firme. Para estar de acuerdo solo con una parte de lo dicho, puedes usar la expresión del segundo ejemplo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Puedes suavizar un desacuerdo diciendo que no lo tienes claro o que entiendes la idea antes de añadir un contraste. Decir directamente que la otra persona está equivocada suele sonar brusco en la mayoría de las conversaciones."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tienes un pequeño desacuerdo con una amistad.",
+        "userGoal": "Da tu opinión y responde a la de la otra persona.",
+        "personaRole": "una amistad con opiniones firmes"
+      },
+      "work": {
+        "scenario": "El equipo no está de acuerdo sobre un pequeño cambio en un proceso.",
+        "userGoal": "Expón tu punto de vista y responde a las demás opiniones.",
+        "personaRole": "una persona del equipo en una conversación de trabajo"
+      },
+      "travel": {
+        "scenario": "Durante una cena agradable, la conversación pasa a tratar diferentes opiniones.",
+        "userGoal": "Da tu opinión y responde a las opiniones de otras personas.",
+        "personaRole": "alguien que conoces durante una cena"
+      },
+      "academic": {
+        "scenario": "La clase debate un tema cotidiano.",
+        "userGoal": "Da tu opinión y responde de manera educada.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora expresa una opinión para que respondas.",
+        "userGoal": "Muestra acuerdo o desacuerdo de manera educada y da razones.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: reconoce que una parte de lo dicho es válida.",
+        "No es adecuado: rechaza la idea de forma brusca en vez de mostrar un acuerdo parcial.",
+        "No es adecuado: expresa falta de conocimiento, no acuerdo con una parte de la opinión."
+      ],
+      "q3": [
+        "Correcto: presenta el desacuerdo con suavidad y educación.",
+        "No es la mejor opción: decir directamente que la otra persona está equivocada suena brusco.",
+        "No es adecuado: intenta terminar la conversación en vez de expresar un desacuerdo educado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

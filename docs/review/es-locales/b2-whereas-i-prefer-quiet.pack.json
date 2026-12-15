@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mientras que yo prefiero la calma",
+    "theme": "Comparar dos personalidades muy diferentes",
+    "summary": "Aprendiste a poner dos hechos directamente uno frente al otro con «whereas» y «while». También viste cómo contraponer tu propia postura a lo que se acaba de decir.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La palabra «whereas», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", pone dos hechos uno al lado del otro, sin sugerir que alguno sea sorprendente. Siempre une dos oraciones, nunca un nombre solo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La palabra «while», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", puede significar lo mismo que «whereas», además de «al mismo tiempo que». Es el contexto, y no su posición, lo que decide si expresa contraste o tiempo simultáneo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «I, on the other hand» pones tu propia postura frente a lo que se acaba de decir. Cuando la expresión va dentro de la oración, necesita comas a ambos lados."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades tienen preferencias muy diferentes.",
+        "userGoal": "Contrasta tu postura con la de la otra persona.",
+        "personaRole": "una amistad con gustos opuestos a los tuyos"
+      },
+      "work": {
+        "scenario": "Dos personas del mismo equipo trabajan de maneras opuestas.",
+        "userGoal": "Contrasta las dos formas de trabajar.",
+        "personaRole": "alguien del trabajo con otra forma de hacer las cosas"
+      },
+      "travel": {
+        "scenario": "Dos personas planean sus viajes de formas muy distintas.",
+        "userGoal": "Contrasta los dos estilos.",
+        "personaRole": "una persona que viaja contigo y tiene otro estilo"
+      },
+      "academic": {
+        "scenario": "La clase contrasta posturas.",
+        "userGoal": "Expresa el contraste en una sola oración.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden que compares opiniones.",
+        "userGoal": "Expresa cada contraste con claridad en una sola oración.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «whereas» pone los dos hechos uno frente al otro.",
+        "Incorrecto: «because» presenta una causa, no un contraste.",
+        "Incorrecto: «so» presenta una consecuencia, no un contraste."
+      ],
+      "q3": [
+        "Correcto: «I, on the other hand» pone tu postura frente a lo que se acaba de decir.",
+        "Incorrecto: «in the same way» expresa semejanza, no tu postura frente a otra.",
+        "Incorrecto: «as a result» presenta una consecuencia, no tu postura."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

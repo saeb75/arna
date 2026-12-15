@@ -1,0 +1,122 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hablar en público",
+    "theme": "Hablar en un acto en el que representas algo",
+    "summary": "Practicaste cómo dar un discurso breve y preparado ante una sala. También viste cómo abrir con brevedad, dejar una sola idea y anunciar el cierre.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para abrir, basta con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es una fórmula convencional y breve, justo lo que debe ser una apertura. Si alargas los agradecimientos, gastas la atención que te acaban de dar. Fíjate en esta versión:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras la única cosa que esperas que se recuerde. Una sola idea se retiene mejor: una sala a la que le pides recordar tres muchas veces no se queda con ninguna con claridad. También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "anuncias el final, y así el público deja de preguntarse cuánto falta. Eso sí: anunciar el cierre y luego seguir hablando es una manera rápida de perder a la sala. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te invitan a dar un discurso breve.",
+        "userGoal": "Abre con brevedad y cierra con una sola idea.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Tienes dos minutos en una sesión de un congreso.",
+        "userGoal": "Abre con brevedad y cierra con limpieza.",
+        "personaRole": "quien modera la sesión del congreso y te presenta"
+      },
+      "travel": {
+        "scenario": "Una sala pequeña espera a que empieces.",
+        "userGoal": "Deja bien asentada una sola idea.",
+        "personaRole": "alguien del público en un acto pequeño"
+      },
+      "academic": {
+        "scenario": "El seminario analiza los discursos breves.",
+        "userGoal": "Abre con brevedad y cierra con una sola idea.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Ensayas un discurso con una amistad.",
+        "userGoal": "Abre con brevedad y cierra con una sola idea.",
+        "personaRole": "una amistad que escucha tu ensayo"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: alargar los agradecimientos gasta la atención que te acaban de dar.",
+        "Incorrecto: lo que se pierde no es el tiempo asignado, sino la atención de la sala.",
+        "Incorrecto: lo que se gasta es la atención que acabas de recibir, no la buena disposición para las preguntas."
+      ],
+      "q3": [
+        "Correcto: al anunciar el cierre, el público deja de preguntarse cuánto falta.",
+        "Incorrecto: anunciar el cierre no impide las preguntas de la sala.",
+        "Incorrecto: no evita que te interrumpa quien modera; evita que el público se pregunte cuánto falta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

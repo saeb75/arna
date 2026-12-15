@@ -1,0 +1,133 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Prefiero este",
+    "theme": "Elegir entre dos productos en una tienda",
+    "summary": "Aprendiste tres maneras de decir qué opción prefieres. También aprendiste a explicar el motivo de tu elección.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "puedes usar después un sustantivo, una forma en -ing o un infinitivo con «to»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": "Cuando comparas directamente dos actividades, usa «to» entre ellas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", «this one» evita repetir el nombre del objeto, igual que «that one». Si añades «better», conviertes una opinión sencilla en una comparación."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "va el verbo en su forma base, sin «to». Esta manera de expresarte suena un poco más suave que decir directamente que quieres algo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tienes en las manos dos artículos parecidos y no logras decidirte.",
+        "userGoal": "Di cuál prefieres y por qué.",
+        "personaRole": "personal de la tienda"
+      },
+      "work": {
+        "scenario": "Hay dos modelos dentro del presupuesto y el equipo debe elegir uno.",
+        "userGoal": "Expresa tu preferencia y da una razón.",
+        "personaRole": "colega que elige equipos de oficina"
+      },
+      "travel": {
+        "scenario": "Un puesto de mercado tiene dos versiones del mismo producto.",
+        "userGoal": "Di cuál prefieres y por qué.",
+        "personaRole": "persona que vende en el mercado"
+      },
+      "academic": {
+        "scenario": "La clase está eligiendo entre varios pares de opciones.",
+        "userGoal": "Expresa una preferencia y justifícala.",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te ofrece elegir entre dos cosas.",
+        "userGoal": "Expresa claramente tu preferencia y da una razón.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: al comparar directamente dos actividades después de «prefer», se usa «to».",
+        "Incorrecto: en esta comparación se usa «to», no «than».",
+        "Incorrecto: esta estructura necesita dos formas en -ing unidas por «to»."
+      ],
+      "q3": [
+        "Correcto: «better» convierte la opinión en una comparación entre opciones.",
+        "Incorrecto: esta oración indica dónde está algo, pero no expresa una preferencia.",
+        "Incorrecto: esta oración informa sobre los tamaños, pero no dice cuál prefieres."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

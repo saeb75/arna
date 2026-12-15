@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Primero, luego y al final",
+    "theme": "Un pequeño desastre cotidiano",
+    "summary": "Aprendiste a ordenar los hechos de una historia. Ahora puedes contarla desde el primer momento hasta el resultado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para abrir la historia y dejar claro dónde empieza, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "al comienzo de la oración, normalmente seguido de una coma. También puedes usar simplemente «First»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hacer avanzar la historia paso a paso, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". La segunda expresión se refiere al hecho que acabas de contar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para cerrar la historia y presentar el resultado, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". La primera expresión indica que, después de todo lo ocurrido, ese fue el resultado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tuviste un pequeño desastre de camino a casa y una amistad quiere conocer toda la historia.",
+        "userGoal": "Cuenta la historia desde el primer momento hasta el resultado.",
+        "personaRole": "una amistad que no estaba allí"
+      },
+      "work": {
+        "scenario": "Algo salió mal con una entrega y hay que dejar constancia de lo ocurrido con claridad.",
+        "userGoal": "Describe lo ocurrido paso a paso.",
+        "personaRole": "una persona del trabajo que redacta una nota del incidente"
+      },
+      "travel": {
+        "scenario": "El trayecto hasta el hotel duró mucho más de lo previsto.",
+        "userGoal": "Cuenta la historia del trayecto en orden.",
+        "personaRole": "otra persona alojada en el hotel durante el desayuno"
+      },
+      "academic": {
+        "scenario": "En clase están volviendo a contar historias breves de la vida cotidiana.",
+        "userGoal": "Vuelve a contar en orden un pequeño desastre cotidiano.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En un examen te piden una historia breve sobre un día difícil.",
+        "userGoal": "Cuenta la historia con un principio, una parte intermedia y un final claros.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «First of all» presenta el primer hecho de la historia.",
+        "Incorrecto: «In the end» se usa para presentar el resultado.",
+        "Incorrecto: «Finally» se usa para cerrar la historia con el resultado."
+      ],
+      "q3": [
+        "Correcto: la expresión introduce el resultado y la oración está bien formada.",
+        "Incorrecto: después de «we» se necesita «found», no «finding».",
+        "Incorrecto: la expresión correcta es «In the end», con «the»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

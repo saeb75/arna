@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo que necesito es tiempo",
+    "theme": "Decir con claridad lo que realmente quieres",
+    "summary": "Aprendiste a dejar la información clave para el final empezando la frase con «what». También viste que esta estructura sirve para corregir una impresión equivocada.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Si empiezas con «what», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", la información clave queda al final, donde tiene más peso. El verbo suele ir en singular, «is» o «was»; si lo que sigue es claramente plural, también es posible el plural."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas una explicación y ganas un momento para pensar. Es muy común cuando se cuenta algo hablando."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Esta estructura se usa mucho para corregir una impresión equivocada. En «it isn't the money; what bothers me is the attitude», lo que de verdad importa queda al final. Fíjate en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con otro verbo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha supuesto mal por qué te sientes mal.",
+        "userGoal": "Corrige esa idea y deja lo importante para el final.",
+        "personaRole": "una amistad que interpretó mal tu estado de ánimo"
+      },
+      "work": {
+        "scenario": "Tu responsable te ha ofrecido una ayuda que no resuelve lo importante.",
+        "userGoal": "Di lo que de verdad necesitas.",
+        "personaRole": "tu responsable, que ofrece la solución equivocada"
+      },
+      "travel": {
+        "scenario": "Han entendido mal una queja tuya.",
+        "userGoal": "Explica lo que de verdad quieres.",
+        "personaRole": "la persona que dirige el hotel, después de una queja"
+      },
+      "academic": {
+        "scenario": "La clase practica cómo corregir malentendidos.",
+        "userGoal": "Pon lo importante al final.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por un malentendido.",
+        "userGoal": "Destaca lo que de verdad importa.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el verbo va en singular, «was», porque «the reaction» es singular.",
+        "Incorrecto: «the reaction» es singular, así que no corresponde «were».",
+        "Incorrecto: «is» y «were» no pueden ir juntos; basta un solo verbo."
+      ],
+      "q3": [
+        "Correcto: al empezar con «what», la información clave, «time», queda al final.",
+        "Incorrecto: es una frase directa; no usa «what» para dejar la clave al final.",
+        "Incorrecto: aquí «time» va al principio, no al final."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

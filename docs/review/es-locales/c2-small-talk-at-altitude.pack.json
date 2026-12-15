@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Charla ligera de alto nivel",
+    "theme": "Un encuentro casual con una persona interesante",
+    "summary": "Practicaste cómo conversar con soltura con alguien a quien acabas de conocer. También viste qué preguntas ayudan a encontrar rápido un terreno común.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una pregunta que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "pregunta por la conexión entre la persona y aquello por lo que preguntas, y eso los sitúa a ambos de una vez. Invita a contar esa conexión, mientras que «do you know…?» puede terminar en un sí o un no. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "preguntas por el propósito y no por la identidad, y eso es más fácil de responder. Va bien en un lugar donde hay una razón evidente para estar, y no funciona donde no la hay. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "señala una coincidencia, pero por sí solo tiende a cerrar el tema. Lo que convierte la coincidencia en conversación es añadir después una pregunta. Compara:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y ahora con pregunta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen, quien te examina hace el papel de una persona desconocida.",
+        "userGoal": "Encuentra un terreno común.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "En un evento de trabajo te toca al lado de alguien que no conoces.",
+        "userGoal": "Encuentra el marco que comparten.",
+        "personaRole": "una persona desconocida en un evento de trabajo"
+      },
+      "travel": {
+        "scenario": "Tú y otra persona cocinan en una cocina compartida.",
+        "userGoal": "Ve más allá de la coincidencia.",
+        "personaRole": "una persona desconocida en la cocina de un hostal"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo se abre una conversación.",
+        "userGoal": "Encuentra rápido un terreno común.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Te han sentado junto a una persona desconocida.",
+        "userGoal": "Encuentra un terreno común.",
+        "personaRole": "una persona desconocida en una boda"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la pregunta se interesa por el propósito, no por la identidad.",
+        "Incorrecto: no pregunta por la ciudad de origen, sino por la razón de estar ahí.",
+        "Incorrecto: no pregunta cuánto tiempo se queda la persona, sino qué la trae."
+      ],
+      "q3": [
+        "Correcto: no funciona donde no hay una razón evidente para estar ahí.",
+        "Incorrecto: en una boda sí hay una razón evidente para estar, así que la pregunta encaja.",
+        "Incorrecto: la edad de la otra persona no influye; lo que cuenta es que haya una razón para estar ahí."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

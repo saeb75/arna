@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Humor seco e impasible",
+    "theme": "Reaccionar con total calma ante un pequeño desastre",
+    "summary": "Aprendiste a hacer humor con tono neutro, sin avisar de que es una broma. También viste que ese humor depende del contexto y de lo que comparte quien te escucha.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sobre algo tedioso depende por completo de que la situación sea evidente."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si quien te escucha no sabe que el asunto es tedioso, entiende esas mismas palabras como entusiasmo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es la más neutra de las tres, así que no da ninguna señal aparte del contexto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Por escrito, o con alguien que no comparte la broma, se toma fácilmente por entusiasmo real; por eso funciona mejor cara a cara."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "puede sonar burlona en el contexto adecuado, aunque también puede ser sincera; lo deciden la manera de decirla y lo que ambas partes saben."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es la más visiblemente teatral de las tres, y eso hace que la ironía sea más fácil de ver y más difícil de negar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te acaba de contar algo tediosamente largo.",
+        "userGoal": "Reacciona con humor seco.",
+        "personaRole": "una amistad a la que le aburren las mismas cosas que a ti"
+      },
+      "work": {
+        "scenario": "Les acaban de anunciar una reunión sin sentido.",
+        "userGoal": "Reacciona con humor seco.",
+        "personaRole": "alguien del trabajo que sabe que la reunión es aburrida"
+      },
+      "travel": {
+        "scenario": "Acaban de anunciar un tercer retraso.",
+        "userGoal": "Reacciona con humor seco.",
+        "personaRole": "una persona que viaja contigo y afronta otro retraso"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la ironía que no se señala.",
+        "userGoal": "Di una ironía con tono neutro y nombra el riesgo.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te cuenta algo tedioso.",
+        "userGoal": "Reacciona con humor seco.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: todo depende de que sea evidente que la situación es tediosa.",
+        "Incorrecto: una pausa larga no es lo que la hace funcionar; lo decisivo es la situación.",
+        "Incorrecto: no basta con el sentido del humor de quien escucha; tiene que saber que el asunto es tedioso."
+      ],
+      "q3": [
+        "Correcto: lo deciden la manera de decirla y lo que ambas partes saben.",
+        "Incorrecto: su aire anticuado no basta por sí solo; también puede ser sincera.",
+        "Incorrecto: el orden de las palabras no decide si se entiende como ironía."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

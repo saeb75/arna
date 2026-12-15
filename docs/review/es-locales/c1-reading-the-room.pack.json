@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Saber leer el ambiente",
+    "theme": "La misma persona en dos ambientes muy distintos",
+    "summary": "Practicaste cómo juzgar qué encaja en cada ambiente. También aprendiste a cambiar de rumbo cuando algo no encaja.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "aplazas un tema en lugar de abandonarlo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Al aplazarlo muestras un juicio sobre el lugar, no sobre el tema:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "ajustas la duración cuando al grupo le queda poca atención."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Eso sí: decirlo y después hablar largo rato es peor que no decirlo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "le pone nombre a esta habilidad y sirve para explicar un cambio de rumbo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Pero nombrarla en voz alta también es una decisión: si al hacerlo vas a llamar la atención sobre el problema, el ajuste debe ser invisible."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Has empezado un tema que no encaja con el grupo presente.",
+        "userGoal": "Cambia de rumbo con naturalidad.",
+        "personaRole": "una amistad en un grupo variado"
+      },
+      "work": {
+        "scenario": "Una cena con clientes no es el lugar para tratar un asunto interno.",
+        "userGoal": "Aplaza el tema sin crear incomodidad.",
+        "personaRole": "alguien del trabajo en una cena con clientes"
+      },
+      "travel": {
+        "scenario": "En la cena de un grupo turístico, te piden tu opinión sincera sobre la persona que guía, que está en la misma mesa.",
+        "userGoal": "Cambia de rumbo.",
+        "personaRole": "alguien del grupo turístico en la cena"
+      },
+      "academic": {
+        "scenario": "Un seminario está por terminar y todo el mundo recoge sus cosas.",
+        "userGoal": "Cambia de rumbo de forma convincente.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen surge un tema inapropiado para el lugar.",
+        "userGoal": "Cambia de rumbo.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: aplazar un tema muestra un juicio sobre el lugar, no sobre el tema.",
+        "Incorrecto: aplazar no significa que el tema esté prohibido; se deja para otro momento.",
+        "Incorrecto: no indica que la persona haya terminado; el tema solo queda aplazado."
+      ],
+      "q3": [
+        "Correcto: si nombrarlo llama la atención sobre el problema, el ajuste debe ser invisible.",
+        "Incorrecto: lo decisivo no es que el ambiente sea formal, sino si nombrarlo llama la atención sobre el problema.",
+        "Incorrecto: no depende del número de personas, sino de si nombrarlo llama la atención sobre el problema."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

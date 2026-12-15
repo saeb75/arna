@@ -1,0 +1,141 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Tienes un bolígrafo?",
+    "theme": "Pedir prestados objetos pequeños",
+    "summary": "Aprendiste a usar «have got» para decir qué tienen las personas. También aprendiste a preguntar por las cosas que necesitas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «yo», «tú», «nosotros» y «ellos», usa «have got»; con «él», «ella» y «eso», usa «has got». Al hablar, las palabras se unen, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Mira también este ejemplo con «has got»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hacer una pregunta, coloca primero «have» o «has», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Puedes responder con «Yes, I have» o «No, I haven't»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Con la tercera persona, la pregunta sigue el mismo orden:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar una frase negativa, coloca «not» después de «have» o «has», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Observa estos dos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "La persona con quien compartes casa se prepara para salir y no encuentra algunas cosas.",
+        "userGoal": "Di qué cosas tienes y cuáles no, y pregunta por otras.",
+        "personaRole": "la persona con quien compartes casa"
+      },
+      "work": {
+        "scenario": "Estás preparando una sala de reuniones y falta algo.",
+        "userGoal": "Pregunta a quien trabaja contigo si tiene las cosas que necesitas.",
+        "personaRole": "una persona de tu equipo en la sala"
+      },
+      "travel": {
+        "scenario": "Acabas de registrarte en un hostal y necesitas algunas cosas pequeñas.",
+        "userGoal": "Pregunta en recepción si tienen esas cosas.",
+        "personaRole": "la persona de recepción del hostal"
+      },
+      "academic": {
+        "scenario": "La clase está a punto de empezar y no tienes todo lo necesario.",
+        "userGoal": "Pide lo que necesitas a alguien de tu clase y a quien enseña.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden representar una situación en la que tomas cosas prestadas.",
+        "userGoal": "Pide tres cosas usando «have got».",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: con «have got», la pregunta empieza con «Have».",
+        "Incorrecto: no se usa «Do» delante de «have got».",
+        "Incorrecto: «Are» no forma preguntas con «have got»."
+      ],
+      "q3": [
+        "Correcto: esta es la respuesta breve afirmativa adecuada.",
+        "Incorrecto: «I've» no puede usarse solo como respuesta breve.",
+        "Incorrecto: la respuesta breve usa «have», no «do got»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

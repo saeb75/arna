@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Describir algo complicado",
+    "theme": "Explicar una situación que no tiene versión simple",
+    "summary": "Practicaste cómo describir algo complicado sin simplificarlo de más. Aprendiste a avisar de que hay varias capas, a reconocer lo que está enredado y a cerrar con un resumen breve.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «there are several layers to this» avisas a quien te escucha de que no espere una sola causa. Ese aviso evita que una respuesta precisa suene evasiva."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "nombras una conexión que no puedes separar limpiamente. Admitir el enredo es más exacto que fingir que se puede separar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En esta lección,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "presenta un resumen compacto después de los detalles, no en lugar de ellos. En un informe escrito, en cambio, es razonable que un resumen ejecutivo vaya primero."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere una respuesta de una línea para algo complicado.",
+        "userGoal": "Conserva la complejidad y resume al final.",
+        "personaRole": "una amistad que espera una respuesta simple"
+      },
+      "work": {
+        "scenario": "Una persona recién incorporada necesita conocer la situación real.",
+        "userGoal": "Describe las distintas capas y resume.",
+        "personaRole": "alguien que se incorpora a un proyecto enredado"
+      },
+      "travel": {
+        "scenario": "En la oficina de visados necesitan un relato exacto de una situación complicada.",
+        "userGoal": "Describe la situación con exactitud y sin evasivas.",
+        "personaRole": "quien tramita tu visado"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza cómo describir con exactitud.",
+        "userGoal": "Conserva la complejidad y resume.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te pregunta por algo complicado.",
+        "userGoal": "Conserva la complejidad y cierra con un resumen.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el aviso evita que una respuesta precisa suene evasiva.",
+        "Incorrecto: el aviso no acorta la explicación; prepara a quien escucha para varias causas.",
+        "Incorrecto: no tiene relación con evitar la voz pasiva."
+      ],
+      "q3": [
+        "Correcto: aquí «in short» cierra el relato; no lo sustituye.",
+        "Incorrecto: sí puede ir al inicio de una oración, como en los ejemplos de la lección.",
+        "Incorrecto: no exige ningún tiempo pasado antes; lo que importa es que llegue después de los detalles."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

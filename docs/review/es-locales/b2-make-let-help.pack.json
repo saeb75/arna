@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Make, let y help",
+    "theme": "Describir cómo actúa alguien que dirige con mano dura o relajada",
+    "summary": "Aprendiste que «make» y «let» llevan el verbo en forma base, sin «to». También viste que «help» admite las dos opciones.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir que alguien obliga a otra persona a hacer algo, «make» lleva el verbo en forma base, sin «to». Lo ves después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "en los ejemplos. En pasiva, «to» vuelve a aparecer: «I was made to wait»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir que alguien permite algo, «let» también lleva el verbo en forma base, sin «to». Lo ves después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "en los ejemplos. «Allow» significa lo mismo, pero lleva «to»: «she allowed me to leave»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Help» funciona con «to» o sin él, así que después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "puedes decir «carry it» o «to carry it». La versión sin «to» es más común al hablar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y con «to»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Un día de trámites burocráticos ha salido mal.",
+        "userGoal": "Describe quién te obligó a hacer algo y quién te ayudó.",
+        "personaRole": "una amistad después de un día frustrante"
+      },
+      "work": {
+        "scenario": "Dos personas comparan las normas de sus trabajos anteriores.",
+        "userGoal": "Describe lo que te obligaban y lo que te permitían hacer.",
+        "personaRole": "alguien del trabajo que compara empleos anteriores"
+      },
+      "travel": {
+        "scenario": "Acaba de terminar un largo trámite en un puesto de control.",
+        "userGoal": "Describe lo que te obligaron a hacer.",
+        "personaRole": "la persona del control fronterizo que te atendió"
+      },
+      "academic": {
+        "scenario": "La clase describe normas y favores.",
+        "userGoal": "Usa correctamente los tres verbos.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por normas y ayuda.",
+        "userGoal": "Usa «make», «let» y «help» con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «made us» va el verbo en forma base, sin «to».",
+        "Incorrecto: con «make» en activa no se usa «to» delante del verbo.",
+        "Incorrecto: con «make» el verbo va en forma base, no en forma «-ing»."
+      ],
+      "q3": [
+        "Correcto: «allow» lleva «to» delante del verbo.",
+        "Incorrecto: a diferencia de «let», «allow» necesita «to».",
+        "Incorrecto: «allow» lleva «to» y el verbo en forma base, no la forma «-ing»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,141 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Debería haber escuchado",
+    "theme": "admitir que ignoraste un buen consejo",
+    "summary": "Aprendiste a expresar arrepentimiento y críticas suaves sobre el pasado. Practicaste las estructuras «should have» y «ought to have».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usamos"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "más el participio pasado para decir que no se hizo lo correcto. Cuando hablas de ti, expresa arrepentimiento:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede referirse a algo que no comprobaste a tiempo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "critica una acción pasada, pero suena más suave que una acusación directa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes incluirte en la crítica:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En otro contexto, estas mismas palabras sirven para agradecer un regalo."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "significa lo mismo que la forma con «should», aunque suena un poco más formal. Mantiene «to» antes de «have»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede expresar una crítica hacia otras personas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te aconsejó que no hicieras algo, pero seguiste adelante de todos modos.",
+        "userGoal": "Admite el error y di qué deberías haber hecho.",
+        "personaRole": "la amistad que te advirtió"
+      },
+      "work": {
+        "scenario": "Se tomó una decisión con demasiada rapidez y eso causó problemas.",
+        "userGoal": "Di qué debería haberse hecho de otra manera.",
+        "personaRole": "alguien del trabajo tras una decisión precipitada"
+      },
+      "travel": {
+        "scenario": "Una persona que conociste está molesta por un error cometido durante el viaje.",
+        "userGoal": "Aconseja con tacto usando «should have».",
+        "personaRole": "una persona que viaja contigo y perdió sus documentos"
+      },
+      "academic": {
+        "scenario": "La clase está hablando de decisiones de las que se arrepiente.",
+        "userGoal": "Expresa arrepentimiento con «should have».",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por una decisión del pasado.",
+        "userGoal": "Expresa correctamente arrepentimiento y crítica.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «should have» se usa el participio pasado «checked».",
+        "Incorrecto: «checking» no es el participio pasado que exige esta estructura.",
+        "Incorrecto: falta «have» entre «should» y el participio pasado."
+      ],
+      "q3": [
+        "Correcto: critica con suavidad una respuesta demasiado rápida en el pasado.",
+        "Incorrecto: esta opción prohíbe responder rápido, pero no critica una acción pasada con «shouldn't have».",
+        "Incorrecto: es una orden directa, no una crítica suave sobre el pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una historia con moraleja",
+    "theme": "Usar una anécdota para ganar una discusión",
+    "summary": "Practicaste cómo contar una historia que sirve para defender una idea. También viste cómo conectarla con lo que afirmas y volver a tu argumento.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "conviertes la historia en una prueba de lo que afirmas. Eso sí, la historia tiene que respaldar de verdad la afirmación; si la conexión solo se afirma, suena a un salto. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando dices"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", regresas al argumento para el que contaste la historia. Sin ese regreso, quien te escucha se queda con una anécdota y sin saber para qué servía. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O de forma más general:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "usas la historia para definir un término que empleaste antes. Su límite es que un solo caso muestra qué significa el término, pero no con qué frecuencia se aplica. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad espera a que llegues a la moraleja de tu historia.",
+        "userGoal": "Conecta la historia con lo que afirmas.",
+        "personaRole": "una amistad que quiere saber adónde va tu historia"
+      },
+      "work": {
+        "scenario": "Una decisión sobre recursos necesita un argumento.",
+        "userGoal": "Usa la historia como prueba.",
+        "personaRole": "alguien con responsabilidad que decide sobre los recursos"
+      },
+      "travel": {
+        "scenario": "Una discusión necesita un ejemplo concreto.",
+        "userGoal": "Argumenta con una historia.",
+        "personaRole": "alguien que viaja contigo y participa en la discusión"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la narración como prueba.",
+        "userGoal": "Conecta la historia con la afirmación.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden un caso que ilustre tu idea.",
+        "userGoal": "Argumenta con una historia.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la historia solo sirve como prueba si respalda de verdad la afirmación.",
+        "Incorrecto: que la historia sea entretenida no la convierte en prueba de nada.",
+        "Incorrecto: el orden no es lo decisivo; lo que cuenta es que la historia respalde la afirmación."
+      ],
+      "q3": [
+        "Correcto: la historia muestra qué significa un término que usaste antes.",
+        "Incorrecto: un solo caso no demuestra una regla general; ese es justamente el límite del recurso.",
+        "Incorrecto: no cambia de tema; aclara un término que ya habías usado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

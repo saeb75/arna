@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La pregunta incómoda",
+    "theme": "Cuando te presionan en el punto más débil de tu postura",
+    "summary": "Practicaste cómo responder a la pregunta que preferirías evitar. Aprendiste a aceptar la pregunta, a reconocer la dificultad antes de que te obliguen y a decir que no lo sabes sin parecer indiferente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "aceptas la pregunta en lugar de tomártela a mal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Pero si la dices y luego no respondes, se convierte en la evasiva más evidente que existe."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las frases que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "reconocen la dificultad antes de que alguien te obligue a hacerlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Reconocerla primero cuesta menos que que te descubran ocultándola, y además te da crédito para el resto de la respuesta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "es una respuesta, y muchas veces mejor que una explicación fabricada:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Cuando encontrar la respuesta es tu responsabilidad, añade después lo que vas a hacer; si no, puede sonar a desinterés."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te hacen una pregunta incómoda.",
+        "userGoal": "Responde sin esquivarla.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Un consejo directivo quiere saber por qué un proyecto superó lo previsto.",
+        "userGoal": "Acepta la pregunta y respóndela.",
+        "personaRole": "una persona del consejo que pregunta por ese desvío"
+      },
+      "travel": {
+        "scenario": "Alguien con cargo oficial ha detectado un vacío en tu relato.",
+        "userGoal": "Responde con honestidad.",
+        "personaRole": "una persona con cargo oficial que pregunta por un vacío en tu relato"
+      },
+      "academic": {
+        "scenario": "El seminario analiza las preguntas difíciles.",
+        "userGoal": "Acepta la pregunta y respóndela.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad te hace la pregunta que has estado evitando.",
+        "userGoal": "Respóndela sin esquivarla.",
+        "personaRole": "una amistad que pregunta algo que evitas"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: reconocerla primero cuesta menos que que te descubran ocultándola.",
+        "Incorrecto: la razón no es acortar la respuesta, sino el menor costo frente a ocultarla.",
+        "Incorrecto: no se hace por una convención de cortesía, sino porque ocultarla sale más caro."
+      ],
+      "q3": [
+        "Correcto: suena a desinterés cuando encontrar la respuesta te corresponde y no dices qué vas a hacer.",
+        "Incorrecto: el momento en que se dice no es el problema; lo es no añadir qué harás.",
+        "Incorrecto: que la pregunta sea hostil no es lo que hace sonar indiferente la respuesta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

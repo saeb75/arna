@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Elegir bien las palabras",
+    "theme": "Una conversación delicada donde la precisión importa",
+    "summary": "Practicaste cómo hablar cuando la formulación exacta tiene consecuencias reales. Viste cómo avisar de tu cautela, reformular lo dicho y precisar lo que afirmas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "avisas a quien te escucha de que tu cautela es deliberada y no una evasiva. Sin ese aviso, hablar despacio y con cuidado suele interpretarse como que escondes algo. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", retiras tus palabras sin retirar la idea. Corregirte abiertamente te resta menos crédito que dejar que conste una mala formulación. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "sustituyes una aproximación por la afirmación exacta. Te compromete, así que solo ayuda si la versión precisa es una que vas a sostener. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad te pregunta por algo que tiene consecuencias.",
+        "userGoal": "Elige tus palabras de forma deliberada.",
+        "personaRole": "una amistad que pregunta por un asunto delicado"
+      },
+      "work": {
+        "scenario": "Se está dejando constancia de una declaración.",
+        "userGoal": "Formula la afirmación precisa.",
+        "personaRole": "profesional del derecho que toma tu declaración"
+      },
+      "travel": {
+        "scenario": "En un control oficial necesitan un relato exacto.",
+        "userGoal": "Responde con precisión.",
+        "personaRole": "personal oficial que pregunta por tus documentos"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la precisión bajo presión.",
+        "userGoal": "Avisa de tu cautela y formula con precisión.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te hacen una pregunta con trampa.",
+        "userGoal": "Responde con precisión.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: cuesta menos que dejar que conste una mala formulación.",
+        "Incorrecto: la corrección sí se nota; aun así, cuesta menos que mantener la mala formulación.",
+        "Incorrecto: corregirte no cambia de tema; retira las palabras y mantiene la idea."
+      ],
+      "q3": [
+        "Correcto: solo ayuda si la versión precisa es una que vas a sostener, porque te compromete.",
+        "Incorrecto: que la pregunta sea hostil no basta; la frase te compromete con lo que digas.",
+        "Incorrecto: si tienes dudas, comprometerte con una versión precisa puede perjudicarte."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

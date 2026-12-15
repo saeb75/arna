@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un amigo necesita ayuda",
+    "theme": "Una amistad ante un cambio de trabajo",
+    "summary": "Practicaste cómo escuchar un problema y mostrar comprensión. También aprendiste a dar consejos con tacto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Antes de aconsejar, reacciona al problema con empatía; si no, el consejo puede sonar frío. Puedes decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": ", o usar esta otra respuesta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "usamos un verbo terminado en «-ing». Así sugieres una idea sin dar por hecho que la otra persona no la había considerado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para dar un consejo desde tu propio punto de vista. Normalmente, después va «I would» y el verbo en su forma base:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "A una amistad le han ofrecido un nuevo trabajo y no sabe qué decidir.",
+        "userGoal": "Escucha, reacciona y aconseja.",
+        "personaRole": "una amistad que piensa dejar su empleo"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo está a punto de agotarse por completo.",
+        "userGoal": "Reacciona con empatía y sugiere algo.",
+        "personaRole": "una persona con demasiada carga de trabajo"
+      },
+      "travel": {
+        "scenario": "Una persona que conociste durante un viaje ha perdido sus documentos.",
+        "userGoal": "Muestra empatía y sugiere algunos pasos.",
+        "personaRole": "una persona viajera que perdió su equipaje"
+      },
+      "academic": {
+        "scenario": "La clase practica conversaciones de apoyo mediante una representación de roles.",
+        "userGoal": "Reacciona y aconseja sobre un problema.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora describe un dilema personal.",
+        "userGoal": "Reacciona de manera adecuada y da un consejo.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «If I were you» suele ir seguido de «I would» y el verbo en su forma base.",
+        "Incorrecto: aquí se usa «I would», no «I will».",
+        "Incorrecto: la expresión adecuada para presentar este consejo es «If I were you»."
+      ],
+      "q3": [
+        "Correcto: primero muestra empatía ante el problema.",
+        "Incorrecto: esta respuesta suena fría y no muestra comprensión.",
+        "Incorrecto: habla de tu experiencia, pero no reacciona con empatía al problema."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

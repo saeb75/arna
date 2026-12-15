@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Fue construido en 1900",
+    "theme": "Visita a un edificio antiguo",
+    "summary": "Aprendiste a usar la voz pasiva en pasado para describir hechos sin decir quién realizó la acción. También aprendiste a mencionar a la persona responsable cuando es necesario.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para describir una acción pasada sin decir quién la realizó. Usa «was» con sujetos en singular, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "; con sujetos en plural, usa «were». Puedes omitir a quien hizo la acción o añadirlo con «by», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando necesites decir quién creó algo. El objeto sigue siendo el centro de la oración, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás frente a una casa antigua con Sarah, que vive al lado.",
+        "userGoal": "Explica la historia de la casa usando las expresiones de la lección.",
+        "personaRole": "persona que vive al lado"
+      },
+      "work": {
+        "scenario": "Estás guiando a la nueva persona responsable de tu equipo por el edificio de la empresa.",
+        "userGoal": "Describe el edificio y algunos objetos que contiene usando las expresiones de la lección.",
+        "personaRole": "responsable de la oficina"
+      },
+      "travel": {
+        "scenario": "Estás mostrando un famoso castillo antiguo a una persona que hace turismo.",
+        "userGoal": "Describe el castillo y algunos objetos de su interior usando las expresiones de la lección.",
+        "personaRole": "turista"
+      },
+      "academic": {
+        "scenario": "Estás presentando información sobre un edificio histórico ante quien imparte tu clase.",
+        "userGoal": "Describe el edificio y los objetos relacionados usando las expresiones de la lección.",
+        "personaRole": "docente de historia"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y la persona que te evalúa te pregunta por un edificio histórico.",
+        "userGoal": "Describe el edificio y algunos objetos de su interior usando las expresiones de la lección.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «was built» concuerda con un sujeto singular y describe una acción pasada.",
+        "«Were built» se usa con sujetos plurales, no con uno singular.",
+        "Falta «was» para formar la voz pasiva en pasado."
+      ],
+      "q2": [
+        "«Was made» corresponde a un sujeto singular, no a uno plural.",
+        "Correcto: «were made» concuerda con un sujeto plural y expresa una acción pasada.",
+        "«Are made» está en presente, pero aquí se necesita el pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

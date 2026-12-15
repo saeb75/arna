@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué te pasa?",
+    "theme": "Una consulta breve sin cita previa",
+    "summary": "Aprendiste a explicar cómo te sientes y dónde te duele. También aprendiste a seguir consejos sencillos.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "es la manera general y habitual de decir que estás mal de salud."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En inglés británico, «I feel sick» suele indicar que quizá vas a vomitar. También puedes describir una sensación concreta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para indicar dolor en un solo lugar, di la parte del cuerpo seguida de «hurts», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". También puedes usar «I have a» seguido del problema: «I have a headache» significa lo mismo, y funciona igual con el dolor de muelas y el de estómago."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En una clínica, los consejos suelen darse con «you should» o «try to», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Decir «you should see a doctor» significa que debes acudir a un médico por ese problema."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Has acudido a una clínica sin cita previa.",
+        "userGoal": "Describe tus síntomas con claridad.",
+        "personaRole": "personal médico de la clínica"
+      },
+      "work": {
+        "scenario": "Te sientes mal en el trabajo y alguien se ha dado cuenta.",
+        "userGoal": "Explica cómo te sientes.",
+        "personaRole": "responsable de primeros auxilios de la oficina"
+      },
+      "travel": {
+        "scenario": "Te sientes mal durante un viaje y vas a una farmacia.",
+        "userGoal": "Describe tus síntomas y pide algo para aliviarlos.",
+        "personaRole": "personal de una farmacia en el extranjero"
+      },
+      "academic": {
+        "scenario": "La clase está representando una consulta médica.",
+        "userGoal": "Describe tus síntomas al personal médico.",
+        "personaRole": "docente de la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por una ocasión en la que te sentiste mal.",
+        "userGoal": "Describe los síntomas con claridad.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «hurts» sigue la estructura indicada para expresar dolor en una parte del cuerpo.",
+        "Incorrecto: aquí necesitas «hurts» para expresar que te duele la espalda.",
+        "Incorrecto: esta estructura no lleva «is»; se usa la parte del cuerpo seguida de «hurts»."
+      ],
+      "q3": [
+        "Correcto: «you should» introduce un consejo sencillo.",
+        "Incorrecto: esta opción cuenta una acción pasada, no da un consejo.",
+        "Incorrecto: esta opción indica dónde está el agua, no da un consejo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

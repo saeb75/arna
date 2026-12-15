@@ -29,6 +29,8 @@ export const TR_CHROME: ChromeBundle = {
     // {topic} = dersin İNGİLİZCE adı (`en` parçası). Türkçe ek İngilizce ada bağlanmaz
     // ("…konusunu" yok): ad iki noktadan sonra tek başına durur.
     greeting: "Merhaba {name}! {callback}Bugünkü dersimiz: {topic}. Başlamaya hazır mısın?",
+    // Dil paketinde `intro` varsa: ders adı yerine bugün NE yapılacağı okunur (15 Ara 2026)
+    greetingIntro: "Merhaba {name}! {callback}{intro} Başlamaya hazır mısın?",
     teachIntro: "Şimdi konuyu kısaca açıklayayım.",
     askQuestions: "Alıştırmalara geçmeden — sormak istediğin bir şey var mı?",
     // Şablon öğrencinin ne yaptığını BİLMEZ: performans iddiası taşımaz (4 Kas 2026 —

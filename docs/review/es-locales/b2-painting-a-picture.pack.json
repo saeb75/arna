@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Pintar una imagen con palabras",
+    "theme": "Describir un lugar del que acabas de volver",
+    "summary": "Aprendiste a describir un lugar de modo que quien te escucha pueda imaginarlo. También viste cómo invitar a la otra persona a entrar en la escena y apelar a más sentidos que la vista.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "invitas a quien te escucha a entrar en la escena antes de describirla. Además, avisa de que viene una descripción, así que la otra persona baja el ritmo y presta atención. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguida de «where» describe el carácter de un lugar, no su aspecto. Así dices más en una sola frase que con una lista de características:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Apelar al sonido y al olor hace que una descripción sea más viva que hablar solo de lo que se ve. Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "invitas a la otra persona a imaginar, en lugar de limitarte a contárselo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Lo mismo funciona con el olfato:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad nunca ha visitado un lugar que te encanta.",
+        "userGoal": "Descríbelo de forma muy viva.",
+        "personaRole": "una amistad que nunca ha estado allí"
+      },
+      "work": {
+        "scenario": "Una descripción escrita suena como una lista de datos.",
+        "userGoal": "Describe el lugar de forma viva en vez de enumerar datos.",
+        "personaRole": "alguien del trabajo que escribe un texto de viajes"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan comparan posibles destinos.",
+        "userGoal": "Describe un lugar de forma viva.",
+        "personaRole": "otra persona que viaja y está eligiendo destino"
+      },
+      "academic": {
+        "scenario": "La clase está describiendo lugares con mucho detalle.",
+        "userGoal": "Describe un lugar apelando a más de un sentido.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una descripción extensa.",
+        "userGoal": "Describe de forma viva y con detalle.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «Picture this» invita a quien escucha a entrar en la escena antes de la descripción.",
+        "Incorrecto: «In conclusion» cierra lo que has dicho; no invita a imaginar nada.",
+        "Incorrecto: «For example» introduce un ejemplo, no una escena."
+      ],
+      "q3": [
+        "Correcto: apela al oído e invita a imaginar, por eso resulta más viva.",
+        "Incorrecto: solo da un dato de distancia; no invita a imaginar nada.",
+        "Incorrecto: solo informa de que hay mar cerca, sin apelar a ningún sentido."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

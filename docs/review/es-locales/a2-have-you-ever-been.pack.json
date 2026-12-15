@@ -1,0 +1,141 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Alguna vez lo has hecho?",
+    "theme": "Experiencias poco comunes",
+    "summary": "Aprendiste a preguntar por experiencias con «have you ever». También aprendiste a responder brevemente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar la pregunta, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Se usa «have» o «has» más la tercera forma del verbo; «ever» significa «alguna vez en tu vida» y va antes del verbo. Mira estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En las respuestas cortas, repite «have» o su forma negativa, no el verbo principal. La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "permite responder de forma completa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "o"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con este uso, no dices cuándo ocurrió algo, solo que ocurrió; por eso no lleva expresión de tiempo. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Si añades un momento pasado, como «last year», usa el pasado simple:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas se están conociendo en una fiesta.",
+        "userGoal": "Pregunta por las experiencias de la otra persona y habla de las tuyas.",
+        "personaRole": "una persona que acabas de conocer en una fiesta"
+      },
+      "work": {
+        "scenario": "En una entrevista, te preguntan qué cosas has hecho antes.",
+        "userGoal": "Pregunta y responde sobre experiencias.",
+        "personaRole": "la persona que realiza la entrevista"
+      },
+      "travel": {
+        "scenario": "La persona que guía la visita quiere evitar repetir actividades que el grupo ya ha hecho.",
+        "userGoal": "Di qué has hecho y qué no has hecho.",
+        "personaRole": "quien guía la visita"
+      },
+      "academic": {
+        "scenario": "En clase, las personas se entrevistan entre sí sobre sus experiencias.",
+        "userGoal": "Pregunta a tu pareja de clase por sus experiencias.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te invita a preguntar por su vida.",
+        "userGoal": "Haz preguntas claras sobre experiencias.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «have you ever» se usa la tercera forma del verbo.",
+        "Incorrecto: aquí necesitas la tercera forma del verbo, no el pasado simple.",
+        "Incorrecto: esta combinación no forma correctamente la pregunta sobre una experiencia."
+      ],
+      "q3": [
+        "Correcto: la respuesta corta repite «have» y está completa.",
+        "Incorrecto: la respuesta corta no necesita «did».",
+        "Incorrecto: debes responder con «have», no con «am»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ago, last y yesterday",
+    "theme": "Cuándo hiciste algo por última vez",
+    "summary": "Aprendiste a situar un hecho pasado en el tiempo con «ago», «last» y «yesterday». También aprendiste a indicar que el momento es aproximado.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para contar hacia atrás desde ahora, indica primero la cantidad de tiempo y coloca"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "al final. Este elemento siempre va después del periodo de tiempo, nunca antes:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", «last» se refiere a la semana, el mes, el verano o el año pasado más cercano. No pongas «in», «on» ni «at» delante de «last» ni de «yesterday»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": ","
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando no sabes el momento exacto, añade «about» o «around», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Es muy común al conversar y suena más natural que dar una fecha exacta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos personas del mismo vecindario se encuentran en el pasillo después de mucho tiempo.",
+        "userGoal": "Di cuándo sucedieron varias cosas en tu vida.",
+        "personaRole": "una persona del vecindario que ves muy pocas veces"
+      },
+      "work": {
+        "scenario": "Una persona recién incorporada conoce al equipo durante el almuerzo.",
+        "userGoal": "Di cuándo te incorporaste y cuándo cambiaron las cosas.",
+        "personaRole": "una persona recién incorporada al equipo"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan comparan los viajes que han hecho.",
+        "userGoal": "Di cuándo fuiste a cada lugar.",
+        "personaRole": "alguien que conoces en un hostal"
+      },
+      "academic": {
+        "scenario": "La clase está creando una línea temporal de momentos importantes.",
+        "userGoal": "Di cuándo sucedieron tres cosas en tu vida.",
+        "personaRole": "quien te da clase"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por cambios recientes en tu vida.",
+        "userGoal": "Di claramente cuándo sucedió cada cosa.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «ago» aparece después de la cantidad de tiempo.",
+        "Incorrecto: «ago» debe ir después de «ten minutes», no antes.",
+        "Incorrecto: para contar desde el presente, aquí corresponde «ago», no «before»."
+      ],
+      "q3": [
+        "Correcto: «about» indica que el tiempo es aproximado y «ago» va al final.",
+        "Incorrecto: para contar hacia atrás desde ahora se usa «ago», no «before».",
+        "Incorrecto: «since» no corresponde a la estructura enseñada para indicar cuánto tiempo hace que ocurrió algo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

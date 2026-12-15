@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué harías tú?",
+    "theme": "Un juego de situaciones imaginarias entre amistades",
+    "summary": "Aprendiste a preguntar y responder sobre situaciones imaginarias. También practicaste cómo explicar y defender tus decisiones con expresiones fijas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para preguntar qué haría otra persona en una situación imaginaria o hipotética. La pregunta invita a esa persona a imaginarse dentro de la situación."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para explicar qué harías con mayor probabilidad en esa situación o para dejar muy claro qué no harías. Estas expresiones te ayudan a explicar y defender tu respuesta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en una cafetería con Lucy, jugando a imaginar qué harías en distintas situaciones.",
+        "userGoal": "Comparte tus decisiones y explícalas usando las expresiones objetivo.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Durante la pausa para comer, tu colega James propone jugar en la cocina de la oficina a imaginar qué harían en distintas situaciones.",
+        "userGoal": "Comenta una situación laboral imaginaria y defiende tu respuesta usando las expresiones objetivo.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás esperando en una estación de tren en el extranjero con Sophie, quien inicia una conversación sobre qué harían en distintas situaciones.",
+        "userGoal": "Habla sobre un dilema de viaje y explica tu decisión usando las expresiones objetivo.",
+        "personaRole": "compañía de viaje"
+      },
+      "academic": {
+        "scenario": "Durante una pausa del grupo de estudio, Daniel propone un juego de situaciones imaginarias para practicar inglés.",
+        "userGoal": "Responde a una situación académica imaginaria y defiende tu respuesta usando las expresiones objetivo.",
+        "personaRole": "integrante del grupo de estudio"
+      },
+      "exam": {
+        "scenario": "Estás en la sala de un examen oral y la señora Carter te pregunta sobre situaciones imaginarias.",
+        "userGoal": "Responde la pregunta de quien te examina y explica tu razonamiento usando las expresiones objetivo.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «What would you do?» pregunta qué haría alguien en una situación imaginaria.",
+        "«What are you doing?» pregunta qué está haciendo alguien ahora, no qué haría en una situación imaginaria.",
+        "«What did you do?» pregunta por una acción pasada, no por una situación imaginaria."
+      ],
+      "q3": [
+        "«I'd probably» indica lo que probablemente harías, no algo que definitivamente no harías.",
+        "Correcto: «I definitely wouldn't» expresa claramente lo que no harías.",
+        "«What would you do» sirve para preguntar a otra persona, no para decir lo que tú no harías."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

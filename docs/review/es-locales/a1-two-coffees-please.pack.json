@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Dos cafés, por favor",
+    "theme": "Una cafetería pequeña a la hora del almuerzo",
+    "summary": "Aprendiste a pedir comida y bebida de forma educada. También aprendiste a responder preguntas habituales del personal.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "son las dos formas normales de pedir algo. La primera suena así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La segunda aparece en este ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "«I want» puede sonar descortés en una tienda o cafetería. Añade «please» al final de tu pedido."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "es una pregunta habitual para comprobar si has terminado de pedir. Si ya terminaste, puedes responder como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Si quieres otra cosa, puedes añadirla:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás haciendo un pedido en una cafetería concurrida a la hora del almuerzo.",
+        "userGoal": "Pide bebidas y comida de forma educada.",
+        "personaRole": "personal de una cafetería concurrida"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo va a la cafetería y toma los pedidos.",
+        "userGoal": "Pide claramente lo que quieres para ti.",
+        "personaRole": "una persona del trabajo que toma el pedido de café"
+      },
+      "travel": {
+        "scenario": "Estás desayunando en el restaurante de tu hotel.",
+        "userGoal": "Pide lo que quieres y responde las preguntas del personal.",
+        "personaRole": "personal de servicio del restaurante del hotel"
+      },
+      "academic": {
+        "scenario": "En clase haces una representación de una cafetería.",
+        "userGoal": "Haz un pedido de forma educada usando expresiones diferentes.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "Quien te examina representa una escena en una cafetería.",
+        "userGoal": "Pide dos cosas de forma educada.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: es una forma normal y educada de pedir, y termina con «please».",
+        "Incorrecto: esta forma puede sonar descortés en una cafetería.",
+        "Incorrecto: esta opción suena brusca y no usa una forma normal de pedir."
+      ],
+      "q3": [
+        "Correcto: indica educadamente que tu pedido está completo.",
+        "Incorrecto: «Yes» contradice el resto de la respuesta; para decir que has terminado se responde con «No».",
+        "Incorrecto: solo repite las palabras de la pregunta y no indica que tu pedido está completo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

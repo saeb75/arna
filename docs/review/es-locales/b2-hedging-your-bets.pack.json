@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Responder con cautela",
+    "theme": "respuestas que no puedes confirmar del todo",
+    "summary": "Aprendiste a dar respuestas aproximadas dejando margen de error. También practicaste cómo suavizar estimaciones sin presentarlas como hechos.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "presenta la cifra como una estimación tuya, no como un hecho. El condicional suaviza la respuesta aún más que afirmar directamente que la cantidad es aproximada, como ves en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa «aproximadamente» y suele colocarse después de la cifra:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Con una afirmación completa también puede significar «casi por completo»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "es una expresión informal muy habitual al hablar. Cuando indicas el margen de error, este va después de la expresión; observa cómo se usa en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere unas cifras que no conoces con exactitud.",
+        "userGoal": "Da estimaciones con cautela.",
+        "personaRole": "una amistad que pregunta por cifras"
+      },
+      "work": {
+        "scenario": "Un presupuesto necesita estimaciones, no cifras precisas.",
+        "userGoal": "Da cifras con cautela.",
+        "personaRole": "una persona del equipo que prepara un presupuesto"
+      },
+      "travel": {
+        "scenario": "Para planificar una ruta hacen falta tiempos aproximados.",
+        "userGoal": "Estima los tiempos con cautela.",
+        "personaRole": "una persona que viaja contigo y planifica la ruta"
+      },
+      "academic": {
+        "scenario": "La clase está respondiendo con aproximaciones.",
+        "userGoal": "Da cifras con cautela.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden cifras que no puedes conocer con certeza.",
+        "userGoal": "Responde usando expresiones de cautela adecuadas.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «give or take» aparece después de la estimación y deja margen de error.",
+        "Incorrecto: este orden de palabras no es natural para expresar la estimación.",
+        "Incorrecto: la expresión fija es «give or take», no «give and take»."
+      ],
+      "q3": [
+        "Correcto: con una afirmación completa, «more or less» puede significar «casi por completo».",
+        "Incorrecto: «give or take» presenta un margen de error, no es la opción buscada aquí.",
+        "Incorrecto: «at most» establece un máximo, no una aproximación."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

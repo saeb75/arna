@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hablar de ideas",
+    "theme": "Una conversación que deja atrás los ejemplos concretos",
+    "summary": "Aprendiste el vocabulario de la abstracción y la generalización. También viste cómo separar el principio de la práctica y marcar el nivel de cada afirmación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "aceptas la idea y dejas abierta la práctica. «At least» hace explícito el límite: aceptas la idea, pero todavía no la práctica. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas una afirmación como generalización, de modo que las excepciones aisladas no la refutan automáticamente. También la debilita, así que es mala elección cuando sí tienes la cifra precisa. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "afirmas que la diferencia no es cuestión de detalle. Es una afirmación fuerte; por eso, salvo que el contexto ya lo deje claro, di después cuál es esa diferencia fundamental. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te plantean una pregunta abstracta.",
+        "userGoal": "Separa el principio de la práctica.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una conversación sobre estrategia se ha vuelto abstracta.",
+        "userGoal": "Marca el nivel de cada afirmación.",
+        "personaRole": "alguien del trabajo que habla de estrategia"
+      },
+      "travel": {
+        "scenario": "Ha empezado una comparación entre países.",
+        "userGoal": "Marca tus generalizaciones.",
+        "personaRole": "otra persona que viaja y compara países"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la abstracción.",
+        "userGoal": "Separa los niveles de una afirmación.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad discute una política pública en abstracto.",
+        "userGoal": "Separa el principio de la práctica.",
+        "personaRole": "una amistad que discute sobre una política pública"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: debilita una afirmación que podrías hacer con precisión.",
+        "Incorrecto: el problema no es el registro; es que debilita una afirmación que podrías precisar.",
+        "Incorrecto: no exige un sujeto en plural; el problema es que debilita la afirmación."
+      ],
+      "q3": [
+        "Correcto: reconoce que la práctica puede ser distinta.",
+        "Incorrecto: no refuerza el apoyo a la idea; le pone un límite.",
+        "Incorrecto: no marca una generalización; hace explícito que aceptas la idea, no la práctica."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

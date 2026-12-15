@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Leer lo que no se dice",
+    "theme": "Descifrar un mensaje redactado con mucho cuidado",
+    "summary": "Aprendiste a nombrar lo que alguien da a entender con sus palabras. También viste cómo separar lo que sugieren las palabras de lo que la persona quiso decir.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «is» nombras la idea que hay detrás de las palabras."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Como le atribuyes una intención a alguien, puedes equivocarte; por eso conviene decirlo con cautela."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando dices"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", afirmas que la persona quería que la entendieran sin decirlo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Sobre los verbos parecidos: «implying» es relativamente neutral, mientras que «insinuating» sugiere que se da a entender algo negativo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En cambio,"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "señala lo que sugieren las palabras, no la intención de quien habla."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Así separas lo que las palabras dan a entender de lo que la persona quiso decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Hay que interpretar un mensaje indirecto.",
+        "userGoal": "Nombra lo que da a entender.",
+        "personaRole": "una amistad desconcertada por un mensaje"
+      },
+      "work": {
+        "scenario": "El correo de un cliente es cortés y no se compromete a nada.",
+        "userGoal": "Nombra lo que da a entender.",
+        "personaRole": "alguien del trabajo tras un correo muy cuidadoso"
+      },
+      "travel": {
+        "scenario": "En este lugar la comunicación se apoya en lo que se da a entender.",
+        "userGoal": "Nombra lo que se está dando a entender.",
+        "personaRole": "quien te hospeda y explica el estilo indirecto local"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la implicatura.",
+        "userGoal": "Nombra con precisión lo que se da a entender.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te dicen algo indirecto a propósito.",
+        "userGoal": "Nombra lo que se da a entender.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «that implies» señala lo que sugieren las palabras, no la intención de quien habla.",
+        "Incorrecto: «hinting» le atribuye a la persona la intención de darlo a entender.",
+        "Incorrecto: «insinuating» le atribuye a la persona la intención de sugerir algo negativo."
+      ],
+      "q3": [
+        "Correcto: como atribuye una intención, puede ser un error, y por eso se dice con cautela.",
+        "Incorrecto: la cautela no se debe a la gramática, sino a que atribuyes una intención.",
+        "Incorrecto: sí se puede decir de forma directa; la cautela se debe a que puedes equivocarte."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

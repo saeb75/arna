@@ -1,0 +1,101 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mi fin de semana",
+    "theme": "Dos amistades conversan un lunes por la mañana",
+    "summary": "Practicaste cómo hablar de los fines de semana y de tus aficiones. También aprendiste a decir con quién pasas tu tiempo libre.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hablar de los fines de semana en general, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Para el próximo, usa «this weekend»; añade «usually» para contar lo que suele pasar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir con quién pasas tiempo. Después puedes añadir un lugar, por ejemplo, el parque."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Es lunes por la mañana y te reúnes con alguien de tu círculo de amistades para tomar café.",
+        "userGoal": "Habla de tu fin de semana y pregunta por el de la otra persona.",
+        "personaRole": "alguien de tu círculo de amistades"
+      },
+      "work": {
+        "scenario": "El lunes coincides con alguien del trabajo junto a la máquina de café.",
+        "userGoal": "Habla de los fines de semana y del tiempo libre.",
+        "personaRole": "alguien del trabajo junto a la máquina de café"
+      },
+      "travel": {
+        "scenario": "Estás desayunando en un hostal y se acerca el fin de semana.",
+        "userGoal": "Habla de lo que haces normalmente y de lo que quizá hagas aquí.",
+        "personaRole": "otra persona alojada en el hostal"
+      },
+      "academic": {
+        "scenario": "En clase están hablando de los fines de semana.",
+        "userGoal": "Describe con detalle lo que haces normalmente durante el fin de semana.",
+        "personaRole": "la persona que da la clase"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por tus fines de semana.",
+        "userGoal": "Describe lo que haces normalmente y con quién.",
+        "personaRole": "la persona que examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «at the weekend» se usa para hablar de los fines de semana en general.",
+        "Incorrecto: «in the weekend day» no es una expresión natural en inglés.",
+        "Incorrecto: «on weekend time» no es una expresión natural en inglés."
+      ],
+      "q3": [
+        "Correcto: «usually» está bien colocado antes de la acción habitual.",
+        "Incorrecto: en esta oración, «usually» debe ir antes de «get up».",
+        "Incorrecto: aquí no se usa «am» delante de «get up»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Sobre, dentro y debajo",
+    "theme": "Encontrar objetos perdidos en casa",
+    "summary": "Aprendiste palabras para indicar dónde están las cosas. Ahora puedes decir que algo está sobre, dentro, debajo, al lado o detrás de otra cosa.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar, respectivamente, que algo está sobre una superficie, dentro de algo o debajo. La palabra de lugar va antes de «the» o «my»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las expresiones"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "indican que algo está al lado, detrás o delante de otra cosa. La última expresa lo contrario de estar detrás."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "La persona con quien compartes casa ha perdido el teléfono en algún lugar de la vivienda.",
+        "userGoal": "Indica dónde debe buscar usando palabras de lugar.",
+        "personaRole": "la persona que comparte casa contigo y ha perdido el teléfono"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo no encuentra una carpeta en la oficina.",
+        "userGoal": "Explica dónde están las cosas en la oficina.",
+        "personaRole": "una persona del trabajo que busca un archivo"
+      },
+      "travel": {
+        "scenario": "Olvidaste algo en la habitación del hotel y describes dónde estaba.",
+        "userGoal": "Di exactamente dónde dejaste el objeto.",
+        "personaRole": "el personal de limpieza del hotel"
+      },
+      "academic": {
+        "scenario": "En clase describes dónde están las cosas del aula.",
+        "userGoal": "Di dónde están varios objetos.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "Quien te examina te muestra una imagen de una sala de estar.",
+        "userGoal": "Di dónde están las cosas de la imagen.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «in» indica que el objeto está dentro del refrigerador.",
+        "No es correcto: «on» indicaría que está sobre la superficie del refrigerador.",
+        "No es correcto: «under» indicaría que está debajo del refrigerador."
+      ],
+      "q3": [
+        "Correcto: «next to» significa que el banco está al lado de la oficina de correos.",
+        "No es correcto: a esta expresión le falta «to».",
+        "No es correcto: la expresión usa «to», no «of»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

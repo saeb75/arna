@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué hay de cenar?",
+    "theme": "Una conversación larga sobre cómo comes de verdad durante la semana",
+    "summary": "Practicaste cómo hablar con detalle de tus hábitos de comida y de cocina. También aprendiste expresiones para comer fuera, pedir comida y cocinar desde cero.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "describes un hábito general sin afirmar que siempre sea así. Es más suave y más exacto que «I always»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa comer en un restaurante, mientras que «ordering in» significa pedir que te traigan la comida. «Takeaway» es la palabra británica para la comida que recoges o que te llevan a casa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", «from scratch» significa usar ingredientes crudos en lugar de algo ya preparado. Lo contrario suele ser «ready meal» o «convenience food»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad va a cocinar para ti y quiere conocer tus hábitos.",
+        "userGoal": "Describe tus hábitos de comida.",
+        "personaRole": "una amistad que piensa cocinar para ti"
+      },
+      "work": {
+        "scenario": "Una comida de equipo tiene que servir para todo el mundo.",
+        "userGoal": "Describe tus preferencias y tus hábitos.",
+        "personaRole": "alguien del trabajo que organiza una comida de equipo"
+      },
+      "travel": {
+        "scenario": "La persona que te aloja está planeando las comidas de tu estancia.",
+        "userGoal": "Describe cómo comes normalmente.",
+        "personaRole": "la persona que te aloja y cocina para sus visitas"
+      },
+      "academic": {
+        "scenario": "La clase habla de los hábitos diarios.",
+        "userGoal": "Describe con detalle tus hábitos de comida.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por tu vida diaria.",
+        "userGoal": "Describe tus hábitos con detalle.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I tend to» describe un hábito general sin afirmar que siempre sea así.",
+        "Incorrecto: «I always» afirma que ocurre siempre, sin excepciones.",
+        "Incorrecto: «I never» dice que no ocurre nunca; no describe un hábito general."
+      ],
+      "q3": [
+        "Correcto: «takeaway» es la palabra británica para la comida que recoges o que te llevan a casa.",
+        "Incorrecto: «takeout» no es la palabra británica.",
+        "Incorrecto: «delivery» no es la palabra británica para esa comida."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El lugar donde nos conocimos",
+    "theme": "Lugares con una historia especial",
+    "summary": "Aprendiste a unir oraciones usando where, when y whose. También aprendiste a añadir información sobre lugares, momentos y personas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para unir oraciones sobre un lugar. Va después de una palabra de lugar, como casa, cafetería o pueblo, y luego explicas qué ocurre o ocurrió allí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes usarlo para hablar de un lugar que recuerdas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para unir oraciones sobre un momento o una fecha. Va después de una palabra de tiempo, como día, año o estación, y luego dices qué ocurre o ocurrió en ese momento:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Observa otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para unir información sobre una persona y algo que tiene o le pertenece. Sustituye a los posesivos «his», «her» o «their» y une dos oraciones en una:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí tienes otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Lucy, una amistad tuya, en una cafetería y compartiendo historias sobre lugares especiales.",
+        "userGoal": "Describe un lugar que tenga una historia usando «where we met», «whose name is» y «when it happened».",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás en la sala de descanso de la oficina con Martin, hablando de lugares memorables relacionados con el trabajo.",
+        "userGoal": "Describe un lugar con una historia usando «where we met», «whose name is» y «when it happened».",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel y Sophie te pregunta por un lugar memorable de tus viajes.",
+        "userGoal": "Describe un lugar de tus viajes usando «where we met», «whose name is» y «when it happened».",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con el Dr. Patel en su oficina para hablar sobre cómo describir lugares en tu tarea.",
+        "userGoal": "Describe un lugar con una historia usando «where we met», «whose name is» y «when it happened».",
+        "personaRole": "quien te orienta en la universidad"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral con el Sr. Green, quien te pregunta por lugares que tienen historias.",
+        "userGoal": "Describe un lugar con una historia usando «where we met», «whose name is» y «when it happened».",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «whose» relaciona a una persona con algo que tiene o le pertenece.",
+        "«Where» se usa para unir información sobre un lugar, no sobre una posesión.",
+        "«When» se usa para unir información sobre un momento o una fecha, no sobre una posesión."
+      ],
+      "q2": [
+        "Correcto: «when» introduce información relacionada con un momento o una fecha.",
+        "«Where» corresponde a un lugar, no a un momento.",
+        "«Whose» relaciona a una persona con algo que tiene o le pertenece."
+      ],
+      "q3": [
+        "«When» corresponde a un momento o una fecha, no a un lugar.",
+        "«Whose» expresa una relación entre una persona y algo que tiene o le pertenece.",
+        "Correcto: «where» introduce información sobre lo que ocurre o ocurrió en un lugar."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

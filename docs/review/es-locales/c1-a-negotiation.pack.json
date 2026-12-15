@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una negociación",
+    "theme": "Fijar condiciones cuando ambas partes quieren más",
+    "summary": "Practicaste cómo llegar a un acuerdo que no deje resentimiento en ninguna de las partes. Aprendiste a aceptar, marcar tu límite y cerrar de forma explícita.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "aceptas algo sin fingir que te encanta. Si exageras tu entusiasmo, invitas a la otra parte a presionar más. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La frase"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "solo sirve si es verdad: si no lo era y te descubren, lo pagas en la siguiente ronda. Además, decir tu límite una vez y con claridad tiene más fuerza que repetirlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes precisarlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con la pregunta"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cierras de forma explícita en vez de dejar que la conversación se disperse. Una negociación sin cerrar suele reabrirse en el peor momento:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Alguien de tu vecindario quiere tu bicicleta y tú quieres dejarlo resuelto hoy.",
+        "userGoal": "Acepta, marca tu límite y cierra el trato.",
+        "personaRole": "alguien del vecindario que quiere comprar tu bicicleta"
+      },
+      "work": {
+        "scenario": "Las condiciones están casi acordadas y falta cerrarlas.",
+        "userGoal": "Marca tus límites y cierra el acuerdo.",
+        "personaRole": "una persona que negocia en nombre de la empresa proveedora"
+      },
+      "travel": {
+        "scenario": "Se está regateando un precio.",
+        "userGoal": "Acepta, marca tu límite y cierra el trato.",
+        "personaRole": "una persona que vende en el mercado"
+      },
+      "academic": {
+        "scenario": "En un ejercicio de negociación del seminario, quien dirige tu tutoría hace de cliente.",
+        "userGoal": "Acepta, marca tu límite y cierra el trato.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen tienes que negociar con quien te examina.",
+        "userGoal": "Acepta, marca tu límite y cierra el trato.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: si exageras tu entusiasmo, la otra parte se anima a presionar más.",
+        "Incorrecto: exagerar el entusiasmo no termina la negociación; anima a la otra parte a pedir más.",
+        "Incorrecto: el riesgo no tiene que ver con la cortesía, sino con que la otra parte presione más."
+      ],
+      "q3": [
+        "Correcto: una negociación sin cerrar suele reabrirse, y en el peor momento.",
+        "Incorrecto: no es una exigencia del inglés formal; se trata de evitar que la negociación se reabra.",
+        "Incorrecto: el motivo no es acortar la reunión, sino que el acuerdo quede cerrado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

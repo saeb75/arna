@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Solo una cosita rápida",
+    "theme": "Escribir a alguien del trabajo con quien te llevas bien",
+    "summary": "Aprendiste las convenciones de un mensaje escrito breve e informal. Viste cómo empezar, cómo hacer un seguimiento suave y cómo cerrar sin despedida formal.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "indica que el mensaje es corto y que responderlo cuesta poco. Así dejas claras las expectativas, y por eso es tan común en el trabajo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "suavizas un mensaje de seguimiento para que no parezca que estás presionando. La palabra que suaviza aquí es «just»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "cierras un mensaje informal sin una despedida formal. Si añades un plazo, se convierte en una petición real: «let me know by Thursday»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una pregunta corta necesita una respuesta rápida.",
+        "userGoal": "Escribe de manera informal y breve.",
+        "personaRole": "alguien del trabajo con quien tienes confianza"
+      },
+      "work": {
+        "scenario": "Hay que confirmar rápido un pequeño detalle.",
+        "userGoal": "Haz un seguimiento en tono informal.",
+        "personaRole": "alguien de tu equipo en una tarea compartida"
+      },
+      "travel": {
+        "scenario": "Hay que confirmar unos planes entre amistades.",
+        "userGoal": "Escribe un mensaje corto e informal.",
+        "personaRole": "una amistad que organiza un encuentro"
+      },
+      "academic": {
+        "scenario": "La clase compara mensajes formales e informales.",
+        "userGoal": "Escribe de manera informal y breve.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden un mensaje informal.",
+        "userGoal": "Escribe algo breve y amable.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «quick one» es un comienzo informal que anuncia un mensaje corto.",
+        "Incorrecto: «I am writing to enquire» es una fórmula de apertura formal.",
+        "Incorrecto: «I would be grateful» es una fórmula formal, no informal."
+      ],
+      "q3": [
+        "Correcto: «let me know» cierra un mensaje informal sin despedida formal.",
+        "Incorrecto: «I look forward to your response» es un cierre formal.",
+        "Incorrecto: «Yours faithfully» es una despedida formal."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

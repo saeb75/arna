@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Antes jugaba al fútbol",
+    "theme": "Cómo era tu vida hace años",
+    "summary": "Aprendiste a hablar de hábitos y situaciones del pasado con «used to». También aprendiste que la «d» desaparece en preguntas y oraciones negativas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un verbo en su forma base describe una acción que se repetía en el pasado o una situación que ya no es cierta. Con acciones indica algo habitual, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "; con verbos de estado explica cómo eran las cosas antes, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En preguntas y oraciones negativas, la «d» desaparece, como muestra la forma"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Esto ocurre porque «did» ya expresa el pasado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Used to» marca un contraste con la situación actual, por eso muchas veces se añade una segunda parte con «but now»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Para los hábitos actuales, usa el presente simple, no «used to»."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades de hace años se ponen al día después de mucho tiempo.",
+        "userGoal": "Describe cómo era tu vida antes.",
+        "personaRole": "una amistad que no ves desde hace años"
+      },
+      "work": {
+        "scenario": "La empresa ha cambiado mucho en los últimos años.",
+        "userGoal": "Describe cómo eran las cosas antes.",
+        "personaRole": "una persona del trabajo que habla de la antigua oficina"
+      },
+      "travel": {
+        "scenario": "Una persona del lugar te muestra cómo era el pueblo antes.",
+        "userGoal": "Describe cómo era tu propio pueblo o ciudad antes.",
+        "personaRole": "una persona local que te muestra los cambios del pueblo"
+      },
+      "academic": {
+        "scenario": "La clase compara la vida del pasado con la vida actual.",
+        "userGoal": "Describe hábitos del pasado.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina pregunta cómo ha cambiado tu vida.",
+        "userGoal": "Describe hábitos del pasado con precisión.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «used to» va seguido de la forma base del verbo y contrasta el pasado con el presente.",
+        "Incorrecto: en una oración afirmativa sobre el pasado necesitas «used», con «d».",
+        "Incorrecto: después de «used to» va la forma base «walk», no «walking»."
+      ],
+      "q3": [
+        "Correcto: expresa una situación pasada que ya terminó.",
+        "Incorrecto: esta opción describe un hábito actual, no uno que terminó.",
+        "Incorrecto: esta opción habla del futuro, no de un hábito del pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

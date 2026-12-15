@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Puedes ayudarme?",
+    "theme": "Pedir un pequeño favor",
+    "summary": "Aprendiste a pedir ayuda y permiso con «can». También aprendiste a aceptar o rechazar una petición con cortesía.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un verbo para pedirle a alguien que haga algo por ti. Añadir «please» hace que la petición suene más amable:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para pedir permiso o algo que quieres. «Could I» funciona de la misma manera, pero suena un poco más cortés:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para aceptar, di «Of course» o «Sure»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Para decir que no con cortesía, di «Sorry, I can't» y añade un motivo breve; así suena más amable:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Alguien de tu vecindario está en la puerta con unas bolsas pesadas.",
+        "userGoal": "Ofrece ayuda y hazle algunas preguntas.",
+        "personaRole": "alguien del vecindario con las manos ocupadas"
+      },
+      "work": {
+        "scenario": "Necesitas varias cosas de una persona que trabaja contigo durante una mañana ajetreada.",
+        "userGoal": "Pide con cortesía ayuda y las cosas que necesitas.",
+        "personaRole": "una persona de la mesa de al lado"
+      },
+      "travel": {
+        "scenario": "Necesitas varias cosas en tu hotel.",
+        "userGoal": "Pide cada cosa con cortesía.",
+        "personaRole": "la persona de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "En clase practicas cómo pedir cosas con cortesía.",
+        "userGoal": "Pide ayuda y permiso con «can».",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te pide representar una situación en la que solicitas ayuda.",
+        "userGoal": "Haz dos peticiones corteses.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «Can you» y «please» forman una petición amable.",
+        "Incorrecto: es una orden directa, no una petición cortés.",
+        "Incorrecto: las palabras no están en el orden adecuado para hacer esta petición."
+      ],
+      "q3": [
+        "Correcto: «Of course» sirve para aceptar una petición con cortesía.",
+        "Incorrecto: «Sorry» expresa una negativa, pero «I can» afirma que sí puedes hacerlo.",
+        "Incorrecto: «No» contradice a «of course», que se usa aquí para aceptar."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

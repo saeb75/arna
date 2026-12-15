@@ -1,0 +1,146 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Con cautela o sin rodeos",
+    "theme": "La misma valoración, dicha con cuidado y dicha de frente",
+    "summary": "Aprendiste a controlar cuánta distancia pones entre tú y una afirmación. También viste que abusar de estas fórmulas tiene un costo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "y sigues con «that», pones más distancia que con una afirmación directa. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Eso sí: si abusas de esta fórmula, puede parecer que esquivas el tema en vez de ser prudente."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas una opinión de forma tentativa, sin comprometerte del todo con ella. Planteas la idea sin atribuírtela, y así la discusión sigue abierta:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "indica franqueza y avisa de que vas a hablar de forma directa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Si la usas demasiado, pierde fuerza o suena a confrontación."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden una opinión.",
+        "userGoal": "Varía la distancia de forma deliberada.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Se está levantando acta de una reunión y cada palabra cuenta.",
+        "userGoal": "Matiza cuando convenga y después habla de forma directa.",
+        "personaRole": "alguien del trabajo en una reunión con acta"
+      },
+      "travel": {
+        "scenario": "Alguien que escribe sobre viajes quiere una cita tuya sobre un hotel donde te alojaste.",
+        "userGoal": "Controla la distancia de forma deliberada.",
+        "personaRole": "alguien que escribe sobre viajes"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la distancia que ponemos ante lo que afirmamos.",
+        "userGoal": "Varía la distancia de forma deliberada.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad nota que estás hablando con rodeos.",
+        "userGoal": "Pasa de un tono cauteloso a uno directo.",
+        "personaRole": "una amistad que quiere tu opinión de verdad"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: si se abusa de la fórmula, parece evasión en lugar de prudencia.",
+        "Incorrecto: usarla mucho no la vuelve gramaticalmente incorrecta.",
+        "Incorrecto: el problema no es que suene demasiado informal."
+      ],
+      "q3": [
+        "Correcto: con el abuso pierde fuerza o empieza a sonar a confrontación.",
+        "Incorrecto: usarla mucho no la vuelve gramaticalmente incorrecta.",
+        "Incorrecto: la expresión no cambia el tiempo del verbo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

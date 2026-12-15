@@ -1,0 +1,109 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Las personas de mi vida",
+    "theme": "Mirar fotos y explicar quién es cada persona",
+    "summary": "Practicaste cómo hablar de las personas de tu vida y añadir detalles sobre ellas. También practicaste cómo reaccionar a lo que dicen los demás.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para describir una relación y añade después un detalle que permita continuar la conversación. Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Añade «really» antes de una palabra descriptiva para darle más fuerza, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Una opinión breve hace que la descripción suene natural:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí tienes otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás mirando fotos con una amistad que no conoce a tu familia.",
+        "userGoal": "Habla de varias personas y añade un detalle sobre cada una.",
+        "personaRole": "una amistad que mira tus fotos"
+      },
+      "work": {
+        "scenario": "Estás almorzando con una persona del trabajo y la conversación pasa al tema de las familias.",
+        "userGoal": "Habla de las personas cercanas a ti.",
+        "personaRole": "una persona del trabajo durante el almuerzo"
+      },
+      "travel": {
+        "scenario": "Te alojas con una familia en otro país y te preguntan por tu vida en casa.",
+        "userGoal": "Describe a las personas de tu vida.",
+        "personaRole": "una persona de la familia anfitriona"
+      },
+      "academic": {
+        "scenario": "En clase, describes a las personas importantes para ti.",
+        "userGoal": "Habla de dos o tres personas y da detalles.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En un examen, te piden hablar sobre varias personas durante aproximadamente un minuto.",
+        "userGoal": "Describe a dos o tres personas y da un detalle sobre cada una.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la frase incluye el verbo necesario para describir la relación.",
+        "Incorrecto: falta el verbo entre el sujeto y la descripción de la relación.",
+        "Incorrecto: el apóstrofo no corresponde porque aquí la palabra debe estar en plural."
+      ],
+      "q3": [
+        "Correcto: es una reacción natural cuando te presentan a alguien.",
+        "Incorrecto: esta opción cambia incorrectamente quién conoce a quién.",
+        "Incorrecto: esta respuesta habla de una hermana y no sirve para reaccionar a una presentación."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

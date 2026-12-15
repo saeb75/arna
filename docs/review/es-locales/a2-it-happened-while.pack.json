@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Ocurrió mientras…",
+    "theme": "Una interrupción inesperada",
+    "summary": "Aprendiste a combinar una acción larga y una acción corta en una misma oración. También practicaste cómo usar «when» y «while» para conectarlas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En la estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", la acción larga de fondo lleva «was» o «were» más la forma terminada en «-ing». La acción corta que la interrumpe va en pasado simple, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", «while» suele presentar la acción larga de fondo. «When» suele presentar el suceso corto, aunque también puede presentar una acción de fondo; si la parte temporal va primero, usa una coma:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "ayuda a presentar una acción corta y sorprendente. Palabras como «suddenly» y «all of a sudden» suelen aparecer al principio de esa parte de la oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Esta mañana te ocurrió algo inesperado y una amistad quiere conocer todos los detalles.",
+        "userGoal": "Cuenta la interrupción de principio a fin.",
+        "personaRole": "una amistad con quien tomas un café"
+      },
+      "work": {
+        "scenario": "La reunión de ayer se interrumpió a la mitad y la persona responsable del equipo no estaba allí.",
+        "userGoal": "Explica qué estaban haciendo las personas y qué las interrumpió.",
+        "personaRole": "la persona responsable de tu equipo"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan esperan en la puerta de embarque y comparan viajes problemáticos.",
+        "userGoal": "Cuenta la historia de un viaje que fue interrumpido.",
+        "personaRole": "otra persona que espera en el aeropuerto"
+      },
+      "academic": {
+        "scenario": "La clase está contando historias breves sobre momentos inesperados.",
+        "userGoal": "Cuenta una historia breve con una acción larga y otra corta.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una historia breve sobre un suceso inesperado.",
+        "userGoal": "Cuenta la historia con claridad usando los dos tiempos del pasado.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la acción larga usa «were» más la forma terminada en «-ing», y la acción corta va en pasado simple.",
+        "Incorrecto: después de «were» necesitas la forma terminada en «-ing».",
+        "Incorrecto: con «we» corresponde «were», no «was»."
+      ],
+      "q3": [
+        "Correcto: la lectura es la acción larga y la llamada es el suceso corto que la interrumpe.",
+        "Incorrecto: «while» suele introducir la acción larga de fondo, no el suceso corto.",
+        "Incorrecto: aquí los tiempos presentan la llamada como acción de fondo y la lectura como suceso corto."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

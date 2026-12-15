@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un coche pequeño y rojo",
+    "theme": "Objetos perdidos",
+    "summary": "Aprendiste dónde colocar las palabras descriptivas. También aprendiste a hacerlas más intensas con «very» y «really».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las palabras descriptivas van antes del objeto, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". No cambian en plural, y el tamaño suele ir antes del color."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También pueden ir después del verbo «be»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Coloca"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "antes de la palabra descriptiva para darle más intensidad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Con «quite», la característica es moderada: bastante, pero no mucho."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Perdiste algo en casa de una amistad y lo describes por teléfono.",
+        "userGoal": "Describe el objeto indicando el tamaño, el color y otros detalles.",
+        "personaRole": "una amistad que te ayuda a buscar"
+      },
+      "work": {
+        "scenario": "Estás describiendo un objeto perdido en la recepción de la oficina.",
+        "userGoal": "Describe el objeto con precisión.",
+        "personaRole": "personal del mostrador de objetos perdidos"
+      },
+      "travel": {
+        "scenario": "Tu maleta no llegó y tienes que describirla.",
+        "userGoal": "Describe la maleta con detalle.",
+        "personaRole": "personal de equipajes perdidos del aeropuerto"
+      },
+      "academic": {
+        "scenario": "Tu docente esconde un objeto y tú lo describes.",
+        "userGoal": "Describe objetos con varias palabras descriptivas.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina muestra imágenes de objetos parecidos.",
+        "userGoal": "Describe uno para que sepa a cuál te refieres.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el tamaño va antes del color y ambas palabras van antes del objeto.",
+        "Incorrecto: las palabras descriptivas deben ir antes del objeto.",
+        "Incorrecto: el orden correcto es tamaño, color y después el objeto, sin «of»."
+      ],
+      "q3": [
+        "Correcto: «new» va antes del objeto y «very light» aparece después de «is».",
+        "Incorrecto: «new» debe ir antes de «phone».",
+        "Incorrecto: falta «is» antes de «very light»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

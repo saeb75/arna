@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La estructura de una historia larga",
+    "theme": "Una historia demasiado larga para contarla sin un plan",
+    "summary": "Aprendiste a dar forma a una narración que dura muchos minutos. También viste cómo avisar de su extensión, justificar los antecedentes y marcar el giro.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "le dice a quien escucha que la historia es larga y dónde empieza. Así te ganas su paciencia, algo que una historia larga necesita; sin esa frase, los antecedentes del principio suenan a divagación. Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas los antecedentes como necesarios y no como una demora. Úsalo solo para antecedentes sin los cuales la historia de verdad no funciona; si no, se convierte en una excusa para divagar. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas el giro, y así quien escucha sabe que la preparación terminó. El giro tiene que ser un cambio real de dirección; si lo anuncias sin que lo haya, la atención cae. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te invitan a contar una historia larga.",
+        "userGoal": "Dale forma y marca el giro.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo quiere la versión larga de tu trayectoria profesional.",
+        "userGoal": "Avisa de la extensión y dale forma.",
+        "personaRole": "alguien del trabajo que pregunta por tu trayectoria"
+      },
+      "travel": {
+        "scenario": "Un viaje largo invita a contar una historia larga.",
+        "userGoal": "Dale una forma adecuada.",
+        "personaRole": "otra persona que viaja contigo en un trayecto largo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la narración de larga duración.",
+        "userGoal": "Avisa de la extensión y marca el giro.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad te ha preguntado cómo llegaste a donde estás.",
+        "userGoal": "Da forma a una historia larga.",
+        "personaRole": "una amistad con tiempo para escuchar"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: si la historia funcionaría sin esos antecedentes, la frase es una excusa para divagar.",
+        "Incorrecto: que los antecedentes sean breves no es el problema; lo es que no hagan falta.",
+        "Incorrecto: el momento en que aparece no la convierte en excusa; lo decisivo es si los antecedentes hacen falta."
+      ],
+      "q3": [
+        "Correcto: indica que la preparación terminó y empieza el giro.",
+        "Incorrecto: no anuncia que la historia esté por terminar, sino que cambia de dirección.",
+        "Incorrecto: no es una invitación a interrumpir; señala que la preparación terminó."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo que pasa es que…",
+    "theme": "Llegar al fondo de un desacuerdo",
+    "summary": "Aprendiste a señalar la parte importante de lo que vas a decir. También viste cómo retomar tu argumento cuando no se ha entendido.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión «the thing is» avisa a quien te escucha de que viene una complicación. Muchas veces presenta un problema y no una solución."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "prometes que el punto clave viene justo después. Si usas esta expresión y luego no dices ese punto, suena a evasiva."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "repites tu argumento cuando no se ha captado. Sirve para cerrar una digresión y volver a la línea principal."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "La conversación se aleja una y otra vez de lo que quieres decir.",
+        "userGoal": "Señala tu idea principal y repítela.",
+        "personaRole": "una amistad que no termina de captar tu idea"
+      },
+      "work": {
+        "scenario": "Una reunión se ha desviado del tema.",
+        "userGoal": "Señala el punto clave.",
+        "personaRole": "alguien del trabajo en una reunión larga"
+      },
+      "travel": {
+        "scenario": "Han entendido mal tu solicitud dos veces.",
+        "userGoal": "Señala lo esencial.",
+        "personaRole": "la persona que atiende tu solicitud"
+      },
+      "academic": {
+        "scenario": "La clase practica la claridad al argumentar.",
+        "userGoal": "Señala tu idea principal y repítela.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen interpretan mal tu idea a propósito.",
+        "userGoal": "Señálala y repítela con claridad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «the thing is» avisa de que viene una complicación.",
+        "Incorrecto: «for example» presenta un ejemplo, no una complicación.",
+        "Incorrecto: «in addition» añade información, no avisa de un problema."
+      ],
+      "q3": [
+        "Correcto: «my point is» cierra la digresión y vuelve al argumento principal.",
+        "Incorrecto: pregunta por dónde ibas, pero no vuelve a exponer tu argumento.",
+        "Incorrecto: abre un tema nuevo en lugar de cerrar la digresión."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

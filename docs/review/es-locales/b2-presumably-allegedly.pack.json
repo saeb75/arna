@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Presumiblemente, supuestamente",
+    "theme": "Comentar una historia con hechos poco claros",
+    "summary": "Aprendiste adverbios que, con una sola palabra, indican qué tipo de incertidumbre tienes. También viste la diferencia entre suponer, repetir algo no probado y mostrar duda.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «presumably» indicas que estás razonando a partir de lo que sabes, no a partir de pruebas. Presenta una suposición razonable, no un hecho. Lo ves en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "y en este ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro más:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Allegedly» transmite una afirmación que no se ha probado, a menudo en contextos legales o de noticias. Al usarla, te proteges de presentar como un hecho algo que no está demostrado. Fíjate en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Por ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«Supposedly» suele llevar un toque de duda sobre lo que dice la gente. En cambio, «apparently» es neutral; «supposedly» se inclina hacia el escepticismo. Mira cómo abre la frase en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "y en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Las noticias del barrio son confusas y todo el mundo hace conjeturas.",
+        "userGoal": "Indica con adverbios cuánta seguridad tienes en lo que dices.",
+        "personaRole": "alguien del vecindario que comenta las noticias locales"
+      },
+      "work": {
+        "scenario": "En una reunión informativa no se pueden presentar como hechos afirmaciones sin probar.",
+        "userGoal": "Indica con precisión cuánta seguridad hay en cada afirmación.",
+        "personaRole": "alguien del trabajo que informa con cuidado"
+      },
+      "travel": {
+        "scenario": "Una historia local tiene varias versiones.",
+        "userGoal": "Indica cuánta confianza te merece cada versión.",
+        "personaRole": "quien guía la visita y explica una historia discutida"
+      },
+      "academic": {
+        "scenario": "La clase está contando noticias poco claras.",
+        "userGoal": "Indica con una sola palabra cuánta seguridad tienes en lo que dices.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por una situación poco clara.",
+        "userGoal": "Indica con exactitud cuánta seguridad tienes en lo que dices.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «presumably» indica que razonas a partir de lo que sabes.",
+        "Incorrecto: «allegedly» transmite una afirmación ajena que no se ha probado.",
+        "Incorrecto: «supposedly» repite lo que dice la gente, con un toque de duda."
+      ],
+      "q3": [
+        "Correcto: «apparently» es la palabra neutral.",
+        "Incorrecto: «supposedly» se inclina hacia el escepticismo.",
+        "Incorrecto: «allegedly» señala una afirmación no probada, a menudo en contextos legales o de noticias."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

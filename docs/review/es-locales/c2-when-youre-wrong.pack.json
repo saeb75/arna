@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cuando no tienes razón",
+    "theme": "Darte cuenta en plena discusión de que la otra parte tiene razón",
+    "summary": "Practicaste cómo ceder en una discusión sin perder autoridad. Aprendiste a retirar una afirmación concreta, a reconocer el mérito del argumento y a retractarte en un contexto formal.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de aquello en lo que fallaste, retiras una afirmación concreta, no una postura general:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Nombrar el error concreto limita la concesión a la afirmación que de verdad quedó refutada; una disculpa vaga deja poco claro su alcance."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "reconoces el mérito del argumento, algo que no cuesta nada y que suele recordarse bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Solo es creíble si después actúas de otra manera; si lo dices y lo ignoras, se entiende como una forma de terminar la conversación."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "eliminas una afirmación de lo dicho con un solo gesto, lo que encaja en un contexto formal:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es más limitado que una disculpa: retira la afirmación sin admitir mala fe."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen refutan una de tus afirmaciones.",
+        "userGoal": "Cede en ese punto concreto.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Te corrigieron delante del equipo.",
+        "userGoal": "Retira la afirmación con limpieza.",
+        "personaRole": "alguien del trabajo que te corrigió en público"
+      },
+      "travel": {
+        "scenario": "La persona que viaja contigo tenía razón y tú no.",
+        "userGoal": "Reconócelo y sigue adelante.",
+        "personaRole": "una persona que viaja contigo y tenía razón"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo se cede en una discusión.",
+        "userGoal": "Retira una afirmación concreta.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad te ha demostrado que te equivocabas en una afirmación concreta.",
+        "userGoal": "Cede con limpieza y mantén el resto.",
+        "personaRole": "una amistad que acaba de ganar ese punto"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: no es creíble cuando después nada cambia en lo que haces.",
+        "Incorrecto: la duración de la discusión no afecta a su credibilidad.",
+        "Incorrecto: decirlo en público no le quita credibilidad; lo que importa es actuar distinto después."
+      ],
+      "q3": [
+        "Correcto: deja poco claro el alcance de lo que has concedido.",
+        "Incorrecto: lo que queda sin precisar no es si hubo un error, sino hasta dónde llega la concesión.",
+        "Incorrecto: lo que deja poco claro no es quién ganó, sino el alcance de la concesión."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

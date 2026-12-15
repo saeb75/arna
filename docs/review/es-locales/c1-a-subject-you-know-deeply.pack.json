@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un tema que conoces a fondo",
+    "theme": "Explicar tu campo a alguien inteligente que no lo conoce",
+    "summary": "Practicaste cómo hablar con verdadera profundidad de algo que conoces bien. Aprendiste a presentar tu experiencia como personal y a elegir un aspecto en lugar de abarcarlo todo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las frases que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "presentan un aspecto que suele pasarse por alto, aunque sin contexto pueden sonar a superioridad. Si nombras el aspecto y no a las personas, evitas que parezca un juicio sobre quien te escucha. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas una afirmación como personal y no como algo establecido. Presentar la experiencia como un hecho es la forma más rápida de perder a un público especialista:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al empezar con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "eliges un aspecto en vez de abarcarlo todo. Elegir es lo que separa la profundidad de una lección magistral:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad nunca ha entendido tu trabajo.",
+        "userGoal": "Explícalo en profundidad sin simplificarlo hasta vaciarlo.",
+        "personaRole": "una amistad ajena a tu campo"
+      },
+      "work": {
+        "scenario": "Otro departamento subestima la dificultad de tu trabajo.",
+        "userGoal": "Explica qué es lo que no están viendo.",
+        "personaRole": "alguien de otro departamento"
+      },
+      "travel": {
+        "scenario": "Un viaje largo te da tiempo para explicar bien tu campo.",
+        "userGoal": "Entra en profundidad y deja claro qué afirmaciones son personales.",
+        "personaRole": "una persona que viaja contigo y siente curiosidad por tu trabajo"
+      },
+      "academic": {
+        "scenario": "Quien dirige tu tutoría te pide que presentes tu especialidad al grupo.",
+        "userGoal": "Ofrece profundidad sin presumir.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por tu especialidad.",
+        "userGoal": "Habla del tema con verdadera profundidad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: presentar la experiencia como un hecho hace que pierdas a un público especialista.",
+        "Incorrecto: no es una exigencia gramatical; se trata de no presentar la experiencia como un hecho.",
+        "Incorrecto: el objetivo no es acortar la afirmación, sino mostrar que es personal."
+      ],
+      "q3": [
+        "Correcto: elegir un aspecto en vez de abarcarlo todo es lo que da profundidad.",
+        "Incorrecto: hablar más tiempo no da profundidad; la da elegir un aspecto.",
+        "Incorrecto: el vocabulario técnico no es lo que marca la diferencia, sino la selección."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

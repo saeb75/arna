@@ -1,0 +1,109 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Eres estudiante?",
+    "theme": "Conocerse en una parada de autobús",
+    "summary": "Aprendiste a hacer preguntas con el verbo be. También aprendiste a responderlas de forma breve.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar una pregunta, coloca la forma correspondiente del verbo antes de la persona, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". No añadas «do» ni «does» a este tipo de pregunta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En la respuesta breve, usa el mismo verbo de la pregunta, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          },
+          {
+            "kind": "l1",
+            "text": "En una respuesta afirmativa breve, no uses la forma contraída."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Esperas en una parada de autobús y empiezas a hablar con la persona que está a tu lado.",
+        "userGoal": "Haz preguntas con be y responde las preguntas de la otra persona.",
+        "personaRole": "alguien que espera en la misma parada"
+      },
+      "work": {
+        "scenario": "Tomas un café con alguien del trabajo a quien conociste esta mañana.",
+        "userGoal": "Hazle preguntas sobre su vida usando be.",
+        "personaRole": "alguien del trabajo que acabas de conocer"
+      },
+      "travel": {
+        "scenario": "La persona que guía la visita conoce a tu grupo por primera vez.",
+        "userGoal": "Responde sus preguntas y hazle algunas preguntas con be.",
+        "personaRole": "la persona que guía al grupo"
+      },
+      "academic": {
+        "scenario": "Te inscribes en un curso de idiomas y quien lo imparte te hace preguntas sobre ti.",
+        "userGoal": "Responde sus preguntas y haz dos preguntas sobre el curso.",
+        "personaRole": "quien imparte el curso"
+      },
+      "exam": {
+        "scenario": "En el examen, quien te evalúa te pide que le hagas una entrevista.",
+        "userGoal": "Haz tres preguntas con be.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «are» va antes de «you» para formar la pregunta.",
+        "Incorrecto: en esta pregunta, «are» debe ir antes de «you».",
+        "Incorrecto: una pregunta con be no lleva «do»."
+      ],
+      "q3": [
+        "Correcto: la respuesta usa la forma negativa del mismo verbo.",
+        "Incorrecto: la pregunta con be no se responde con «doesn't».",
+        "Incorrecto: falta la forma del verbo be en la respuesta."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

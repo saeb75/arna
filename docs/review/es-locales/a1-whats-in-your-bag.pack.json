@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Qué hay en tu bolso?",
+    "theme": "Un control de seguridad",
+    "summary": "Aprendiste los nombres de objetos cotidianos. También aprendiste a preguntar qué es algo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para preguntar por una cosa que está cerca de ti. Para varias cosas, la pregunta cambia, como en el segundo ejemplo. Puedes responder con «It's» o «They're» más la palabra."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "muestra que el objeto te pertenece. Usa «my», «your» o «his» antes del objeto para decir de quién es; algunos objetos habituales son el teléfono, las llaves, la cartera, el cargador, las gafas y el paraguas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "expresa que algo es necesario. Si hablas de varias cosas, puedes usar «them» para no repetir su nombre."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha encontrado un bolso y miran dentro de él.",
+        "userGoal": "Nombra las cosas que encuentran y di cuáles son tuyas.",
+        "personaRole": "Una amistad que encontró un bolso perdido"
+      },
+      "work": {
+        "scenario": "Has perdido algo en la oficina y vas a objetos perdidos.",
+        "userGoal": "Describe los objetos que buscas.",
+        "personaRole": "Una persona de la oficina que atiende en objetos perdidos"
+      },
+      "travel": {
+        "scenario": "En el aeropuerto, el personal de seguridad te pide que vacíes el bolso.",
+        "userGoal": "Nombra cada objeto mientras lo sacas.",
+        "personaRole": "Personal de seguridad del aeropuerto"
+      },
+      "academic": {
+        "scenario": "Tu docente muestra objetos cuyos nombres quizá no conoces.",
+        "userGoal": "Pregunta qué son las cosas y nombra las que conoces.",
+        "personaRole": "Tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen, te preguntan por las cosas que llevas contigo.",
+        "userGoal": "Nombra tus cosas y di para qué las necesitas.",
+        "personaRole": "La persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta pregunta se usa para una sola cosa cercana.",
+        "Incorrecto: esa combinación no se usa para preguntar por una sola cosa cercana.",
+        "Incorrecto: la forma plural no corresponde con una sola cosa."
+      ],
+      "q3": [
+        "Correcto: la respuesta usa la forma plural porque «glasses» es una palabra plural.",
+        "Incorrecto: la forma singular no concuerda con «glasses», que es plural.",
+        "Incorrecto: esta estructura mezcla una forma plural con un verbo singular."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

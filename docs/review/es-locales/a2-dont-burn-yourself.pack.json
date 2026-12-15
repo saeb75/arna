@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No te quemes",
+    "theme": "Hacer cosas sin ayuda y cuidarse",
+    "summary": "Aprendiste a usar «myself», «yourself» y «each other». También viste que «by myself» significa hacer algo sin compañía ni ayuda.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "se usan cuando quien realiza la acción y quien la recibe son la misma persona. La serie completa es «myself», «yourself», «himself», «herself», «itself», «ourselves» y «themselves»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí se avisa a quien escucha de un peligro para su propia seguridad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí la persona aprendió sin que otra le enseñara."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa «sin compañía ni ayuda»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En cambio, la siguiente expresión significa pasarlo bien, no hacer algo a solas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "se usa cuando dos o más personas realizan una acción mutuamente."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Ayudarse mutuamente no es lo mismo que ayudarse cada persona a sí misma."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades cocinan juntas en una cocina pequeña.",
+        "userGoal": "Advierte de un peligro y explica quién hace cada cosa.",
+        "personaRole": "una amistad que cocina contigo"
+      },
+      "work": {
+        "scenario": "Dos colegas se reparten una tarea.",
+        "userGoal": "Di qué harás sin ayuda y qué se hará en equipo.",
+        "personaRole": "colega con quien compartes una tarea"
+      },
+      "travel": {
+        "scenario": "La persona que te hospeda se va y te quedarás a solas en el apartamento.",
+        "userGoal": "Di qué puedes hacer sin ayuda.",
+        "personaRole": "la persona que te muestra el apartamento"
+      },
+      "academic": {
+        "scenario": "La clase describe acciones independientes y mutuas.",
+        "userGoal": "Usa correctamente ambas formas.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora pregunta sobre la independencia y la amistad.",
+        "userGoal": "Usa los pronombres correctos.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la acción es mutua entre dos o más personas.",
+        "Incorrecto: esta forma indicaría que cada persona se conoce a sí misma.",
+        "Incorrecto: se añade una forma innecesaria después de la expresión de acción mutua."
+      ],
+      "q3": [
+        "Correcto: esta expresión indica que lo hiciste sin ayuda.",
+        "Incorrecto: esa combinación no es gramatical para expresar que hiciste algo sin ayuda.",
+        "Incorrecto: esta forma indica que la acción recayó sobre ti, no que actuaste sin ayuda."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¡Salgamos!",
+    "theme": "Dos amistades planean la tarde",
+    "summary": "Aprendiste a invitar a alguien a salir. También aprendiste a aceptar o rechazar una invitación con cortesía.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de un verbo para invitar a alguien de forma sencilla y amistosa. La forma del segundo ejemplo expresa la misma idea, pero es un poco más cortés:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «Let's» y un verbo en su forma simple, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", propones hacer algo con otra persona. Como la expresión ya te incluye, no añadas «we»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para aceptar una invitación o rechazarla con cortesía. Al rechazarla, añade una razón breve:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad intercambian mensajes sobre qué hacer esta tarde.",
+        "userGoal": "Haz una invitación y acuerda un lugar y una hora.",
+        "personaRole": "una amistad con tiempo libre esta tarde"
+      },
+      "work": {
+        "scenario": "Varias personas del trabajo van a salir después de la jornada.",
+        "userGoal": "Invita a alguien del trabajo y acuerda los detalles.",
+        "personaRole": "alguien del trabajo al terminar la jornada"
+      },
+      "travel": {
+        "scenario": "Quieres salir e invitas a una persona que viaja a acompañarte.",
+        "userGoal": "Hazle una invitación y organiza el plan.",
+        "personaRole": "una persona que se aloja en tu hostal"
+      },
+      "academic": {
+        "scenario": "En clase practicas cómo invitar y responder.",
+        "userGoal": "Haz una invitación y responde a otra.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "Quien te examina te pide representar una situación en la que hacen planes.",
+        "userGoal": "Haz una invitación y acuerda un plan.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: es una pregunta sencilla y amistosa para invitar a alguien.",
+        "Incorrecto: es una afirmación y no permite que la otra persona decida.",
+        "Incorrecto: falta la palabra necesaria antes del segundo verbo."
+      ],
+      "q3": [
+        "Correcto: rechaza la invitación con cortesía e indica cuándo no puedes.",
+        "Incorrecto: suena brusco y la frase queda incompleta.",
+        "Incorrecto: no es una forma natural ni cortés de rechazar la invitación."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Vaguedad deliberada",
+    "theme": "Responder a una pregunta que no quieres contestar del todo",
+    "summary": "Aprendiste a responder sin comprometerte. También viste en qué punto esa vaguedad empieza a ser engañosa.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una expresión vaga como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "confirma la forma general de una respuesta sin confirmar el detalle. Es honesta cuando el detalle de verdad no está decidido, y engañosa cuando sí lo está y lo estás ocultando."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí, con un dato aproximado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas una formulación de manera tentativa y con cierta distancia; eso no significa necesariamente que te niegues a respaldarla."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Pero si abusas de ella suena evasiva en vez de cuidadosa, porque quien te escucha nota que nunca hablas con tu propia voz."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "concede una afirmación de manera aproximada y avisa de que no es exacta."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Ese aviso es lo que la mantiene honesta: sin él, quien te escucha puede tomar la afirmación de forma más precisa de lo que querías."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere un detalle que no puedes dar.",
+        "userGoal": "Sigue respondiendo sin comprometerte.",
+        "personaRole": "una amistad que insiste en conocer los detalles"
+      },
+      "work": {
+        "scenario": "Alguien de la prensa quiere una fecha que aún no se ha fijado.",
+        "userGoal": "Responde sin inventar un dato concreto.",
+        "personaRole": "periodista que te entrevista por teléfono"
+      },
+      "travel": {
+        "scenario": "Una charla informal ha llegado a planes que todavía no has hecho.",
+        "userGoal": "Responde de manera vaga y honesta.",
+        "personaRole": "una persona que viaja a tu lado y pregunta por tus planes"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la imprecisión estratégica.",
+        "userGoal": "Sigue respondiendo sin comprometerte.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina insiste en un dato concreto que no tienes.",
+        "userGoal": "Responde a la pregunta sin inventar ese dato.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: avisar de que la afirmación no es exacta es lo que la mantiene honesta.",
+        "Incorrecto: el registro formal no tiene que ver con la honestidad de la expresión.",
+        "Incorrecto: evitar la primera persona no es lo que la hace honesta; lo es el aviso de inexactitud."
+      ],
+      "q3": [
+        "Correcto: quien te escucha nota que nunca hablas con tu propia voz.",
+        "Incorrecto: la expresión es gramaticalmente correcta; el problema está en abusar de ella.",
+        "Incorrecto: su longitud no importa; suena evasiva porque nunca hablas con tu propia voz."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

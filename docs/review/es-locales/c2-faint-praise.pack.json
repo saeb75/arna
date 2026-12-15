@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Elogios tibios",
+    "theme": "Opinar sobre un trabajo que no te impresionó",
+    "summary": "Aprendiste cómo funciona el elogio tibio. También viste en qué situaciones hace daño.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "comentas que algo es distinto sin dar ninguna valoración positiva; en contexto, esa omisión puede oírse como crítica."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Entre amistades es una broma compartida; para alguien que buscaba tu aprobación suena a veredicto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "elogia tomando como medida un nivel rebajado, y ese nivel es lo que se oye."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "El daño está en la parte introducida por «for»: si la quitas, la misma frase es un cumplido."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "elogia solo el esfuerzo, y eso puede dar a entender que tienes poco que decir sobre el resultado; un comentario directo sobre el resultado elimina esa idea."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es más seguro cuando el esfuerzo era lo importante, como con alguien que aprende o que colabora de forma voluntaria, y más arriesgado cuando lo importante era el resultado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad cercana quiere tu opinión y espera que bromees.",
+        "userGoal": "Usa el elogio tibio como una broma compartida.",
+        "personaRole": "una amistad cercana que disfruta de las bromas"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo ha hecho unas diapositivas muy poco habituales y quiere tu opinión.",
+        "userGoal": "Reacciona con un elogio tibio y fíjate en lo que da a entender.",
+        "personaRole": "alguien del trabajo que te muestra sus nuevas diapositivas"
+      },
+      "travel": {
+        "scenario": "En una cena han servido un plato poco habitual.",
+        "userGoal": "Usa el elogio tibio sabiendo lo que haces.",
+        "personaRole": "otra persona invitada a la cena"
+      },
+      "academic": {
+        "scenario": "El seminario analiza el elogio tibio.",
+        "userGoal": "Explica el mecanismo y su costo.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina hace el papel de alguien que te muestra su primer cuento.",
+        "userGoal": "Responde con un elogio tibio y di qué da a entender.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: rebaja el nivel con el que se mide el elogio.",
+        "Incorrecto: no hace el elogio más concreto; rebaja el nivel de comparación.",
+        "Incorrecto: no sirve para marcar un registro informal; su efecto es rebajar el nivel de comparación."
+      ],
+      "q3": [
+        "Correcto: es seguro cuando el esfuerzo era lo importante, como con alguien que aprende.",
+        "Incorrecto: en un entorno profesional suele importar el resultado, y ahí es más arriesgado.",
+        "Incorrecto: con un cliente suele importar el resultado, así que elogiar solo el esfuerzo es arriesgado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

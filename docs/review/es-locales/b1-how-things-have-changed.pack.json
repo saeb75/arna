@@ -1,0 +1,147 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Cómo han cambiado las cosas",
+    "theme": "Los cambios en tu ciudad",
+    "summary": "Aprendiste a comparar el pasado y el presente usando expresiones fijas. Ahora puedes hablar de cómo ha cambiado tu ciudad.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "significa «hoy en día» o «en la actualidad». Úsala para describir cómo son las cosas ahora, muchas veces comparándolas con el pasado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "significa «en aquel entonces» y se refiere a un momento del pasado. Úsala para contar cómo eran las cosas antes, normalmente en contraste con el presente:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "indica que algo ha cambiado y ahora es diferente. Úsala para destacar el contraste entre el presente y el pasado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Aquí tienes otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Sarah en un parque de la zona mientras paseas a tu perro.",
+        "userGoal": "Explícale a Sarah cómo ha cambiado la ciudad desde antes hasta ahora usando las expresiones de la lección.",
+        "personaRole": "amistad de la familia desde hace años"
+      },
+      "work": {
+        "scenario": "David y tú conversan en la sala de descanso de la oficina.",
+        "userGoal": "Descríbele a David cómo ha cambiado la zona alrededor de tu lugar de trabajo usando las expresiones de la lección.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás registrándote en un hotel y Linda te pregunta por tu última visita.",
+        "userGoal": "Cuéntale a Linda cómo ha cambiado la ciudad desde tu último viaje usando las expresiones de la lección.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Clark, docente de historia, dirige un debate sobre la historia local en clase.",
+        "userGoal": "Compara cómo era la ciudad antes con cómo es ahora usando las expresiones de la lección.",
+        "personaRole": "docente de historia"
+      },
+      "exam": {
+        "scenario": "Turner te hace el examen oral en un aula.",
+        "userGoal": "Describe y compara cómo era tu ciudad en el pasado y cómo es ahora usando las expresiones de la lección.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «these days» se refiere al presente.",
+        "«Back then» se refiere a un momento del pasado, no al presente.",
+        "«In the future» se refiere al futuro, no a la actualidad."
+      ],
+      "q2": [
+        "Correcto: «Back then» introduce una descripción de cómo eran las cosas en el pasado.",
+        "«These days» habla de cómo son las cosas en la actualidad.",
+        "«It's not the same» indica que algo ha cambiado, pero no significa «en aquel entonces»."
+      ],
+      "q3": [
+        "Correcto: «these days» significa «hoy en día».",
+        "«Back then» se usa para hablar de un momento pasado.",
+        "«Those days» no es la expresión indicada para hablar de la actualidad."
+      ],
+      "q4": [
+        "Correcto: esta es la expresión completa para indicar que algo ahora es diferente.",
+        "Incorrecto: falta «the» antes de «same».",
+        "Incorrecto: debe usarse «not», no «no»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Insinuar y deducir",
+    "theme": "Aclarar un malentendido sobre quién quiso decir qué",
+    "summary": "Aprendiste a distinguir «imply» de «infer». También aprendiste a corregir esa confusión con tacto.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Quien habla es quien hace la acción de «imply»: el significado lo pone en las palabras la persona que habla. Por eso"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "se refiere a tu propia intención:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y en negativo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Quien escucha es quien hace la acción de «infer»: el significado lo saca de las palabras la persona que oye. Por eso"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "habla de su interpretación, no de tu intención:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "y los dos términos unidos por «between» y «and», corriges sin acusar a nadie de equivocarse:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y más breve:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Corregir directamente la elección de una palabra puede desviar la discusión en la que aparece."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen, quien te examina usa una de las dos palabras de forma imprecisa.",
+        "userGoal": "Corrígela con tacto.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Un correo se interpretó como una acusación.",
+        "userGoal": "Separa lo que quisiste decir de lo que se interpretó.",
+        "personaRole": "alguien del trabajo tras un correo tenso"
+      },
+      "travel": {
+        "scenario": "Quien guía la excursión tomó tu comentario sobre el recorrido como una queja.",
+        "userGoal": "Separa con tacto lo que quisiste decir de lo que esa persona interpretó.",
+        "personaRole": "quien guía la excursión"
+      },
+      "academic": {
+        "scenario": "El seminario analiza pares de palabras que se confunden.",
+        "userGoal": "Distingue los dos términos y corrige con tacto.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad sacó de tus palabras más de lo que tú pusiste en ellas.",
+        "userGoal": "Corrige esa interpretación con tacto.",
+        "personaRole": "una amistad que interpretó de más tus palabras"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: quien escucha es quien deduce, así que «inferred» es el verbo adecuado.",
+        "Incorrecto: «implied» corresponde a quien habla, no a quien saca conclusiones de las palabras de otra persona.",
+        "Incorrecto: con «infer» el significado se saca de las palabras, no se mete en ellas."
+      ],
+      "q3": [
+        "Correcto: una corrección directa puede desviar la discusión.",
+        "Incorrecto: la razón no es que las correcciones indirectas sean más exactas.",
+        "Incorrecto: no es una exigencia gramatical."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

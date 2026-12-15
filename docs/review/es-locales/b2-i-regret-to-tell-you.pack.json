@@ -1,0 +1,121 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lamento comunicarte",
+    "theme": "comunicar una decisión oficial",
+    "summary": "Aprendiste a anunciar noticias formalmente mostrando pesar, satisfacción o disculpa. También distinguiste fórmulas más cálidas y más suaves según la situación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para introducir una mala noticia que estás a punto de comunicar."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "En cambio, «regret informing» expresa pesar por un acto de comunicación que ya ocurrió."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "e «I'm delighted to» introducen buenas noticias. La segunda fórmula resulta más cálida y es habitual en ofertas e invitaciones."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "resulta más suave que «we regret to» y funciona tanto al hablar como al escribir."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Las tres estructuras llevan «to» seguido de un verbo en forma base. En anuncios suelen aparecer «inform», «say», «confirm» o «announce», aunque también caben otros verbos."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Hay que comunicar formalmente una decisión.",
+        "userGoal": "Anuncia la noticia de manera adecuada.",
+        "personaRole": "una persona solicitante que espera una decisión"
+      },
+      "work": {
+        "scenario": "Un proyecto lleva retraso y hay que informar a tu cliente.",
+        "userGoal": "Anuncia la noticia formalmente.",
+        "personaRole": "tu cliente, que espera novedades"
+      },
+      "travel": {
+        "scenario": "Ya hay una respuesta para una solicitud de reserva.",
+        "userGoal": "Anuncia el resultado formalmente.",
+        "personaRole": "una persona alojada que espera la confirmación"
+      },
+      "academic": {
+        "scenario": "En clase se practican formas de comunicar noticias formalmente.",
+        "userGoal": "Anuncia formalmente noticias buenas y malas.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En el examen te piden que hagas un anuncio formal.",
+        "userGoal": "Usa la fórmula formal correcta para comenzar.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta estructura introduce una decisión que estás a punto de comunicar.",
+        "Esta frase expresa pesar por haber comunicado la decisión ayer, es decir, por un acto ya ocurrido.",
+        "Incorrecto: después de «to» debe ir el verbo en forma base, no en gerundio."
+      ],
+      "q3": [
+        "Correcto: introduce la mala noticia con una fórmula suave que funciona también al hablar.",
+        "Es una fórmula formal y correcta, pero expresa pesar con un tono menos suave que la opción esperada.",
+        "Es demasiado directa porque no incluye ninguna fórmula formal para suavizar el anuncio."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

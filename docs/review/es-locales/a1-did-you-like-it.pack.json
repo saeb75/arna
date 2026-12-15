@@ -1,0 +1,105 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Te gustó?",
+    "theme": "Preguntar a una amistad por un evento al que no fuiste",
+    "summary": "Aprendiste a preguntar sobre el pasado con «did». También aprendiste a formar oraciones negativas con «didn't».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hacer preguntas sobre el pasado, empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "y usa este auxiliar con todas las personas. Puedes responder brevemente con «Yes, I did» o «No, I didn't»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Después del auxiliar, el verbo vuelve a su forma simple, porque el pasado ya está indicado."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar una oración negativa, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido del verbo en su forma simple. El pasado ya está en la forma negativa, así que el verbo principal no cambia."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad fue a un concierto al que no pudiste asistir.",
+        "userGoal": "Haz preguntas sobre lo que ocurrió esa noche.",
+        "personaRole": "una amistad que fue al concierto"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo asistió a una conferencia y quieres conocer los detalles.",
+        "userGoal": "Haz preguntas sobre lo que ocurrió.",
+        "personaRole": "una persona del trabajo que asistió a la conferencia"
+      },
+      "travel": {
+        "scenario": "Otra persona hizo un recorrido que estás considerando hacer.",
+        "userGoal": "Haz preguntas sobre su experiencia.",
+        "personaRole": "una persona que hizo el recorrido ayer"
+      },
+      "academic": {
+        "scenario": "En clase, se entrevistan mutuamente sobre el fin de semana.",
+        "userGoal": "Haz preguntas con «did».",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen, entrevistas a quien te examina sobre un viaje.",
+        "userGoal": "Haz tres preguntas sobre el pasado.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «did», «arrive» aparece en su forma simple.",
+        "Incorrecto: después de «did» no se usa «arrived», sino la forma simple «arrive».",
+        "Incorrecto: para esta pregunta sobre el pasado se usa «did» y el verbo va en su forma simple."
+      ],
+      "q3": [
+        "Correcto: «Yes, I did» es la respuesta afirmativa breve adecuada.",
+        "Incorrecto: esta estructura no sirve como respuesta breve a una pregunta con «did».",
+        "Incorrecto: una pregunta con «did» se responde brevemente usando «did», no «was»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

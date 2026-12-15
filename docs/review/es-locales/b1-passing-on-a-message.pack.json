@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Transmitir un mensaje",
+    "theme": "Un mensaje para un colega ausente",
+    "summary": "Aprendiste a transmitir un mensaje de una persona a otra. También practicaste tres expresiones habituales para comunicar y entregar mensajes.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para indicar que otra persona ha dejado información para alguien. Es una expresión breve y directa, muy habitual en el trabajo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando repites a una tercera persona lo que alguien quería que le dijeras. La expresión introduce el mensaje que debes transmitir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo es:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para prometer que entregarás el mensaje a la persona adecuada. Así muestras que asumes la responsabilidad de comunicarlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puede aparecer así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con tu vecina Sophie en el pasillo después de que su esposo te pidiera que le dieras un mensaje.",
+        "userGoal": "Transmítele el mensaje de su esposo usando las expresiones de la lección.",
+        "personaRole": "Vecina"
+      },
+      "work": {
+        "scenario": "David vuelve a la oficina después de una reunión y tienes que transmitirle un mensaje de tu responsable.",
+        "userGoal": "Transmite a David el mensaje de tu responsable usando las expresiones de la lección.",
+        "personaRole": "Colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel y Linda pregunta si tienes un mensaje para ella de parte de una persona con quien trabaja.",
+        "userGoal": "Transmítele el mensaje de esa persona usando las expresiones de la lección.",
+        "personaRole": "Personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Tom llega tarde a clase y quiere saber si la persona que imparte la clase dejó un mensaje para él.",
+        "userGoal": "Transmítele el mensaje de quien imparte la clase usando las expresiones de la lección.",
+        "personaRole": "Alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "La Sra. Carter te entrevista en una prueba oral y te pide que transmitas un mensaje.",
+        "userGoal": "Demuestra cómo se transmite un mensaje usando las expresiones de la lección.",
+        "personaRole": "Persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I'll pass it on» promete que entregarás el mensaje a la persona adecuada.",
+        "«She said to tell» introduce lo que otra persona quería que dijeras; no expresa la promesa de entregar el mensaje.",
+        "«Message for you» indica que hay información para alguien, pero no promete transmitirla."
+      ],
+      "q3": [
+        "Correcto: «There is a message for you» informa directamente de que alguien dejó un mensaje para esa persona.",
+        "«I will call them back» habla de devolver una llamada, no de informar que hay un mensaje.",
+        "«She said she is busy» transmite información, pero no indica directamente que hay un mensaje para la persona."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

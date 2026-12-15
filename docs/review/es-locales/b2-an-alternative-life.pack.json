@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una vida alternativa",
+    "theme": "Una conversación nocturna sobre caminos no tomados",
+    "summary": "Practicaste cómo describir en detalle una vida que podrías haber llevado. También expresaste incertidumbre al imaginar sus consecuencias.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa «I might have ended up» para indicar adónde habría llevado un camino alternativo. «End up» sugiere un resultado que no estaba planeado, como en estos casos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "aceptas que no es posible saber cuál sería tu situación actual. Así suavizas la especulación para que no parezca una afirmación segura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes reconocer la incertidumbre sobre lo que habría ocurrido:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "lleva la especulación al presente. Es un patrón mixto: una causa pasada produce un resultado presente, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Dos amistades de hace años mantienen una conversación larga y sincera.",
+        "userGoal": "Describe la vida que podrías haber tenido.",
+        "personaRole": "una amistad cercana durante una charla nocturna"
+      },
+      "work": {
+        "scenario": "Una persona del trabajo está considerando un cambio importante.",
+        "userGoal": "Describe tu propio camino alternativo.",
+        "personaRole": "una persona del trabajo ante una encrucijada profesional"
+      },
+      "travel": {
+        "scenario": "Durante los viajes, la gente suele hablar de las vidas que dejó atrás.",
+        "userGoal": "Describe una vida alternativa.",
+        "personaRole": "alguien que conoces durante un viaje largo"
+      },
+      "academic": {
+        "scenario": "La clase imagina vidas alternativas.",
+        "userGoal": "Describe tu alternativa en detalle.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una respuesta extensa sobre una situación imaginada.",
+        "userGoal": "Especula en detalle y reconoce la incertidumbre.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: expresa un posible resultado no planeado de un camino alternativo.",
+        "Esta opción habla de un plan, no de un resultado alternativo inesperado.",
+        "Esta opción describe un hábito actual, no una vida que podrías haber llevado."
+      ],
+      "q3": [
+        "Correcto: reconoce que no es posible saber qué habría ocurrido.",
+        "Esta opción afirma que conoces el resultado, así que no acepta la incertidumbre.",
+        "Esta opción asegura un resultado concreto en vez de dejar abierta la especulación."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

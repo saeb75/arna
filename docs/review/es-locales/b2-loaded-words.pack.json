@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Palabras con carga",
+    "theme": "Describir a la misma persona con amabilidad y sin ella",
+    "summary": "Aprendiste que descripciones parecidas pueden presentar la misma conducta de forma positiva o negativa. También viste cómo proponer otra palabra sin contradecir directamente.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "ofreces otra palabra para la misma cosa. Así cambias el enfoque sin contradecir directamente a la otra persona."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce una alternativa más suave o más dura. Con ella reconoces que las dos palabras encajan con los mismos hechos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "dices que la situación real es más fuerte que la palabra que se usó. Comentas la palabra que eligió la otra persona, no los hechos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad ha descrito a alguien con palabras poco amables.",
+        "userGoal": "Replantea la descripción.",
+        "personaRole": "una amistad que describe a alguien con dureza"
+      },
+      "work": {
+        "scenario": "Una carta de referencia tiene que ser honesta sin perjudicar.",
+        "userGoal": "Replantea las palabras elegidas.",
+        "personaRole": "alguien del trabajo que redacta una referencia"
+      },
+      "travel": {
+        "scenario": "Dos personas describen el mismo lugar de maneras muy distintas.",
+        "userGoal": "Replantea la descripción.",
+        "personaRole": "una persona que viaja contigo y describe un lugar"
+      },
+      "academic": {
+        "scenario": "La clase compara palabras con carga y palabras neutras.",
+        "userGoal": "Replantea una descripción.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen escuchas, a propósito, una palabra con carga.",
+        "userGoal": "Replantéala con otra palabra.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I'd call it» ofrece otra palabra para la misma cosa.",
+        "Incorrecto: esta frase acepta la situación; no propone otra palabra.",
+        "Incorrecto: esta frase afirma un hecho; no ofrece una palabra distinta."
+      ],
+      "q3": [
+        "Correcto: «that's putting it mildly» dice que la realidad es más fuerte que la palabra usada.",
+        "Incorrecto: esta frase dice que la palabra es adecuada, no que se queda corta.",
+        "Incorrecto: esta frase dice lo contrario: que la palabra es demasiado fuerte."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

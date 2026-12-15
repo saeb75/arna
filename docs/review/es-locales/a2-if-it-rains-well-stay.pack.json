@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Si llueve, nos quedaremos",
+    "theme": "Planes al aire libre con mal tiempo",
+    "summary": "Aprendiste a hablar de una situación futura probable y de su resultado. Practicaste la estructura con «if», presente y «will».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En la estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", después de «if» usamos el presente, aunque hablamos del futuro. En la otra parte usamos «will» seguido del verbo en su forma base:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En oraciones con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", cualquiera de las dos partes puede ir primero; solo cambia la posición de la coma. Compara"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": ". En este patrón, nunca pongas «will» después de «if»."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "y su variante «if you like» hacen que una oferta suene más suave, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". «Unless» significa lo mismo que «if not», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Hay un picnic planeado y el pronóstico es incierto.",
+        "userGoal": "Acuerda qué ocurrirá si cambia el tiempo.",
+        "personaRole": "una amistad que organiza un picnic"
+      },
+      "work": {
+        "scenario": "La próxima semana habrá un evento de la empresa al aire libre.",
+        "userGoal": "Haz un plan para cada posible resultado.",
+        "personaRole": "quien coordina un evento al aire libre"
+      },
+      "travel": {
+        "scenario": "El grupo está a punto de partir y las condiciones pueden cambiar.",
+        "userGoal": "Pregunta y responde qué ocurrirá si cambian las condiciones.",
+        "personaRole": "quien guía la caminata"
+      },
+      "academic": {
+        "scenario": "La clase está haciendo planes sujetos a ciertas condiciones.",
+        "userGoal": "Haz planes que dependan de una condición.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona examinadora pregunta por un plan que implica un riesgo.",
+        "userGoal": "Usa correctamente las oraciones condicionales.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «if» va el presente y el resultado lleva «will» más el verbo base.",
+        "Incorrecto: en este patrón no se usa «will» después de «if».",
+        "Incorrecto: «will» debe ir antes del verbo base en la parte del resultado."
+      ],
+      "q3": [
+        "Correcto: la condición usa el presente después de «if».",
+        "Incorrecto: en este patrón no se coloca «will» después de «if».",
+        "Incorrecto: en el resultado, «will» debe ir antes del verbo base."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

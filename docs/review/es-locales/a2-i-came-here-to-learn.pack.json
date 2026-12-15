@@ -1,0 +1,137 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Vine aquí para aprender",
+    "theme": "Explicar motivos de un gran cambio",
+    "summary": "Aprendiste a explicar para qué haces algo usando «to» seguido de un verbo. También viste cómo expresar ese propósito después de la acción principal.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una estructura como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", con «to» más el verbo en su forma base, indica el propósito de una acción. Así respondes a «¿por qué?» sin usar «because»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo es:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En lugar de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "también puedes usar «in order to», que significa lo mismo y suena más formal. Recuerda que «for» va seguido de un sustantivo, no de un verbo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Observa el uso con un sustantivo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", el propósito suele aparecer después de la acción principal. Las dos partes se refieren a la misma persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Lo mismo ocurre aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una persona recién llegada al vecindario quiere conocerte mejor.",
+        "userGoal": "Explica por qué hiciste el cambio.",
+        "personaRole": "una persona nueva del vecindario"
+      },
+      "work": {
+        "scenario": "Estás explicando un cambio profesional durante una entrevista.",
+        "userGoal": "Explica claramente tu propósito.",
+        "personaRole": "la persona que realiza la entrevista"
+      },
+      "travel": {
+        "scenario": "Dos personas que están en el extranjero comparan sus motivos para haber ido allí.",
+        "userGoal": "Explica tus motivos.",
+        "personaRole": "otra persona que estudia en el extranjero"
+      },
+      "academic": {
+        "scenario": "La clase está explicando sus motivos para estudiar.",
+        "userGoal": "Explica tu propósito.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina pregunta por una decisión que tomaste.",
+        "userGoal": "Explica el propósito de esa decisión.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «to» seguido del verbo base expresa el propósito del cambio.",
+        "Incorrecto: «for» no va seguido de un verbo para expresar este propósito.",
+        "Incorrecto: después de «to» necesitas el verbo base, no la forma terminada en «-ing»."
+      ],
+      "q3": [
+        "Correcto: la parte con «to» explica el propósito de venir aquí.",
+        "Incorrecto: esta oración dice cuándo ocurrió la acción, no su propósito.",
+        "Incorrecto: esta oración indica compañía, no el propósito de la acción."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

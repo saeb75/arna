@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Negociación entre varias partes",
+    "theme": "Una discusión en la que nadie puede conseguirlo todo",
+    "summary": "Practicaste cómo llegar a un solo acuerdo entre tres intereses enfrentados. También aprendiste a dejar claro por quién hablas y qué acepta cada parte.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "marcas de quién es el interés que expones, algo importante cuando hay tres partes presentes."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Sin esa marca, en una sala con tres partes lo que dices puede entenderse por error como lo que quieren todas."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una pregunta que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "pone a prueba a toda la sala y no solo a quien más alto habla."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La palabra «accept» puede plantear la pregunta como aquello con lo que todas las partes pueden vivir, no como lo que prefieren, y a menudo eso es lo máximo que alcanza un acuerdo a tres."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "comprometes a tu parte de forma explícita, para que las demás sepan cuál es tu posición."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "En una sala con varias partes el silencio es ambiguo, así que tanto la aceptación como el rechazo tienen que ser explícitos."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tres amistades quieren cosas distintas de un mismo plan.",
+        "userGoal": "Habla por ti y pon a prueba al grupo.",
+        "personaRole": "una de tres amistades que planean algo en común"
+      },
+      "work": {
+        "scenario": "Tres departamentos necesitan una única fecha de inicio.",
+        "userGoal": "Marca tu interés y pon a prueba a la sala.",
+        "personaRole": "representante de uno de los tres departamentos"
+      },
+      "travel": {
+        "scenario": "Tres personas que viajan juntas quieren itinerarios distintos.",
+        "userGoal": "Busca algo que todas puedan aceptar.",
+        "personaRole": "una de las tres personas que viajan"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la negociación a tres partes.",
+        "userGoal": "Marca tu interés y pon a prueba a la sala.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina describe tres intereses enfrentados.",
+        "userGoal": "Habla por uno de ellos y pon a prueba a la sala.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: el silencio no muestra de forma fiable ni acuerdo ni desacuerdo.",
+        "Incorrecto: el silencio es ambiguo; no siempre significa acuerdo.",
+        "Incorrecto: no se trata de cuántas veces habla cada participante, sino de que su posición quede explícita."
+      ],
+      "q3": [
+        "Correcto: el silencio es ambiguo y puede interpretarse de las dos maneras.",
+        "Incorrecto: no es una cuestión de cortesía, sino de evitar la ambigüedad del silencio.",
+        "Incorrecto: la razón no es evitar que alguien pregunte otra vez, sino que el silencio es ambiguo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

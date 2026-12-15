@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Plantear bien la pregunta",
+    "theme": "Dos personas que no coinciden en qué es lo que discuten",
+    "summary": "Aprendiste a definir los términos antes de que empiece la discusión. También viste cómo llevar el debate al punto que de verdad lo decide.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Una frase que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "pone la definición por delante de la disputa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Decir «let's agree that» y dar tú el significado va más lejos, porque propone una definición. La definición determina qué cuenta como prueba, así que proponer una concreta ya es una jugada dentro de la discusión."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con la pregunta que empieza con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "pides la definición en lugar de darla."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Preguntar te compromete menos que proponer, y puede sacar a la luz un desacuerdo que una definición ya dada ocultaría."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "trasladas la discusión al punto que, en tu opinión, la decide."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Solo funciona si ese traslado es auténtico; si se usa para esquivar, se oye como un cambio de tema."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad llevan diez minutos discutiendo sin entenderse.",
+        "userGoal": "Plantea bien la pregunta antes de continuar.",
+        "personaRole": "una amistad que discute contigo sin que se entiendan"
+      },
+      "work": {
+        "scenario": "En una revisión están a punto de discutir sobre una palabra sin definir.",
+        "userGoal": "Define primero el término.",
+        "personaRole": "alguien del trabajo que abre la revisión"
+      },
+      "travel": {
+        "scenario": "Un viaje largo ha dado lugar a una discusión poco clara.",
+        "userGoal": "Plantea bien la pregunta.",
+        "personaRole": "una persona que viaja contigo y debate contigo"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo se plantean los debates.",
+        "userGoal": "Plantea la pregunta y muestra lo que está en juego.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina empieza con un término sin definir.",
+        "userGoal": "Plantea primero la pregunta.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la definición determina qué cuenta como prueba.",
+        "Incorrecto: ahorrar tiempo no es la razón; la definición condiciona qué cuenta como prueba.",
+        "Incorrecto: no es una simple fórmula de apertura; la definición condiciona toda la discusión."
+      ],
+      "q3": [
+        "Correcto: traslada la discusión al punto que, en tu opinión, la decide.",
+        "Incorrecto: no concede el punto anterior; mueve la discusión a otro punto.",
+        "Incorrecto: no pide una definición; señala dónde está la cuestión decisiva."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Hasta dónde he llegado",
+    "theme": "Actualizar a una amistad sobre un proyecto de larga duración",
+    "summary": "Aprendiste a describir tus avances en algo en lo que estás trabajando. Practicaste expresiones para resumir lo logrado, señalar tareas pendientes y mostrar que sigues progresando.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para presentar lo que has terminado o conseguido hasta este momento y resumir los pasos ya completados."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando algo aún no ha ocurrido, aunque esperabas que ya hubiera ocurrido. Así dejas claro que la tarea sigue sin completarse; «still» va antes de «haven't», mientras que «yet» va al final de la oración."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "indicas que estás avanzando, aunque todavía no has terminado. Suele servir para darte ánimo o mostrar una mejora constante."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás tomando un café con Lucy en una cafetería.",
+        "userGoal": "Cuéntale cómo avanza tu proyecto de larga duración.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás en la oficina y Mark, líder de tu equipo, se acerca a tu escritorio.",
+        "userGoal": "Informa sobre los avances de tu proyecto de trabajo.",
+        "personaRole": "líder de equipo"
+      },
+      "travel": {
+        "scenario": "Estás en la sala común del hostal y Sophie, de recepción, te pregunta por tu blog de viajes.",
+        "userGoal": "Cuéntale cómo está avanzando tu blog de viajes.",
+        "personaRole": "personal de recepción del hostal"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona que asesora tu proyecto, el Dr. Green, en su despacho de la universidad.",
+        "userGoal": "Informa sobre los avances de tu proyecto de investigación.",
+        "personaRole": "persona que asesora tu proyecto"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral, frente al Sr. Carter.",
+        "userGoal": "Describe ante quien te examina los avances de un proyecto de larga duración.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: indica que algo esperado todavía no ha ocurrido.",
+        "No: esta opción introduce lo que ya has completado hasta ahora.",
+        "No: esta opción indica que avanzas, aunque aún no has terminado."
+      ],
+      "q3": [
+        "Correcto: expresa que estás progresando, pero todavía no has terminado.",
+        "No: solo indica que la tarea sigue incompleta, sin destacar el progreso.",
+        "No: afirma que no has logrado nada hasta ahora, así que no muestra avance."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo habré terminado para entonces",
+    "theme": "Planificar desde una fecha límite",
+    "summary": "Aprendiste a usar el futuro perfecto para hablar de acciones que estarán terminadas antes de un momento futuro. También aprendiste a indicar la fecha límite antes de la cual se completarán.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para formar el futuro perfecto, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Este tiempo indica que algo estará terminado antes de un momento futuro, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para señalar la fecha límite o el momento antes del cual la acción estará terminada. «By» significa «no más tarde de»; aquí no uses «until» ni «since»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Sophie, una persona que vive en tu edificio, fuera del bloque de apartamentos.",
+        "userGoal": "Explica qué habrás terminado y cuándo te habrás mudado para el próximo mes.",
+        "personaRole": "persona del vecindario"
+      },
+      "work": {
+        "scenario": "Tienes una reunión breve con David, quien dirige tu equipo, en la oficina.",
+        "userGoal": "Explica qué habrás terminado y si tu equipo se habrá trasladado a otra oficina para el próximo mes.",
+        "personaRole": "responsable del equipo"
+      },
+      "travel": {
+        "scenario": "Hablas con Maria en la recepción del hotel sobre tu estancia.",
+        "userGoal": "Explica cuándo habrás terminado de hacer el equipaje y si habrás dejado el alojamiento para el próximo mes.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona responsable de tu orientación académica, Patel, en su despacho.",
+        "userGoal": "Di qué habrás terminado y si te habrás mudado para el próximo mes.",
+        "personaRole": "responsable de orientación académica"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con Clark, que evalúa la prueba.",
+        "userGoal": "Describe qué habrás terminado y si te habrás mudado para el próximo mes.",
+        "personaRole": "responsable de la evaluación"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: usa «will have» seguido del participio para indicar que el trabajo estará terminado antes del viernes.",
+        "Incorrecto: esta opción usa el presente simple y no forma el futuro perfecto.",
+        "Incorrecto: después de «will» debe aparecer «have» y luego el participio, no la forma terminada en «-ing»."
+      ],
+      "q3": [
+        "Correcto: el futuro perfecto indica que una acción estará completada antes de un momento futuro.",
+        "Incorrecto: esta descripción corresponde a una acción que ocurre ahora, no al futuro perfecto.",
+        "Incorrecto: el futuro perfecto no sitúa la acción terminada en el pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

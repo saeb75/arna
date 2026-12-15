@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Explicar una situación",
+    "theme": "Poner al día a alguien sobre un problema complicado",
+    "summary": "Practicaste cómo exponer con claridad una situación complicada. También aprendiste a retomar la explicación, resumirla y cerrar con el punto esencial.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sirve para retomar una explicación desde un punto anterior. Es una señal de corrección: quien te escucha entiende que vuelves atrás a propósito."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes indicar que quieres empezar desde el principio:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce una versión simplificada de lo que acabas de explicar. Funciona mejor después de dar los detalles, no antes."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "presenta el único punto esencial de la situación. Normalmente se usa para cerrar una explicación, no para abrirla."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Llevas un rato explicando algo y la persona con quien hablas se ha perdido.",
+        "userGoal": "Retoma la historia desde un punto anterior y explícala con claridad.",
+        "personaRole": "una amistad que no logra seguir tu historia"
+      },
+      "work": {
+        "scenario": "Alguien que acaba de incorporarse necesita conocer los antecedentes de una situación complicada.",
+        "userGoal": "Expón la situación con claridad.",
+        "personaRole": "una persona que se incorpora tarde al proyecto"
+      },
+      "travel": {
+        "scenario": "Estás explicando un problema a una autoridad.",
+        "userGoal": "Explica lo ocurrido con claridad y termina con el punto esencial.",
+        "personaRole": "una autoridad que necesita conocer toda la historia"
+      },
+      "academic": {
+        "scenario": "En clase están explicando situaciones complicadas.",
+        "userGoal": "Estructura la explicación con claridad.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te piden que des una explicación compleja.",
+        "userGoal": "Estructúrala y termina con el punto esencial.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: esta expresión indica que vas a volver a un punto anterior de la explicación.",
+        "Esta opción retoma lo que estabas diciendo, pero no señala que vas a volver atrás.",
+        "Esta opción anuncia una conclusión, no el reinicio de la explicación."
+      ],
+      "q3": [
+        "Correcto: esta opción cierra la explicación identificando el único punto esencial.",
+        "Esta opción introduce un ejemplo, pero no presenta el punto esencial.",
+        "Esta opción presenta el dinero como uno de varios asuntos, no como la cuestión esencial."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

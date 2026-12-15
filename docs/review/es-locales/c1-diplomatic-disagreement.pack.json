@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Discrepar con diplomacia",
+    "theme": "No estar de acuerdo con alguien a quien necesitas de tu lado",
+    "summary": "Aprendiste a plantear una objeción clara sin convertirla en algo personal. Viste tres formas de discrepar que mantienen abierta la conversación.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "sitúas el desacuerdo en la perspectiva y no en un error. Así las dos posturas siguen en pie, y eso mantiene abierto el intercambio."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión «with respect» anuncia un desacuerdo con alguien de mayor rango o en público. En inglés británico el tono importa: dicha de forma seca, puede sonar cortante."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate en este otro caso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "no das tu acuerdo, pero tampoco afirmas lo contrario. La palabra «entirely» es la que lo suaviza; sin ella, la frase suena mucho más dura."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "En una reunión vecinal, una persona muy respetada del vecindario expresa una opinión que te parece equivocada.",
+        "userGoal": "Plantea tu objeción con claridad y sin personalizar.",
+        "personaRole": "una persona mayor del vecindario que modera la reunión vecinal"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo defiende una decisión de la que dudas.",
+        "userGoal": "Plantea tu objeción sin convertirla en algo personal.",
+        "personaRole": "alguien del trabajo que defiende una decisión"
+      },
+      "travel": {
+        "scenario": "Quien guía el viaje insiste en un plan para mañana que, en tu opinión, causará problemas.",
+        "userGoal": "Expresa tu desacuerdo con diplomacia.",
+        "personaRole": "quien guía el viaje y tiene un plan firme"
+      },
+      "academic": {
+        "scenario": "En un seminario, quien dirige tu tutoría expresa una opinión con la que no estás de acuerdo.",
+        "userGoal": "Plantea tu objeción con claridad y sin personalizar.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina expresa una opinión que debes cuestionar.",
+        "userGoal": "Plantea tu objeción con diplomacia.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: sitúa el desacuerdo en la perspectiva y no en un error.",
+        "Incorrecto: esta frase atribuye un error a la otra persona.",
+        "Incorrecto: esta frase presenta la otra postura como un error, no como otra perspectiva."
+      ],
+      "q3": [
+        "Correcto: sin «entirely», la frase suena mucho más dura.",
+        "Incorrecto: la gramática no la exige; su función es suavizar.",
+        "Incorrecto: su efecto no es dar formalidad, sino suavizar la frase."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

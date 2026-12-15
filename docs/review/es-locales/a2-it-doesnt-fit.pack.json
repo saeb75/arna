@@ -1,0 +1,133 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "No me queda bien",
+    "theme": "Cambiar una compra en una tienda",
+    "summary": "Practicaste cómo explicar un problema con una compra. También aprendiste a pedir un cambio de talla o color.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Primero explica qué problema hay y después di qué quieres. La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "se refiere a la talla; «it doesn't suit me» habla de cómo se ve."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para pedir otro artículo, no la devolución del dinero. «Could I» suena un poco más cortés que «can I»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«In» introduce la talla o el color que quieres a cambio. Para preguntar qué opciones hay disponibles, normalmente se usa la estructura que aparece aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes preguntar por un color concreto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "La forma clave es"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás en el mostrador con algo que compraste hace dos días.",
+        "userGoal": "Explica el problema y pide cambiarlo.",
+        "personaRole": "personal de la tienda"
+      },
+      "work": {
+        "scenario": "Quieres cambiar algo, pero no encuentras el recibo.",
+        "userGoal": "Explica la situación y pregunta qué opciones hay.",
+        "personaRole": "quien dirige la tienda"
+      },
+      "travel": {
+        "scenario": "Compraste algo en un mercado y la talla no es correcta.",
+        "userGoal": "Explica el problema y pide otro artículo.",
+        "personaRole": "persona que vende en un mercado en el extranjero"
+      },
+      "academic": {
+        "scenario": "En clase están representando situaciones de devoluciones y cambios.",
+        "userGoal": "Explica un problema y solicita un cambio.",
+        "personaRole": "docente"
+      },
+      "exam": {
+        "scenario": "Quien examina representa el papel de personal de una tienda.",
+        "userGoal": "Explica el problema y pide un cambio.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «a bigger one» incluye el artículo necesario antes de «bigger one».",
+        "Incorrecto: falta «a» antes de «bigger one».",
+        "Incorrecto: después de «can» se usa «change», sin «to»."
+      ],
+      "q3": [
+        "Correcto: esta frase explica claramente que el problema está en la zona de los hombros.",
+        "Incorrecto: esta frase habla de comprar dos unidades, no de un problema con la talla.",
+        "Incorrecto: esta frase informa del horario de la tienda, no explica un problema con la compra."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

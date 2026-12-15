@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Se negó a comentar",
+    "theme": "Cómo se respondió a una petición",
+    "summary": "Aprendiste a comunicar compromisos y negativas con «refuse», «agree» y «promise». También viste cómo informar de acciones acordadas, prometidas u ofrecidas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "muestra la estructura: «refuse» va seguido de «to» y del verbo en su forma base. Con «comment», es la forma habitual de contar que alguien decidió no responder una pregunta, como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "La misma estructura sirve para informar de otras acciones rechazadas:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "muestra una de las dos estructuras de «agree»: puede ir seguido de «to» y un verbo en su forma base, o de «that» y una oración completa. En"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "se comunica un compromiso; en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "se comunica una opinión compartida."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "sigue la misma estructura con «to» y el verbo en su forma base, igual que «offer» y «threaten». El propio verbo ya indica el sentido, así que no hace falta añadir una explicación:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Observa también el ofrecimiento en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "En una reunión a la que tu amistad no asistió se tomó una decisión.",
+        "userGoal": "Explica quién aceptó y quién se negó.",
+        "personaRole": "una amistad que espera una respuesta"
+      },
+      "work": {
+        "scenario": "Las notas de una reunión deben dejar constancia de quién se comprometió a hacer qué.",
+        "userGoal": "Informa de los compromisos con precisión.",
+        "personaRole": "una persona del equipo que redacta el acta"
+      },
+      "travel": {
+        "scenario": "Una reclamación en un hotel terminó con un acuerdo parcial.",
+        "userGoal": "Informa de las negativas y los acuerdos.",
+        "personaRole": "una persona que viaja contigo tras una disputa con el personal"
+      },
+      "academic": {
+        "scenario": "La clase está informando sobre unas negociaciones.",
+        "userGoal": "Informa de lo ocurrido usando los verbos correctos.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por una negociación.",
+        "userGoal": "Informa de los compromisos y las negativas con precisión.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «refuse» va seguido de «to» y el verbo en su forma base.",
+        "Incorrecto: después de «refuse» no se usa aquí la forma terminada en «-ing».",
+        "Incorrecto: falta «to» antes del verbo en su forma base."
+      ],
+      "q3": [
+        "Correcto: «agreed that» introduce una oración que comunica una opinión compartida.",
+        "Incorrecto: esta oración comunica un compromiso de reunirse, no una opinión compartida.",
+        "Incorrecto: esta oración expresa una promesa y no utiliza «agree»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

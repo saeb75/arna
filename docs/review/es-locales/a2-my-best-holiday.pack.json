@@ -1,0 +1,149 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Mis mejores vacaciones",
+    "theme": "Dos colegas comparten sus vacaciones después del verano",
+    "summary": "Practicaste cómo contar la historia completa de un viaje. Explicaste adónde fuiste, dónde te alojaste y cómo fue la experiencia.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Primero di el lugar y después dónde te alojaste usando"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Los dos verbos están en pasado simple porque el viaje ya terminó:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para expresar cómo fue algo, usa «it was» con un adjetivo fuerte, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "; otros adjetivos fuertes son «awful» y «unforgettable»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". También puedes añadir «but» para mostrar el otro lado de la historia:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para presentar un momento o una experiencia que todavía recuerdas claramente. Después puede aparecer un sustantivo, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ", o un verbo terminado en «-ing», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una persona amiga está decidiendo adónde ir este año y quiere conocer tu viaje favorito.",
+        "userGoal": "Cuenta la historia de tu mejor viaje.",
+        "personaRole": "una persona amiga que planea sus vacaciones"
+      },
+      "work": {
+        "scenario": "Dos colegas se ponen al día durante la primera mañana de vuelta al trabajo.",
+        "userGoal": "Cuenta la historia de tus vacaciones y pregunta por las de la otra persona.",
+        "personaRole": "colega que vuelve de vacaciones"
+      },
+      "travel": {
+        "scenario": "Dos personas que viajan conversan por la noche en la terraza del hotel.",
+        "userGoal": "Describe el mejor viaje que has hecho.",
+        "personaRole": "una persona alojada en el mismo hotel"
+      },
+      "academic": {
+        "scenario": "La clase presenta sus recuerdos favoritos.",
+        "userGoal": "Cuenta a la clase cuál fue tu mejor viaje.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "La persona que te examina te pregunta por un viaje memorable.",
+        "userGoal": "Describe el viaje por completo, con un principio y un final.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «stayed» está en pasado simple porque la estancia ya terminó.",
+        "Incorrecto: «stay» está en presente, pero «last year» sitúa la estancia en el pasado.",
+        "Incorrecto: después de «were» no se usa «stay» de esta manera."
+      ],
+      "q3": [
+        "Correcto: después de «I'll never forget» puede aparecer un sustantivo como «that evening».",
+        "Incorrecto: la forma es «I'll never forget», no «I'll never forgetting».",
+        "Incorrecto: después de «will» se usa «forget», no «forgot»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

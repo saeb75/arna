@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Un argumento bien estructurado",
+    "theme": "Un debate formal sobre una cuestión con dos posturas válidas",
+    "summary": "Practicaste cómo estructurar un argumento extenso desde la apertura hasta la conclusión. Aprendiste a numerar las partes, enlazarlas y unirlas en la conclusión.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "numeras las partes: muestras que tu argumento tiene un orden y que viene algo más. También hace que se note si nunca llegas al segundo punto. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "enlazas una parte con la siguiente en vez de simplemente detenerte. El enlace muestra cómo se conectan las partes, pero es el contenido el que tiene que argumentar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "une las partes con la conclusión. Una conclusión que no remite a las partes las deja sin usar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "A una amistad le cuesta seguir los argumentos largos.",
+        "userGoal": "Estructura tu argumento para que las partes se vean con claridad.",
+        "personaRole": "una amistad que pierde el hilo"
+      },
+      "work": {
+        "scenario": "Alguien con un cargo directivo quiere un argumento ordenado, no un discurso disperso.",
+        "userGoal": "Estructura el argumento.",
+        "personaRole": "una persona con cargo directivo que escucha tu argumento"
+      },
+      "travel": {
+        "scenario": "Quieres un reembolso después de una estancia sin agua caliente y con una habitación ruidosa.",
+        "userGoal": "Argumenta desde la apertura hasta la conclusión.",
+        "personaRole": "la persona que dirige el hotel"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza la arquitectura de los argumentos.",
+        "userGoal": "Estructura tu argumento y llega a una conclusión.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden un argumento estructurado.",
+        "userGoal": "Estructúralo y une sus partes.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: numerar muestra que el argumento tiene un orden y que viene algo más.",
+        "Incorrecto: numerar no acorta el argumento; muestra su orden.",
+        "Incorrecto: no es una exigencia del inglés formal, sino una forma de mostrar el orden."
+      ],
+      "q3": [
+        "Correcto: si la conclusión no remite a las partes, estas quedan sin usar.",
+        "Incorrecto: no afecta a la gramática; lo que ocurre es que las partes quedan sin usar.",
+        "Incorrecto: el argumento no se acorta; simplemente sus partes quedan sin aprovechar."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

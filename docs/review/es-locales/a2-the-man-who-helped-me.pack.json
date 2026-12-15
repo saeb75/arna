@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "La persona que me ayudó",
+    "theme": "Describir sin saber el nombre exacto",
+    "summary": "Aprendiste a unir dos ideas con who, which y that. Ahora puedes describir personas y cosas con más precisión.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usamos"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para añadir información que identifica a una persona. En este tipo de descripción informal, muchas veces puedes sustituir who por that."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usamos"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para añadir información que identifica una cosa. Puedes introducir esa información con which o that; en el habla cotidiana, that es muy común."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En estructuras como"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", la parte descriptiva va justo después del sustantivo al que describe. Dentro de esa parte, no repitas el sustantivo mediante un pronombre."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "No recuerdas una palabra y tienes que describirla de otra manera.",
+        "userGoal": "Describe la cosa sin decir su nombre.",
+        "personaRole": "una amistad que participa en un juego de adivinanzas"
+      },
+      "work": {
+        "scenario": "Necesitas que te presenten a una persona con una habilidad específica.",
+        "userGoal": "Describe el tipo de persona que necesitas.",
+        "personaRole": "alguien del trabajo que puede darte un contacto"
+      },
+      "travel": {
+        "scenario": "Necesitas una herramienta, pero no sabes cómo se llama en inglés.",
+        "userGoal": "Describe el objeto con claridad.",
+        "personaRole": "personal de una ferretería"
+      },
+      "academic": {
+        "scenario": "En clase están jugando a describir personas y cosas.",
+        "userGoal": "Describe una persona o una cosa con una oración de relativo.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te piden que describas algo de manera indirecta.",
+        "userGoal": "Usa who, which o that correctamente.",
+        "personaRole": "la persona que te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: that introduce la información que identifica al tren.",
+        "What no se usa aquí para introducir esta información sobre el tren.",
+        "No repitas el tren con it dentro de la parte descriptiva."
+      ],
+      "q3": [
+        "Correcto: which introduce la información que identifica la bolsa.",
+        "La oración es posible, pero describe a una persona y no demuestra el uso de which para una cosa.",
+        "La oración es posible, pero describe a varias personas y no demuestra el uso de which para una cosa."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Con discreción, pero con firmeza",
+    "theme": "Mantener tu postura sin levantar la voz",
+    "summary": "Practicaste cómo plantear un argumento firme con discreción, sin subir el tono. También aprendiste a cerrar tu intervención sin ceder.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "presentas un argumento fuerte como si fuera una pequeña observación. En una discusión acalorada, es justamente esa contención la que le da peso:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O más breve:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "vuelves a poner sobre la mesa un hecho incómodo sin acusar. Recuerdas sin acusar abiertamente a nadie, aunque un tono cortante puede volverlo intencionado:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para cerrar tu intervención sin ceder, puedes decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ". Detenerte cuando llevas ventaja es, en sí mismo, un recurso retórico. Así suena:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "O bien:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad se ha acalorado durante un desacuerdo.",
+        "userGoal": "Mantén tu postura sin subir el tono.",
+        "personaRole": "una amistad que discute a gritos"
+      },
+      "work": {
+        "scenario": "En una reunión critican duramente una propuesta tuya.",
+        "userGoal": "Defiéndela con calma y cierra tu intervención.",
+        "personaRole": "alguien del trabajo que ataca tu propuesta"
+      },
+      "travel": {
+        "scenario": "La conversación durante una cena se ha puesto tensa.",
+        "userGoal": "Plantea tu argumento con discreción.",
+        "personaRole": "alguien que comparte contigo una cena tensa"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la retórica discreta.",
+        "userGoal": "Plantea un argumento fuerte con discreción.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen rebaten tu postura con fuerza.",
+        "userGoal": "Mantén tu postura con calma.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: presenta un argumento fuerte como una simple observación.",
+        "Incorrecto: «a disaster» es una valoración rotunda, sin ninguna contención.",
+        "Incorrecto: es una acusación directa a la otra persona, no una observación discreta."
+      ],
+      "q3": [
+        "Correcto: cierra tu intervención sin que cedas en nada.",
+        "Incorrecto: no concedes el argumento; solo dejas de intervenir.",
+        "Incorrecto: no invita a la otra persona a seguir; cierra tu propia intervención."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

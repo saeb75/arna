@@ -1,0 +1,129 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Más o menos",
+    "theme": "dar cifras sin total certeza",
+    "summary": "Aprendiste a responder de manera útil cuando no tienes datos exactos. También aprendiste a señalar con claridad que una cifra es aproximada.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "introduce una respuesta aproximada y avisa a quien escucha. Suele ir al principio de la oración, antes de la cifra, como en estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Tanto"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "como «somewhere in the region of» suavizan una cifra. La segunda expresión es más formal y frecuente en la escritura:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "indica el margen posible y, en un registro informal, va después de la cifra. Puedes precisar el margen, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ", o dejarlo impreciso, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad quiere cifras que nunca contaste.",
+        "userGoal": "Responde de manera aproximada.",
+        "personaRole": "una amistad que pregunta por cifras"
+      },
+      "work": {
+        "scenario": "Una estimación necesita cifras que nadie conoce con exactitud.",
+        "userGoal": "Da cifras aproximadas.",
+        "personaRole": "una persona del equipo que prepara una estimación"
+      },
+      "travel": {
+        "scenario": "Hay que calcular los tiempos de un viaje.",
+        "userGoal": "Da tiempos aproximados.",
+        "personaRole": "una persona que viaja contigo y planifica los tiempos"
+      },
+      "academic": {
+        "scenario": "La clase está respondiendo sin disponer de datos exactos.",
+        "userGoal": "Expresa las aproximaciones con claridad.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "Quien examina hace preguntas factuales imposibles de responder con exactitud.",
+        "userGoal": "Da una aproximación y señálala claramente.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «Roughly speaking» abre una respuesta aproximada y avisa de que la cifra no es exacta.",
+        "Incorrecto: «Precisely» presenta la información como precisa, no como aproximada.",
+        "Incorrecto: «Exactly» indica exactitud, justo lo contrario de lo que se necesita."
+      ],
+      "q3": [
+        "Correcto: «give or take a bit» va después de la cifra y deja impreciso el margen posible.",
+        "Incorrecto: «roughly speaking» suele abrir la oración, no seguir a la cifra para expresar un margen vago.",
+        "Incorrecto: «somewhere around» suaviza una cifra, pero no expresa después de ella un margen impreciso."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

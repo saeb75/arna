@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Dejar de fumar o parar para fumar",
+    "theme": "Aclarar un malentendido causado por una palabra",
+    "summary": "Aprendiste que algunos verbos cambian de significado según se usen con «-ing» o con «to». También practicaste cómo aclarar lo que realmente querías decir.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ": con «-ing», terminas una acción o un hábito, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "y"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Con «to», interrumpes lo que estás haciendo para hacer otra cosa:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ": con «-ing», recuerdas un hecho pasado, como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Con «to», no olvidas hacer algo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ": con «-ing», normalmente haces algo a modo de prueba para ver si resuelve un problema:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Con «to», normalmente te esfuerzas por hacer algo difícil, muchas veces sin conseguirlo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Los dos significados pueden coincidir; el contexto indica cuál quieres expresar."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Lucy en una cafetería después de clases.",
+        "userGoal": "Explica un malentendido sobre lo que dijiste que dejaste de hacer, recordaste o intentaste ayer.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás hablando con Martin en la sala de descanso de la oficina.",
+        "userGoal": "Aclara la confusión sobre las acciones que dejaste de hacer, recordaste o intentaste en el trabajo.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hotel hablando con Sophie sobre tu reserva.",
+        "userGoal": "Explica claramente qué quisiste decir sobre intentar, dejar de hacer o recordar algo relacionado con tu reserva.",
+        "personaRole": "personal de recepción"
+      },
+      "academic": {
+        "scenario": "Estás en el despacho de Patel para hablar sobre tu progreso en los estudios.",
+        "userGoal": "Aclara qué quisiste decir sobre lo que dejaste de hacer, recordaste o intentaste en tus estudios.",
+        "personaRole": "responsable de orientación universitaria"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con Green.",
+        "userGoal": "Explica la diferencia de significado al usar «stop», «remember» o «try» con «-ing» o con «to».",
+        "personaRole": "personal examinador"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Esta opción indica que interrumpiste otra actividad para leer, no que dejaste el hábito de leer.",
+        "Correcto: con «stop» seguido de «-ing», indicas que terminaste una acción o un hábito.",
+        "Esta construcción es incorrecta porque aquí no se combina «to» con la forma en «-ing»."
+      ],
+      "q3": [
+        "Correcto: la forma en «-ing» indica que llamar fue una prueba para ver si funcionaba.",
+        "Esta opción expresa un esfuerzo por llamar, normalmente ante alguna dificultad, y no el sentido de prueba buscado.",
+        "Esta construcción es incorrecta porque «try» necesita aquí una forma en «-ing» o con «to»."
+      ],
+      "q4": [
+        "Esta opción significa que recuerdas un encuentro pasado, no que evitaste olvidar una tarea.",
+        "Correcto: significa que no olvidaste hacer la llamada.",
+        "Esta construcción es incorrecta porque «remember to» va seguido de la forma base, no de «-ing»."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

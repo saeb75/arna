@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Convencer a quien duda",
+    "theme": "Una conversación con alguien que ya ha dicho que no",
+    "summary": "Practicaste cómo persuadir a alguien que empieza en tu contra. Aprendiste a adelantarte a la objeción, a pedir que te escuchen y a reconocer que la duda es razonable.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "muestras que has oído tu propia afirmación desde el lado de la otra persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Puede quitarle fuerza a la objeción que estaba preparando, porque tú la has dicho antes."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al decir"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "pides que te escuchen, no que estén de acuerdo, y eso es pedir menos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Te obliga a ser breve: después de pedir tiempo, alargarte gasta la buena voluntad."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Las frases que empiezan con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "reconocen que el escepticismo es razonable, en lugar de tratarlo como un obstáculo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Solo es creíble si después respondes a la pregunta en lugar de pasarla por alto."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te plantean una objeción firme.",
+        "userGoal": "Consigue que te escuchen y respóndela.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo ha decidido que la propuesta es demasiado cara.",
+        "userGoal": "Reconoce la objeción sobre el costo y respóndela.",
+        "personaRole": "alguien del trabajo que se opone por el costo"
+      },
+      "travel": {
+        "scenario": "La persona que viaja contigo cree que tu plan va a fracasar.",
+        "userGoal": "Pide que te escuche y responde.",
+        "personaRole": "una persona que viaja contigo y duda de tu ruta"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la resistencia a dejarse convencer.",
+        "userGoal": "Reconoce la objeción, pide que te escuchen y responde.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "everyday": {
+        "scenario": "Una amistad ya ha decidido que está en contra de tu plan.",
+        "userGoal": "Consigue que te escuche y responde a su objeción.",
+        "personaRole": "una amistad que piensa que tu plan es una locura"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: le quita fuerza a la objeción que la otra persona estaba preparando, porque la dices tú antes.",
+        "Incorrecto: la frase no afecta a la autoridad de quien escucha, sino a su objeción.",
+        "Incorrecto: no elimina la necesidad de dar pruebas; solo se adelanta a la objeción."
+      ],
+      "q3": [
+        "Correcto: alargarte gasta la buena voluntad que pediste.",
+        "Incorrecto: la obligación de ser breve no viene de que la frase sea informal, sino de haber pedido tiempo.",
+        "Incorrecto: no hay ningún impedimento gramatical; el motivo es no gastar la buena voluntad."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

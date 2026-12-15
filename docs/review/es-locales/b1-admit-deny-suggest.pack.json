@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Admitir, negar y sugerir",
+    "theme": "Un desacuerdo en el trabajo",
+    "summary": "Aprendiste a usar verbos como admit, suggest y deny para contar lo que alguien expresó. Estos verbos aportan más significado que say o tell.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para contar que alguien reconoce que algo es verdad, normalmente algo malo que hizo, y acepta la responsabilidad por un error. Puede ir seguido de una oración o de un sustantivo, como ves aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "cuando alguien aporta una idea o propuesta, no cuando da una orden o insiste. Puede ir seguido de una oración, un sustantivo o un verbo terminado en «-ing»; no se usa con la estructura de infinitivo con «to»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para contar que alguien afirma que algo no es verdad, a menudo cuando sostiene que no hizo nada malo. Puede ir seguido de un sustantivo o de una oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con una persona de tu vecindario fuera del edificio sobre un desacuerdo reciente entre unos amigos durante una barbacoa.",
+        "userGoal": "Describe cómo se desarrolló el desacuerdo usando verbos para transmitir actitud o intención.",
+        "personaRole": "persona del vecindario"
+      },
+      "work": {
+        "scenario": "Estás en una sala de reuniones con quien dirige tu equipo, hablando de un desacuerdo ocurrido en la última reunión del proyecto.",
+        "userGoal": "Explica cómo se desarrolló el desacuerdo usando verbos para transmitir actitud o intención.",
+        "personaRole": "responsable del equipo"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción de un hostal, donde quieren saber qué ocurrió durante un desacuerdo entre huéspedes en la sala común.",
+        "userGoal": "Describe el desacuerdo usando verbos para transmitir actitud o intención.",
+        "personaRole": "personal de recepción del hostal"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona que te orienta en la universidad para hablar de un desacuerdo ocurrido en tu grupo de estudio.",
+        "userGoal": "Describe cómo se desarrolló el desacuerdo usando verbos para transmitir actitud o intención.",
+        "personaRole": "persona de orientación universitaria"
+      },
+      "exam": {
+        "scenario": "Estás en un examen oral y te piden que describas un desacuerdo en el trabajo.",
+        "userGoal": "Describe cómo se desarrolló el desacuerdo usando verbos para transmitir actitud o intención.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: admit se usa cuando alguien reconoce que algo es verdad, normalmente algo malo que hizo.",
+        "Suggest sirve para comunicar una idea o propuesta, no para reconocer un error.",
+        "Deny sirve para afirmar que algo no es verdad, no para aceptar responsabilidad."
+      ],
+      "q3": [
+        "Correcto: deny puede ir seguido de una oración para afirmar que algo no es verdad.",
+        "Incorrecto: deny no se construye con «to» seguido de un verbo.",
+        "Incorrecto: deny no significa proponer un plan nuevo."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Atender una llamada de crisis",
+    "theme": "Informar con urgencia sobre un problema que aún evoluciona",
+    "summary": "Practicaste cómo mantener la claridad y la calma cuando la información todavía está incompleta. Aprendiste a separar lo confirmado, a contar lo que se está haciendo y a comprometerte con una hora para la siguiente novedad.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "separas los hechos confirmados de todo lo demás. Esa separación es lo que impide que una suposición se escuche como un hecho."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "informas de lo que se está haciendo, que muchas veces es lo que más necesita quien te escucha. Puedes contarlo con honestidad aunque todavía no se conozca la causa."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con «I'll update you at four» te comprometes con una hora, no con una respuesta. Si no das la novedad prometida, puedes dañar aún más la confianza, aunque todavía no haya una respuesta definitiva."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Fíjate también en esta otra frase:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Se rompió una tubería en algún lugar de tu edificio y nadie sabe todavía dónde. Tú eres la persona de contacto del edificio.",
+        "userGoal": "Informa con claridad a pesar de la incertidumbre.",
+        "personaRole": "alguien que vive en tu edificio"
+      },
+      "work": {
+        "scenario": "Una persona de la dirección quiere respuestas que nadie tiene todavía.",
+        "userGoal": "Separa lo que se sabe de lo que no se sabe.",
+        "personaRole": "alguien de la dirección que exige respuestas"
+      },
+      "travel": {
+        "scenario": "Trabajas para la aerolínea. Un vuelo está retenido en la puerta de embarque y aún no se conoce la causa.",
+        "userGoal": "Informa solo de lo que está confirmado.",
+        "personaRole": "una persona que viaja en el vuelo retrasado"
+      },
+      "academic": {
+        "scenario": "En una simulación de seminario, quien dirige tu tutoría hace el papel de cliente durante una interrupción del servicio.",
+        "userGoal": "Separa lo que se sabe de lo que no se sabe.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "Quien te examina te presiona para que des respuestas que no tienes.",
+        "userGoal": "Informa con claridad y comprométete a dar una novedad.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: la separación impide que una suposición se escuche como un hecho.",
+        "Incorrecto: no acorta la llamada; sirve para distinguir lo confirmado de lo demás.",
+        "Incorrecto: no tiene relación con evitar la voz pasiva."
+      ],
+      "q3": [
+        "Correcto: no dar una novedad prometida puede dañar aún más la confianza.",
+        "Incorrecto: una explicación larga no es lo que la lección señala como daño para la confianza.",
+        "Incorrecto: una disculpa temprana no es lo que la lección señala como daño para la confianza."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

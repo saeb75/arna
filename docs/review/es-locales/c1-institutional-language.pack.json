@@ -1,0 +1,146 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "El lenguaje institucional",
+    "theme": "Leer y responder un aviso oficial",
+    "summary": "Aprendiste el vocabulario habitual de la comunicación oficial. También viste cuáles son sus límites.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "presenta el asunto y sustituye a «about»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "La variante «with regards to» es frecuente, pero en la escritura formal a menudo se marca como error; usa la forma sin «s»."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "citas la norma que sigue una acción. Detrás va un sustantivo, como una política, un reglamento o un acuerdo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "es la más formal de las tres y es sobre todo jurídica:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Fuera de un texto legal o normativo, puede estorbar más que ayudar."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te piden una respuesta oficial.",
+        "userGoal": "Usa el registro con precisión.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Una carta para un cliente debe ser formal pero fácil de leer.",
+        "userGoal": "Equilibra la formalidad con la claridad.",
+        "personaRole": "alguien del trabajo que redacta una carta a un cliente"
+      },
+      "travel": {
+        "scenario": "Una solicitud formal exige una redacción oficial.",
+        "userGoal": "Usa el vocabulario institucional de forma adecuada.",
+        "personaRole": "quien atiende en la oficina de vivienda"
+      },
+      "academic": {
+        "scenario": "El seminario analiza la prosa burocrática.",
+        "userGoal": "Usa el vocabulario y valora lo que cuesta usarlo.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Un organismo regulador te escribió de manera formal y espera lo mismo en tu respuesta.",
+        "userGoal": "Responde en registro institucional.",
+        "personaRole": "quien representa a un organismo regulador y pide información"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «with regard to», sin «s», es la forma estándar.",
+        "Incorrecto: «with regards to» es frecuente, pero en la escritura formal suele marcarse como error.",
+        "Incorrecto: «with the regard of» no es la forma de esta expresión."
+      ],
+      "q3": [
+        "Correcto: su lugar es el texto legal o normativo.",
+        "Incorrecto: en un correo cotidiano entre colegas puede estorbar más que ayudar.",
+        "Incorrecto: es una expresión sobre todo jurídica; en la conversación puede estorbar más que ayudar."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

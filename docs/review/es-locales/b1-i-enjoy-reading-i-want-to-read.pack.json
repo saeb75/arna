@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Disfrutar, querer y preferir",
+    "theme": "Gustos y planes",
+    "summary": "Aprendiste qué verbos van seguidos de la forma en «-ing» y cuáles van seguidos de «to». Practicaste cómo expresar lo que disfrutas, lo que quieres hacer y lo que preferirías hacer.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En la estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ", el verbo que sigue a «enjoy» va en la forma terminada en «-ing», nunca con «to»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En la estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ", después de «want» va «to» y luego el verbo en su forma base. No uses la forma terminada en «-ing»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En la estructura"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": ", el verbo va en su forma base, sin «to» y sin la terminación «-ing». Al hablar, «I would rather» suele acortarse a «I'd rather»."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás conversando con Sophie, una amistad, en una cafetería sobre sus pasatiempos y lo que quieren hacer este fin de semana.",
+        "userGoal": "Describe tus pasatiempos y di qué quieres hacer este fin de semana usando las expresiones de la lección.",
+        "personaRole": "amistad"
+      },
+      "work": {
+        "scenario": "Estás en un descanso con Michael, alguien de tu equipo, hablando sobre tareas laborales y preferencias.",
+        "userGoal": "Habla sobre las tareas que disfrutas y en cuáles quieres trabajar usando las expresiones de la lección.",
+        "personaRole": "colega"
+      },
+      "travel": {
+        "scenario": "Estás hablando con Luca, que trabaja como guía de turismo y te ayuda a planificar las actividades de tus vacaciones.",
+        "userGoal": "Describe qué actividades disfrutas y qué quieres hacer durante el viaje usando las expresiones de la lección.",
+        "personaRole": "guía de turismo"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona responsable de tu orientación académica, Patel, para hablar sobre tus preferencias de estudio y tus planes futuros.",
+        "userGoal": "Explica qué materias disfrutas y qué quieres estudiar después usando las expresiones de la lección.",
+        "personaRole": "responsable de orientación académica"
+      },
+      "exam": {
+        "scenario": "Estás en una prueba oral con Green, que te pregunta por tus intereses y planes futuros.",
+        "userGoal": "Usa las expresiones de la lección para hablar sobre lo que te gusta y lo que quieres hacer.",
+        "personaRole": "responsable de la evaluación"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Después de «enjoy» no se usa «to» más el verbo.",
+        "Correcto: después de «enjoy» se usa la forma terminada en «-ing».",
+        "Después de «enjoy» no se usa el verbo en su forma base."
+      ],
+      "q3": [
+        "Después de «I'd rather» no se usa «to».",
+        "Después de «I'd rather» no se usa la forma terminada en «-ing».",
+        "Correcto: después de «I'd rather» se usa el verbo en su forma base."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Explicarte con claridad",
+    "theme": "Enseñar algo a una amistad",
+    "summary": "Aprendiste a explicar ideas complicadas con palabras sencillas. Practicaste frases útiles para expresar tu mensaje con claridad.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "para empezar a explicar algo de otra manera o de forma más sencilla. Así muestras que quieres ayudar a la otra persona a entender."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "para decir lo mismo de una forma más sencilla o clara. Ayuda a que la otra persona vea tu idea desde otro ángulo."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "para comprobar si la otra persona ha entendido tu explicación. También la invita a hacer preguntas si algo no está claro."
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Estás con Lucy en el jardín comunitario de tu edificio y te pide que le expliques la banca en línea.",
+        "userGoal": "Ayuda a Lucy a entender los aspectos básicos de la banca en línea con palabras sencillas y las frases objetivo.",
+        "personaRole": "persona que vive en tu edificio"
+      },
+      "work": {
+        "scenario": "Estás en la sala de descanso de la oficina y Tom te pregunta por la herramienta de gestión de proyectos que usa tu equipo.",
+        "userGoal": "Explica a Tom la herramienta de gestión de proyectos con términos sencillos y las frases objetivo.",
+        "personaRole": "persona recién incorporada a tu equipo"
+      },
+      "travel": {
+        "scenario": "Estás en la recepción del hotel y Sophie siente curiosidad por saber cómo funciona tu adaptador de viaje.",
+        "userGoal": "Explica cómo funciona el adaptador de viaje con un lenguaje sencillo y las frases objetivo.",
+        "personaRole": "personal de recepción del hotel"
+      },
+      "academic": {
+        "scenario": "Estás estudiando en la biblioteca y Ben te pide que le expliques un tema científico complicado.",
+        "userGoal": "Ayuda a Ben a entender el concepto científico usando un lenguaje claro y las frases objetivo.",
+        "personaRole": "alguien de tu clase"
+      },
+      "exam": {
+        "scenario": "Estás en la sala de un examen oral y la señora Carter te pide que expliques una idea difícil de forma sencilla.",
+        "userGoal": "Demuestra que sabes explicar con claridad un tema complicado usando las frases objetivo.",
+        "personaRole": "persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcta: sirve para empezar a explicar una idea de otra manera o de forma más sencilla.",
+        "Esta frase comprueba si la otra persona ha entendido; no inicia una nueva explicación.",
+        "Esta expresión sirve para dar las gracias, no para reformular una explicación."
+      ],
+      "q3": [
+        "Correcta: comprueba si la otra persona entiende y le permite plantear dudas.",
+        "Esta frase inicia una explicación diferente o más sencilla; no comprueba la comprensión.",
+        "Esta expresión reformula una idea con mayor claridad; no pregunta si se ha entendido."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

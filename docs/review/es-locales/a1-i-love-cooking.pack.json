@@ -1,0 +1,117 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Me encanta cocinar",
+    "theme": "Descubrir gustos en común",
+    "summary": "Aprendiste a decir qué actividades te gustan, te encantan o no te gustan. También aprendiste a usar la forma terminada en «-ing».",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Después de «enjoy», el verbo siguiente lleva la forma terminada en «-ing». Esta forma también es muy común después de «like», «love» y «hate», como aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". Observa estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          },
+          {
+            "kind": "l1",
+            "text": "La intensidad va de odiarlo a que no te guste, luego a que te guste y, finalmente, a que te encante."
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para expresar una idea negativa, usa la forma negativa de «like» seguida de un verbo terminado en «-ing»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Mira cómo cambia según la persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Decir que una actividad no te molesta significa que te parece bien y no es un problema:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e3"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad tienen el sábado libre y todavía no tienen planes.",
+        "userGoal": "Di qué te gusta hacer y busca una actividad que les guste tanto a ti como a tu amistad.",
+        "personaRole": "una amistad que planea un día libre"
+      },
+      "work": {
+        "scenario": "Tu equipo está eligiendo una actividad para un día de empresa.",
+        "userGoal": "Di qué te gusta hacer y qué preferirías no hacer.",
+        "personaRole": "una persona del equipo que organiza la actividad"
+      },
+      "travel": {
+        "scenario": "Conoces a una persona viajera que busca compañía para pasar el día.",
+        "userGoal": "Di qué te gusta hacer cuando viajas.",
+        "personaRole": "una persona viajera del mismo hostal"
+      },
+      "academic": {
+        "scenario": "La clase está hablando sobre el tiempo libre.",
+        "userGoal": "Di qué actividades te encantan y cuáles odias hacer.",
+        "personaRole": "la persona que imparte la clase"
+      },
+      "exam": {
+        "scenario": "La persona examinadora te pregunta por tu tiempo libre.",
+        "userGoal": "Habla de lo que te gusta y no te gusta hacer.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «love», el verbo lleva aquí la forma terminada en «-ing».",
+        "Incorrecto: aquí «travel» debe llevar la terminación «-ing».",
+        "Incorrecto: no se usa «am» antes de «love» en esta estructura."
+      ],
+      "q3": [
+        "Correcto: esta expresión indica que algo te parece bien y no es un problema.",
+        "Incorrecto: esta opción expresa odio, una reacción negativa fuerte.",
+        "Incorrecto: esta no es la expresión que indica que algo te parece bien."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

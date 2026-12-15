@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Adelantarse a las objeciones",
+    "theme": "Defender una idea ante un público que sabes que es escéptico",
+    "summary": "Practicaste cómo plantear tú una objeción antes de que la otra persona pudiera hacerlo. También aprendiste a anunciar cómo vas a responderla.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "planteas la objeción con la voz de la otra persona. Plantearla primero demuestra que la has considerado y no que se te ha pasado por alto. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "planteas una objeción frecuente sin atribuírsela a quien te escucha. Así evitas poner palabras en boca de la otra persona:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Cuando empiezas con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "le das una forma a la respuesta antes de dar el contenido. Anunciar la forma de la respuesta evita que suene improvisada:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Una amistad siempre detecta el punto débil de cualquier plan.",
+        "userGoal": "Plantea las objeciones antes de que lo haga la otra persona.",
+        "personaRole": "una amistad que siempre encuentra el fallo"
+      },
+      "work": {
+        "scenario": "Una propuesta tiene que superar un examen riguroso en una sola sesión.",
+        "userGoal": "Adelántate a las objeciones.",
+        "personaRole": "una persona que decide y tiene poco tiempo"
+      },
+      "travel": {
+        "scenario": "Quien coordina un grupo de viaje está decidiendo si cambia la ruta.",
+        "userGoal": "Plantea y responde las objeciones más probables.",
+        "personaRole": "la persona que coordina el grupo de viaje"
+      },
+      "academic": {
+        "scenario": "En el seminario se analiza la argumentación que se anticipa a las objeciones.",
+        "userGoal": "Plantea objeciones y respóndelas.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen van a poner objeciones a cualquier cosa que propongas.",
+        "userGoal": "Adelántate a las objeciones.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: demuestra que has considerado la objeción y que no se te ha pasado por alto.",
+        "Incorrecto: plantear la objeción no acorta la propuesta; muestra que la has tenido en cuenta.",
+        "Incorrecto: no impide que la otra persona hable; muestra que ya pensaste en su objeción."
+      ],
+      "q3": [
+        "Correcto: anunciar la forma de la respuesta evita que suene improvisada.",
+        "Incorrecto: no acorta la respuesta; le da una forma antes del contenido.",
+        "Incorrecto: la objeción no desaparece; simplemente tu respuesta suena preparada."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

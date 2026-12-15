@@ -1,0 +1,131 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Lo haría si pudiera",
+    "theme": "Responder sin repetir lo que se acaba de decir",
+    "summary": "Aprendiste a omitir la parte del verbo que tu interlocutor ya puede deducir. También viste cuándo es mejor decir la frase completa.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "En esta frase, después de «would» y de «could» se omite la parte del verbo que se repetiría:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "El auxiliar se queda; solo se quita lo que ya se sabe. Pasa lo mismo aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión «I'd love to» termina en «to» y deja el verbo sin decir:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Es la manera habitual y cortés de rechazar algo, y casi nunca hace falta completarla. Funciona igual en este ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "omites el verbo que la otra persona acaba de usar:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Esta omisión solo funciona cuando lo que falta se recupera por el contexto:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Si tu interlocutor tiene que adivinar, mejor di la frase completa."
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "exam": {
+        "scenario": "En el examen te ofrecen algo que debes rechazar.",
+        "userGoal": "Rechaza con pocas palabras.",
+        "personaRole": "quien te examina"
+      },
+      "work": {
+        "scenario": "Alguien del trabajo necesita una ayuda que no puedes dar.",
+        "userGoal": "Rechaza sin dar demasiadas explicaciones.",
+        "personaRole": "alguien del trabajo que te pide ayuda"
+      },
+      "travel": {
+        "scenario": "En la casa donde te alojas no dejan de ofrecerte cosas y debes rechazarlas.",
+        "userGoal": "Rechaza con cortesía y con pocas palabras.",
+        "personaRole": "quien te recibe en su casa y te ofrece más comida"
+      },
+      "academic": {
+        "scenario": "El seminario analiza cómo hablar con economía de palabras.",
+        "userGoal": "Omite lo que se puede recuperar por el contexto.",
+        "personaRole": "quien dirige el seminario"
+      },
+      "everyday": {
+        "scenario": "Una amistad te invita una y otra vez, y tú sigues rechazando.",
+        "userGoal": "Rechaza con pocas palabras.",
+        "personaRole": "una amistad que te invita una y otra vez"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: los auxiliares se quedan y solo se omite la parte ya conocida.",
+        "Incorrecto: repite «will» y vuelve a decir lo que debía omitirse.",
+        "Incorrecto: invierte el orden como en una pregunta y no completa la respuesta."
+      ],
+      "q2": [
+        "Correcto: la frase termina en «to» y deja el verbo sin decir.",
+        "Incorrecto: falta «to» después de «meant», y «forgot to it» no es correcto.",
+        "Incorrecto: después de «to» el verbo se deja sin decir; no se añade «it»."
+      ],
+      "q3": [
+        "Correcto: si tu interlocutor tiene que adivinar, hay que decir la frase completa.",
+        "Incorrecto: la longitud de la frase no es el criterio.",
+        "Incorrecto: el número de verbos no es el criterio."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

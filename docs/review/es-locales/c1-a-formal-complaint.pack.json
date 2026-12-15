@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Una queja formal",
+    "theme": "Elevar un problema que no se resolvió por vías informales",
+    "summary": "Practicaste cómo plantear un asunto grave en un inglés plenamente formal. Aprendiste a abrir la queja, señalar las pruebas y cerrar con una expectativa firme.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La fórmula"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "abre una queja formal sin emoción. Al dejar la emoción fuera, la atención se mantiene en las pruebas y en la solución que pides. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "señalas las pruebas sin acusar a nadie. Así son los hechos los que sostienen la acusación, y no tú:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También funciona así:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Al cerrar con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "expresas una expectativa y no una amenaza. Es una expectativa firme, pero no suena abiertamente amenazante:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Hay que presentar por escrito una queja grave.",
+        "userGoal": "Plantea la queja de manera formal.",
+        "personaRole": "responsable del departamento de reclamaciones"
+      },
+      "work": {
+        "scenario": "Un proveedor ha fallado repetidamente y hay que decírselo de manera formal.",
+        "userGoal": "Expón la queja de manera formal.",
+        "personaRole": "una persona de la dirección de la empresa proveedora"
+      },
+      "travel": {
+        "scenario": "Una queja ha llegado hasta un organismo independiente.",
+        "userGoal": "Exponla de manera formal y con pruebas.",
+        "personaRole": "una persona del organismo independiente que atiende quejas"
+      },
+      "academic": {
+        "scenario": "En el seminario se analizan las quejas por escrito.",
+        "userGoal": "Plantea una queja de manera formal.",
+        "personaRole": "quien dirige tu tutoría"
+      },
+      "exam": {
+        "scenario": "En el examen te piden una queja formal.",
+        "userGoal": "Abre la queja, presenta las pruebas y ciérrala.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «I trust this will» expresa una expectativa firme sin sonar a amenaza.",
+        "Incorrecto: anuncia una acción inmediata y suena a amenaza, no a expectativa.",
+        "Incorrecto: es una amenaza abierta, justo lo que se quiere evitar."
+      ],
+      "q3": [
+        "Correcto: sin emoción, la atención se mantiene en las pruebas y en la solución que pides.",
+        "Incorrecto: la razón no es la extensión de la carta, sino dónde se pone la atención.",
+        "Incorrecto: no es una cuestión de gramática, sino de mantener la atención en las pruebas."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

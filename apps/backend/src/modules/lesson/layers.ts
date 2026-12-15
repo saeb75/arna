@@ -13,6 +13,7 @@ import {
   type LessonContentV7,
   type LessonCore,
   type LessonLocalePack,
+  type LocaleSceneText,
   type RichText,
   type SceneSet,
   type Track,
@@ -348,6 +349,14 @@ export interface ResolvedLesson {
   sceneSet: SceneSet;
   sceneSetId: string;
   localeId: string | null;
+  /** Dil paketinin giriş cümlesi (selamlamada ders adının yerine) — paket yoksa/eskiyse null */
+  intro: string | null;
+  /**
+   * Sahnenin öğretmen cinsiyetine göre ana-dil sürümleri (paket `byGender`) — yoksa null.
+   * `content` paylaşımlı ve NÖTR sahneyi taşır; sürüm, karakter adının değiştiği adımda
+   * (`castLessonContent`) pinli öğretmenin cinsiyetiyle seçilir.
+   */
+  sceneByGender: { male: LocaleSceneText; female: LocaleSceneText } | null;
   track: Track;
   catalog: { id: string; titleEn: string; themeHint: string; level: string };
 }
@@ -425,6 +434,8 @@ export async function resolveLesson(userId: string, catalogLessonId: string): Pr
     sceneSet,
     sceneSetId: sceneRow.id,
     localeId,
+    intro: pack?.intro ?? null,
+    sceneByGender: pack?.scenes[track]?.byGender ?? null,
     track,
     catalog: { id: lesson.id, titleEn: lesson.title, themeHint: lesson.themeHint, level: lesson.level },
   };

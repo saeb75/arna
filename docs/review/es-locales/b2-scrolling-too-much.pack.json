@@ -1,0 +1,138 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "¿Demasiado tiempo en la pantalla?",
+    "theme": "Una charla sincera sobre los hábitos con el teléfono",
+    "summary": "Practicaste cómo hablar de un hábito que te gustaría cambiar. Aprendiste a reconocer el problema, a describir lo que haces sin decidirlo y a decir que quieres reducirlo.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Con"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido de «time on» reconoces el problema sin rodeos. «Too much» ya lleva el juicio, así que no hace falta añadir más crítica. Mira:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "«I can't help» describe algo que haces sin decidir hacerlo. Después va una forma en «-ing», nunca «to», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "y en este ejemplo:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y otro más:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "La expresión"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "significa reducir, no dejar algo por completo. En cambio, «cut out» significa dejarlo del todo, y eso es afirmar otra cosa. Fíjate:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Y también:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad reconocen que tienen el mismo hábito.",
+        "userGoal": "Describe el tuyo con sinceridad.",
+        "personaRole": "una amistad con el mismo hábito"
+      },
+      "work": {
+        "scenario": "Concentrarse en el trabajo se ha vuelto difícil.",
+        "userGoal": "Describe el hábito y los cambios que hayas hecho.",
+        "personaRole": "alguien del trabajo que habla de la concentración"
+      },
+      "travel": {
+        "scenario": "Una conversación sobre la vida diaria acaba en el tema de los teléfonos.",
+        "userGoal": "Describe tus hábitos con sinceridad.",
+        "personaRole": "quien te aloja y siente curiosidad por tus hábitos"
+      },
+      "academic": {
+        "scenario": "La clase está hablando de los hábitos con las pantallas.",
+        "userGoal": "Describe un hábito y un cambio.",
+        "personaRole": "quien imparte la clase"
+      },
+      "exam": {
+        "scenario": "En el examen te preguntan por los hábitos de hoy en día.",
+        "userGoal": "Habla del tema con sinceridad y con detalle.",
+        "personaRole": "quien te examina"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: «cut down on» significa reducir, no dejar por completo.",
+        "Incorrecto: «cut out» significa dejar algo del todo.",
+        "Incorrecto: «give up» significa abandonar algo, no solo reducirlo."
+      ],
+      "q3": [
+        "Correcto: con «I» y «too much» la persona reconoce su propio problema sin rodeos.",
+        "Incorrecto: habla de todo el mundo; no reconoce un problema propio.",
+        "Incorrecto: habla de cómo están diseñados los teléfonos; no reconoce un problema propio."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  },
+  "model": "claude-fable-5-2"
+}

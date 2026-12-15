@@ -1,0 +1,142 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Antes fumaba",
+    "theme": "Cómo eras hace diez años",
+    "summary": "Aprendiste a usar «used to» para hábitos y estados del pasado que ya no son ciertos. También aprendiste a formar oraciones negativas y preguntas.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido del verbo en su forma base para hablar de hábitos o estados que eran ciertos en el pasado, pero ya no lo son. No sirve para describir hábitos ni estados del presente:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo con un estado es:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir que algo no era cierto en el pasado, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido del verbo en su forma base. Después de «didn't», no añadas «-d» a «use»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "l1",
+            "text": "También puedes verlo aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      },
+      "p3": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para preguntar por hábitos o estados del pasado, usa"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3"
+          },
+          {
+            "kind": "l1",
+            "text": "seguido del verbo en su forma base. En las preguntas, tampoco se añade «-d» a «use»:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e1"
+          },
+          {
+            "kind": "l1",
+            "text": "Otro ejemplo es:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p3e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Te encuentras con Sophie en una cafetería después de diez años sin verse.",
+        "userGoal": "Cuenta cómo han cambiado tus hábitos y tu estilo de vida desde que eras más joven.",
+        "personaRole": "amistad de la época escolar"
+      },
+      "work": {
+        "scenario": "Estás almorzando con James y hablan de sus trabajos y rutinas del pasado.",
+        "userGoal": "Describe cómo han cambiado tus hábitos y rutinas de trabajo con los años.",
+        "personaRole": "colega de trabajo"
+      },
+      "travel": {
+        "scenario": "Anna y tú conversan en la sala común de un hostal mientras viajan por otro país.",
+        "userGoal": "Habla de cómo eran diferentes tus hábitos e intereses de viaje en el pasado.",
+        "personaRole": "persona con quien compartes habitación en el hostal"
+      },
+      "academic": {
+        "scenario": "Te reúnes con la persona responsable de tu orientación universitaria, Patel, para la primera sesión.",
+        "userGoal": "Explica cómo han cambiado tus hábitos de estudio o intereses académicos con los años.",
+        "personaRole": "responsable de orientación universitaria"
+      },
+      "exam": {
+        "scenario": "Estás en una sala de examen oral con Wilson.",
+        "userGoal": "Describe cómo eran diferentes tu vida, tus hábitos o tus intereses hace diez años.",
+        "personaRole": "responsable del examen oral"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de «Did you», se usa «use to» sin «-d».",
+        "Incorrecto: en una pregunta con «Did», «use» no lleva «-d».",
+        "Incorrecto: para preguntar por un hábito o estado del pasado se usa «Did you use to»."
+      ],
+      "q3": [
+        "Correcto: después de «didn't», se usa «use to» sin «-d».",
+        "Incorrecto: «used» no lleva «-d» después de «didn't».",
+        "Incorrecto: esta forma negativa del pasado requiere «didn't use to»."
+      ],
+      "q4": [
+        "Correcto: «used to» expresa un hábito o estado pasado que ya no es cierto.",
+        "Incorrecto: en una oración afirmativa se necesita «used to», con «-d».",
+        "Incorrecto: «was used to» no es la forma enseñada para expresar este hábito o estado pasado."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}

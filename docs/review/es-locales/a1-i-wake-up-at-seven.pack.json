@@ -1,0 +1,109 @@
+{
+  "pack": {
+    "l10nFormat": 1,
+    "title": "Me despierto a las siete",
+    "theme": "Comparar rutinas de la mañana",
+    "summary": "Aprendiste a hablar de tu rutina diaria con I, you, we y they. También aprendiste a indicar la hora y la frecuencia de una actividad.",
+    "teachPoints": {
+      "p1": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para hablar de cosas que haces todos los días, usa el verbo en su forma básica después de «I», «you», «we» y «they», como en"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1"
+          },
+          {
+            "kind": "l1",
+            "text": ". No añadas «-s» al verbo. Para indicar una hora concreta, usa «at», como muestran estos ejemplos:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e2"
+          },
+          {
+            "kind": "l1",
+            "text": "Observa también la forma básica del verbo aquí:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p1e3"
+          }
+        ]
+      },
+      "p2": {
+        "runs": [
+          {
+            "kind": "l1",
+            "text": "Para decir con qué frecuencia ocurre algo, puedes añadir expresiones como las de"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2"
+          },
+          {
+            "kind": "l1",
+            "text": ". Normalmente van al final de la oración:"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e1"
+          },
+          {
+            "kind": "core_ref",
+            "refId": "p2e2"
+          }
+        ]
+      }
+    },
+    "scenes": {
+      "everyday": {
+        "scenario": "Tú y una amistad comparan sus rutinas diarias.",
+        "userGoal": "Describe tu día y pregunta por su rutina.",
+        "personaRole": "una amistad que compara rutinas"
+      },
+      "work": {
+        "scenario": "Una persona de tu trabajo tiene un horario diferente y quiere organizar reuniones.",
+        "userGoal": "Explica cuándo empiezas, trabajas y terminas.",
+        "personaRole": "una persona de otro turno"
+      },
+      "travel": {
+        "scenario": "Te alojas con una familia que te explica su rutina.",
+        "userGoal": "Describe tu día habitual y pregunta por el suyo.",
+        "personaRole": "una persona de la familia anfitriona"
+      },
+      "academic": {
+        "scenario": "La clase habla sobre las rutinas diarias.",
+        "userGoal": "Describe un día normal entre semana.",
+        "personaRole": "tu docente"
+      },
+      "exam": {
+        "scenario": "En un examen te preguntan por tu día habitual.",
+        "userGoal": "Describe tu rutina diaria e indica las horas.",
+        "personaRole": "la persona examinadora"
+      }
+    },
+    "quizFeedback": {
+      "q1": [
+        "Correcto: después de I se usa el verbo en su forma básica.",
+        "Incorrecto: después de I no se añade -s al verbo.",
+        "Incorrecto: para esta rutina se usa directamente la forma básica del verbo después de I."
+      ],
+      "q3": [
+        "Correcto: expresa una rutina habitual con they, una hora y every day.",
+        "Incorrecto: esta opción habla de algo que está ocurriendo ahora, no de una rutina diaria.",
+        "Incorrecto: esta opción habla de ayer, no de una rutina habitual."
+      ]
+    }
+  },
+  "report": {
+    "errors": [],
+    "warnings": []
+  }
+}
