@@ -15,3 +15,8 @@ if [ "$1" = "generate" ]; then
 fi
 $PY -I "$P/scene_cutout.py" "$H/duo_talk.jpg" "$A/onboarding/pose_talk.webp" 720
 $PY -I "$P/scene_cutout.py" "$H/duo_walk.jpg" "$A/onboarding/pose_walk.webp" 960
+$PY -I "$P/scene_cutout.py" "$H/duo_plan.jpg" "$A/onboarding/pose_plan.webp" 720
+# Rol kıyafetli tekli pozlar (tanıtımın rol yapma sayfası) — kaynaklar bu klasörde
+$PY -I "$P/scene_cutout.py" "$H/rp_barista.jpg" "$A/avatars/lena/pose_barista.webp" 960
+$PY -I "$P/scene_cutout.py" "$H/rp_office.jpg" "$A/avatars/lena/pose_office.webp" 960
+$PY -I "$P/scene_cutout.py" "$H/rp_reception.jpg" "$A/avatars/kai/pose_reception.webp" 960

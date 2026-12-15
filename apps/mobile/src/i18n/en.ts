@@ -225,6 +225,7 @@ export const en: UiStrings = {
       items: (name: string) => ["Lessons for your level", "Your daily goal", "Your role-play scenes", `${name} is getting to know you`],
       failed: "We couldn't save your plan.",
     },
+    account: { eyebrow: "ALL SET" },
     plan: {
       eyebrow: "YOUR PLAN",
       title: (name: string) => (name ? `${name}, your path is ready` : "Your path is ready"),
@@ -400,6 +401,13 @@ export const en: UiStrings = {
     taskSayOrType: "Say or type your answer",
     taskChooseOrSay: "Pick an option or say the answer",
     practiceTargets: "Use in this conversation",
+    allTargetsDone: "All goals done",
+    targetsTitle: "Goals",
+    translateBubble: "Translate",
+    translateBubbleHide: "Hide translation",
+    translateExamples: "Translate examples",
+    translateExamplesHide: "Hide translations",
+    devJump: { drills: "DEV → Exercises", roleplay: "DEV → Role-play" },
   },
 
   drill: {

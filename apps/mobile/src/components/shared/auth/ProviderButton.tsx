@@ -1,7 +1,7 @@
 import { ActivityIndicator, Pressable, Text, View } from "react-native";
-import type { SignInProvider } from "../../controllers/AuthController";
-import { strings } from "../../i18n";
-import { useThemeColors } from "../../theme/useThemeColors";
+import type { SignInProvider } from "../../../controllers/AuthController";
+import { strings } from "../../../i18n";
+import { useThemeColors } from "../../../theme/useThemeColors";
 import { AppleLogo } from "./AppleLogo";
 import { GoogleLogo } from "./GoogleLogo";
 

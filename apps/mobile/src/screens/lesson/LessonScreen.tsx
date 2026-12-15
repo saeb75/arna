@@ -7,6 +7,8 @@ import { NoticeBar } from "../../components/shared/NoticeBar";
 import { ReviewSheet } from "../../components/shared/ReviewSheet";
 import { UserTurn } from "../../components/shared/UserTurn";
 import { WordCard } from "../../components/shared/WordCard";
+import { BubbleTranslate } from "../../components/shared/BubbleTranslate";
+import { exampleTexts, isEnglishOnly } from "../../domain/richText";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { LoadFailed } from "../../components/ui/LoadFailed";
 import { Skeleton } from "../../components/ui/Skeleton";
@@ -18,14 +20,16 @@ import { useLessonSessionStore, type LessonMessage } from "../../stores/useLesso
 import { CaptionCard } from "./CaptionCard";
 import { HintCard } from "./HintCard";
 import { LessonDock } from "./LessonDock";
-import { LessonStage, STAGE_SIZE } from "./LessonStage";
+import { StageCard, STAGE_SIZE } from "../../components/shared/StageCard";
 import { LessonStart } from "./LessonStart";
 import { LessonTopBar } from "./LessonTopBar";
 import { lessonProgress } from "./lessonProgress";
 import { TaskCard } from "./TaskCard";
 import { TranscriptSheet } from "./TranscriptSheet";
-import { PracticeTargets } from "./PracticeTargets";
 import { DrillStage } from "./drills/DrillStage";
+import { DevJumpBar } from "./DevJumpBar";
+import { ExamplesTranslate } from "./ExamplesTranslate";
+import { TargetList } from "../../components/shared/TargetList";
 
 /**
  * DERS EKRANI — yalnız store'dan okur, yalnız controller çağırır (CLAUDE.md).
@@ -45,12 +49,14 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
   const insets = useSafeAreaInsets();
   const {
     lesson, loadError, started, phase, beatIndex, awaiting, practiceTurn, avatarId, tutorName,
-    messages, promptMessageId, hint, notice, speaking, recording, busy, grace, resume, drill, practiceUsed,
+    messages, promptMessageId, hint, notice, speaking, recording, busy, grace, resume, drill, practiceUsed, sessionId,
   } = useLessonSessionStore();
   const scrollRef = useRef<ScrollView>(null);
   // Kullanıcı en alttaysa yeni söz akışı kaydırır; yukarıda geçmişi okurken kaydırmaz
   const atBottomRef = useRef(true);
   const [transcriptOpen, setTranscriptOpen] = useState(false);
+  // Hedef panelinin ölçülen boyu — sohbet onun altından başlar (sığmazsa panel avatardan uzun olabilir)
+  const [targetsHeight, setTargetsHeight] = useState<number>(STAGE_SIZE.height);
 
   useEffect(() => {
     void LessonSessionController.open(catalogLessonId);
@@ -124,6 +130,8 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
    * ve okuması için yarım saniye tanınıyor (grace).
    */
   const inputLocked = busy || grace;
+  const practice = phase === "practice" && !drills;
+  const practiceTargets = lesson.practice.mustUse.map((p) => ({ id: p, label: p, done: practiceUsed.includes(p) }));
   const choice = beat?.kind === "exercise" && beat.answerSpec.kind === "choice" && beat.options?.length ? beat.options : null;
   const taskBeats = lesson.lecture.beats.filter((b) => b.kind === "exercise" || b.kind === "open_response");
   const ordinal = lesson.lecture.beats.slice(0, beatIndex + 1).filter((b) => b.kind === "exercise" || b.kind === "open_response").length;
@@ -154,7 +162,25 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
     if (m.role === "user") return <UserTurn key={m.id} messageId={m.id} text={m.text} />;
     // Akan yazı yalnız EN YENİ sözde (geçmiş anında görünür; animate bağlanışta okunur).
     // İngilizce kelimeye dokununca anlamı rıhtımın üstündeki kartta
-    return <CaptionCard key={m.id} message={m} animate={m.id === lastId} onWord={(w, sentence) => void NotebookController.lookup(w, sentence)} />;
+    const caption = <CaptionCard key={m.id} message={m} animate={m.id === lastId} onWord={(w, sentence) => void NotebookController.lookup(w, sentence)} />;
+    // Örnek cümle taşıyan anlatım: altında "Örnekleri çevir" (çeviriler kartın İÇİNDE açılır)
+    const examples = exampleTexts([...(m.points?.flat() ?? []), ...(m.runs ?? [])]);
+    if (examples.length) {
+      return (
+        <View key={m.id} className="gap-1.5">
+          {caption}
+          <ExamplesTranslate sessionId={sessionId} messageId={m.id} examples={examples} />
+        </View>
+      );
+    }
+    // Tamamen İngilizce söz (rol yapma replikleri, İngilizce anlatım): altında ana dile "Çevir"
+    if (m.points?.length || !isEnglishOnly(m.runs)) return caption;
+    return (
+      <View key={m.id} className="gap-1.5">
+        {caption}
+        <BubbleTranslate sessionId={sessionId} messageId={m.id} text={m.runs?.map((r) => r.text).join("") ?? m.text} />
+      </View>
+    );
   };
 
   return (
@@ -166,15 +192,16 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
           onClose={() => LessonSessionController.confirmExit()}
           onHint={() => LessonSessionController.showHint()}
         />
+        {/* Yalnız geliştirme derlemesi: oyun bloğuna / rol yapmaya atla (yayında çizilmez) */}
+        <DevJumpBar hasDrills={lesson.lecture.beats.some((b) => b.kind === "drills")} />
       </View>
-
-      {phase === "practice" && <PracticeTargets phrases={lesson.practice.mustUse} used={practiceUsed} />}
 
       <View className="flex-1">
         {drills ? (
           // Alt güvenli alan ÇALIŞMA ZAMANI değeri — gerekçeli inline stil (rıhtım yokken CTA'yı korur).
-          // Üst boşluk = köşedeki küçük avatar (96) + aralık
-          <Animated.View key="drills" entering={FadeInDown.duration(380)} className="flex-1 pt-[108px]" style={{ paddingBottom: insets.bottom + 8 }}>
+          // Üstte boşluk YOK (15 Ara 2026, kullanıcı kararı): madde yönergesi köşedeki küçük avatarın
+          // SOLUNA oturur (DrillStage), eskiden avatar için bırakılan 108 px'in solu boş kalıyordu
+          <Animated.View key="drills" entering={FadeInDown.duration(380)} className="flex-1 pt-1" style={{ paddingBottom: insets.bottom + 8 }}>
             <DrillStage items={drills} />
             {notice && <NoticeBar text={notice} />}
           </Animated.View>
@@ -182,6 +209,9 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
           <ScrollView
             ref={scrollRef}
             className="flex-1"
+            // Rol yapmada üstte sabit sıra [hedef | hoca] — sohbet onun ALTINDAN başlar (metin avatarın altına girmez).
+            // Ölçü avatar kartından — gerekçeli inline stil
+            style={practice ? { marginTop: Math.max(targetsHeight, STAGE_SIZE.height) + 12 } : undefined}
             contentContainerClassName="gap-3 px-4 pb-4 pt-1"
             showsVerticalScrollIndicator={false}
             onScroll={onScroll}
@@ -195,7 +225,7 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
               const el = renderMessage(m);
               // İlk söz sağ üstteki avatarın YANINA sığar; sonraki sözler avatarın altından tam genişlik akar.
               // Ölçü avatar kartından gelir — gerekçeli inline stil
-              return i === 0 ? (
+              return i === 0 && !practice ? (
                 <View key={m.id} style={{ marginRight: STAGE_SIZE.width + 12, minHeight: STAGE_SIZE.height }}>
                   {el}
                 </View>
@@ -206,11 +236,23 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
           </ScrollView>
         )}
 
+        {/* Rol yapmada dersin kalıpları: hocanın SOLUNDA, HEPSİ alt alta (15 Ara 2026, kullanıcı kararı; çip satırı
+            emekli). Tik = öğrencinin BİREBİR söylediği kalıp (practiceUsed) — yalnız gösterim. Ölçü karttan — inline stil */}
+        {practice && (
+          <View className="absolute left-4 top-1" style={{ right: STAGE_SIZE.width + 16 + 12 }}>
+            <TargetList
+              targets={practiceTargets}
+              minHeight={STAGE_SIZE.height}
+              onLayout={(e) => setTargetsHeight(e.nativeEvent.layout.height)}
+            />
+          </View>
+        )}
+
         {/* Avatar SAĞ ÜST köşede yüzer (12 Kas 2026, kullanıcı kararı) — ad/durum satırı yok, yanındaki
             alan konuşmaya kalır. Ağaçta TEK yerde: oyun bloğuna geçişte yeniden bağlanmaz (3D WebView yeniden yüklenmesin).
             Dokunuşu yutmaz — altından kaydırma çalışır */}
         <View pointerEvents="none" className="absolute right-4 top-1">
-          <LessonStage
+          <StageCard
             speaking={speaking}
             avatarId={avatarId}
             tutorName={tutorName}

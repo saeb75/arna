@@ -11,7 +11,7 @@ import { useOnboardingStore, type OnboardingStep } from "../stores/useOnboarding
 import { useTutorsStore } from "../stores/useTutorsStore";
 import { AttributionController } from "./AttributionController";
 import { MeController } from "./MeController";
-import { AuthController } from "./AuthController";
+import { AuthController, type SignInProvider } from "./AuthController";
 import { PaywallController } from "./PaywallController";
 import { NotificationController } from "./NotificationController";
 
@@ -21,12 +21,13 @@ let planRunning = false;
 type Answers = Parameters<ReturnType<typeof useOnboardingStore.getState>["set"]>[0];
 
 /**
- * Soru adımları — ilerleme çubuğu ve "n/7" bu sırayı sayar (meslek sorusu 30 Kas 2026'da kaldırıldı — kullanıcı kararı). Öğretmen seçimi ("teacher")
+ * Soru adımları — ilerleme çubuğu ve "n/7" bu sırayı sayar (meslek sorusu 30 Kas 2026'da kaldırıldı — kullanıcı kararı).
+ * İlgi alanları öğretmen seçiminden ÖNCE (15 Ara 2026, kullanıcı kararı). Öğretmen seçimi ("teacher")
  * açıklama dilinden ("tutor") ÖNCE gelir: dil sorusu seçilen öğretmenin adıyla sorulur.
  * Öğretmen kaydı yoksa (GET /v1/tutors boş) adım hiç görünmez — eski davranış.
  */
-const ALL_QUESTION_STEPS: OnboardingStep[] = ["language", "name", "track", "level", "teacher", "tutor", "interests", "goal"];
-const ORDER: OnboardingStep[] = ["welcome", "intro", ...ALL_QUESTION_STEPS, "building", "plan"];
+const ALL_QUESTION_STEPS: OnboardingStep[] = ["language", "name", "track", "level", "interests", "teacher", "tutor", "goal"];
+const ORDER: OnboardingStep[] = ["welcome", "intro", ...ALL_QUESTION_STEPS, "building", "plan", "account"];
 
 /** Taslaktaki ana dil — seçilmediyse telefondan gelen varsayılan */
 export function draftNativeLanguage(): string {
@@ -58,8 +59,8 @@ function hasTutors(): boolean {
 
 /**
  * İLK AÇILIŞ — tanıtım → 6–7 soru → plan hazırlanıyor (POST /v1/onboarding) →
- * plan → paywall → giriş → dersler (GlotCast deseni, 26 Kas 2026). Paywall ve giriş
- * SAYFA değil, planın üstünde açılır; ikisi de geçilebilir. Bildirim izni burada
+ * plan → paywall → hesap → dersler (GlotCast deseni, 26 Kas 2026). Paywall planın üstünde
+ * açılır; hesap (yalnız misafire) 15 Ara 2026'dan beri kendi SAYFASIDIR. İkisi de geçilebilir. Bildirim izni burada
  * sorulmaz: ders bitince ve her açılışta ön soruyla (NotificationController.maybeAsk).
  * LLM çağrısı YOK (katalog sabit).
  * Taslak cihazda kalıcı: uygulama kapanırsa kaldığı adımdan döner.
@@ -97,7 +98,7 @@ export class OnboardingController {
     if (!this.store().nativeLanguage && ALL_QUESTION_STEPS.indexOf(step) > 0) this.store().set({ nativeLanguage: deviceNativeLanguage() });
     // Eski sürümün kalıcı taslağı kaldırılan meslek adımında kalmışsa bir sonraki soruya geç
     if ((step as string) === "occupation") return this.store().set({ step: "goal", backwards: false });
-    if (!hasProfile && step === "plan") this.store().set({ step: "building", backwards: false });
+    if (!hasProfile && (step === "plan" || step === "account")) this.store().set({ step: "building", backwards: false });
   }
 
   static next(): void {
@@ -163,22 +164,34 @@ export class OnboardingController {
   }
 
   /**
-   * Plan ekranının eylemi: paywall (Pro'da atlanır) → giriş sheet'i (yalnız misafire)
-   * → dersler. Girişte MEVCUT bir hesaba geçilirse açılış kapısı yeniden koşar
-   * (AuthController.restart) — o zaman burada bitirilmez.
+   * Plan ekranının eylemi: paywall (Pro'da atlanır) → misafirse HESAP SAYFASI, değilse dersler.
    */
   static async afterPlan(): Promise<void> {
     if (planRunning) return;
     planRunning = true;
     try {
       await PaywallController.openUntilClosed("onboarding");
-      const before = useAuthStore.getState().session?.user.id;
-      if (useAuthStore.getState().isAnonymous) await AuthController.openLoginUntilClosed("onboarding");
-      if (useAuthStore.getState().session?.user.id !== before) return;
-      this.finish();
+      if (useAuthStore.getState().isAnonymous) this.store().set({ step: "account", backwards: false });
+      else this.finish();
     } finally {
       planRunning = false;
     }
+  }
+
+  /**
+   * Hesap sayfasında Apple/Google: misafir kalıcı olursa (aynı kullanıcı, ilerleme yerinde) dersler
+   * açılır. MEVCUT bir hesaba geçilirse açılış kapısı zaten yeniden koştu (AuthController.restart) —
+   * burada bir şey yapılmaz; vazgeçmek/hata sayfada kalır.
+   */
+  static async signInFromAccount(provider: SignInProvider): Promise<void> {
+    const result = await AuthController.signInWith(provider, { inSheet: false });
+    if (result === "linked") this.finish();
+  }
+
+  /** Hesap sayfasında "Şimdi değil" — misafir olarak dersler */
+  static skipAccount(): void {
+    HapticsService.tap();
+    this.finish();
   }
 
   static finish(): void {

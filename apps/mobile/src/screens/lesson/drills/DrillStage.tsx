@@ -9,6 +9,7 @@ import { drillItemKey } from "../../../domain/drills";
 import { strings } from "../../../i18n";
 import { useLessonSessionStore } from "../../../stores/useLessonSessionStore";
 import { HintCard } from "../HintCard";
+import { COMPACT_STAGE_SIZE } from "../../../components/shared/StageCard";
 import { DrillSummary } from "./DrillSummary";
 
 /**
@@ -63,12 +64,25 @@ export function DrillStage({ items }: { items: DrillItem[] }) {
 
   return (
     <View className="flex-1">
-      <Animated.View key={`h${key}`} entering={FadeInDown.duration(300)} className="gap-1 px-5 pb-3">
-        <Text className="text-xs font-bold tracking-widest text-brand">
-          {isRetry ? strings.drill.retryEyebrow : strings.drill.eyebrow(drill.cursor + 1, total)}
-        </Text>
-        <Text className="text-xl font-bold tracking-tight text-foreground">{strings.drill.instruction[item.type]}</Text>
-      </Animated.View>
+      {/* Yönerge = hocanın SÖZ BALONU, köşedeki küçük avatarın SOLUNDA (15 Ara 2026, kullanıcı kararı —
+          eskiden avatar için bırakılan şeridin solu boş kalıyor, yönerge altından başlıyordu). Hoca yönergeyi
+          zaten sesli okuyor; balonun avatara bakan üst köşesi sivri. Sağ pay = avatar + kenar (right-4) + aralık,
+          yükseklik en az avatar kadar → soru avatarın altından başlar. Ölçü avatar kartından — gerekçeli inline stil */}
+      <View
+        className="mb-4 justify-center pl-5"
+        style={{ minHeight: COMPACT_STAGE_SIZE.height, paddingRight: COMPACT_STAGE_SIZE.width + 16 + 10 }}
+      >
+        <Animated.View
+          key={`h${key}`}
+          entering={FadeInDown.duration(300)}
+          className="gap-1 rounded-3xl rounded-tr-md border border-border bg-card px-4 py-3"
+        >
+          <Text className="text-xs font-bold tracking-widest text-brand">
+            {isRetry ? strings.drill.retryEyebrow : strings.drill.eyebrow(drill.cursor + 1, total)}
+          </Text>
+          <Text className="text-lg font-bold leading-6 tracking-tight text-foreground">{strings.drill.instruction[item.type]}</Text>
+        </Animated.View>
+      </View>
 
       <DrillHostProvider value={host}>
         <DrillCard

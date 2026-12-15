@@ -11,9 +11,9 @@ import { strings } from "../../i18n";
 import { HapticsService } from "../../services/HapticsService";
 import { useAuthStore } from "../../stores/useAuthStore";
 import { useThemeColors } from "../../theme/useThemeColors";
-import { LegalLine } from "./LegalLine";
+import { LegalLine } from "../../components/shared/auth/LegalLine";
 import { type LoginReason, toLoginReason } from "./loginReason";
-import { ProviderButton } from "./ProviderButton";
+import { ProviderButton } from "../../components/shared/auth/ProviderButton";
 
 const REASON_ICON: Record<LoginReason, LucideIcon> = {
   profile: ShieldCheck,
@@ -45,8 +45,6 @@ export function LoginSheet() {
     void AuthController.appleAvailable().then((ok) => alive && setApple(ok));
     return () => {
       alive = false;
-      // Onboarding adımı sheet'in kapanmasını bekliyor olabilir
-      AuthController.loginClosed();
     };
   }, []);
 

@@ -41,8 +41,13 @@ export type SignInProvider = "apple" | "google";
 const PROVIDER_NAME: Record<SignInProvider, string> = { apple: "Apple", google: "Google" };
 
 let listening = false;
-/** Giriş sheet'inin kapanmasını bekleyenler (`openLoginUntilClosed` — onboarding adımı) */
-let loginWaiters: (() => void)[] = [];
+
+/**
+ * Girişin sonucu — çağıran ona göre sürer (onboarding'in hesap SAYFASI "linked"te dersleri açar):
+ * `linked` misafir kalıcı oldu (aynı kullanıcı) · `switched` mevcut hesaba geçildi (açılış kapısı
+ * yeniden koştu, çağıran bir şey yapmaz) · `cancelled` vazgeçildi · `failed` hata (toast gösterildi).
+ */
+export type SignInResult = "linked" | "switched" | "cancelled" | "failed";
 
 /** Bağlama "bu kimlik zaten bir hesabın" diye reddedildi → o hesaba giriş yapılır */
 function belongsToAnotherAccount(error: AuthError | Error | null | undefined): boolean {
@@ -141,22 +146,6 @@ export class AuthController {
 
   // --- giriş (Apple / Google) ------------------------------------------------
 
-  /** Giriş sheet'i bir ADIM olarak (onboarding, paywall'dan sonra): kapanınca çözülür */
-  static openLoginUntilClosed(reason: "onboarding"): Promise<void> {
-    return new Promise((resolve) => {
-      loginWaiters.push(resolve);
-      // Paywall'ın (tam ekran modal) kapanış geçişi bitsin — üst üste geçiş sheet'i yutabiliyor
-      setTimeout(() => router.push({ pathname: "/auth/login", params: { reason } }), 450);
-    });
-  }
-
-  /** Giriş sheet'i söküldü (girildi, "Şimdi değil" ya da kaydırıp kapatıldı) */
-  static loginClosed(): void {
-    const waiters = loginWaiters;
-    loginWaiters = [];
-    waiters.forEach((w) => w());
-  }
-
   /** Bu cihazda Apple girişi var mı (iOS) */
   static appleAvailable(): Promise<boolean> {
     return AppleAuthService.available();
@@ -170,13 +159,15 @@ export class AuthController {
   /**
    * Apple ya da Google: telefonun kendi sheet'i → ID belirteci → misafire bağla;
    * kimlik başka hesabınsa o hesaba gir. Vazgeçmek sessizdir, hata toast'tır.
+   * `inSheet`: giriş sheet'inden çağrıldı — bağlanınca sheet kapanır. Onboarding'in hesap
+   * SAYFASI false verir (orada geri gitmek onboarding'den çıkardı) ve sonuca göre sürer.
    */
-  static async signInWith(provider: SignInProvider): Promise<void> {
-    if (this.store().signingIn) return;
+  static async signInWith(provider: SignInProvider, { inSheet = true }: { inSheet?: boolean } = {}): Promise<SignInResult> {
+    if (this.store().signingIn) return "cancelled";
     this.store().set({ signingIn: provider });
     try {
       const credential = provider === "google" ? await GoogleAuthService.signIn() : await AppleAuthService.signIn();
-      if (!credential) return;
+      if (!credential) return "cancelled";
       // Apple adı yalnız ilk yetkilendirmede verir; Google'ınki belirteçte (metadata'dan okunur)
       const providerName = "fullName" in credential ? (credential.fullName as string | null) : null;
 
@@ -185,12 +176,12 @@ export class AuthController {
         if (!error) {
           AttributionController.signedIn(provider, true);
           await this.rememberName(providerName);
-          await this.afterLink();
-          return;
+          await this.afterLink(inSheet);
+          return "linked";
         }
         if (!belongsToAnotherAccount(error)) throw error;
         // Hesap zaten var: misafirin ilerlemesi varsa geride kalacağı sorulur
-        if (useMeStore.getState().me?.profile && !(await confirmSwitch())) return;
+        if (useMeStore.getState().me?.profile && !(await confirmSwitch())) return "cancelled";
       }
 
       const { data, error } = await supabase.auth.signInWithIdToken({ provider, token: credential.token });
@@ -200,9 +191,11 @@ export class AuthController {
       await this.rememberName(providerName, data.session.user);
       await this.restart(data.session);
       ToastController.success(strings.auth.signedIn);
+      return "switched";
     } catch (err) {
       if (__DEV__) console.warn(`[auth] ${provider} sign-in failed`, err);
       ToastController.error(strings.auth.failed(PROVIDER_NAME[provider]));
+      return "failed";
     } finally {
       this.store().set({ signingIn: null });
     }
@@ -223,13 +216,13 @@ export class AuthController {
     if (!draft.displayName.trim()) draft.set({ displayName: name });
   }
 
-  /** Bağlama bitti: yeni belirteç (is_anonymous=false) + profil tazele, sheet'i kapat */
-  private static async afterLink(): Promise<void> {
+  /** Bağlama bitti: yeni belirteç (is_anonymous=false) + profil tazele, sheet'ten geldiyse sheet'i kapat */
+  private static async afterLink(inSheet: boolean): Promise<void> {
     const { data } = await supabase.auth.refreshSession();
     if (data.session) this.store().setSession(data.session);
     await MeController.load();
     HapticsService.success();
-    if (router.canGoBack()) router.back();
+    if (inSheet && router.canGoBack()) router.back();
     ToastController.success(strings.auth.linked);
   }
 

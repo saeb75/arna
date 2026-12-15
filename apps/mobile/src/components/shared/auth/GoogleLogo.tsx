@@ -1,5 +1,5 @@
 import Svg, { Path } from "react-native-svg";
-import { useThemeColors } from "../../theme/useThemeColors";
+import { useThemeColors } from "../../../theme/useThemeColors";
 
 /** "Google ile devam et" düğmesindeki dört renkli G */
 export function GoogleLogo({ size = 20 }: { size?: number }) {

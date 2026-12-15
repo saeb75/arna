@@ -17,6 +17,7 @@ import { router } from "expo-router";
 import { api, errorCode } from "../api";
 import { AttributionController } from "./AttributionController";
 import { NotebookController } from "./NotebookController";
+import { exampleTexts } from "../domain/richText";
 import { tutorOfAvatarResponse } from "../domain/tutors";
 import { strings } from "../i18n";
 import { useMeStore } from "../stores/useMeStore";
@@ -80,6 +81,13 @@ let current: Pending | null = null;
 let pendingSeq = 0;
 /** ARAYA GİRMEDE bekletilen devam: hocanın kısa cevabından sonra çağrılır */
 let held: (() => void) | null = null;
+
+/**
+ * Devamda soru yeniden sorulurken (göster + seslendir) balon transkriptte ZATEN duruyor —
+ * aynı söz son balonsa yenisi eklenmez, mevcut balon kullanılır (yoksa soru iki kez
+ * görünüyordu). Yalnız devamın yeniden-soruşunda kurulur.
+ */
+let reuseLastTeacher = false;
 
 /** Sunucu script'i tamamen düşerse akış durmasın diye son çare metinler (web'le aynı) */
 const FALLBACK_PRACTICE_INTRO = enRuns("Now let's practise with a short role play.");
@@ -145,8 +153,14 @@ export class LessonSessionController {
   }
 
   private static pushTeacher(runs: RichText, points?: RichText[]): string {
+    if (reuseLastTeacher) {
+      reuseLastTeacher = false;
+      const last = this.store().messages.at(-1);
+      if (last?.role === "teacher" && last.text.trim() === runsText(runs).trim()) return last.id;
+    }
     const m: LessonMessage = { id: nextId(), role: "teacher", text: runsText(runs), runs, points };
     this.store().pushMessage(m);
+    this.openExampleGlosses(m);
     // Yeni metin ekrana düştüğü an kısa bir kilit: kullanıcı okumaya fırsat
     // bulmadan yanlışlıkla sözü kesmesin. Kilit YALNIZCA bu aralıkta; sonrasında
     // söz kesme serbest (web'deki INPUT_GRACE_MS ile aynı).
@@ -154,6 +168,13 @@ export class LessonSessionController {
     if (graceTimer) clearTimeout(graceTimer);
     graceTimer = setTimeout(() => this.store().set({ grace: false }), INPUT_GRACE_MS);
     return m.id;
+  }
+
+  /** Örnek cümle taşıyan hoca sözünde çeviriler VARSAYILAN AÇIK (yalnız gösterim — akış görmez) */
+  private static openExampleGlosses(m: LessonMessage): void {
+    const { sessionId } = this.store();
+    const examples = exampleTexts([...(m.points?.flat() ?? []), ...(m.runs ?? [])]);
+    if (sessionId && examples.length) void NotebookController.openExamples(sessionId, m.id, examples);
   }
 
   private static pushUser(text: string): string {
@@ -458,6 +479,8 @@ export class LessonSessionController {
       ),
     });
 
+    for (const m of messages) if (m.role === "teacher") this.openExampleGlosses(m);
+
     if (p.phase === "lecture") {
       if (p.awaiting === null) {
         // say/teach ORTASINDA çıkılmış: içerik geçmiş balonlarda zaten duruyor —
@@ -472,7 +495,9 @@ export class LessonSessionController {
       // oynatımda log'landı — yeniden-soruş log'lanmaz. enterBeat sayaçları
       // sıfırladığı için beat-içi sayaçlar ondan SONRA geri yüklenir: "yanlış +
       // çık + devam + yanlış" üçüncü hak DOĞURMAZ.
+      reuseLastTeacher = true;
       LessonSync.withoutLogging(() => this.enterBeat());
+      reuseLastTeacher = false;
       this.store().set({ attempt: p.attempt, beatExchanges: p.beatExchanges, invites: p.invites });
       return;
     }
@@ -599,6 +624,37 @@ export class LessonSessionController {
     LessonDrillController.close();
     this.store().set({ awaiting: null });
     this.later(300, () => this.advance());
+  }
+
+  // --- YALNIZ GELİŞTİRME: ekran düzenini denerken her seferinde baştan oynamamak için ---
+
+  /** Yürüyen sesi/adımı ve açık oyun bloğunu bırak — atlamadan önce ortak temizlik */
+  private static devHalt(): void {
+    this.dropPending();
+    VoiceService.stopPlayback(); // onEnd çağrılmaz: eski zincir atlanan yerden sürmesin
+    LessonDrillController.close();
+    this.store().set({ awaiting: null, speaking: false, fastForward: false, pendingInput: null, hint: null });
+  }
+
+  /** DEV: doğrudan dersin oyun bloğuna (eski formatlı derste blok yoksa bir şey yapmaz) */
+  static devJumpToDrills(): void {
+    const { lesson, sessionId } = this.store();
+    if (!__DEV__ || !lesson || !sessionId) return;
+    const index = lesson.lecture.beats.findIndex((b) => b.kind === "drills");
+    if (index < 0) return;
+    this.devHalt();
+    this.store().set({ phase: "lecture", beatIndex: index });
+    this.enterBeat();
+  }
+
+  /** DEV: doğrudan rol yapmaya (anlatım + oyun bloğu atlanır) */
+  static devJumpToPractice(): void {
+    const { lesson, sessionId } = this.store();
+    if (!__DEV__ || !lesson || !sessionId) return;
+    this.devHalt();
+    // startPractice idempotent: zaten practice'teyse yeniden başlaması için fazı geri al
+    this.store().set({ phase: "lecture", beatIndex: lesson.lecture.beats.length - 1 });
+    this.startPractice();
   }
 
   private static advance(): void {

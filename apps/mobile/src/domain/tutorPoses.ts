@@ -17,8 +17,8 @@ export interface PoseArt {
 const POSES: Record<string, Partial<Record<TutorPose, PoseArt>>> = {
   kai: { reception: { source: require("../../assets/avatars/kai/pose_reception.webp"), ratio: 697 / 960 } },
   lena: {
-    barista: { source: require("../../assets/avatars/lena/pose_barista.webp"), ratio: 507 / 960 },
-    office: { source: require("../../assets/avatars/lena/pose_office.webp"), ratio: 603 / 960 },
+    barista: { source: require("../../assets/avatars/lena/pose_barista.webp"), ratio: 509 / 960 },
+    office: { source: require("../../assets/avatars/lena/pose_office.webp"), ratio: 605 / 960 },
   },
 };
 
@@ -27,7 +27,7 @@ export function tutorPose(avatarId: string, pose: TutorPose): PoseArt | null {
 }
 
 /** Kai ile Lena belden yukarı yan yana (Kai el sallıyor, Lena anlatıyor) — tanıtımın konuşma sayfası */
-export const DUO_TALK: PoseArt = { source: require("../../assets/onboarding/pose_talk.webp"), ratio: 936 / 720 };
+export const DUO_TALK: PoseArt = { source: require("../../assets/onboarding/pose_talk.webp"), ratio: 938 / 720 };
 
 /** Kai ile Lena planı yazıyor (belden yukarı; Lena panoya yazar, Kai gösterir) — tanıtımın plan sayfası */
-export const DUO_PLAN: PoseArt = { source: require("../../assets/onboarding/pose_plan.webp"), ratio: 719 / 720 };
+export const DUO_PLAN: PoseArt = { source: require("../../assets/onboarding/pose_plan.webp"), ratio: 718 / 720 };

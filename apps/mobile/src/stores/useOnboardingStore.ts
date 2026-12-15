@@ -19,7 +19,12 @@ export type OnboardingStep =
   | "interests"
   | "goal"
   | "building"
-  | "plan";
+  | "plan"
+  /**
+   * HESAP SAYFASI — paywall'dan sonra, yalnız misafire (15 Ara 2026, kullanıcı kararı: sheet DEĞİL
+   * tam sayfa; eski GlotCast'in onboarding sonu giriş sayfası deseni). Başka yerlerde giriş sheet'i sürer.
+   */
+  | "account";
 
 /**
  * Onboarding taslağı — cihazda KALICI: uygulama kapanırsa kaldığı adımdan

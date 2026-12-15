@@ -446,8 +446,14 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
 - Onboarding: plan → **paywall** (`openUntilClosed("onboarding")`, GlotCast düzeni:
   kapat 1,2 sn sonra; kahraman öğrencinin KENDİ öğretmeni — gülümseyen büst marka dairesinde,
   yüzün yanında balon, iki bilgi çipi; 28 Kas 2026, kullanıcı kararı: kart yelpazesi + seviye
-  hapları "saçma duruyordu", emekli) → **giriş sheet'i**
-  (`AuthController.openLoginUntilClosed`, misafire, "Şimdi değil" ile geçilir) → dersler.
+  hapları "saçma duruyordu", emekli) → **HESAP SAYFASI** (yalnız misafire; 15 Ara 2026, kullanıcı kararı:
+  onboarding'de giriş sheet DEĞİL tam sayfa — `screens/onboarding/AccountStep`, adım `account`; eski GlotCast'in
+  onboarding sonu giriş sayfası deseni: üstte Kai + Lena BİRLİKTE [`DUO_TALK`, alt kenarı zemine erir] +
+  "Her şey hazır / Planını kaydet" + Apple/Google + "Şimdi değil"; seçimlerin özeti YOK — plan sayfası zaten
+  özetliyor, kullanıcı kararı) → dersler. Bağlanınca
+  (`signInWith(…, { inSheet: false })` → `"linked"`) dersler açılır; mevcut hesaba geçilirse açılış kapısı
+  yeniden koşar. Giriş SHEET'i (`auth/login`) başka yerlerde sürer (Profil, "Hesabım var"); sağlayıcı butonu
+  ve yasal satır ikisinin ortağı → `components/shared/auth/`.
 - **İlk giriş turu** (`TourController` + `components/shared/coach/CoachMarks`, GlotCast
   deseni): onboarding'den sonra ana ekranda bugünkü ders kartı aydınlanır, "Derse başla"
   seçilen seviyenin ilk dersini açar. Kurulum başına bir kez (`settings.journeyTourSeen`).
@@ -515,7 +521,7 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   cam yoksa dolu kart.
 - **Ders ekranı düzeni (5 Kas 2026, kullanıcı kararı; 12 Kas 2026 güncellemesi):** avatar
   SAĞ ÜST köşede yüzen 2:3 kart (120×180, `LessonStage`) — ad/durum satırı YOK; ilk söz
-  avatarın yanına sığar, sonrakiler altından tam genişlik akar; hoca yazısı 17px. İngilizce
+  avatarın yanına sığar, sonrakiler altından tam genişlik akar; hoca yazısı 16px (15 Ara 2026; önce 17). İngilizce
   ÖRNEK CÜMLE kendi satırında durur (`domain/richText.separateExamples` — vurgulu + cümle
   sonu noktalamalı `en` parçası; kalıp adı satır içinde kalır; yalnız gösterim). Avatar
   ağaçta tek yerde (oyun bloğunda küçülür, yeniden bağlanmaz); altında dersin TÜM konuşması
@@ -534,6 +540,19 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   kullanıcı düzeni): en üstte SERİ alanı (GlotCast kalıbı — `StatsGrid`: seri + en iyi, dakika/ders/rol yapma; Profil'den kaldırıldı), altında iki büyük alan — Gramer ve Kelimeler
   (`NotebookTile`, sayılı); dokununca kendi sayfası (`/notebook/mistakes` filtre + sayfalama, `/notebook/words`); ses oturumsuz `/v1/tts` (mikrofon izni İSTEMEZ — `playbackReady`, `init` değil).
   Durum `useNotebookStore`; oturum ekranından çıkınca rozetler düşer (kayıtlar sunucuda).
+  **BALON ÇEVİRİSİ** (15 Ara 2026, kullanıcı isteği): TAMAMEN İngilizce hoca sözünün (rol yapma sekmesi + ders içi
+  rol yapma/İngilizce anlatım; `domain/richText.isEnglishOnly`) altında "Çevir" (`components/shared/BubbleTranslate`) —
+  `NotebookController.translateBubble` → `/sessions/:id/translate` (ana dile, kalıcı önbellek), ikinci dokunuş kapatır,
+  ana dil İngilizceyse çizilmez. Ana dil parçası taşıyan söz düğme almaz (zaten öğrencinin dilinde).
+  **ÖRNEKLERİ ÇEVİR** (15 Ara 2026, kullanıcı isteği): örnek cümle taşıyan anlatım kartının altında düğme
+  (`screens/lesson/ExamplesTranslate`); çeviriler KARTIN İÇİNDE, her örneğin satırının altında açılır
+  (`StreamingRunsText` `gloss` yuvası → `components/shared/ExampleGloss`: ölçülen yüksekliğe 320 ms ease-out açılma +
+  solma, kapanışta geri — alttaki satırlar zıplamaz). Örnek = `domain/richText.exampleTexts` (separateExamples kuralı,
+  kalıp adı girmez). Hoca OKUMAZ; çeviri yuvaları her zaman üretilir ki kelime öğelerinin indeksi kaymasın.
+  `NotebookController.toggleExamples` örnek başına `/translate` (önbellekli); kapatmak çeviriyi silmez.
+  **VARSAYILAN AÇIK** (15 Ara 2026, kullanıcı kararı): ders controller'ı örnekli her hoca sözünde (devamdaki
+  geçmiş balonlar dahil) `openExamples` çağırır; yeni sözde çeviri satırı kendi örneği akarak yazılıp bittikten
+  SONRA açılır (`openAt`). Düğme yalnız gizler/yeniden açar.
 - **Oyun bloğu (drills, 10 Kas 2026):** dersin `drills` beat'inde (`awaiting === "drills"`)
   sohbet akışı + rıhtım yerini `screens/lesson/drills/DrillStage`'e bırakır, avatar küçülür
   (`LessonStage compact`). Akış `LessonDrillController`'da (ses, kayıt, dokun-çevir, senkron);
@@ -549,18 +568,26 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   Her madde açılınca hoca maddenin başlığını (`tr.drill.instruction`, `l1` etiketli) sesli okur,
   dinleme maddesi / konuşma kartının İngilizce sesi ARDINDAN çalar (13 Kas 2026, kullanıcı isteği).
   Ünite testinde okunmaz: testin oturumsuz `/v1/tts`'i yalnız İngilizce okur.
+  Yönerge ("ALIŞTIRMA 1/11 · Boşluğu doldur") köşedeki küçük avatarın SOLUNDA hocanın söz balonudur
+  (15 Ara 2026, kullanıcı kararı) — avatar için üstte ayrı boş şerit BIRAKILMAZ.
+  Geliştirme derlemesinde üst barın altında `DevJumpBar` (oyun bloğuna / rol yapmaya atla; `__DEV__` dışında çizilmez).
 - **Oyun bileşenleri ORTAK** (`components/shared/drills/`, 10 Kas 2026): ders oyun bloğu ve ünite
   testi aynı `DrillCard` + tür bileşenlerini kullanır. Bileşenler G/Ç bilmez; ses, kontrol, ilerleme,
   dokun-çevir, "Konuyu hatırla" ve konuşma kartı `DrillHost` bağlamından gelir — ders
   `DrillStage`'de LessonDrillController'a, test `CheckpointScreen`'de kendi puanlamasına bağlar.
   Opsiyonel alan yoksa özellik görünmez (testte ipucu ve konuşma kartı yok). Testin sesi oturumsuz
   (`VoiceService.speak(null, …)` → `/v1/tts`).
-- **Ders içi rol yapmada hedef çipleri** (`screens/lesson/PracticeTargets`, 10 Kas 2026): `practice`
-  fazında avatarın altında "Bu sohbette kullan" + dersin `mustUse` kalıpları; öğrencinin
-  BİREBİR söylediği kalıp tiklenir (`practiceUsed`, contracts `usedTargetPhrases`, devamda
-  transkriptten yeniden kurulur). Yalnız gösterim — ölçüm sunucuda.
+- **Rol yapmada HEDEF LİSTESİ** (15 Ara 2026, kullanıcı kararları — ders içi VE Rol Yap sekmesi; eski çip
+  satırları — `PracticeTargets`, oyun ekranındaki yatay `ObjectiveChip` şeridi — emekli; `ObjectiveChip` yalnız
+  onboarding sahnesinde): hocanın kartının SOLUNDA TÜM hedefler alt alta, küçük yazı (13 px), kaydırma ve ayrı
+  liste YOK (`components/shared/TargetList`). Panel en az avatar boyunda, sığmazsa aşağı uzar; ekran ölçüyü
+  `onLayout`'tan alır ve sohbet panelin ALTINDAN akar (metin avatarın altına girmez). Sıradaki (ilk tamamlanmamış)
+  hedef belirgin, tamamlanan yeşil tikli; hepsi bitince başlık "Tüm hedefler tamam". Tek hedef kartı + liste
+  sheet'i denendi, kullanıcı tam listeyi seçti. Derste hedefler dersin `mustUse` kalıplarıdır (tırnaksız — açılış tırnağı hizayı bozuyordu; tik =
+  BİREBİR söylenen — `practiceUsed`, contracts `usedTargetPhrases`, devamda transkriptten); Rol Yap'ta senaryo
+  hedefleri (tik sunucudan, `newHits`). Yalnız gösterim — ölçüm sunucuda.
 - **ÖĞRETMEN SEÇİMİ (10 Kas 2026):** kullanıcı hocasını (yüz + ses + ad) onboarding'de
-  (`TeacherStep`, seviye ile açıklama dili arasında) ve Ayarlar → Öğretmen'de (`TeacherSheet`)
+  (`TeacherStep`, ilgi alanlarıyla açıklama dili arasında — ilgi alanları 15 Ara 2026'dan beri öğretmenden ÖNCE) ve Ayarlar → Öğretmen'de (`TeacherSheet`)
   seçer; açıklama DİLİ ayrı sorudur (`TutorStep`/`TutorSheet`). Kartlar ortak
   (`components/shared/TutorGrid` + `TutorCard`): gülümseyen büst + ad, dokunmak YALNIZ seçer —
   ses örneği yok (30 Kas 2026, kullanıcı kararı; eski `playSample`/`playClips` silindi). Portresi bu derlemede
@@ -571,6 +598,9 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   Ses ve rol yapmadaki karakter adı sunucuda öğretmene bağlanır; istemci yalnız seçer.
 - **Rol yapma:** her zaman İngilizce; bitiren YALNIZ "Bitir" (✕ denemeyi
   kaydetmeden çıkar); hedef tikleri sunucudan (`newHits`), istemci karar vermez.
+  Oyun ekranı düzeni ders ekranıyla AYNI (15 Ara 2026, kullanıcı kararı): hoca sağ üstte yüzen küçük 2:3
+  kartta (`components/shared/StageCard` — ders ekranı da bunu kullanır; eski tam genişlik 4:3 sahne emekli),
+  solunda hedef listesi; sohbet bu sıranın altından akar (ders içi rol yapmayla aynı).
 - **Dil bağımsızlığı:** hiçbir yerde dil adı sabitlenmez; `nativeLanguage`
   profilden gelir. RichText parçaları (`{lang: "en"|"l1"}`) ekranda `en` vurgulu
   (+RTL'de `<bdi>` karşılığı), TTS her parçayı kendi diliyle okur.

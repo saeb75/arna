@@ -1,7 +1,7 @@
 import { Text } from "react-native";
-import { LEGAL } from "../../config/legal";
-import { strings } from "../../i18n";
-import { BrowserService } from "../../services/BrowserService";
+import { LEGAL } from "../../../config/legal";
+import { strings } from "../../../i18n";
+import { BrowserService } from "../../../services/BrowserService";
 
 const LINK = "font-semibold text-muted-foreground underline";
 

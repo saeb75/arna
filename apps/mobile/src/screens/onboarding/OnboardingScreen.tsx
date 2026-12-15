@@ -8,6 +8,7 @@ import { useAuthStore } from "../../stores/useAuthStore";
 import { useMeStore } from "../../stores/useMeStore";
 import { useOnboardingStore } from "../../stores/useOnboardingStore";
 import { useTutorsStore } from "../../stores/useTutorsStore";
+import { AccountStep } from "./AccountStep";
 import { BuildingStep } from "./BuildingStep";
 import { GoalStep } from "./GoalStep";
 import { InterestsStep } from "./InterestsStep";
@@ -22,8 +23,8 @@ import { WelcomeScreen } from "./WelcomeScreen";
 
 /**
  * İLK AÇILIŞ, baştan sona: açılış videosu (Kai + Lena) → tanıtım sayfaları ("Devam" ile) → sorular
- * (kayan sayfalar + ilerleme) → plan hazırlanıyor → plan →
- * hatırlatıcı → dersler. Adım store'da, cihazda kalıcı.
+ * (kayan sayfalar + ilerleme) → plan hazırlanıyor → plan → paywall → hesap sayfası (misafire)
+ * → dersler. Adım store'da, cihazda kalıcı.
  */
 export function OnboardingScreen() {
   const reduceMotion = useReducedMotion();
@@ -106,6 +107,9 @@ export function OnboardingScreen() {
           <GoalStep shell={shell} />
         ) : step === "building" ? (
           <BuildingStep />
+        ) : step === "account" ? (
+          // Paywall'dan sonra, yalnız misafire: giriş SAYFASI (sheet değil)
+          <AccountStep />
         ) : (
           // "plan" — eski sürümden kalıcı taslakta "notify" adımı kalmışsa da plan gösterilir
           <PlanStep />

@@ -1,6 +1,7 @@
 # Öğretmen figürünü (Gemini çıktısı, düz gri zemin) şeffaf, kare, ALTA OTURAN hero.webp'ye çevir.
 #   python -I hero_cutout.py <src.jpg> <out.webp> [kenar=720]
-# rembg (isnet-general-use) maskesi → soluk pus atılır → kenar renkleri zeminden arındırılır
+# rembg BiRefNet YUMUŞAK maskesi (15 Ara 2026; eskiden isnet + sertleştirilmiş maske → basamaklı kenar)
+# → soluk pus atılır → kenar renkleri zeminden arındırılır
 # (F = (C − (1−a)·B) / a; yoksa koyu temada saçta gri hale kalır) → gövde altı OVAL yumuşak
 # solma (figür başlık kartında havada durur; düz kesik göğüs asılı görünüyordu) → kare tuvale alt-orta.
 import sys, numpy as np
@@ -11,10 +12,10 @@ N = int(sys.argv[3]) if len(sys.argv) > 3 else 720
 img = Image.open(SRC).convert("RGB")
 src = np.asarray(img).astype(np.float32)
 B = np.median(np.concatenate([src[:40, :40].reshape(-1, 3), src[:40, -40:].reshape(-1, 3)]), axis=0)
-cut = np.asarray(remove(img, session=new_session("isnet-general-use"), post_process_mask=True)).astype(np.float32)
-a = np.clip((cut[..., 3:] / 255.0 - 0.08) / 0.92, 0, 1)
-edge = (a > 0) & (a < 0.98)
-rgb = np.where(edge, (cut[..., :3] - (1 - a) * B) / np.maximum(a, 0.15), cut[..., :3])
+mask = np.asarray(remove(img, session=new_session("birefnet-general"), only_mask=True, post_process_mask=False)).astype(np.float32)
+a = np.clip((mask[..., None] / 255.0 - 0.06) / 0.94, 0, 1)
+edge = (a > 0.02) & (a < 0.98)
+rgb = np.where(edge, (src - (1 - a) * B) / np.maximum(a, 0.15), src)
 fig = Image.fromarray(np.dstack([np.clip(rgb, 0, 255), a * 255]).astype(np.uint8), "RGBA")
 fig = fig.crop(fig.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox())
 w, h = fig.size

@@ -1,16 +1,19 @@
 import { View } from "react-native";
 import type { AvatarActivity } from "@glotmate/contracts";
-import { AvatarStage } from "../../components/shared/AvatarStage";
+import { AvatarStage } from "./AvatarStage";
 
 /** Avatar kartının ölçüleri — akış, ilk sözü kartın yanına sığdırmak için okur */
 export const STAGE_SIZE = { width: 120, height: 180 };
+/** Oyun bloğundaki küçük avatar — madde yönergesi bu kartın SOLUNA sığar (DrillStage) */
+export const COMPACT_STAGE_SIZE = { width: 64, height: 96 };
 
 /**
- * Ders sahnesi — YALNIZ avatar, 2:3 dikey kart. Ad ve durum satırı yok (12 Kas 2026,
+ * Öğretmen kartı — YALNIZ avatar, 2:3 dikey kart. Ders VE rol yapma ekranı paylaşır
+ * (15 Ara 2026: rol yapmada da hoca sağ üstte küçük kartta, ders ekranıyla aynı düzen). Ad ve durum satırı yok (12 Kas 2026,
  * kullanıcı kararı): avatar köşede durur, yanındaki alan konuşma akışına kalır.
  * Yerleşimi LessonScreen belirler (anlatımda sağ üstte yüzen kart, oyun bloğunda küçük).
  */
-export function LessonStage({
+export function StageCard({
   speaking,
   avatarId,
   tutorName,

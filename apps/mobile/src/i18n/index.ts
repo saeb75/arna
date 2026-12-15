@@ -1,5 +1,6 @@
 import { deviceNativeLanguage } from "./device";
 import { en } from "./en";
+import { es } from "./es";
 import { tr, type UiStrings } from "./tr";
 
 /**
@@ -9,7 +10,7 @@ import { tr, type UiStrings } from "./tr";
  * `applyUiLanguage`'i çağırır ve dil değişince ekran ağacını yeniden kurar. Dile ÖZEL kod yazılmaz —
  * yeni arayüz dili = `BUNDLES`'a bir paket.
  */
-const BUNDLES: Record<string, UiStrings> = { tr, en };
+const BUNDLES: Record<string, UiStrings> = { tr, en, es };
 const FALLBACK = "en";
 
 /** Ana dil için arayüz dili: çevirisi varsa kendisi, yoksa İngilizce */

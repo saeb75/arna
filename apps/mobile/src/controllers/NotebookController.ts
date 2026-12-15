@@ -11,7 +11,9 @@ import { api, errorCode } from "../api";
 import { strings } from "../i18n";
 import { VoiceService } from "../lib/voice";
 import { HapticsService } from "../services/HapticsService";
-import { useNotebookStore, type MistakeFilter, type ReviewEntry } from "../stores/useNotebookStore";
+import { FALLBACK_NATIVE_LANGUAGE } from "../domain/nativeLanguages";
+import { useMeStore } from "../stores/useMeStore";
+import { useNotebookStore, type BubbleTranslation, type ExampleGlossEntry, type MistakeFilter, type ReviewEntry } from "../stores/useNotebookStore";
 import { ToastController } from "./ToastController";
 
 const PAGE = 20;
@@ -95,7 +97,85 @@ export class NotebookController {
 
   /** Oturum ekranından çıkıldı: rozetler ve açık kartlar düşer (kayıtlar sunucuda) */
   static resetSession(): void {
-    this.store().set({ reviews: {}, openReviewId: null, word: null });
+    this.store().set({ reviews: {}, openReviewId: null, word: null, translations: {}, glosses: {}, glossOpen: {} });
+  }
+
+  /**
+   * Anlatım kartındaki "Örnekleri çevir": kartın örnek cümlelerinin ana dil karşılıkları
+   * KARTIN İÇİNDE, her örneğin altında açılır; ikinci dokunuş kapatır. Hoca bunları
+   * OKUMAZ (yalnız gösterim). Her örnek ayrı istek — sunucu kalıcı önbellekten verir,
+   * paylaşımlı örnek bir kez çevrilir; düşen örnek yeniden açınca tekrar denenir.
+   */
+  static async toggleExamples(sessionId: string, messageId: string, examples: string[]): Promise<void> {
+    const { glossOpen } = this.store();
+    if (glossOpen[messageId]) {
+      this.store().set({ glossOpen: { ...glossOpen, [messageId]: false } });
+      return;
+    }
+    HapticsService.tap();
+    await this.openExamples(sessionId, messageId, examples);
+  }
+
+  /**
+   * Örnek çevirilerini AÇ (15 Ara 2026, kullanıcı kararı: derste VARSAYILAN AÇIK — ders
+   * controller'ı örnekli her hoca sözünde çağırır). Ana dil İngilizceyse hiçbir şey yapmaz.
+   */
+  static async openExamples(sessionId: string, messageId: string, examples: string[]): Promise<void> {
+    const native = useMeStore.getState().me?.profile?.nativeLanguage || FALLBACK_NATIVE_LANGUAGE;
+    if (native === "en" || !examples.length) return;
+    const { glossOpen, glosses } = this.store();
+    this.store().set({ glossOpen: { ...glossOpen, [messageId]: true } });
+    const missing = examples.filter((e) => !glosses[e] || glosses[e].status === "failed");
+    if (!missing.length) return;
+    const pending = Object.fromEntries(missing.map((e) => [e, { status: "pending", text: null } as const]));
+    this.store().set({ glosses: { ...this.store().glosses, ...pending } });
+    const patch = (example: string, entry: ExampleGlossEntry) => {
+      const cur = this.store().glosses;
+      if (!(example in cur)) return; // oturum değişti — geç gelen cevap yazılmaz
+      this.store().set({ glosses: { ...cur, [example]: entry } });
+    };
+    await Promise.all(
+      missing.map(async (example) => {
+        try {
+          const res = await api.post(`/v1/sessions/${sessionId}/translate`, { text: example });
+          const out = (res.data as { text?: string }).text?.trim();
+          patch(example, out ? { status: "ready", text: out } : { status: "failed", text: null });
+        } catch {
+          patch(example, { status: "failed", text: null });
+        }
+      }),
+    );
+  }
+
+  // --- balon çevirisi ---------------------------------------------------------
+
+  /**
+   * Hocanın İngilizce sözünün ana dildeki karşılığı (rol yapma / ders balonu altındaki
+   * "Çevir"). Aynı balona tekrar dokunmak kapatır. Sunucu (`/sessions/:id/translate`)
+   * öğrencinin ana diline çevirir ve kalıcı önbellekten verir — aynı cümle bir kez
+   * çevrilir. Yalnız GÖSTERİM: akış bu sonucu görmez.
+   */
+  static async translateBubble(sessionId: string, messageId: string, text: string): Promise<void> {
+    const { translations } = this.store();
+    if (translations[messageId] && translations[messageId].status !== "failed") {
+      const { [messageId]: _closed, ...rest } = translations;
+      this.store().set({ translations: rest });
+      return;
+    }
+    HapticsService.tap();
+    const patch = (t: BubbleTranslation | null) => {
+      const cur = this.store().translations;
+      if (!(messageId in cur)) return; // bu arada kapatıldı ya da oturum değişti
+      this.store().set({ translations: { ...cur, ...(t ? { [messageId]: t } : {}) } });
+    };
+    this.store().set({ translations: { ...translations, [messageId]: { status: "pending", text: null } } });
+    try {
+      const res = await api.post(`/v1/sessions/${sessionId}/translate`, { text: text.slice(0, 900) });
+      const out = (res.data as { text?: string }).text?.trim();
+      patch(out ? { status: "ready", text: out } : { status: "failed", text: null });
+    } catch {
+      patch({ status: "failed", text: null });
+    }
   }
 
   // --- kelime ------------------------------------------------------------------

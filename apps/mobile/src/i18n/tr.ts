@@ -233,6 +233,8 @@ export const tr = {
       items: (name: string) => ["Seviyene göre dersler", "Günlük hedefin", "Rol yapma sahnelerin", `${name} seni tanıyor`],
       failed: "Planını kaydedemedik.",
     },
+    /** Paywall'dan sonraki hesap SAYFASI (başlık/açıklama `auth.reasons.onboarding`'den) */
+    account: { eyebrow: "HER ŞEY HAZIR" },
     plan: {
       eyebrow: "PLANIN",
       title: (name: string) => (name ? `${name}, yolun hazır` : "Yolun hazır"),
@@ -412,6 +414,17 @@ export const tr = {
     taskSayOrType: "Cevabını söyle ya da yaz",
     taskChooseOrSay: "Bir şık seç ya da cevabı söyle",
     practiceTargets: "Bu sohbette kullan",
+    /** Hoca balonunun altındaki çeviri düğmesi (ana dile) */
+    /** Rol yapmada hocanın solundaki hedef listesi (ders VE Rol Yap) */
+    allTargetsDone: "Tüm hedefler tamam",
+    targetsTitle: "Hedefler",
+    translateBubble: "Çevir",
+    translateBubbleHide: "Çeviriyi gizle",
+    /** Anlatım kartının altındaki düğme — çeviriler kartın içinde, örneklerin altında açılır */
+    translateExamples: "Örnekleri çevir",
+    translateExamplesHide: "Çevirileri gizle",
+    /** YALNIZ geliştirme derlemesinde görünen atlama düğmeleri */
+    devJump: { drills: "DEV → Alıştırmalar", roleplay: "DEV → Rol yapma" },
   },
 
   /** Dersteki oyunlaştırılmış alıştırma bloğu — yönergeler türe göre sabit (chrome'a alan açılmaz) */
