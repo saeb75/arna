@@ -55,7 +55,18 @@ export function defaultNativeLanguage(locales: string[]): string {
   return NATIVE_LANGUAGES.find((l) => region !== null && l.regions.includes(region))?.code ?? FALLBACK_NATIVE_LANGUAGE;
 }
 
+/**
+ * ONBOARDING'DE SEÇİLEBİLEN diller (16 Ara 2026, kullanıcı kararı): şimdilik yalnız içeriği TAM hazır
+ * olanlar (tr + es). "en" ("dilim listede yok") ŞİMDİLİK listede gösterilmez — tabloda durur: eski
+ * profillerin ana dili "en" olabilir, ad/arayüz yedeği oradan çözülür. Geri açmak için bu filtreyi kaldır.
+ */
+export const SELECTABLE_NATIVE_LANGUAGES: NativeLanguage[] = NATIVE_LANGUAGES.filter((l) => l.code !== "en");
+
+export function isSelectableNativeLanguage(code: string | null | undefined): code is string {
+  return !!code && SELECTABLE_NATIVE_LANGUAGES.some((l) => l.code === code);
+}
+
 /** Seçim listesinin sırası: varsayılan (telefondan gelen) en üstte, gerisi tablo sırasıyla */
 export function orderedNativeLanguages(first: string): NativeLanguage[] {
-  return [...NATIVE_LANGUAGES].sort((a, b) => Number(b.code === first) - Number(a.code === first));
+  return [...SELECTABLE_NATIVE_LANGUAGES].sort((a, b) => Number(b.code === first) - Number(a.code === first));
 }

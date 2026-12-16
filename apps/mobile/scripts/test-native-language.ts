@@ -32,5 +32,9 @@ const order = orderedNativeLanguages("tr").map((l) => l.code).join(",");
 const orderOk = order.startsWith("tr,");
 if (!orderOk) fail++;
 console.log(`${orderOk ? "✅" : "❌"} varsayılan listede en üstte: ${order}`);
-console.log(fail ? `❌ ${fail} başarısız` : `✅ ${cases.length + 1} geçti`);
+// 16 Ara 2026: "en" şimdilik seçim listesinde yok (yalnız tr + es)
+const noEn = !orderedNativeLanguages("en").some((l) => l.code === "en");
+if (!noEn) fail++;
+console.log(`${noEn ? "✅" : "❌"} seçim listesinde İngilizce yok: ${orderedNativeLanguages("en").map((l) => l.code).join(",")}`);
+console.log(fail ? `❌ ${fail} başarısız` : `✅ ${cases.length + 2} geçti`);
 process.exit(fail ? 1 : 0);

@@ -70,7 +70,9 @@ export function PlanStep() {
       label: strings.onboarding.plan.tutor,
       value: (
         <Text className="text-base font-bold text-foreground">
-          {o.tutorLanguage === "english" ? strings.tutorLanguage.english : strings.tutorLanguage.nativeShort(languageName(draftNativeLanguage()))}
+          {/* Açıklama dili sorusu şimdilik yok (16 Ara 2026) — hoca her zaman ana dilde. Geri gelince:
+              o.tutorLanguage === "english" ? strings.tutorLanguage.english : … */}
+          {strings.tutorLanguage.nativeShort(languageName(draftNativeLanguage()))}
         </Text>
       ),
     },

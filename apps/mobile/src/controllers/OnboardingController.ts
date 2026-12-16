@@ -3,6 +3,7 @@ import { router } from "expo-router";
 import { api } from "../api";
 import { deviceTimezone } from "../domain/language";
 import { deviceNativeLanguage } from "../i18n/device";
+import { isSelectableNativeLanguage } from "../domain/nativeLanguages";
 import { HapticsService } from "../services/HapticsService";
 import { useCurriculumStore } from "../stores/useCurriculumStore";
 import { useMeStore } from "../stores/useMeStore";
@@ -25,8 +26,12 @@ type Answers = Parameters<ReturnType<typeof useOnboardingStore.getState>["set"]>
  * İlgi alanları öğretmen seçiminden ÖNCE (15 Ara 2026, kullanıcı kararı). Öğretmen seçimi ("teacher")
  * açıklama dilinden ("tutor") ÖNCE gelir: dil sorusu seçilen öğretmenin adıyla sorulur.
  * Öğretmen kaydı yoksa (GET /v1/tutors boş) adım hiç görünmez — eski davranış.
+ *
+ * AÇIKLAMA DİLİ ADIMI ("tutor") ŞİMDİLİK SORULMUYOR (16 Ara 2026, kullanıcı kararı): hoca her zaman
+ * öğrencinin ana dilinde açıklar (`tutorLanguage: "native"`). Kod (`TutorStep`, Ayarlar'daki seçim)
+ * yerinde; geri açmak için aşağıdaki satırı yorumdan çıkar ve `submit`'teki sabiti taslağa bağla.
  */
-const ALL_QUESTION_STEPS: OnboardingStep[] = ["language", "name", "track", "level", "interests", "teacher", "tutor", "goal"];
+const ALL_QUESTION_STEPS: OnboardingStep[] = ["language", "name", "track", "level", "interests", "teacher", /* "tutor", */ "goal"];
 const ORDER: OnboardingStep[] = ["welcome", "intro", ...ALL_QUESTION_STEPS, "building", "plan", "account"];
 
 /** Taslaktaki ana dil — seçilmediyse telefondan gelen varsayılan */
@@ -92,10 +97,18 @@ export class OnboardingController {
    */
   static repair(hasProfile: boolean): void {
     const { step } = this.store();
-    // Taslak bu ana dilde sorulmayan açıklama dili adımında kalmışsa bir sonraki soruya geç
+    // Açıklama dili adımı şimdilik listede yok (16 Ara 2026): taslak orada kalmışsa sonraki soruya geç
+    if (step === "tutor") return this.store().set({ step: "goal", backwards: false });
+    // Taslak bu kurulumda atlanan bir adımda kalmışsa bir sonraki soruya geç
     if (skipped(step, true)) return this.next();
-    // Ana dil sorusundan önceki sürümün taslağı: dil seçilmemiş ama sorular geçilmiş → varsayılan yazılır
-    if (!this.store().nativeLanguage && ALL_QUESTION_STEPS.indexOf(step) > 0) this.store().set({ nativeLanguage: deviceNativeLanguage() });
+    // Ana dil seçilmemiş (ya da artık seçilemeyen "en") ama sorular geçilmiş → telefonun dili seçilebilirse
+    // o yazılır, değilse ana dil sorusuna dönülür
+    const native = this.store().nativeLanguage;
+    if (!isSelectableNativeLanguage(native) && ALL_QUESTION_STEPS.indexOf(step) > 0) {
+      const device = deviceNativeLanguage();
+      if (isSelectableNativeLanguage(device)) this.store().set({ nativeLanguage: device });
+      else return this.store().set({ step: "language", backwards: true });
+    }
     // Eski sürümün kalıcı taslağı kaldırılan meslek adımında kalmışsa bir sonraki soruya geç
     if ((step as string) === "occupation") return this.store().set({ step: "goal", backwards: false });
     if (!hasProfile && (step === "plan" || step === "account")) this.store().set({ step: "building", backwards: false });
@@ -148,7 +161,9 @@ export class OnboardingController {
         interests: o.interests.length ? o.interests : ["travel"],
         cefrLevel: o.level,
         nativeLanguage: draftNativeLanguage(),
-        tutorLanguage: o.tutorLanguage ?? "native",
+        // Açıklama dili sorusu şimdilik yok (16 Ara 2026): hoca HER ZAMAN ana dilde açıklar —
+        // eski taslakta kalmış "english" de gönderilmez. Soru geri gelince: o.tutorLanguage ?? "native"
+        tutorLanguage: "native",
         // Sunucu yalnız aktif öğretmeni yazar, geçersizi sessizce yok sayar (varsayılana düşer)
         ...(o.tutorId ? { tutorId: o.tutorId } : {}),
         timezone: deviceTimezone(),

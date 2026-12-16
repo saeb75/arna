@@ -313,6 +313,12 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   o da yoksa telefon. `strings` YERİNDE güncellenir (`applyUiLanguage`) ve `RootStack` arayüz diliyle
   `key`lenir → seçim anında bütün ekranlar yeni dilde yeniden kurulur. Bu yüzden metin MODÜL YÜKLENİRKEN
   kopyalanmaz (`const X = strings.a` dosya düzeyinde YASAK; render'da ya da fonksiyonla oku).
+- **ŞİMDİLİK YALNIZ tr + es SEÇİLEBİLİR** (16 Ara 2026, kullanıcı kararı): "English" seçim listesinden
+  çıktı (`SELECTABLE_NATIVE_LANGUAGES`; tabloda duruyor — eski "en" profilleri ve yedek ad için). Telefon dili
+  bu ikisinden biri değilse hiçbir şey ön seçilmez, öğrenci seçmeden devam edemez.
+- **AÇIKLAMA DİLİ SORUSU ŞİMDİLİK YOK** (16 Ara 2026, kullanıcı kararı): `tutor` adımı `ALL_QUESTION_STEPS`'te
+  yorum satırı, onboarding her zaman `tutorLanguage: "native"` gönderir (hoca öğrencinin ana dilinde açıklar).
+  `TutorStep` kodu silinmedi; Profil'deki "Açıklama dili" satırı (`TutorSheet`) duruyor.
 - Ana dil İngilizceyse açıklama dili sorusu (`tutor` adımı) ve Profil'deki "Açıklama dili" satırı
   görünmez (iki seçenek aynı olurdu). Büyük harf `toLocaleUpperCase(uiLanguage())` (Türkçede i → İ).
 - Ana dil sonradan Profil'den DEĞİŞTİRİLEMEZ (henüz): `PATCH /me/profile` `nativeLanguage` almıyor.
