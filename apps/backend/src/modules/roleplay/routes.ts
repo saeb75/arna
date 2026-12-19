@@ -1,3 +1,4 @@
+import { rateKey } from "../../lib/rateKey.js";
 import type { FastifyInstance, FastifyRequest } from "fastify";
 import { z } from "zod";
 import { resolvePlayedLevel, type CefrLevel } from "@glotmate/contracts";
@@ -11,7 +12,7 @@ import { resolveTutorById } from "../tutor/registry.js";
 import { lastAttemptsByRoleplay } from "./queries.js";
 
 const slugParams = z.object({ slug: z.string().regex(/^[a-z0-9][a-z0-9-]{1,63}$/) });
-const byUser = (req: FastifyRequest) => (req as { userId?: string }).userId ?? req.ip;
+const byUser = (req: FastifyRequest) => rateKey(req);
 
 function sendError(reply: { code: (n: number) => { send: (b: unknown) => unknown } }, err: unknown) {
   if (err instanceof RoleplayError) {

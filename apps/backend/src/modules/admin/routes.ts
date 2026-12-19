@@ -1,3 +1,4 @@
+import { rateKey } from "../../lib/rateKey.js";
 import {
   AVATAR_IDS,
   AVATAR_LABELS,
@@ -73,7 +74,7 @@ import {
  * Ayarlar: `app_settings` anahtar/değer; ilk anahtar `tts` (aktif sağlayıcı +
  * ses/model). API anahtarları .env'de kalır, hiçbir uç onları döndürmez.
  */
-const byUser = (req: FastifyRequest) => (req as { userId?: string }).userId ?? req.ip;
+const byUser = (req: FastifyRequest) => rateKey(req);
 const perUser = (max: number) => ({ rateLimit: { max, timeWindow: "1 minute", keyGenerator: byUser } });
 
 const params = z.object({ id: catalogLessonIdSchema });

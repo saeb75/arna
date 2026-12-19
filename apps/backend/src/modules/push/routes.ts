@@ -1,8 +1,9 @@
+import { rateKey } from "../../lib/rateKey.js";
 import { pushTokenBodySchema } from "@glotmate/contracts";
 import type { FastifyInstance, FastifyRequest } from "fastify";
 import { registerPushToken } from "./service.js";
 
-const byUser = (req: FastifyRequest) => (req as { userId?: string }).userId ?? req.ip;
+const byUser = (req: FastifyRequest) => rateKey(req);
 
 /**
  * PUT /v1/me/push-token — bildirim izni olan istemci her açılışta yazar (idempotent).

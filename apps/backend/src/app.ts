@@ -1,3 +1,4 @@
+import { rateKey } from "./lib/rateKey.js";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import cors from "@fastify/cors";
@@ -40,6 +41,7 @@ export async function buildApp() {
   await app.register(rateLimit, {
     max: 120,
     timeWindow: "1 minute",
+    keyGenerator: rateKey,
   });
 
   // STT ses yüklemeleri için (≤10 MB)

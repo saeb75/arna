@@ -1,3 +1,4 @@
+import { rateKey } from "../../lib/rateKey.js";
 import { catalogLessonIdSchema } from "@glotmate/contracts";
 import type { FastifyInstance } from "fastify";
 import { z } from "zod";
@@ -14,7 +15,7 @@ export default async function lessonRoutes(app: FastifyInstance) {
         rateLimit: {
           max: 30,
           timeWindow: "1 hour",
-          keyGenerator: (req) => (req as { userId?: string }).userId ?? req.ip,
+          keyGenerator: rateKey,
         },
       },
     },

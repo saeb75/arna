@@ -1,3 +1,4 @@
+import { rateKey } from "../../lib/rateKey.js";
 import { lookupWordSchema, mistakeKindSchema } from "@glotmate/contracts";
 import type { FastifyInstance, FastifyRequest } from "fastify";
 import { z } from "zod";
@@ -12,7 +13,7 @@ import {
   saveWord,
 } from "./service.js";
 
-const byUser = (req: FastifyRequest) => (req as { userId?: string }).userId ?? req.ip;
+const byUser = (req: FastifyRequest) => rateKey(req);
 
 /**
  * /v1/me/mistakes — incelemelerden derlenen hata listesi ("bunu ben söylemedim" ile düşer)

@@ -1,3 +1,4 @@
+import { rateKey } from "../../lib/rateKey.js";
 import { profilePatchSchema } from "@glotmate/contracts";
 import { eq } from "drizzle-orm";
 import type { FastifyInstance, FastifyRequest } from "fastify";
@@ -10,7 +11,7 @@ import { getCurriculumForUser } from "../curriculum/queries.js";
 import { deleteAccount, getProfile, getStats } from "./service.js";
 import { isSelectableTutor, resolveTutorById, toPublicTutor } from "../tutor/registry.js";
 
-const byUser = (req: FastifyRequest) => (req as { userId?: string }).userId ?? req.ip;
+const byUser = (req: FastifyRequest) => rateKey(req);
 
 /**
  * /v1/me — öğrencinin kendi hesabı. İstemci kapısı `GET /me`'ye bakar:

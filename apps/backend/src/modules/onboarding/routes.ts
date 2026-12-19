@@ -1,3 +1,4 @@
+import { rateKey } from "../../lib/rateKey.js";
 import { onboardingInputSchema } from "@glotmate/contracts";
 import type { FastifyInstance } from "fastify";
 import { createProgramForUser } from "./service.js";
@@ -9,9 +10,9 @@ export default async function onboardingRoutes(app: FastifyInstance) {
       preHandler: app.requireAuth,
       config: {
         rateLimit: {
-          max: 5,
+          max: 30,
           timeWindow: "1 hour",
-          keyGenerator: (req) => (req as { userId?: string }).userId ?? req.ip,
+          keyGenerator: rateKey,
         },
       },
     },

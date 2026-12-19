@@ -1,10 +1,11 @@
+import { rateKey } from "../../lib/rateKey.js";
 import { timingSafeEqual } from "node:crypto";
 import type { FastifyInstance, FastifyRequest } from "fastify";
 import { z } from "zod";
 import { env } from "../../config/env.js";
 import { getEntitlement, writeStoreState } from "./entitlements.js";
 
-const byUser = (req: FastifyRequest) => (req as { userId?: string }).userId ?? req.ip;
+const byUser = (req: FastifyRequest) => rateKey(req);
 
 /** RevenueCat webhook olayı — yalnız kullandığımız alanlar */
 const webhookSchema = z.object({

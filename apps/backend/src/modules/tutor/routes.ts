@@ -1,10 +1,11 @@
+import { rateKey } from "../../lib/rateKey.js";
 import type { FastifyInstance, FastifyRequest } from "fastify";
 import { z } from "zod";
 import { tutorIdSchema } from "@glotmate/contracts";
 import { resolveLanguage, resolveTutorTts, synthesizeRunsToClips, TtsError } from "../tts/index.js";
 import { listActiveTutors, listTutorRecords, toPublicTutor } from "./registry.js";
 
-const byUser = (req: FastifyRequest) => (req as { userId?: string }).userId ?? req.ip;
+const byUser = (req: FastifyRequest) => rateKey(req);
 const params = z.object({ id: tutorIdSchema });
 
 /** Tanıtım cümlesi — İngilizce (hedef dil), her ana dilde aynı; ses önbelleği öğretmen başına bir kez üretir */

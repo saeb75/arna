@@ -1,3 +1,4 @@
+import { rateKey } from "../../lib/rateKey.js";
 import { TranslateError } from "../translate/index.js";
 import { catalogLessonIdSchema, hasWordContent, sessionSyncBodySchema } from "@glotmate/contracts";
 import type { FastifyInstance, FastifyRequest } from "fastify";
@@ -66,7 +67,7 @@ const ttsBody = z
     { message: "toplam metin 4000 karakteri aşamaz" },
   );
 
-const byUser = (req: FastifyRequest) => (req as { userId?: string }).userId ?? req.ip;
+const byUser = (req: FastifyRequest) => rateKey(req);
 
 function sendError(reply: { code: (n: number) => { send: (b: unknown) => unknown } }, err: unknown) {
   if (err instanceof SessionError) {
