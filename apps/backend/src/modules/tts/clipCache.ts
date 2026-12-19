@@ -88,7 +88,10 @@ export async function openStreamWithCache(active: ActiveTts, rawRuns: TtsRun[], 
   const runs = prepareRuns(rawRuns);
   if (!clipCacheEnabled()) return openPreparedStream(active, runs);
 
-  const origin = ctx.originOf(runs);
+  // Paylaşım kararı HAM metinle: içerik gövdesi ham metindir; sese hazırlanmış hâl ("/" → ",",
+  // "___" → "…") onunla eşleşmez — eşleştirilseydi "was / were + -ing" başlıklı anlatım hiç
+  // saklanmazdı (19 Ara 2026). Anahtar yine sağlayıcıya giden hazırlanmış metinden kurulur.
+  const origin = ctx.originOf(rawRuns);
   if (!origin) {
     noteSkipped(runs);
     return openPreparedStream(active, runs);

@@ -53,7 +53,8 @@ const core = {
 const pack = { points: [{ text: "Bugün am, is, are kullanımını öğreneceğiz." }], summary: "Harika bir ders oldu." };
 const chrome = { praise: ["Çok güzel, aynen böyle!"], greet: "Merhaba {name}, hazır mısın?", exercisesAnnounce: "Hadi alıştırmalara geçelim." };
 const scriptOk = ["Bugünkü dersimiz: Hello, I'm…. Başlamaya hazır mısın?"];
-const corpus = buildCorpus([core, pack, chrome, scriptOk, undefined, null, 42, () => "fn"]);
+const heading = { title: "was / were + -ing" };
+const corpus = buildCorpus([core, pack, chrome, scriptOk, heading, undefined, null, 42, () => "fn"]);
 const personal = ["Saeb"];
 const share = (texts: string[], shortMax?: number) =>
   shareableOrigin(texts.map((text) => ({ text })), corpus, { personal, ...(shortMax ? { shortMax } : {}) });
@@ -67,6 +68,14 @@ check("script satırı (adsız) → content", share(["Bugünkü dersimiz:", "Hel
 check(
   "uzun ADLI selamlama → saklanmaz",
   share(["Merhaba Saeb, bugün seninle çok güzel bir derse başlıyoruz, hazırsan hemen başlayalım!"]) === null,
+);
+// 19 Ara 2026: karar HAM metinle verilir — "/" ve "___" sese hazırlanınca içerikle eşleşmez,
+// anlatımın başlığı ("was / were + -ing") kişisel sayılıp hiç saklanmıyordu (clipCache.openStreamWithCache)
+check("eğik çizgili başlık ham metinle → content", share(["was / were + -ing"]) === "content");
+check("boşluklu alıştırma ham metinle → content", share(["My brother ___ a doctor."]) === "content");
+check(
+  "sese hazırlanmış hâli içerik SAYILMAZ (bu yüzden karar ham metinle)",
+  shareableOrigin(prepareRuns([{ languageCode: "en", text: "was / were + -ing" }]), corpus, { personal }) !== "content",
 );
 check("kısa ADLI söz → saklanmaz", share(["Harika, Saeb!"]) === null);
 check("kısa adsız söz (istemci yönergesi) → short", share(["Cümledeki boşluğu doldur:"]) === "short");
