@@ -10,26 +10,33 @@ import type { CompleteJsonOptions, CompleteTextOptions, LLMPurpose } from "./typ
 /** Hafıza vektörlerinin boyutu — memories.embedding kolonuyla aynı olmalı */
 export const EMBEDDING_DIMENSIONS = 1536;
 
-/** USD / 1M token (liste fiyatı; model eklenince burası güncellenir) */
-const PRICING: Record<string, { in: number; out: number }> = {
-  "gpt-4.1": { in: 2.0, out: 8.0 },
-  "gpt-4o-mini": { in: 0.15, out: 0.6 },
-  "gpt-5.6-luna": { in: 0.2, out: 1.2 },
-  // 3 Kas 2026 — üçüncü taraf kaynaklardan (OpenAI fiyat sayfasıyla DOĞRULANMALI):
-  // gpt-6.1-terra $1/$5, gpt-6-astra $10/$50 (bir kaynak $5/$25 diyor)
-  "gpt-6.1-terra": { in: 1.0, out: 5.0 },
+/**
+ * USD / 1M token (liste fiyatı; model eklenince burası güncellenir).
+ * `cached` = sağlayıcı önbelleğinden okunan girdi (OpenAI tekrar eden ön eki ≥1024 token'da
+ * otomatik önbellekler). Canlı sohbette prompt'un büyük kısmı her turda aynıdır — indirim
+ * hesaba katılmazsa maliyet olduğundan yüksek görünür. `cached` yoksa tam girdi fiyatı sayılır.
+ */
+const PRICING: Record<string, { in: number; cached?: number; out: number }> = {
+  "gpt-4.1": { in: 2.0, cached: 0.5, out: 8.0 },
+  "gpt-4o-mini": { in: 0.15, cached: 0.075, out: 0.6 },
+  "gpt-5.6-luna": { in: 0.2, cached: 0.02, out: 1.2 },
+  // 19 Ara 2026 — üçüncü taraf fiyat listeleri tutarlı (OpenAI sayfasıyla doğrulanmadı):
+  // gpt-6.1-terra $1 / önbellekli $0.05 / $5. gpt-6-astra $10/$50 (bir kaynak $5/$25 diyor)
+  "gpt-6.1-terra": { in: 1.0, cached: 0.05, out: 5.0 },
   "gpt-6-astra": { in: 10.0, out: 50.0 },
   "text-embedding-3-small": { in: 0.02, out: 0 },
 };
 
-function costUsd(model: string, inTok: number, outTok: number): string {
+function costUsd(model: string, inTok: number, outTok: number, cachedTok = 0): string {
   const p = PRICING[model];
   // Fiyatı bilinmeyen model maliyeti SESSİZCE 0 yazardı — bütçe takibi böyle körleşir.
   if (!p) {
     console.warn(`[llm] "${model}" PRICING'de yok — llm_calls.cost_usd 0 yazılıyor`);
     return "0";
   }
-  return (((inTok * p.in) + (outTok * p.out)) / 1_000_000).toFixed(6);
+  const cached = Math.min(Math.max(cachedTok, 0), inTok);
+  const input = (inTok - cached) * p.in + cached * (p.cached ?? p.in);
+  return ((input + outTok * p.out) / 1_000_000).toFixed(6);
 }
 
 /**
@@ -58,7 +65,7 @@ export async function completeJson<T>(opts: CompleteJsonOptions<T>): Promise<T> 
           promptVersion: opts.promptVersion,
           inputTokens: result.inputTokens,
           outputTokens: result.outputTokens,
-          costUsd: costUsd(model, result.inputTokens, result.outputTokens),
+          costUsd: costUsd(model, result.inputTokens, result.outputTokens, result.cachedInputTokens),
           latencyMs,
         });
       },
@@ -90,7 +97,7 @@ export async function completeText(opts: CompleteTextOptions): Promise<string> {
     promptVersion: opts.promptVersion,
     inputTokens: result.inputTokens,
     outputTokens: result.outputTokens,
-    costUsd: costUsd(model, result.inputTokens, result.outputTokens),
+    costUsd: costUsd(model, result.inputTokens, result.outputTokens, result.cachedInputTokens),
     latencyMs: Date.now() - startedAt,
   });
 

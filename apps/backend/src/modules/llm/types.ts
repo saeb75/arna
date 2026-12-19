@@ -44,6 +44,8 @@ export interface ProviderResult {
   text: string;
   inputTokens: number;
   outputTokens: number;
+  /** `inputTokens`'ın sağlayıcı önbelleğinden okunan kısmı (indirimli faturalanır); bilinmiyorsa 0 */
+  cachedInputTokens?: number;
 }
 
 export interface EmbedRequest {

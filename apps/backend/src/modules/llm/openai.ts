@@ -65,6 +65,7 @@ export const openaiProvider: LLMProvider = {
       text,
       inputTokens: res.usage?.prompt_tokens ?? 0,
       outputTokens: res.usage?.completion_tokens ?? 0,
+      cachedInputTokens: res.usage?.prompt_tokens_details?.cached_tokens ?? 0,
     };
   },
 
@@ -80,6 +81,7 @@ export const openaiProvider: LLMProvider = {
       text,
       inputTokens: res.usage?.prompt_tokens ?? 0,
       outputTokens: res.usage?.completion_tokens ?? 0,
+      cachedInputTokens: res.usage?.prompt_tokens_details?.cached_tokens ?? 0,
     };
   },
 
