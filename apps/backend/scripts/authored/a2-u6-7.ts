@@ -133,7 +133,7 @@ export const A2_U6_7: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "just a few",
+        form: "a few minutes",
         claims: [
           "'A few' goes with things you can count: a few days, a few people.",
           "'Just a few' makes the small amount sound deliberate rather than disappointing.",
@@ -141,7 +141,7 @@ export const A2_U6_7: Authored[] = [
         ex: ["It only takes a few minutes.", "I invited just a few friends."],
       },
       {
-        form: "only a little",
+        form: "a little time",
         claims: [
           "'A little' goes with things you cannot count: a little time, a little money.",
           "'Only a little' stresses that the amount is small.",
@@ -152,7 +152,7 @@ export const A2_U6_7: Authored[] = [
         form: "quite a lot",
         claims: [
           "'Quite a lot' means a fairly large amount and works with both countable and uncountable nouns.",
-          "'A few' and 'a little' are positive; 'few' and 'little' alone sound negative.",
+          "'Quite a lot of' comes before a noun; 'quite a lot' can also end the sentence.",
         ],
         ex: ["It costs quite a lot.", "We still have quite a lot of time."],
       },
@@ -260,7 +260,7 @@ export const A2_U6_7: Authored[] = [
         ex: ["The table isn't big enough for six.", "We don't have enough chairs."],
       },
       {
-        form: "too expensive",
+        form: "too expensive to buy",
         claims: [
           "'Too ... to ...' gives the consequence: too expensive to buy.",
           "'Enough to' works the same way: warm enough to sit outside.",
@@ -366,14 +366,14 @@ export const A2_U6_7: Authored[] = [
         form: "how far is",
         claims: [
           "'How far' asks about distance and is usually answered in metres, kilometres or miles.",
-          "'How big' and 'how deep' follow the same pattern.",
+          "'How big' follows the same pattern.",
         ],
         ex: ["How far is the station from here?", "How big is the room?"],
       },
       {
         form: "about ten kilometres",
         claims: [
-          "'About', 'around' and 'roughly' make an answer approximate.",
+          "'About' and 'roughly' make an answer approximate.",
           "Exact numbers are rarely needed in everyday conversation.",
         ],
         ex: ["It's about ten kilometres.", "Roughly half an hour by bus."],
@@ -427,7 +427,7 @@ export const A2_U6_7: Authored[] = [
       qmcq("Which answer is approximate?", [
         "It's about ten kilometres.",
         "It's ten kilometres and forty metres.",
-        "It's not far at all, exactly.",
+        "It's exactly ten kilometres.",
       ], 0),
     ],
     scenes: [
@@ -442,7 +442,7 @@ export const A2_U6_7: Authored[] = [
       sc("Kemal", "a taxi driver", "to tell you about the route",
         "You are in a taxi and want to know the details of the journey.",
         "Ask about duration and distance.",
-        "Where are you going today? How far is it?", "chatty"),
+        "Hello! Where are you going today?", "chatty"),
       sc("Mrs. Nyberg", "your teacher", "to practise practical questions",
         "The class is planning journeys in pairs.",
         "Ask about time and distance.",
@@ -470,10 +470,10 @@ export const A2_U6_7: Authored[] = [
       {
         form: "something to eat",
         claims: [
-          "'Something' is used in positive sentences and in offers.",
+          "'Something' is used in positive sentences.",
           "The same rule gives somebody and somewhere.",
         ],
-        ex: ["I need something to eat.", "Somebody left a bag here."],
+        ex: ["I need something to eat.", "Somebody left a bag here.", "Let's sit somewhere quiet."],
       },
       {
         form: "anything else",
@@ -481,7 +481,7 @@ export const A2_U6_7: Authored[] = [
           "'Anything' is usual in questions and after a negative verb.",
           "'Would you like anything else?' is the standard shop question.",
         ],
-        ex: ["Is there anything else?", "I didn't buy anything."],
+        ex: ["Would you like anything else?", "I didn't buy anything."],
       },
       {
         form: "nothing special",
@@ -684,10 +684,10 @@ export const A2_U6_7: Authored[] = [
         form: "I don't need / that's enough",
         claims: [
           "'I don't need' is followed by a noun or by 'to' plus a verb.",
-          "It is softer than 'I won't take' when you are deciding together.",
-          "'That's enough' closes a decision politely; 'That should do it' means the same thing in a softer way.",
+          "It is a soft way to leave something out when you are deciding together.",
+          "'That's enough' closes a decision politely.",
         ],
-        ex: ["I don't need three jumpers.", "Two pairs are enough.", "That's enough for four days."],
+        ex: ["I don't need three jumpers.", "I don't need to take a towel.", "That's enough for four days."],
       },
       {
         form: "we should take",
@@ -695,7 +695,7 @@ export const A2_U6_7: Authored[] = [
           "'We should take' suggests without deciding for the other person.",
           "'Shall we take ...?' turns the same idea into a question.",
         ],
-        ex: ["We should take an umbrella.", "We should take something warm."],
+        ex: ["We should take an umbrella.", "We should take something warm.", "Shall we take the big bag?"],
       },
     ],
     ex: [],
@@ -736,7 +736,7 @@ export const A2_U6_7: Authored[] = [
       ], 0),
       qfill("That's ___ for four days, I think.", ["enough"]),
       qmcq("Which sentence closes a decision?", [
-        "That should do it.",
+        "Two are enough. Let's go.",
         "What else is there?",
         "I am not sure yet.",
       ], 0),
@@ -1131,7 +1131,7 @@ export const A2_U6_7: Authored[] = [
           "'When' works the same way and never takes 'will' in this pattern.",
           "The other half often uses 'will', but it can also be an instruction: 'Call me when you get home.'",
         ],
-        ex: ["I'll do it when I get home.", "When the meeting finishes, I'll send the notes."],
+        ex: ["I'll do it when I get home.", "When the meeting finishes, I'll send the notes.", "Call me when you get home."],
       },
       {
         form: "before I leave",
@@ -1345,15 +1345,15 @@ export const A2_U6_7: Authored[] = [
         ex: ["I came here to learn English.", "She called to ask about the flat."],
       },
       {
-        form: "to get better",
+        form: "in order to / for a coffee",
         claims: [
           "'In order to' means the same thing and sounds more formal.",
           "'For' is followed by a noun, not by a verb: for a coffee, not for to drink.",
         ],
-        ex: ["I practise every day to get better.", "We stopped for a coffee."],
+        ex: ["I practise every day in order to get better.", "We stopped for a coffee."],
       },
       {
-        form: "I came here to",
+        form: "I came here to find work",
         claims: [
           "The purpose usually comes after the main action.",
           "Both halves talk about the same person.",

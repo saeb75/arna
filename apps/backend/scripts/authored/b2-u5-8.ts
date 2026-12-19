@@ -229,8 +229,8 @@ export const B2_U5_8: Authored[] = [
         "A company description is too long and repetitive.",
         "Compress the background into the description.",
         "Tell me about your company's history in one sentence. When was it founded?", "editorial"),
-      sc("Astrid", "a guide describing a monument", "to describe a site briefly but richly",
-        "A guide is describing a historic site to a group.",
+      sc("Astrid", "a traveller curious about your country", "to hear about a famous historic site",
+        "A traveller wants to know about a historic site in your country.",
         "Add background compactly.",
         "Tell me about a famous monument in your country. When was it built?", "brisk"),
       sc("Dr. Weiss", "your teacher", "to practise participle clauses",
@@ -860,7 +860,7 @@ export const B2_U5_8: Authored[] = [
         "What surprised me is were the reaction.",
       ], 0),
       qfill("___ bothers me is the delay, not the cost. (what)", ["What"]),
-      qmcq("Which sentence puts the key point last?", [
+      qmcq("Which sentence delays the key point to the end?", [
         "What I need is time.",
         "I need time.",
         "Time is needed.",
@@ -1452,12 +1452,12 @@ export const B2_U5_8: Authored[] = [
         ex: ["I take your point, but the risk is real.", "I take your point about the cost."],
       },
       {
-        form: "that doesn't change",
+        form: "That doesn't change the fact that",
         claims: [
           "'That doesn't change the fact that...' holds the position after a concession.",
           "Overusing it sounds stubborn, so it works best once in a discussion.",
         ],
-        ex: ["That doesn't change the deadline.", "That doesn't change what we agreed."],
+        ex: ["That doesn't change the fact that we're late.", "That doesn't change what we agreed."],
       },
     ],
     ex: [],
@@ -1559,12 +1559,12 @@ export const B2_U5_8: Authored[] = [
         ex: ["She's certain to be chosen.", "You're sure to enjoy it."],
       },
       {
-        form: "it's only a matter",
+        form: "It's only a matter of time",
         claims: [
           "'It's only a matter of time' says the outcome is certain but the timing is not.",
           "The phrase is fixed and usually stands alone as a whole sentence.",
         ],
-        ex: ["It's only a matter of time.", "It's only a matter of time before someone complains."],
+        ex: ["Don't worry, it's only a matter of time.", "It's only a matter of time before someone complains."],
       },
     ],
     ex: [],
@@ -1866,7 +1866,7 @@ export const B2_U5_8: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "presumably he",
+        form: "presumably",
         claims: [
           "'Presumably' means you are reasoning from what you know, not from evidence.",
           "It signals a fair assumption rather than a fact.",
@@ -1874,7 +1874,7 @@ export const B2_U5_8: Authored[] = [
         ex: ["Presumably he missed the train, since he still isn't here.", "Presumably they were told."],
       },
       {
-        form: "allegedly she",
+        form: "allegedly",
         claims: [
           "'Allegedly' reports a claim that has not been proved, often in a legal or news context.",
           "Using it protects you from stating an unproved claim as fact.",
@@ -1882,7 +1882,7 @@ export const B2_U5_8: Authored[] = [
         ex: ["Allegedly she resigned over it.", "He allegedly knew about it."],
       },
       {
-        form: "supposedly it",
+        form: "supposedly",
         claims: [
           "'Supposedly' often carries a hint of doubt about what people say.",
           "'Apparently' is neutral, while 'supposedly' leans sceptical.",
@@ -2157,8 +2157,8 @@ export const B2_U5_8: Authored[] = [
         "A client email is polite but non-committal.",
         "Interpret the message.",
         "A client replied 'We'll think about it.' What do you read into that?", "analytical"),
-      sc("Mateus", "a fellow traveller reading a notice", "to work out what a vague notice means",
-        "A station notice is ambiguous.",
+      sc("Mateus", "a fellow guest at a guesthouse", "to work out what the host's behaviour means",
+        "Your host has left without saying goodbye, and you are both guessing why.",
         "Interpret it aloud.",
         "Our host left without saying goodbye. What do you think that suggests?", "uncertain"),
       sc("Ms. Kowalski", "your teacher", "to practise inference",
@@ -2191,18 +2191,18 @@ export const B2_U5_8: Authored[] = [
           "'Fairly confident' is honest about being confident but not certain.",
           "'Quite confident' means the same in British English.",
         ],
-        ex: ["I'm fairly confident it will happen.", "I'm fairly confident about the timing."],
+        ex: ["I'm fairly confident it will happen.", "I'm fairly confident about the timing.", "I'm quite confident it'll work."],
       },
       {
-        form: "I wouldn't bet on",
+        form: "I wouldn't bet on it",
         claims: [
           "'I wouldn't bet on it' expresses doubt informally and often humorously.",
           "It is stronger doubt than 'I'm not sure'.",
         ],
-        ex: ["I wouldn't bet on it.", "I wouldn't bet on them finishing on time."],
+        ex: ["Rain tomorrow? I wouldn't bet on it.", "I wouldn't bet on them finishing on time."],
       },
       {
-        form: "I'd put money on",
+        form: "I'd put money on it",
         claims: [
           "'I'd put money on it' is a confident informal claim.",
           "Both betting phrases are figures of speech, not real wagers.",
@@ -2357,7 +2357,7 @@ export const B2_U5_8: Authored[] = [
         "Despite that it rained, we walked.",
       ], 0),
       qfill("In ___ of everything, it worked out. (spite)", ["spite"]),
-      qmcq("Which sentence needs a full clause?", [
+      qmcq("In which sentence is the first part a full clause with a subject and a verb?", [
         "Although he had agreed, he changed his mind.",
         "Despite having agreed, he changed his mind.",
         "Despite his agreement, he changed his mind.",
@@ -2401,7 +2401,7 @@ export const B2_U5_8: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "whereas I",
+        form: "whereas",
         claims: [
           "'Whereas' sets two facts side by side, with no suggestion that either is surprising.",
           "It always joins two clauses, never a single noun.",
@@ -2409,7 +2409,7 @@ export const B2_U5_8: Authored[] = [
         ex: ["She likes noise, whereas I prefer quiet.", "The first is cheap but unreliable, whereas the second lasts longer."],
       },
       {
-        form: "while she",
+        form: "while",
         claims: [
           "'While' can mean the same as 'whereas' as well as 'at the same time as'.",
           "Context decides whether 'while' means contrast or simultaneous time; its position does not.",
@@ -2417,7 +2417,7 @@ export const B2_U5_8: Authored[] = [
         ex: ["While she enjoys cities, he prefers the coast.", "While the idea is good, the timing is wrong."],
       },
       {
-        form: "I on the other hand",
+        form: "I, on the other hand,",
         claims: [
           "'I, on the other hand' puts your own position against what was just said.",
           "Commas around the phrase are needed when it sits inside the sentence.",
@@ -2618,7 +2618,7 @@ export const B2_U5_8: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "much as I'd like",
+        form: "Much as I'd like to",
         claims: [
           "'Much as I'd like to' concedes that the offer appeals before you turn it down.",
           "It is followed by a comma and then the refusal.",
@@ -2835,10 +2835,10 @@ export const B2_U5_8: Authored[] = [
           "'On the plus side' introduces the advantages, usually after the problem.",
           "'The upside is' means the same thing.",
         ],
-        ex: ["On the plus side, it's cheaper.", "On the plus side, we'd have more space."],
+        ex: ["On the plus side, it's cheaper.", "On the plus side, we'd have more space.", "The upside is that it's quieter."],
       },
       {
-        form: "downside is",
+        form: "the downside is",
         claims: [
           "'The downside is' names the main disadvantage in one phrase.",
           "Naming one clear downside is more persuasive than listing five.",
@@ -2947,7 +2947,7 @@ export const B2_U5_8: Authored[] = [
         ex: ["You've convinced me, actually.", "You've convinced me on the cost."],
       },
       {
-        form: "I hadn't thought of",
+        form: "I hadn't thought of that",
         claims: [
           "'I hadn't thought of that' names the specific point that changed your view.",
           "It concedes without suggesting you were foolish before.",

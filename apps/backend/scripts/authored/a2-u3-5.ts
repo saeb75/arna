@@ -36,7 +36,7 @@ export const A2_U3_5: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "-er than",
+        form: "bigger than",
         claims: [
           "Add -er to short describing words and put 'than' before the second thing.",
           "For many one-syllable words ending consonant + vowel + consonant, double the final consonant: big becomes bigger, hot becomes hotter.",
@@ -44,7 +44,7 @@ export const A2_U3_5: Authored[] = [
         ex: ["This flat is bigger than the other one.", "The second one is cheaper than the first."],
       },
       {
-        form: "y becomes -ier",
+        form: "easier than",
         claims: [
           "Words ending in -y change the y to -ier: easy becomes easier, busy becomes busier.",
           "The rest of the sentence does not change.",
@@ -57,7 +57,7 @@ export const A2_U3_5: Authored[] = [
           "Put 'much', 'a lot' or 'a bit' before the comparative to say how big the difference is.",
           "'Good' has an irregular comparative: better, not gooder.",
         ],
-        ex: ["It's much better than the old one.", "This one is a bit smaller."],
+        ex: ["It's much better than the old one.", "This one is a bit smaller.", "It's a lot cheaper now."],
       },
     ],
     ex: [],
@@ -255,7 +255,7 @@ export const A2_U3_5: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "the -est",
+        form: "the cheapest",
         claims: [
           "Short words take the -est and almost always need 'the' before them.",
           "The spelling rules are the same as the comparative: big becomes the biggest, easy becomes the easiest.",
@@ -268,7 +268,7 @@ export const A2_U3_5: Authored[] = [
           "Longer words take 'the most' instead of the -est.",
           "'Good' and 'bad' are irregular here too: the best and the worst.",
         ],
-        ex: ["It's the most comfortable chair in the office.", "That was the best meal of the trip."],
+        ex: ["It's the most comfortable chair in the office.", "That was the best meal of the trip.", "It was the worst hotel of the trip."],
       },
       {
         form: "my favourite one",
@@ -336,7 +336,7 @@ export const A2_U3_5: Authored[] = [
       sc("Declan", "a colleague comparing suppliers", "to choose the best of three offers",
         "Three offers are on the table and one has to be chosen.",
         "Say which offer is best and why.",
-        "Think of the shops near your office. Which one is the cheapest?", "analytical"),
+        "We have three offers from suppliers. Which one is the cheapest?", "analytical"),
       sc("Xiomara", "a hotel concierge", "to help you choose the best day trip",
         "Several day trips are available and you can only do one.",
         "Pick the best option and explain the choice.",
@@ -379,7 +379,7 @@ export const A2_U3_5: Authored[] = [
           "'This one' and 'that one' avoid repeating the name of the thing.",
           "'Better' turns a simple opinion into a comparison: I like this one better.",
         ],
-        ex: ["I like this one better.", "I like the smaller one."],
+        ex: ["I like this one better.", "I like the smaller one.", "Can I see that one, please?"],
       },
       {
         form: "I'd rather have",
@@ -650,10 +650,10 @@ export const A2_U3_5: Authored[] = [
     ],
     success: "The learner uses strong describing words naturally at least twice.",
     quiz: [
-      qmcq("Which sentence sounds natural?", [
+      qmcq("Which sentence is correct?", [
         "It was absolutely freezing.",
-        "It was very freezing.",
-        "It was more freezing.",
+        "It was absolute freezing.",
+        "It was absolutely freeze.",
       ], 0),
       qfill("Their flat is ___, only one small room. (very small)", ["tiny"]),
       qmcq("Which word means very big?", ["huge", "tiny", "narrow"], 0),
@@ -696,23 +696,23 @@ export const A2_U3_5: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "-ly",
+        form: "carefully",
         claims: [
           "Most adverbs add -ly to the describing word: careful becomes carefully, slow becomes slowly.",
           "Words ending in -y change to -ily: easy becomes easily.",
         ],
-        ex: ["He drives very carefully.", "She speaks slowly and clearly."],
+        ex: ["He drives very carefully.", "She speaks slowly and clearly.", "You can do it easily."],
       },
       {
         form: "fast, hard, well",
         claims: [
           "'Fast' and 'hard' do not change; 'good' becomes 'well'.",
-          "'Hardly' is a different word and does not mean 'with effort'.",
+          "'Hardly' is a different word: it means 'almost not', not 'with effort'.",
         ],
-        ex: ["He works hard and drives fast.", "She speaks English quite well."],
+        ex: ["He works hard and drives fast.", "She speaks English quite well.", "I can hardly hear you."],
       },
       {
-        form: "where the adverb goes",
+        form: "open the door quietly",
         claims: [
           "The adverb of manner usually comes after the verb or after the object.",
           "It does not go between the verb and its object.",
@@ -770,7 +770,7 @@ export const A2_U3_5: Authored[] = [
       qmcq("Which sentence is correct?", [
         "He answered the question politely.",
         "He answered the question polite.",
-        "He politely answered politely the question.",
+        "He answered politely the question.",
       ], 0),
     ],
     scenes: [
@@ -1267,7 +1267,7 @@ export const A2_U3_5: Authored[] = [
         form: "you shouldn't",
         claims: [
           "'Shouldn't' advises against something.",
-          "It is softer than 'mustn't', which is about rules rather than advice.",
+          "It is softer than an order or a rule: the other person can still decide.",
         ],
         ex: ["You shouldn't work so late every night.", "You shouldn't worry about it."],
       },
@@ -1277,7 +1277,7 @@ export const A2_U3_5: Authored[] = [
           "'Maybe' or 'I think' before 'you should' makes the advice gentler.",
           "'Why don't you' is another friendly way to suggest the same thing.",
         ],
-        ex: ["Maybe you should take a day off.", "I think you should call her."],
+        ex: ["Maybe you should take a day off.", "I think you should call her.", "Why don't you go to bed early?"],
       },
     ],
     ex: [],
@@ -1347,10 +1347,10 @@ export const A2_U3_5: Authored[] = [
         "A colleague has taken on too much work.",
         "Advise them without sounding bossy.",
         "I have too much work and I can't stop. What should I do?", "stressed"),
-      sc("Dr. Farah", "a doctor at a walk-in clinic", "to give you advice about resting",
-        "You are being advised about a minor health problem.",
-        "Ask questions and repeat the advice you are given.",
-        "Your friend has the same cold as you. What advice would you give your friend?", "calm"),
+      sc("Dr. Farah", "a doctor at a walk-in clinic", "to hear what advice you would give your travel companion",
+        "You and a travel companion both caught a cold on your trip and are waiting at a clinic.",
+        "Give advice for your companion with should and shouldn't.",
+        "Your friend has the same cold as you. What do you think your friend should do?", "calm"),
       sc("Mr. Lindqvist", "your teacher", "to practise giving advice",
         "The class is role-playing advice for common problems.",
         "Give advice about a problem.",
@@ -1495,7 +1495,7 @@ export const A2_U3_5: Authored[] = [
           "'I don't feel well' is the usual general way to say you are ill.",
           "'I feel sick' in British English usually means you might vomit.",
         ],
-        ex: ["I don't feel well today.", "I feel tired all the time."],
+        ex: ["I don't feel well today.", "I feel tired all the time.", "I feel sick."],
       },
       {
         form: "my head hurts",
@@ -1511,7 +1511,7 @@ export const A2_U3_5: Authored[] = [
           "Advice at a clinic usually comes with 'you should' or 'try to'.",
           "'You should see a doctor' means go to a doctor about it.",
         ],
-        ex: ["You should see a doctor if it continues.", "You should drink plenty of water."],
+        ex: ["You should see a doctor if it continues.", "You should drink plenty of water.", "Try to get some sleep."],
       },
     ],
     ex: [],
@@ -1690,8 +1690,8 @@ export const A2_U3_5: Authored[] = [
         "A colleague is close to burning out.",
         "React with sympathy and suggest something.",
         "I have too much work and I don't know where to start. Any ideas?", "overwhelmed"),
-      sc("Kofi", "a fellow traveller who lost his bag", "to work out what to do next",
-        "Someone you met while travelling has lost their documents.",
+      sc("Kofi", "a fellow traveller who has lost a bag", "to work out what to do next",
+        "Someone you met while travelling has lost a bag with all their documents in it.",
         "Sympathise and suggest steps.",
         "My bag is gone, with everything in it. What would you do?", "shaken"),
       sc("Mrs. Nowak", "your teacher", "to practise sympathetic advice",
@@ -1720,7 +1720,7 @@ export const A2_U3_5: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "have you ever + past participle",
+        form: "Have you ever been there?",
         claims: [
           "Use have or has plus the third form of the verb: been, seen, tried, eaten.",
           "'Ever' means at any time in your life and goes before the verb.",
@@ -1736,7 +1736,7 @@ export const A2_U3_5: Authored[] = [
         ex: ["Yes, I have.", "No, I haven't."],
       },
       {
-        form: "no time expression",
+        form: "I've been there / I went there",
         claims: [
           "This use does not say WHEN something happened, only that it happened.",
           "If you add a past time like 'last year', use the past simple instead.",
@@ -1845,7 +1845,7 @@ export const A2_U3_5: Authored[] = [
       {
         // Devrik "Never in my life have I..." doğru ama C1 tonunda; A2'de
         // öğretilen biçim ifadenin cümle SONUNA eklenmesi.
-        form: "I've never ... in my life",
+        form: "in my life / I still haven't",
         claims: [
           "'In my life' adds emphasis to an experience sentence, at the end after the experience.",
           "'I still haven't' says you expected to do it by now.",
@@ -2021,10 +2021,10 @@ export const A2_U3_5: Authored[] = [
         "Several people are travelling and the manager needs a picture.",
         "Report who is away and who has already returned.",
         "Half the team is away. Where have they gone?", "practical"),
-      sc("Nia", "a hotel receptionist", "to pass on a message to your colleague",
-        "You are leaving a message for someone who is out.",
-        "Explain where the person has gone.",
-        "Your colleague isn't here right now. Do you know where he's gone?", "polite"),
+      sc("Nia", "a hotel receptionist", "to pass on a message for your travel partner",
+        "Your travel partner has gone out, and the hotel receptionist has a message for them.",
+        "Explain where your travel partner has gone.",
+        "I have a message for your travel partner, but they aren't in the room. Do you know where they've gone?", "polite"),
       sc("Mr. Farrell", "your teacher", "to practise been and gone",
         "The class is describing where people are.",
         "Use both forms correctly.",
@@ -2061,7 +2061,7 @@ export const A2_U3_5: Authored[] = [
         form: "how long",
         claims: [
           "'How long' asks about duration and is answered with a period of time.",
-          "'How long did you stay?' and 'How long have you been there?' ask about different times.",
+          "'How long did you stay?' asks about a finished time; 'How long have you known each other?' asks about a time that continues now.",
         ],
         ex: ["How long did you stay?", "How long have you known each other?"],
       },
@@ -2168,7 +2168,7 @@ export const A2_U3_5: Authored[] = [
         ex: ["I've just finished the report.", "She's just left the office."],
       },
       {
-        form: "why the present perfect",
+        form: "I've already eaten / I ate at one",
         claims: [
           "These sentences connect a past action to the situation right now.",
           "If you say exactly when it happened, switch to the past simple.",
@@ -2275,7 +2275,7 @@ export const A2_U3_5: Authored[] = [
           "'Not yet' is a complete answer on its own.",
           "'Not yet, but soon' softens it and gives information.",
         ],
-        ex: ["Not yet, I am still working on it.", "Not yet, but I'll do it this afternoon."],
+        ex: ["Not yet, I am still working on it.", "Not yet, but soon. I'll do it this afternoon."],
       },
       {
         form: "I haven't ... yet",
@@ -2324,7 +2324,7 @@ export const A2_U3_5: Authored[] = [
     quiz: [
       qmcq("Which sentence is correct?", [
         "I haven't sent it yet.",
-        "I haven't yet sent already.",
+        "I haven't send it yet.",
         "I didn't have sent it yet.",
       ], 0),
       qfill("Have they arrived ___?", ["yet"]),

@@ -38,7 +38,7 @@ export const C2_U1_3: Authored[] = [
     minutes: 9,
     points: [
       {
-        form: "I'd hesitate to call",
+        form: "I'd hesitate to call it ...",
         claims: [
           "'I'd hesitate to call it X' declines a word while leaving the underlying point standing.",
           "It objects to the label, so it fails if your disagreement is really with the substance.",
@@ -46,7 +46,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["I'd hesitate to call it a failure.", "I'd hesitate to call that generous."],
       },
       {
-        form: "more accurate to say",
+        form: "it's more accurate to say ...",
         claims: [
           "'It's more accurate to say Y' offers the replacement instead of only rejecting the first word.",
           "'More accurate' claims a better fit rather than the only right word, which is why it sounds precise rather than pedantic.",
@@ -54,7 +54,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["It's more accurate to say that the project stalled.", "It would be more accurate to describe her as cautious."],
       },
       {
-        form: "that carries a suggestion",
+        form: "that carries a suggestion of ...",
         claims: [
           "'That carries a suggestion of X' names the connotation rather than the meaning.",
           "Two words can describe the same behaviour and carry opposite suggestions: 'thrifty' praises it, 'stingy' criticises it.",
@@ -166,7 +166,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Well, it's certainly different.", "It's certainly different from the last one."],
       },
         {
-        form: "not bad for",
+        form: "not bad for a ...",
         claims: [
           "'Not bad for a first attempt' praises against a lowered standard, and the standard is what is heard.",
           "The 'for' clause is the damage: remove it and the same sentence is a compliment.",
@@ -252,7 +252,7 @@ export const C2_U1_3: Authored[] = [
         "A close friend wants your view and expects teasing.",
         "Use faint praise as the shared joke.",
         "Imagine my first painting: a purple cow on a beach. Be honest, what would you say about it?", "teasing"),
-      sc("Mr. Dunne", "a colleague showing you his new slides", "to hear your reaction",
+      sc("Mr. Dunne", "a colleague showing you some new slides", "to hear your reaction",
         "A colleague has made very unusual slides and wants your view.",
         "React with faint praise and notice what it implies.",
         "Imagine my slides are all bright pink, with music on each one. What would you tell me?", "hopeful"),
@@ -528,7 +528,7 @@ export const C2_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "what defines them is",
+        form: "what defines them is ...",
         claims: [
           "'What defines them is X' commits to one central quality instead of listing several.",
           "Choosing one is the difficulty; a generic list of adjectives rarely tells the listener which quality matters most.",
@@ -536,7 +536,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["What defines them is patience.", "What defines them is how little they need to say."],
       },
       {
-        form: "they come across as",
+        form: "they come across as ...",
         claims: [
           "'They come across as X' reports the impression they give, not a claim about their character.",
           "The distinction matters because impressions are often wrong, and you may need to say so later.",
@@ -544,7 +544,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["They come across as cold at first.", "They come across as certain, though they aren't."],
       },
       {
-        form: "I'd describe them as",
+        form: "I'd describe them as ...",
         claims: [
           "'I'd describe them as X' marks the description as yours rather than as established fact.",
           "Owning the description makes a strong adjective usable without it becoming a verdict.",
@@ -787,7 +787,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Let me rephrase that.", "Let me rephrase — I put that badly."],
       },
       {
-        form: "what I mean precisely",
+        form: "what I mean precisely is ...",
         claims: [
           "'What I mean precisely is X' replaces an approximation with the exact claim.",
           "It commits you, so it only helps if the precise version is one you will stand behind.",
@@ -900,7 +900,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Think about what happens if nobody acts.", "Think about what happens next year."],
       },
       {
-        form: "you know as well",
+        form: "you know as well as ...",
         claims: [
           "'You know as well as I do' appeals to shared knowledge, which is hard to deny outright.",
           "It backfires if they do not in fact know it, because then it reads as pressure.",
@@ -908,7 +908,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["You know as well as I do how this ends.", "You know as well as anyone what it costs."],
       },
       {
-        form: "evidence points to",
+        form: "the evidence points to ...",
         claims: [
           "'The evidence points to X' appeals through your reading of evidence, not through authority.",
           "'Points to' presents evidence as supporting a direction rather than proving it, so the conclusion stays provisional.",
@@ -1013,7 +1013,7 @@ export const C2_U1_3: Authored[] = [
     minutes: 9,
     points: [
       {
-        form: "who wouldn't want",
+        form: "who wouldn't want ...?",
         claims: [
           "'Who wouldn't want X?' assumes agreement, so disagreeing means putting yourself outside 'everyone'.",
           "It fails where a reasonable person would answer 'I wouldn't', which then hands them the point.",
@@ -1029,7 +1029,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Isn't that the point of a trial?", "Isn't that exactly the point?"],
       },
       {
-        form: "why would anyone",
+        form: "why would anyone ...?",
         claims: [
           "'Why would anyone do that?' states that no reason exists without you having to prove it.",
           "The stronger the listener's actual reason, the worse this lands, because they will supply it.",
@@ -1262,7 +1262,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Here's the opportunity we are missing.", "Here's the opportunity in plain terms."],
       },
       {
-        form: "what this gives you",
+        form: "what this gives you is ...",
         claims: [
           "'What this gives you is X' states the benefit in the listener's terms, not the builder's.",
           "'You' puts the listener's gain first; 'we' frames the same benefit as shared, or as your own.",
@@ -1270,7 +1270,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["What this gives you is two weeks back.", "What this gives you is one place to look."],
       },
       {
-        form: "imagine if we could",
+        form: "imagine if we could ...",
         claims: [
           "'Imagine if we could X' invites the listener to picture the outcome before judging the method.",
           "Used without a concrete ask afterwards it leaves the pitch pleasant and unactionable.",
@@ -1329,7 +1329,7 @@ export const C2_U1_3: Authored[] = [
     success: "The learner opens with the opportunity and closes with a specific ask.",
     quiz: [
       qmcq("What does swapping 'you' for 'we' do to a benefit?", [
-        "It describes your project instead of their gain.",
+        "It frames the benefit as shared, or as your own, instead of as their gain.",
         "It makes it more polite.",
         "It shortens the sentence.",
       ], 0),
@@ -1394,7 +1394,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Hear me out for two minutes.", "Just hear me out on this."],
       },
       {
-        form: "you're right to question",
+        form: "you're right to question ...",
         claims: [
           "'You're right to question it' grants the scepticism as reasonable rather than as an obstacle.",
           "It is only credible if you then answer the question rather than move past it.",
@@ -1642,7 +1642,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Does that shift anything for you?", "Does that shift anything at all?"],
       },
       {
-        form: "I'm asking you to",
+        form: "I'm asking you to ...",
         claims: [
           "'I'm asking you to X' names the exact change you want, which prevents a vague half-agreement.",
           "A small named change is more often granted than a general request to reconsider.",
@@ -1748,7 +1748,7 @@ export const C2_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "what we're looking for",
+        form: "what we're looking for is ...",
         claims: [
           "'What we're looking for is X' states a position as a goal rather than as a demand.",
           "A goal invites a counter-offer; a demand invites a yes or a no.",
@@ -1764,7 +1764,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Our starting point is forty.", "That is our starting point on volume."],
       },
       {
-        form: "ideally we'd want",
+        form: "ideally we'd want ...",
         claims: [
           "'Ideally we'd want X' names your best case while conceding it is the best case.",
           "It reveals your preference, which is the cost you pay to speed the negotiation up.",
@@ -1880,7 +1880,7 @@ export const C2_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "if you can do",
+        form: "if you can ..., we can ...",
         claims: [
           "'If you can do X, we can do Y' makes the concession conditional in the same breath.",
           "A concession offered first and conditioned afterwards has already been banked by the other side.",
@@ -1888,7 +1888,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["If you can do June, we can do the higher volume.", "If you can do that, we have a deal."],
       },
       {
-        form: "we could move on",
+        form: "we could move on price",
         claims: [
           "'We could move on price' puts price in play; add 'not on scope' if you want the other items to stay fixed.",
           "'Could' keeps the movement hypothetical until you get something in return.",
@@ -1897,7 +1897,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["We could move on price.", "We could move on timing, not on scope."],
       },
       {
-        form: "in exchange for",
+        form: "in exchange for ...",
         claims: [
           "'In exchange for X' states the trade openly, which makes reneging visible later.",
           "Naming the exchange also stops a concession being remembered as a gift.",
@@ -1961,10 +1961,10 @@ export const C2_U1_3: Authored[] = [
         "It shortens the negotiation.",
       ], 0),
       qfill("We could ___ on price. (move)", ["move"]),
-      qmcq("What does naming the item in play imply?", [
-        "that the items not named are not in play",
-        "that everything is negotiable",
-        "that you have no limit",
+      qmcq("Why name the item after 'we could move on'?", [
+        "Without it, the phrase can mean 'let's go to the next topic'.",
+        "It makes the concession final.",
+        "It shows that you have no limit.",
       ], 0),
     ],
     scenes: [
@@ -2134,7 +2134,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Based on what I bring, I'd expect more.", "Based on what I bring to the team."],
       },
       {
-        form: "I was hoping for",
+        form: "I was hoping for ...",
         claims: [
           "'I was hoping for X' names a figure at low intensity, which keeps a refusal survivable.",
           "The past tense does the softening; 'I want X' turns the same figure into a demand.",
@@ -2202,10 +2202,10 @@ export const C2_U1_3: Authored[] = [
         "a written offer",
       ], 0),
       qfill("I ___ hoping for sixty. (be)", ["was"]),
-      qmcq("Why is need a weak argument here?", [
-        "It is not something the employer can act on.",
-        "It is too personal to mention.",
-        "It cannot be quantified.",
+      qmcq("Why does contribution usually beat personal need as an argument for pay?", [
+        "Contribution is something the employer can check.",
+        "Personal need is too private to mention.",
+        "Contribution sounds more modest.",
       ], 0),
     ],
     scenes: [
@@ -2381,7 +2381,7 @@ export const C2_U1_3: Authored[] = [
         ex: ["Speaking for my side, the date matters most.", "Speaking for my side only."],
       },
       {
-        form: "can we all accept",
+        form: "can we all accept ...?",
         claims: [
           "'Can we all accept X?' tests the whole room rather than the loudest person in it.",
           "'Accept' can frame the question as what everyone can live with rather than what they prefer, which is often all a three-way deal can reach.",
@@ -2453,10 +2453,10 @@ export const C2_U1_3: Authored[] = [
         "Every participant must speak twice.",
       ], 0),
       qfill("___ for my side, the date matters most. (speak)", ["Speaking"]),
-      qmcq("Why must declining be explicit?", [
-        "Silence is ambiguous and may be taken either way.",
-        "It is the polite convention.",
-        "Otherwise the chair must ask again.",
+      qmcq("What does 'can we all accept X?' test?", [
+        "the whole room, not only the loudest person in it",
+        "each side's first preference",
+        "the chair's authority",
       ], 0),
     ],
     scenes: [
@@ -2497,7 +2497,7 @@ export const C2_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "I don't think we",
+        form: "I don't think we ...",
         claims: [
           "'I don't think we can get there' declines the deal rather than the person.",
           "Locating the failure in the gap between positions reduces direct blame and keeps the focus on the positions.",

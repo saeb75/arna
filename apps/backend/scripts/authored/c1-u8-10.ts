@@ -176,12 +176,12 @@ export const C1_U8_10: Authored[] = [
         ex: ["Coming back to the budget question.", "Coming back to what Ana raised earlier."],
       },
       {
-        form: "we're running short",
+        form: "we're running short of time",
         claims: [
           "'We're running short of time' manages the clock without blaming a speaker.",
           "Naming the constraint rather than the person keeps the room calm.",
         ],
-        ex: ["We're running short of time.", "We're running short, so briefly if you can."],
+        ex: ["We're running short of time.", "We're running short of time, so briefly if you can."],
       },
     ],
     ex: [],
@@ -216,7 +216,7 @@ export const C1_U8_10: Authored[] = [
         "We're run short of time, so briefly if you can.",
       ]),
       fc("p3", "We're running ___ of time.", ["short", "shortly", "shortage"]),
-      spk("p3", "We're running short, so please keep it brief."),
+      spk("p3", "We're running short of time, so please be brief."),
       // karışık
       chat("mix", ["I have a lot more to say about the logo, if that's all right?", null], [
         "We're running short of time. Let's hear from Ana first.",
@@ -285,7 +285,7 @@ export const C1_U8_10: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "there's room on",
+        form: "there's room on price",
         claims: [
           "'There's room on price' signals flexibility on one item only.",
           "Naming one flexible item can imply that the others are fixed, without saying so.",
@@ -293,7 +293,7 @@ export const C1_U8_10: Authored[] = [
         ex: ["There's room on the timeline.", "There's room on price, within limits."],
       },
       {
-        form: "that's not something we",
+        form: "that's not something we can move on",
         claims: [
           "'That's not something we can move on' marks a limit without ending the talk.",
           "'We' rather than 'I' makes the limit institutional rather than personal.",
@@ -417,7 +417,7 @@ export const C1_U8_10: Authored[] = [
         ex: ["I'm afraid we've decided not to proceed.", "I'm afraid we've decided to end the trial."],
       },
       {
-        form: "this wasn't easy",
+        form: "this wasn't an easy decision",
         claims: [
           "'This wasn't an easy decision' signals that it was considered carefully; on its own it does not acknowledge the impact on the listener.",
           "To acknowledge the impact you have to name it, so add what it will mean for them.",
@@ -425,7 +425,7 @@ export const C1_U8_10: Authored[] = [
         ex: ["This wasn't an easy decision.", "This wasn't easy and I want to explain it."],
       },
       {
-        form: "I want to be straight",
+        form: "I want to be straight with you",
         claims: [
           "'I want to be straight with you' signals that no further softening is coming.",
           "Following it with a hedge undermines the whole message.",
@@ -910,7 +910,7 @@ export const C1_U8_10: Authored[] = [
         ex: ["That ship has sailed, I'm afraid.", "That ship sailed months ago."],
       },
       {
-        form: "off the top of",
+        form: "off the top of my head",
         claims: [
           "'Off the top of my head' marks an answer as immediate rather than researched or carefully considered.",
           "It warns the listener that the figure may need checking before anyone relies on it.",
@@ -1265,7 +1265,7 @@ export const C1_U8_10: Authored[] = [
         ex: ["I'd avoid saying 'you people'.", "I'd avoid saying that in a first meeting."],
       },
       {
-        form: "that could be taken",
+        form: "that could be taken as",
         claims: [
           "'That could be taken as...' names the risk rather than the intention.",
           "Naming the reading rather than the motive keeps the correction usable.",
@@ -1273,7 +1273,7 @@ export const C1_U8_10: Authored[] = [
         ex: ["That could be taken as a criticism.", "That could be taken the wrong way."],
       },
       {
-        form: "safer to say",
+        form: "it's safer to say",
         claims: [
           "'It's safer to say...' offers the replacement rather than only the warning.",
           "A warning without an alternative tends to make the speaker say nothing at all.",
@@ -1341,15 +1341,15 @@ export const C1_U8_10: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Bruna", "a friend writing to her landlord", "to avoid a misstep with her landlord",
-        "A friend's message to her landlord contains phrasing that will land badly.",
+      sc("Bruna", "a friend texting the landlord", "to avoid a misstep with the landlord",
+        "A friend's message to the landlord contains phrasing that will land badly.",
         "Flag it and offer an alternative.",
         "I'm about to text my landlord: 'Your repairs are useless.' Does that sound all right?", "hurried"),
       sc("Owen", "a team member new to the culture", "to learn what lands badly here",
         "A new colleague is unfamiliar with local norms.",
         "Flag the phrasing kindly.",
         "In the meeting I told the client 'you people always change your minds', and the room went quiet. What did I do?", "worried"),
-      sc("Fatima", "a travel companion about to complain at reception", "to avoid a phrase that will cost her",
+      sc("Fatima", "a travel companion about to complain at reception", "to avoid a phrase that will backfire",
         "Your travel companion is about to complain to the hotel with a risky phrase.",
         "Flag it and replace it.",
         "I'm going to tell reception their hotel is a dump. Good idea?", "nervous"),
@@ -1641,7 +1641,7 @@ export const C1_U8_10: Authored[] = [
         ex: ["Before I get to the cost, one point on scope.", "Before I get to that, some background."],
       },
       {
-        form: "coming back to my",
+        form: "coming back to my second point",
         claims: [
           "'Coming back to my second point' returns to the announced thread.",
           "A digression you never return from reads as losing your place.",
@@ -2117,7 +2117,7 @@ export const C1_U8_10: Authored[] = [
         ex: ["I'm out of my depth here, honestly.", "I'm out of my depth on the technical side."],
       },
       {
-        form: "correct me if",
+        form: "correct me if I'm wrong",
         claims: [
           "'Correct me if I'm wrong' invites correction before you commit to a claim.",
           "It lets you contribute a guess without asserting it.",
@@ -2125,7 +2125,7 @@ export const C1_U8_10: Authored[] = [
         ex: ["Correct me if I'm wrong, but aren't they the same?", "Correct me if I've misunderstood."],
       },
       {
-        form: "from what little I",
+        form: "from what little I know",
         claims: [
           "'From what little I know' scales the claim to the knowledge behind it.",
           "A scaled claim can still be useful; an unscaled guess is a liability.",
@@ -2483,7 +2483,7 @@ export const C1_U8_10: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "so where we've landed",
+        form: "so where we've landed is",
         claims: [
           "'So where we've landed is...' reports the outcome, including what stays unresolved.",
           "'We' rather than 'I' makes it a joint summary rather than a verdict.",

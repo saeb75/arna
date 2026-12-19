@@ -27,7 +27,7 @@ export const A2_U1_2: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "was / were + -ing",
+        form: "I was waiting / we were talking",
         claims: [
           "Use 'was' with I, he, she and it, and 'were' with you, we and they.",
           "Add -ing to the verb: this says the action was in the middle of happening.",
@@ -115,7 +115,7 @@ export const A2_U1_2: Authored[] = [
       sc("Pilar", "the hotel receptionist", "to apologise and hear how the guests were affected",
         "The hotel had no electricity for two hours last night.",
         "Explain what you were doing in your room at the time.",
-        "Sorry about the noise at eleven last night. Were you sleeping then?", "apologetic"),
+        "Sorry about the power cut last night. Were you sleeping when it happened?", "apologetic"),
       sc("Mr. Adeyemi", "your teacher", "to practise describing actions in progress",
         "The class is describing where they were during a storm last week.",
         "Describe what you were doing during the storm.",
@@ -141,7 +141,7 @@ export const A2_U1_2: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "were you + -ing?",
+        form: "Were you working?",
         claims: [
           "To ask a question, put was or were before the person.",
           "The verb still takes -ing and 'did' is never used here.",
@@ -157,7 +157,7 @@ export const A2_U1_2: Authored[] = [
         ex: ["What were you doing at ten o'clock?", "Where were you sitting?"],
       },
       {
-        form: "short answers and 'just'",
+        form: "Yes, I was. / No, I wasn't.",
         claims: [
           "Answer with was or were, not with did: Yes, I was. No, we weren't.",
           "Add 'just' when the action was small or ordinary.",
@@ -252,7 +252,7 @@ export const A2_U1_2: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "while I was ... , ... happened",
+        form: "I was cooking when the phone rang",
         claims: [
           "The long action in the background takes was or were plus -ing.",
           "The short action that cuts into it takes the past simple.",
@@ -325,8 +325,8 @@ export const A2_U1_2: Authored[] = [
       qfill("I ___ sleeping when the alarm rang. (be)", ["was"]),
       qmcq("Which sentence is correct?", [
         "I was reading when the phone rang.",
-        "I was reading while the phone rang.",
-        "I read when the phone was ringing.",
+        "I was reading when the phone ring.",
+        "I reading when the phone rang.",
       ], 0),
     ],
     scenes: [
@@ -648,7 +648,7 @@ export const A2_U1_2: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Marta", "a friend planning her own holiday", "to get ideas from your best trip",
+      sc("Marta", "a friend planning a holiday", "to get ideas from your best trip",
         "A friend is deciding where to go this year and wants to hear about your favourite trip.",
         "Tell the story of your best trip.",
         "I need ideas for my holiday. What was your best trip?", "excited"),
@@ -799,7 +799,7 @@ export const A2_U1_2: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "be going to + verb",
+        form: "I'm going to move",
         claims: [
           "Use am, is or are with 'going to' and then the base verb.",
           "This form says the decision is already made, not that you are thinking about it.",
@@ -1021,7 +1021,7 @@ export const A2_U1_2: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "will + verb",
+        form: "It will rain",
         claims: [
           "Use 'will' plus the base verb for what you think or guess about the future.",
           "'Will' is the same for every person: I will, she will, they will.",
@@ -1124,12 +1124,12 @@ export const A2_U1_2: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "tomorrow / next week",
+        form: "next week",
         claims: [
           "Use 'next' with the coming week, month or year.",
           "Do not put 'in', 'on' or 'at' before next or tomorrow: next week, not in next week.",
         ],
-        ex: ["I'll call you tomorrow.", "We're moving next week."],
+        ex: ["I'll call you tomorrow.", "We're moving next week.", "They're getting married next year."],
       },
       {
         form: "in two weeks",
@@ -1230,7 +1230,7 @@ export const A2_U1_2: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "I'll + verb",
+        form: "I'll get it",
         claims: [
           "Use 'I'll' when you decide to do something as you are speaking.",
           "This is not a plan you made before; you decide it in the moment.",
@@ -1240,7 +1240,7 @@ export const A2_U1_2: Authored[] = [
       {
         form: "shall I ...?",
         claims: [
-          "Use 'shall I' plus the base verb to offer help: Shall I carry that? 'Shall we' suggests doing something together: Shall we go?",
+          "Use 'shall I' plus the base verb to offer help: Shall I carry that?",
           "'Shall I' asks whether the other person wants you to help.",
         ],
         ex: ["Shall I help you with that?", "Shall I call a taxi?"],
@@ -1251,7 +1251,7 @@ export const A2_U1_2: Authored[] = [
           "Reassure the other person first, then make the offer.",
           "'Don't worry' and 'leave it to me' both sound friendly and natural.",
         ],
-        ex: ["Don't worry, I'll take care of it.", "Don't worry about the bill, I'll pay."],
+        ex: ["Don't worry, I'll take care of it.", "Don't worry about the bill, I'll pay.", "Leave it to me, I'll call them."],
       },
     ],
     ex: [],
@@ -1300,7 +1300,7 @@ export const A2_U1_2: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Bea", "a neighbour with her hands full", "to get through the door with the shopping",
+      sc("Bea", "a neighbour carrying heavy shopping", "to get through the door with the shopping",
         "Your neighbour is struggling with bags and keys in the hallway.",
         "Offer help in more than one way.",
         "Oh, I can't carry these bags and open the door! Can you help?", "flustered"),
@@ -1308,7 +1308,7 @@ export const A2_U1_2: Authored[] = [
         "Visitors are arriving in fifteen minutes and several things are not ready.",
         "Offer to take some of the jobs.",
         "Our guests are here in fifteen minutes and nothing is ready! What can you do?", "rushed"),
-      sc("Lucia", "a traveller who has dropped her things", "to gather everything before the bus leaves",
+      sc("Lucia", "a traveller whose bag has burst open", "to gather everything before the bus leaves",
         "Someone's bag has opened at the bus stop and the bus is coming.",
         "Offer help quickly and clearly.",
         "Oh no, my things are on the floor and that's my bus! Can you help?", "panicked"),
@@ -1353,7 +1353,7 @@ export const A2_U1_2: Authored[] = [
         ex: ["What are you doing on Friday?", "Are you doing anything on Sunday?"],
       },
       {
-        form: "arrangement or intention",
+        form: "I'm seeing / I'm going to see",
         claims: [
           "Use the present continuous when you want to emphasise that an arrangement has fixed details.",
           "Use 'going to' when you want to emphasise an intention or plan; the time may already be known.",
@@ -1448,7 +1448,7 @@ export const A2_U1_2: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "how about / what about + -ing",
+        form: "How about going?",
         claims: [
           "After 'how about' and 'what about', use a noun, an -ing form or a complete clause.",
           "Say 'How about going?' or 'How about we go?', but not 'How about go?'",
@@ -1456,7 +1456,7 @@ export const A2_U1_2: Authored[] = [
         ex: ["How about Saturday?", "What about going to the coast?", "How about we take the train?"],
       },
       {
-        form: "why don't we / shall we + verb",
+        form: "Why don't we go? / Shall we go?",
         claims: [
           "After 'why don't we' and 'shall we', use the base verb.",
           "Both are questions, so they end with a question mark.",
@@ -1466,7 +1466,7 @@ export const A2_U1_2: Authored[] = [
       {
         form: "good idea / I'd rather not",
         claims: [
-          "Accept with 'good idea' or 'that sounds great'.",
+          "Accept with 'good idea', often followed by 'let's do that'.",
           "Refuse politely with 'I'd rather not' and a short reason.",
         ],
         ex: ["Good idea, let's do that.", "I'd rather not go so early."],
@@ -1511,7 +1511,7 @@ export const A2_U1_2: Authored[] = [
     scenes: [
       sc("Tessa", "a friend with a free weekend", "to decide together what to do",
         "Two friends have a free Saturday and no plan at all.",
-        "Suggest ideas and react to hers.",
+        "Suggest ideas and react to your friend's ideas.",
         "We finally have a free Saturday. What shall we do?", "playful"),
       sc("Viktor", "a colleague organising the team lunch", "to agree on a place and a time",
         "The team lunch needs a place and everyone has an opinion.",

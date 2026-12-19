@@ -50,7 +50,7 @@ export const B2_U9_11: Authored[] = [
         ex: ["I remember calling her that evening.", "I don't remember saying that."],
       },
       {
-        form: "I forgot to",
+        form: "I forgot to lock it",
         claims: [
           "'I forgot to lock it' means I did not do the intended action; it says nothing about the current state.",
           "'I'll never forget meeting her' is a memory, not a duty.",
@@ -99,7 +99,7 @@ export const B2_U9_11: Authored[] = [
     quiz: [
       qmcq("Which sentence means the speaker failed to do the intended action?", [
         "I forgot to lock the door.",
-        "I forgot locking the door.",
+        "I didn't forget to lock the door.",
         "I remember locking the door.",
       ], 0),
       qfill("I'll never forget ___ her for the first time. (meet)", ["meeting"]),
@@ -147,12 +147,12 @@ export const B2_U9_11: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "I regret to",
+        form: "I regret to inform you",
         claims: [
           "'I regret to inform you' introduces bad news you are about to give.",
-          "'Regret informing' is different: it regrets an act of telling that already happened.",
+          "'Regret' plus -ing is different: it regrets something you already said or did.",
         ],
-        ex: ["I regret to inform you that the post has been filled.", "We regret to say the event is cancelled."],
+        ex: ["I regret to inform you that the post has been filled.", "We regret to say the event is cancelled.", "I regret telling her about it."],
       },
       {
         form: "I'm pleased to",
@@ -812,7 +812,7 @@ export const B2_U9_11: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "would you be so kind",
+        form: "Would you be so kind as to",
         claims: [
           "'Would you be so kind as to' is at the very formal end of the scale.",
           "In everyday situations it can sound stiff or even sarcastic.",
@@ -828,7 +828,7 @@ export const B2_U9_11: Authored[] = [
         ex: ["I wonder if you could check this.", "I wonder if you could spare a moment."],
       },
       {
-        form: "if it's not too much",
+        form: "if it's not too much trouble",
         claims: [
           "'If it's not too much trouble' acknowledges that you are asking a favour.",
           "It can come after the request or before it.",
@@ -1036,7 +1036,7 @@ export const B2_U9_11: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "I am writing to",
+        form: "I am writing to enquire about",
         claims: [
           "'I am writing to enquire about' states the purpose in the first line.",
           "In highly formal writing the full forms are preferred; in ordinary professional email contractions are acceptable.",
@@ -1047,7 +1047,8 @@ export const B2_U9_11: Authored[] = [
         form: "I would be grateful",
         claims: [
           "'I would be grateful if you could' is the standard formal request.",
-          "It is followed by 'could' plus a base verb, not by 'to'.",
+          "After 'if you could', use the base verb, not 'to': if you could confirm.",
+          "Before a noun, say 'grateful for': I would be grateful for any information.",
         ],
         ex: ["I would be grateful if you could confirm.", "I would be grateful for any information."],
       },
@@ -1501,14 +1502,16 @@ export const B2_U9_11: Authored[] = [
       {
         form: "formally you'd say",
         claims: [
+          "'Formally you'd say...' introduces the formal version of a message.",
           "The formal version uses full forms, longer verbs and no contractions.",
-          "'I am writing to inform you' rather than 'just letting you know'.",
+          "'I am writing to inform you' is a typical formal opening.",
         ],
-        ex: ["Formally you'd say 'I am unable to attend'.", "Formally you'd write 'please find attached'."],
+        ex: ["Formally you'd say 'I am unable to attend'.", "Formally you'd write 'please find attached'.", "Formally you'd say 'I am writing to inform you'."],
       },
       {
         form: "but you'd tell a friend",
         claims: [
+          "'But you'd tell a friend...' introduces the casual version of the same message.",
           "The casual version uses contractions, phrasal verbs and shorter sentences.",
           "'I can't make it' says the same as 'I am unable to attend'.",
         ],
@@ -1517,6 +1520,7 @@ export const B2_U9_11: Authored[] = [
       {
         form: "same thing really",
         claims: [
+          "'Same thing really' says the information has not changed, only the tone.",
           "The basic information can stay the same, but the wording changes the social meaning: distance, warmth and urgency.",
           "Choosing the wrong register is a social error, not a grammatical one.",
         ],
@@ -1834,7 +1838,7 @@ export const B2_U9_11: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "I come down on",
+        form: "I come down on the side of",
         claims: [
           "'I come down on the side of' states which side you have chosen after weighing both.",
           "It implies you considered the alternative, which makes the position stronger.",
@@ -1960,7 +1964,7 @@ export const B2_U9_11: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "I spend too much",
+        form: "I spend too much time on",
         claims: [
           "'I spend too much time on' admits the problem plainly.",
           "'Too much' already carries the judgement, so no extra criticism is needed.",
@@ -2086,12 +2090,12 @@ export const B2_U9_11: Authored[] = [
         ex: ["I tend to cook at the weekend.", "I tend to eat late."],
       },
       {
-        form: "eating out",
+        form: "eat out",
         claims: [
-          "'Eating out' means eating in a restaurant; 'ordering in' means having it delivered.",
+          "'Eat out' means eating in a restaurant; 'order in' means having food delivered.",
           "'Takeaway' is the British word for food collected or delivered.",
         ],
-        ex: ["We only go out for special occasions.", "We eat out about once a month."],
+        ex: ["We eat out about once a month.", "We usually order in on Fridays.", "Let's get a takeaway tonight."],
       },
       {
         form: "cook from scratch",
@@ -2099,7 +2103,7 @@ export const B2_U9_11: Authored[] = [
           "'From scratch' means using raw ingredients rather than anything ready-made.",
           "'Ready meal' and 'convenience food' are the usual opposites.",
         ],
-        ex: ["I cook from scratch most evenings.", "I rarely cook from scratch on weekdays."],
+        ex: ["I cook from scratch most evenings.", "I rarely cook from scratch on weekdays.", "On weekdays I just heat up a ready meal."],
       },
     ],
     ex: [],
@@ -2208,7 +2212,7 @@ export const B2_U9_11: Authored[] = [
         ex: ["The notifications drive me crazy.", "Automatic updates drive me mad."],
       },
       {
-        form: "best thing about",
+        form: "The best thing about it is",
         claims: [
           "'The best thing about it is' picks one advantage rather than listing several.",
           "'The worst thing about it is' does the same for disadvantages.",
@@ -2444,12 +2448,12 @@ export const B2_U9_11: Authored[] = [
         ex: ["To sum up, we agree on the problem.", "To sum up, nothing is decided yet."],
       },
       {
-        form: "so where does that leave",
+        form: "So where does that leave us?",
         claims: [
           "'So where does that leave us?' invites the other person to help close.",
           "It is a question, so it hands the turn over rather than ending alone.",
         ],
-        ex: ["So where does that leave us?", "So where does that leave the plan?"],
+        ex: ["We've covered a lot. So where does that leave us?", "So where does that leave the plan?"],
       },
       {
         form: "let's leave it there",

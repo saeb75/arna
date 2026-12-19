@@ -16,7 +16,7 @@ export const B1_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "if + past simple, would + base verb",
+        form: "If I had more time, I would travel",
         claims: [
           "Use the second conditional to talk about unreal or unlikely situations in the present.",
           "The structure is: if + past simple, would + base verb.",
@@ -220,8 +220,8 @@ export const B1_U4_6: Authored[] = [
       qfill("You can enter the contest ___ you are over 18.", ["provided that","Provided that"]),
     ],
     scenes: [
-      sc("Lucy", "neighbour", "to lend you her lawnmower under certain conditions",
-        "You are talking with your neighbour Lucy in her garden about borrowing her lawnmower.",
+      sc("Lucy", "neighbour", "to lend you a lawnmower under certain conditions",
+        "You are talking with your neighbour Lucy in the garden about borrowing a lawnmower.",
         "Explain the conditions for borrowing the lawnmower using unless, as long as, and provided that.",
         "You can borrow my lawnmower, but I have a few rules. What rules do you think are fair?", "friendly"),
       sc("Michael", "team leader", "to clarify the terms for working from home",
@@ -256,20 +256,20 @@ export const B1_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "in case + present tense",
+        form: "in case it rains",
         claims: [
           "Use 'in case' to show you do something as a precaution, to prepare for a possible situation.",
           "You do the main action first (for example, you take an umbrella), before you know if the situation will happen.",
-          "'Just in case' can also come alone at the end: 'Take some cash, just in case.'",
+          "'Just in case' can also come alone at the end of a sentence.",
         ],
         ex: [
           "Take an umbrella in case it rains.",
           "I will bring a jacket in case it gets cold.",
-          "Take it with you in case you need it.",
+          "Take some cash, just in case.",
         ],
       },
       {
-        form: "if + present tense",
+        form: "If it rains",
         claims: [
           "Use 'if' to talk about what you will do when or after a situation happens.",
           "The action with 'if' happens after or only when the situation happens.",
@@ -370,19 +370,20 @@ export const B1_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "I wish I + past simple",
+        form: "I wish I had",
         claims: [
           "Use 'I wish I' plus the past simple to talk about something you want to be different now.",
           "This shows regret or unhappiness about your present situation.",
-          "For ability, use 'could' (not 'can') after 'I wish': 'I wish I could sing.'",
+          "For ability, use 'could' (not 'can') after 'I wish'.",
         ],
         ex: [
           "I wish I had more free time.",
           "I wish I lived closer to my friends.",
+          "I wish I could sing.",
         ],
       },
       {
-        form: "if only + past simple",
+        form: "if only I knew",
         claims: [
           "Use 'if only' plus the past simple to show a strong wish that something in the present was different.",
           "'If only' is often stronger than 'I wish'.",
@@ -396,12 +397,13 @@ export const B1_U4_6: Authored[] = [
         form: "I wish it were",
         claims: [
           "After 'I wish it', careful and formal English prefers 'were' for unreal situations.",
-          "Use 'were' in the same way after 'if only it': 'If only it were Saturday.'",
-          "In everyday informal English, 'was' is also common: 'I wish it was easier.'",
+          "Use 'were' in the same way after 'if only it'.",
+          "In everyday informal English, 'was' is also common.",
         ],
         ex: [
           "I wish it were sunny today.",
-          "I wish it were easier.",
+          "If only it were Saturday.",
+          "I wish it was easier.",
         ],
       },
     ],
@@ -485,7 +487,7 @@ export const B1_U4_6: Authored[] = [
     goal: "The learner can clearly show both sides of a difficult choice and give a balanced opinion in conversation.",
     target: "'on the one hand', 'then again', 'all things considered'",
     correction: "Prompt the learner to use all three target phrases clearly when weighing options.",
-    summary: "You learned you how to use three key phrases to discuss both sides of a question. You practised giving a balanced opinion out loud.",
+    summary: "You learned how to use three key phrases to discuss both sides of a question. You practised giving a balanced opinion out loud.",
     minutes: 7,
     intents: {
       readiness: "Greet, introduce the topic of weighing two sides of a question, and check readiness.",
@@ -611,7 +613,7 @@ export const B1_U4_6: Authored[] = [
     goal: "The learner can discuss imaginary situations with friends and explain their choices.",
     target: "Phrases: 'What would you do?', 'I'd probably...', 'I definitely wouldn't...'.",
     correction: "Prompt the correct phrase if the learner omits or misuses the target phrases.",
-    summary: "You learned asking about imaginary situations and giving and defending answers. Learners used set phrases to explain their choices.",
+    summary: "You learned how to ask about imaginary situations and how to give and defend your answers. You used set phrases to explain your choices.",
     minutes: 7,
     points: [
       {
@@ -734,7 +736,7 @@ export const B1_U4_6: Authored[] = [
         ],
       },
       {
-        form: "shifting the words back in time",
+        form: "He said he was tired",
         claims: [
           "With a past reporting verb, present simple usually shifts to past simple; it may stay present if the information is still true.",
           "Change 'will' to 'would' in reported speech.",
@@ -743,7 +745,8 @@ export const B1_U4_6: Authored[] = [
         ],
         ex: [
           "Direct: 'I am tired.' Reported: He said he was tired.",
-          "Direct: 'We will finish soon.' Reported: They said they would finish soon.",
+          "Direct: 'We will finish soon.' Reported: They said they'd finish soon.",
+          "Direct: 'I lost my keys.' Reported: She said she had lost her keys.",
         ],
       },
     ],
@@ -784,13 +787,13 @@ export const B1_U4_6: Authored[] = [
     ],
     success: "The learner reports a statement with the correct reporting verb and shifts the verb tense back.",
     quiz: [
-      qmcq("Which is correct for reported speech?", [
-        "She told me she will help.",
-        "She told me she would help.",
-        "She told me she helps.",
-      ], 1),
+      qmcq("Anna said, 'I will help you.' How do you report it?", [
+        "She said she would help me.",
+        "She said me she would help.",
+        "She said she would helped me.",
+      ], 0),
       qfill("He said he ___ going to be late.", ["was"]),
-      qmcq("They said they'd ___ the documents by Monday.", [
+      qmcq("They said they would ___ the documents by Monday.", [
         "send",
         "sends",
         "sent",
@@ -834,7 +837,7 @@ export const B1_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "reporting questions",
+        form: "She asked me where I worked",
         claims: [
           "Use phrases like 'she asked me', 'he wanted to know', or 'they asked whether' to start a reported question.",
           "Do not use question word order in reported questions.",
@@ -846,7 +849,7 @@ export const B1_U4_6: Authored[] = [
         ],
       },
       {
-        form: "word order in reported questions",
+        form: "They asked whether",
         claims: [
           "Do not use do/does/did in reported questions.",
           "Use 'if' or 'whether' to report yes/no questions.",
@@ -896,7 +899,7 @@ export const B1_U4_6: Authored[] = [
       qfill("He wanted to know ___ I had any questions.", ["if","whether"]),
       qmcq("Choose the correct reported question:", [
         "She asked me where do I live.",
-        "She asked me where I live.",
+        "She asked me where I lived.",
         "She asked me where did I live.",
       ], 1),
       qfill("They asked ___ I could start next week.", ["if","whether"]),
@@ -1021,9 +1024,9 @@ export const B1_U4_6: Authored[] = [
       qfill("My parents said: 'Please clean your room.' Reported: My parents ___ clean my room.", ["asked me to"]),
     ],
     scenes: [
-      sc("Lucy", "your neighbour", "to find out what instructions you got about looking after her plants",
-        "You are chatting with your neighbour Lucy about looking after her plants while she is away.",
-        "Explain to Lucy what her sister told, asked, or advised you to do for the plants.",
+      sc("Lucy", "your neighbour", "to find out what instructions you got about looking after the plants",
+        "You are chatting with your neighbour Lucy about looking after Lucy's plants while Lucy is away.",
+        "Explain to Lucy what Lucy's sister told, asked, or advised you to do for the plants.",
         "So, what did my sister tell you to do with the plants while I am gone?", "curious"),
       sc("Mr. Carter", "your manager", "to make sure you understood the instructions from the team leader",
         "You are in the office and your manager wants to check if you understood the team leader's instructions.",
@@ -1058,7 +1061,7 @@ export const B1_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "admit (that) + clause",
+        form: "he admitted that",
         claims: [
           "Use admit to report that someone says something is true, usually something bad that they did.",
           "admit can be followed by that + clause or a noun.",
@@ -1070,7 +1073,7 @@ export const B1_U4_6: Authored[] = [
         ],
       },
       {
-        form: "suggest + (that) + clause",
+        form: "she suggested that",
         claims: [
           "Use suggest to report when someone gives an idea or proposal.",
           "suggest can be followed by that + clause, a noun, or verb-ing.",
@@ -1083,7 +1086,7 @@ export const B1_U4_6: Authored[] = [
         ],
       },
       {
-        form: "deny + noun or (that) + clause",
+        form: "they denied",
         claims: [
           "Use deny to report that someone says something is not true.",
           "deny can be followed by a noun or that + clause.",
@@ -1270,20 +1273,20 @@ export const B1_U4_6: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Sophie", "Neighbour", "to check if you have a message from her husband",
-        "You meet your neighbour Sophie in the hallway after her husband asked you to give her a message.",
-        "Pass on a message from her husband using the target phrases.",
-        "Hi, I heard you spoke to my husband earlier. Did he leave a message for me?", "friendly"),
-      sc("David", "Colleague", "to find out if his manager left any instructions",
+      sc("Sophie", "Neighbour", "to check if you have a message from their partner",
+        "You meet your neighbour Sophie in the hallway. Earlier, Sophie's partner asked you to pass on a message.",
+        "Pass on the message from Sophie's partner using the target phrases.",
+        "Hi, I heard you spoke to my partner earlier. Did they leave a message for me?", "friendly"),
+      sc("David", "Colleague", "to find out if the manager left any instructions",
         "David returns to the office after a meeting, and you need to pass on a message from your manager.",
         "Relay your manager's message to David using the target phrases.",
         "Hey, I just got back. Did our manager say anything I should know?", "busy"),
-      sc("Linda", "Hotel receptionist", "to find out if a guest received a message from her colleague",
-        "You are at the hotel reception and Linda asks if you have a message for her from her colleague.",
-        "Pass on a message from her colleague using the target phrases.",
-        "Hello, my colleague said she might leave a message for me. Did she tell you anything?", "curious"),
+      sc("Linda", "Travel companion", "to find out if the hotel left a message about tomorrow's tour",
+        "You are travelling with Linda. While Linda was out, the hotel receptionist gave you a message about tomorrow's tour.",
+        "Pass on the receptionist's message using the target phrases.",
+        "I'm back! Did the hotel say anything about tomorrow's tour?", "curious"),
       sc("Tom", "Classmate", "to see if the teacher left any instructions",
-        "Tom comes to class late and wants to know if the teacher left a message for him.",
+        "Tom comes to class late and wants to know if the teacher left a message for Tom.",
         "Pass on the teacher's message using the target phrases.",
         "Hi, sorry I'm late! Did the teacher leave any message for me?", "friendly"),
       sc("Ms. Carter", "Examiner", "to see how you relay a message in English",
@@ -1321,7 +1324,7 @@ export const B1_U4_6: Authored[] = [
       {
         form: "apparently she",
         claims: [
-          "Use 'apparently she' to introduce information you heard but are not completely sure about.",
+          "Use 'apparently' to introduce information about someone that you heard but are not completely sure about.",
           "This phrase shows you are reporting what you heard, not what you know for certain.",
         ],
         ex: [
@@ -1397,12 +1400,12 @@ export const B1_U4_6: Authored[] = [
         "You and your friend Sarah are chatting in a cafe about a conversation you both had with a mutual friend yesterday.",
         "Retell the conversation to Sarah, compare what each person said, and clarify misunderstandings using the target phrases.",
         "What did Mark and Anna tell you about the new plan yesterday?", "curious"),
-      sc("James", "colleague", "quickly understand what was discussed in a team meeting he missed",
+      sc("James", "colleague", "quickly understand what was discussed in a team meeting they missed",
         "You are at work and James, your colleague, asks you to summarise yesterday's team meeting.",
         "Explain the main points from the meeting, mention others' opinions, and compare what you heard with what James has been told.",
         "Can you tell me what happened in the meeting yesterday?", "busy"),
       sc("Olga", "hotel receptionist", "clarify what was discussed with another guest about a booking issue",
-        "At a hotel reception, Olga asks you to explain the conversation you had with her colleague about your room reservation.",
+        "At a hotel reception, Olga asks you to explain the conversation you had with a colleague about your room reservation.",
         "Retell the discussion about your booking, compare information, and clear up any confusion using the target phrases.",
         "Could you tell me what you talked about with my colleague earlier?", "friendly"),
       sc("Dr. Patel", "advisor", "understand what was discussed during a group project meeting",
@@ -1430,7 +1433,7 @@ export const B1_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "was/were + past participle",
+        form: "it was built",
         claims: [
           "Use was or were plus the past participle to describe past events without saying who did them.",
           "Use was for singular subjects and were for plural subjects.",
@@ -1534,7 +1537,7 @@ export const B1_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "is/are + past participle",
+        form: "is spoken",
         claims: [
           "Use the present simple passive to talk about habits and facts when the doer is not important or not known.",
           "Form the present simple passive with am/is/are + past participle.",
@@ -1549,11 +1552,11 @@ export const B1_U4_6: Authored[] = [
         form: "it's known as",
         claims: [
           "'It's known as' is a common way to introduce what something is called.",
-          "Compare: 'known as' + a name, 'known for' + the reason it is famous: 'The city is known for its food.'",
+          "Compare: 'known as' + a name, 'known for' + the reason it is famous.",
           "Use 'it's known as' to give a name or title for something.",
         ],
         ex: [
-          "This area is famous for a festival. It's known as the Spring Parade.",
+          "The city is known for its food.",
           "The dish is popular. It's known as hotpot.",
         ],
       },
@@ -1857,15 +1860,15 @@ export const B1_U4_6: Authored[] = [
         "Ask who did the report and name the person, using the target phrases.",
         "Someone finished the report for me, but there is no name on it. What would you ask the team?", "busy"),
       sc("Sophie", "hotel receptionist", "explain where a welcome gift in the room came from",
-        "At a hotel reception, the guest asks about a fruit basket in their room.",
-        "Ask who put the basket there and explain who did it, using the target phrases.",
+        "At the hotel reception, you ask about a fruit basket you found in your room.",
+        "Ask who put the basket in your room and say who did it, using the target phrases.",
         "Someone at the hotel left a fruit basket in your room as a surprise. I know who. What do you want to ask me?", "friendly"),
       sc("Mr. Carter", "chemistry teacher", "find out who created a poster for the science fair",
         "In the school hallway, a colourful poster is displayed for the science fair.",
         "Ask who made the poster and say who did it, using the target phrases.",
         "The science fair poster won a prize, and I know who created it. What do you want to ask me?", "curious"),
       sc("Ms. Green", "examiner", "test your ability to ask and answer about who did something",
-        "In a speaking exam room, the examiner talks about a handmade wooden box she has at home.",
+        "In a speaking exam room, the examiner talks about a handmade wooden box at home.",
         "Ask who made the object and say who did it, using the target phrases.",
         "I have a handmade wooden box at home, and I know who made it. What would you like to ask me about it?", "friendly"),
     ],
@@ -2088,7 +2091,7 @@ export const B1_U4_6: Authored[] = [
     ],
     scenes: [
       sc("Sophie", "neighbour", "to understand how you make your favourite dish",
-        "You are chatting with your neighbour in the garden and she asks about how you cook your favourite meal.",
+        "You are chatting with your neighbour in the garden, and Sophie asks how you cook your favourite meal.",
         "Explain the cooking process step by step to someone who has never made it before.",
         "What's your favourite dish? How do you make it, step by step?", "curious"),
       sc("David", "new colleague", "to learn how your daily work process goes",
@@ -2096,7 +2099,7 @@ export const B1_U4_6: Authored[] = [
         "Explain your main work process step by step to a colleague from another department.",
         "I'm new here. How do you do your main task at work, step by step?", "curious"),
       sc("Maria", "hotel receptionist", "to learn how guests use the laundry service",
-        "A hotel receptionist abroad asks you to explain how the laundry machine works, as she is not familiar with it.",
+        "A hotel receptionist abroad, who is new to the job, asks you to explain how the guest laundry machine works.",
         "Explain the laundry process step by step to someone who has never used the machine before.",
         "I don't know our new laundry machine well. How does it work, step by step?", "friendly"),
       sc("Tom", "classmate", "to understand how to use the library printer",

@@ -16,7 +16,7 @@ export const B1_U10_11: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "'enjoy' + verb-ing",
+        form: "I enjoy reading",
         claims: [
           "Use the -ing form after 'enjoy'.",
           "Do not use 'to' + verb after 'enjoy': say 'I enjoy reading', not 'I enjoy to read'.",
@@ -27,7 +27,7 @@ export const B1_U10_11: Authored[] = [
         ],
       },
       {
-        form: "'want to' + base verb",
+        form: "I want to travel",
         claims: [
           "Use 'to' + base verb after 'want'.",
           "Do not use the -ing form after 'want': say 'I want to travel', not 'I want travelling'.",
@@ -38,7 +38,7 @@ export const B1_U10_11: Authored[] = [
         ],
       },
       {
-        form: "'would rather' + base verb",
+        form: "I'd rather walk",
         claims: [
           "Use the base verb (no 'to', no -ing) after 'would rather'.",
           "In speech, 'I would rather' is usually shortened to 'I'd rather'.",
@@ -242,7 +242,7 @@ export const B1_U10_11: Authored[] = [
         "Explain clearly what you meant about trying, stopping, or remembering something with your booking.",
         "My colleague says she checked you in when you stayed here last year. Do you remember her?", "friendly"),
       sc("Dr. Patel", "university advisor", "to understand your study habits after a confusing email",
-        "You are meeting Dr. Patel in her office to discuss your study progress.",
+        "You are meeting Dr. Patel in the office to discuss your study progress.",
         "Clarify what you meant about what you stopped, remembered, or tried in your studies.",
         "Last term you had problems sleeping before exams. What did you try to fix it?", "curious"),
       sc("Mr. Green", "examiner", "to check your understanding of English verb forms",
@@ -351,7 +351,7 @@ export const B1_U10_11: Authored[] = [
       qfill("She will ___ the children while we are away.", ["look after"]),
     ],
     scenes: [
-      sc("Sophie", "older sister", "get help with chores and a question",
+      sc("Sophie", "older sibling", "get help with chores and a question",
         "In the living room at home, Sophie is tidying up and needs your help.",
         "Help Sophie by giving and following instructions using the target phrases.",
         "I have to go out for an hour. The baby is asleep, and the toys are all over the floor. What can you do to help me?", "busy"),
@@ -482,7 +482,7 @@ export const B1_U10_11: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Sophie", "neighbour", "to understand exactly what is wrong so she can help or suggest someone who can fix it",
+      sc("Sophie", "neighbour", "to understand exactly what is wrong, then help or suggest someone who can fix it",
         "You are at your neighbour Sophie's house, explaining a problem with your kitchen sink.",
         "Explain the problem with your sink using more precise words.",
         "You said your kitchen sink is broken. Is it really broken, or is it something else?", "curious"),
@@ -490,11 +490,11 @@ export const B1_U10_11: Authored[] = [
         "You are at your office desk, describing a computer issue to David from IT support.",
         "Describe your computer problem more precisely so David can help.",
         "You said your computer is slow. What exactly happens when you use it?", "busy"),
-      sc("Maria", "hotel receptionist", "to understand your room problem so she can fix it",
+      sc("Maria", "hotel receptionist", "to understand your room problem and fix it",
         "You are at the hotel front desk, telling Maria about something wrong in your room.",
         "Describe the issue in your hotel room more exactly.",
         "You said your room is too cold. What exactly is the problem?", "friendly"),
-      sc("Mr. Clark", "science teacher", "to understand your question so he can help you",
+      sc("Mr. Clark", "science teacher", "to understand your question and help you",
         "You are in science class, trying to describe a problem with your experiment to Mr. Clark.",
         "Make your description of the experiment problem more precise.",
         "You said your experiment went wrong. What exactly went wrong?", "curious"),
@@ -519,7 +519,7 @@ export const B1_U10_11: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "it's worth + -ing",
+        form: "It's worth trying",
         claims: [
           "Use 'it's worth' followed by a verb ending in -ing to say something is a good idea or useful.",
           "Do not use the to-infinitive after 'it's worth'.",
@@ -530,19 +530,19 @@ export const B1_U10_11: Authored[] = [
         ],
       },
       {
-        form: "there's no point + -ing",
+        form: "There's no point waiting",
         claims: [
           "Use 'there's no point' followed by a verb ending in -ing to say something is useless or not necessary.",
-          "You can also say 'there's no point in' + -ing: there's no point in waiting.",
+          "You can also say 'there's no point in' + -ing.",
           "Do not use the to-infinitive after 'there's no point'.",
         ],
         ex: [
           "There's no point arguing about it.",
-          "There's no point waiting any longer.",
+          "There's no point in waiting any longer.",
         ],
       },
       {
-        form: "I can't help + -ing",
+        form: "I can't help laughing",
         claims: [
           "Use 'I can't help' followed by a verb ending in -ing to say you cannot stop yourself from doing something.",
           "Here 'help' does not mean 'give help', so do not use the to-infinitive after it.",
@@ -603,21 +603,21 @@ export const B1_U10_11: Authored[] = [
       qfill("It's worth ___ (visit) the museum when you are in town.", ["visiting"]),
     ],
     scenes: [
-      sc("Sophie", "friend", "to decide if she should try a new dance class",
+      sc("Sophie", "friend", "to decide whether to try a new dance class",
         "Two friends are chatting at a coffee shop about trying new hobbies.",
         "Encourage Sophie to try the dance class using the target phrases.",
         "There's a dance class near my house, but I've never danced. Should I try it?", "friendly"),
-      sc("David", "colleague", "to get advice about presenting his idea at the next team meeting",
+      sc("David", "colleague", "to get advice about presenting an idea at the next team meeting",
         "Two colleagues are talking in the office break room about sharing ideas at work.",
-        "Encourage or discourage David from presenting his idea using the target phrases.",
+        "Encourage or discourage David from presenting the idea using the target phrases.",
         "I have an idea for the team, but I'm nervous about presenting it at the meeting. Should I do it?", "curious"),
-      sc("Lucia", "fellow traveller", "to decide if she should try local street food",
+      sc("Lucia", "fellow traveller", "to decide whether the street food is worth the wait",
         "Two travellers are waiting in line at a busy food market in a foreign city.",
-        "Encourage or discourage Lucia from trying the street food using the target phrases.",
+        "Tell Lucia whether the street food is worth the wait, using the target phrases.",
         "The queue for this food stall is very long, and our train leaves in ten minutes. Should we wait?", "curious"),
-      sc("Mr. Harris", "study group leader", "to motivate a student to join a study session",
-        "A study group leader invites a student to join a group revision session before exams.",
-        "Encourage the student to join the session using the target phrases.",
+      sc("Sam", "classmate", "to decide whether a revision session the day before an exam is worth it",
+        "Two classmates are talking about a group revision session the day before an exam.",
+        "Tell your classmate whether the revision session is worth going to, using the target phrases.",
         "Some students say a revision session the day before an exam is useless. What do you think?", "friendly"),
       sc("Ms. Turner", "examiner", "to see how the learner gives advice and encouragement",
         "A speaking exam room where the examiner asks about encouraging someone to try new things.",
@@ -669,11 +669,11 @@ export const B1_U10_11: Authored[] = [
           "'Despite that' refers back to the previous statement and introduces a contrasting result.",
           "The first sentence gives a fact; 'despite that' starts the second sentence.",
           "Follow 'despite that' with the surprising action or result.",
-          "'However' can start the second sentence in the same way: It was late. However, they kept working.",
+          "'However' can start the second sentence in the same way.",
         ],
         ex: [
           "The exam was very difficult. Despite that, he passed.",
-          "It was late. Despite that, they kept working.",
+          "It was late. However, they kept working.",
         ],
       },
     ],
@@ -891,11 +891,11 @@ export const B1_U10_11: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "short check question at sentence end",
+        form: "It's a nice day, isn't it?",
         claims: [
           "A question tag is a short question at the end of a sentence, like 'isn't it?'.",
           "Use a question tag to check information or to ask someone to agree.",
-          "The tag uses the same helping verb as the sentence, and a pronoun for the subject: 'Your brother is at home, isn't he?'",
+          "The tag uses the same helping verb as the sentence, and a pronoun for the subject.",
           "After a positive sentence, use a negative tag.",
         ],
         ex: [
@@ -1026,7 +1026,7 @@ export const B1_U10_11: Authored[] = [
     },
     points: [
       {
-        form: "'so' + adjective",
+        form: "so tired",
         claims: [
           "Use 'so' before an adjective to make it stronger: so tired.",
           "Do not use 'so' before 'a' + noun: say 'such a long day', not 'so a long day'.",
@@ -1038,7 +1038,7 @@ export const B1_U10_11: Authored[] = [
         ],
       },
       {
-        form: "'such' + adjective + noun",
+        form: "such a long day",
         claims: [
           "Use 'such' before an adjective and a noun to add force.",
           "With a singular noun, put 'a' or 'an' after 'such': such a nice person.",
@@ -1094,9 +1094,13 @@ export const B1_U10_11: Authored[] = [
       qmcq("Choose the correct sentence.", [
         "It was so a long day.",
         "It was such a long day.",
-        "It was so long a day.",
+        "It was such long day.",
       ], 1),
-      qfill("She was ___ happy to see her friends.", ["so"]),
+      qmcq("She was ___ happy to see her friends.", [
+        "so",
+        "such",
+        "such a",
+      ], 0),
     ],
     scenes: [
       sc("Lucy", "neighbour", "to chat and hear about your day",
@@ -1215,7 +1219,7 @@ export const B1_U10_11: Authored[] = [
     ],
     success: "Learner uses the correct phrase to describe the amount in each situation.",
     quiz: [
-      qmcq("We invited ten people and cooked for twenty. We have ___ food for everyone.", [
+      qmcq("Don't worry, we cooked a little extra. There's ___ food for everyone.", [
         "not enough",
         "too much",
         "plenty of",
@@ -1480,23 +1484,23 @@ export const B1_U10_11: Authored[] = [
     scenes: [
       sc("Olivia", "neighbour", "to get to know the learner better",
         "You meet your neighbour Olivia while both of you are gardening in front of your houses.",
-        "Respond to Olivia's story and invite her to share more details using friendly follow-up questions.",
+        "Respond to Olivia's story and ask friendly follow-up questions to hear more details.",
         "I grow forty kinds of tomatoes in my garden, but I never eat them. Can you guess why?", "friendly"),
       sc("James", "colleague", "to have a friendly chat during a coffee break",
         "You and your colleague James are having coffee together in the office break room.",
-        "React to James's story and encourage him to talk more about it with follow-up questions.",
+        "React to James's story and ask follow-up questions to hear more about it.",
         "Guess what? Next month I'm leaving the office to work on a boat for a year. What do you think?", "curious"),
       sc("Sophia", "fellow traveller", "to chat and pass the time while waiting for a train",
         "You are waiting at a train station and start talking with Sophia, another traveller.",
-        "Show interest in Sophia's travel story and ask her to share more details.",
+        "Show interest in Sophia's travel story and ask follow-up questions to hear more details.",
         "I'm travelling by train from Lisbon to Istanbul, because I never fly. What do you think of that?", "friendly"),
       sc("Daniel", "classmate", "to make a new friend in class",
         "You are sitting next to Daniel, a classmate, before your lesson starts.",
-        "Respond to Daniel’s story and invite him to share more about his interests.",
+        "Respond to Daniel’s story and ask follow-up questions about it.",
         "I started learning Japanese last month, and I already have a pen friend in Tokyo. What would you like to ask me?", "curious"),
       sc("Rachel", "examiner", "to assess your ability to keep a conversation going",
         "You are in a speaking exam room with Rachel, the examiner.",
-        "React to Rachel’s statements and invite her to continue sharing using follow-up questions.",
+        "React to Rachel’s statements and keep the conversation going with follow-up questions.",
         "Here's something about me: last year I lived in a tent for three months. What do you say to that?", "friendly"),
     ],
   },
@@ -1731,12 +1735,12 @@ export const B1_U10_11: Authored[] = [
       qfill("___ I do not really like the colours you chose.", ["No offence, but","no offence, but"]),
     ],
     scenes: [
-      sc("Lucy", "friend", "to get your honest opinion about her homemade cake",
-        "You are at Lucy's house and she offers you a slice of cake she baked herself.",
+      sc("Lucy", "friend", "to get your honest opinion about a homemade cake",
+        "You are at Lucy's house and Lucy offers you a slice of homemade cake.",
         "Give respectful but honest feedback about the cake, using the target phrases.",
         "Imagine you just tasted my cake. It's sweet, but a bit dry. What do you honestly think?", "friendly"),
-      sc("Mark", "colleague", "to hear your true thoughts on his project presentation",
-        "After a team meeting, Mark asks for your feedback on his project presentation.",
+      sc("Mark", "colleague", "to hear your true thoughts on a project presentation",
+        "After a team meeting, Mark asks for your feedback on Mark's project presentation.",
         "Share your honest opinion about Mark's presentation in a respectful way.",
         "In my presentation today, I talked for forty minutes and showed sixty slides. What did you honestly think of it?", "curious"),
       sc("Sophie", "hotel receptionist", "to know if you liked your stay at the hotel",

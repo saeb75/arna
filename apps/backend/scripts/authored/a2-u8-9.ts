@@ -27,7 +27,7 @@ export const A2_U8_9: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "would you mind + -ing",
+        form: "Would you mind waiting?",
         claims: [
           "'Would you mind' is followed by a verb with -ing, not by 'to'.",
           "It is one of the most polite ways to ask a stranger for something.",
@@ -119,7 +119,7 @@ export const A2_U8_9: Authored[] = [
       sc("Nala", "a stranger at a busy cafe", "to share a table with you",
         "Every table is taken and you need a seat.",
         "Ask politely to share.",
-        "Excuse me, would you mind watching my coffee for a minute?", "friendly"),
+        "It's so busy in here today! Are you looking for a seat?", "friendly"),
       sc("Mr. Duarte", "your teacher", "to practise polite requests",
         "The class is practising requests with strangers.",
         "Make and answer polite requests.",
@@ -1013,7 +1013,7 @@ export const A2_U8_9: Authored[] = [
       qfill("Enjoy ___ at the party! (you)", ["yourself"]),
       qmcq("Which sentence means alone?", [
         "I did it by myself.",
-        "I did it myself proud.",
+        "I did it with myself.",
         "I did it to myself.",
       ], 0),
     ],
@@ -1057,13 +1057,13 @@ export const A2_U8_9: Authored[] = [
       {
         form: "another one",
         claims: [
-          "'Another' means one more or a different one, and is written as one word.",
+          "'Another' means one more or a different one. It is one word: not 'an other'.",
           "At this level, it is usually used before a singular countable noun: another shop, another one.",
         ],
         ex: ["Could I have another one, please?", "Let's try another shop."],
       },
       {
-        form: "the other",
+        form: "the other one",
         claims: [
           "'The other one' means the remaining member of a pair.",
           "It avoids repeating the noun when both options are already known.",
@@ -1181,12 +1181,12 @@ export const A2_U8_9: Authored[] = [
         ex: ["Did you use to play an instrument?", "I didn't use to like coffee."],
       },
       {
-        form: "now versus then",
+        form: "I used to walk, but now I drive",
         claims: [
           "'Used to' contrasts with how things are now, so a 'but now' half often follows.",
           "For present habits use the present simple, not 'used to'.",
         ],
-        ex: ["I used to smoke, but I stopped years ago.", "We used to walk, but now we drive."],
+        ex: ["I used to smoke, but now I don't.", "We used to walk, but now we drive."],
       },
     ],
     ex: [],
@@ -1289,12 +1289,13 @@ export const A2_U8_9: Authored[] = [
           "'You're right' and 'exactly' agree strongly.",
           "'That's a good point' agrees with part of what was said.",
         ],
-        ex: ["You're right, I didn't think of that.", "That's a good point."],
+        ex: ["You're right, I didn't think of that.", "That's a good point.", "Exactly, that's what I think."],
       },
       {
         form: "I don't agree",
         claims: [
-          "Soften disagreement with 'I'm not sure' or 'I see what you mean, but'.",
+          "Say 'I don't agree' to disagree; 'I'm afraid' after it makes it softer.",
+          "'I see what you mean, but' accepts the other view before you disagree.",
           "A bare 'you are wrong' sounds harsh in most conversations.",
         ],
         ex: ["I don't agree, I'm afraid.", "I see what you mean, but I think it's different."],
@@ -1347,7 +1348,7 @@ export const A2_U8_9: Authored[] = [
       ], 0),
       qfill("I ___ think so, actually. (do not)", ["don't"]),
       qmcq("Which reply disagrees politely?", [
-        "I'm not sure about that.",
+        "I don't agree with that, I'm afraid.",
         "You are wrong.",
         "Stop talking about it.",
       ], 0),

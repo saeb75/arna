@@ -40,7 +40,7 @@ export const C2_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "before we start let's",
+        form: "before we start, let's ...",
         claims: [
           "'Before we start, let's agree what X means' puts the definition ahead of the dispute; 'let's agree that X means Y' goes further and proposes one.",
           "The definition shapes what counts as evidence, so proposing a specific one is itself a move in the argument.",
@@ -48,7 +48,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["Before we start, let's agree what 'fair' means.", "Before we start, let's define the scope."],
       },
       {
-        form: "what exactly do we mean",
+        form: "what exactly do we mean by ...?",
         claims: [
           "'What exactly do we mean by X?' asks for the definition rather than supplying it.",
           "Asking commits you less than proposing, and it can expose a disagreement a supplied definition would conceal.",
@@ -166,7 +166,7 @@ export const C2_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "that assumes",
+        form: "that assumes ...",
         claims: [
           "'That assumes X' surfaces a premise the other side did not state.",
           "It is only an attack if the assumption is genuinely doing work; naming a harmless one wastes the move.",
@@ -174,7 +174,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["That assumes demand stays flat.", "That assumes everyone has a car."],
       },
       {
-        form: "your premise is",
+        form: "your premise is ...",
         claims: [
           "'Your premise is X, and I dispute it' attacks the starting point rather than the conclusion.",
           "Disputing a premise undermines the conclusion if that premise is necessary to it; otherwise the remaining premises may still carry it.",
@@ -300,7 +300,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["I'll grant you that the cost is high.", "I'll grant you that much."],
       },
       {
-        form: "you're right about",
+        form: "you're right about ...",
         claims: [
           "'You're right about X' names exactly what you accept, which stops the concession spreading.",
           "An unbounded 'you're right' is often heard as agreeing with the whole case.",
@@ -426,7 +426,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["I oppose the motion before us.", "I oppose the motion on two grounds."],
       },
       {
-        form: "my opponent claims",
+        form: "my opponent claims ...",
         claims: [
           "'My opponent claims X' restates their case before you answer it.",
           "A restatement they would recognise is required; a convenient one is a straw man and is scored as such.",
@@ -552,7 +552,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["For the sake of argument, suppose it works.", "For the sake of argument only, let's suppose the figures are accurate."],
       },
       {
-        form: "someone has to say",
+        form: "someone has to say it",
         claims: [
           "'Someone has to say it' frames an unpopular point as necessary to raise; it does not distance you from the point.",
           "It works where the point is genuinely unsaid; where others have said it, it sounds self-flattering.",
@@ -678,7 +678,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["That's a fair question.", "That's a fair question and I'll answer it."],
       },
       {
-        form: "I won't pretend",
+        form: "I won't pretend ...",
         claims: [
           "'I won't pretend X' concedes the difficulty before anyone forces you to.",
           "Conceding first costs less than being caught concealing, and it buys credit for the rest of the answer.",
@@ -1049,7 +1049,7 @@ export const C2_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "I'm hopeless at",
+        form: "I'm hopeless at ...",
         claims: [
           "'I'm hopeless at X' works on something small and verifiable, where nobody needs to reassure you.",
           "Said about something central to your competence, it invites reassurance instead of a laugh.",
@@ -1309,7 +1309,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["You would say that.", "You would say that, wouldn't you?"],
       },
       {
-        form: "takes one to know",
+        form: "takes one to know one",
         claims: [
           "'Takes one to know one' returns the tease by suggesting the other person shares the quality.",
           "Among friends it keeps the teasing mutual; in a tense exchange it is a counter-accusation and escalates.",
@@ -1569,7 +1569,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["If I may, one lighter thought.", "If I may say one thing."],
       },
       {
-        form: "we could all use",
+        form: "we could all use ...",
         claims: [
           "'We could all use a break' makes the need collective rather than yours.",
           "It presumes to speak for the room, so it fails if the room does not in fact feel it.",
@@ -1806,7 +1806,7 @@ export const C2_U4_6: Authored[] = [
     minutes: 9,
     points: [
       {
-        form: "it starts years before",
+        form: "it starts years before ...",
         claims: [
           "'It starts years before that' tells the listener the story is long and where it begins.",
           "It buys patience, which a long story needs; without it early background sounds like digression.",
@@ -1814,15 +1814,15 @@ export const C2_U4_6: Authored[] = [
         ex: ["It starts years before I was born.", "It starts years before any of that."],
       },
       {
-        form: "but first you need",
+        form: "but first you need to know ...",
         claims: [
           "'But first you need to know X' marks background as necessary rather than as delay.",
           "Only use it for background the story genuinely fails without, or it becomes an excuse to ramble.",
         ],
-        ex: ["But first you need to know about my uncle.", "But first you need one detail."],
+        ex: ["But first you need to know about my uncle.", "But first you need to know one detail."],
       },
       {
-        form: "and here's where",
+        form: "and here's where ...",
         claims: [
           "'And here's where it turns' marks the pivot, so the listener knows the setup has ended.",
           "The pivot has to be a real change of direction; announced without one, attention drops.",
@@ -1851,9 +1851,9 @@ export const C2_U4_6: Authored[] = [
         "But first you need knowing he was a magician.",
       ]),
       chat("p2", ["So what happened when you got to the shop?", null], [
-        "But first you need one detail.",
-        "But first you needs one detail.",
-        "But first need you one detail.",
+        "But first you need to know one detail.",
+        "But first you needs to know one detail.",
+        "But first need you to know one detail.",
       ]),
       spk("p2", "But first you need to know about my uncle."),
       // p3 — and here's where
@@ -1871,7 +1871,7 @@ export const C2_U4_6: Authored[] = [
       // mix
       pairs("mix", [
         ["It starts years", "before I was born."],
-        ["But first you", "need one detail."],
+        ["But first you", "need to know one detail."],
         ["And here's", "where it goes wrong."],
       ]),
       sit("mix", "You are starting a long story about your career. You want to warn the listener that it goes back a long way, and then give one piece of background they will need. Which opening does both?", [
@@ -2046,12 +2046,12 @@ export const C2_U4_6: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "but I'm getting ahead",
+        form: "but I'm getting ahead of myself",
         claims: [
           "'But I'm getting ahead of myself' catches an out-of-order detail and marks it as premature.",
           "It preserves the surprise you were about to spoil, which is why it is worth interrupting for.",
         ],
-        ex: ["But I'm getting ahead of myself.", "But I'm getting ahead — that comes later."],
+        ex: ["But I'm getting ahead of myself.", "But I'm getting ahead of myself — that comes later."],
       },
       {
         form: "anyway where was I",
@@ -2172,7 +2172,7 @@ export const C2_U4_6: Authored[] = [
     minutes: 9,
     points: [
       {
-        form: "I grew up",
+        form: "I grew up ...",
         claims: [
           "'I grew up X' opens with the setting rather than with a birth date.",
           "One or two revealing details usually open better than an exhaustive chronology; order alone is not shape.",
@@ -2314,7 +2314,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["Apparently what happened was a mix-up.", "Apparently what happened is still disputed."],
       },
       {
-        form: "I've only heard",
+        form: "I've only heard ...",
         claims: [
           "'I've only heard one side of it' states the limit of what you know.",
           "Stating the limit helps the listener judge how much confidence to place in the rest.",
@@ -2381,7 +2381,7 @@ export const C2_U4_6: Authored[] = [
       ], 0),
       qfill("I've only ___ the short version. (hear)", ["heard"]),
       qmcq("What does 'apparently what happened' mark?", [
-        "the account as second-hand",
+        "the account as second-hand or unconfirmed",
         "the account as certain",
         "the speaker's own view",
       ], 0),
@@ -2432,7 +2432,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["And that's exactly why we check twice.", "And that's exactly why I asked."],
       },
       {
-        form: "which brings me back",
+        form: "which brings me back to ...",
         claims: [
           "'Which brings me back to X' returns to the argument the story was told to serve.",
           "Without the return the listener has an anecdote and no idea what it was for.",
@@ -2440,7 +2440,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["Which brings me back to the budget.", "Which brings me back to my point."],
       },
       {
-        form: "that's what I mean",
+        form: "that's what I mean by ...",
         claims: [
           "'That's what I mean by X' uses the story to define a term you used earlier.",
           "A single case shows what the term means without showing how often it applies, which is the limit of the move.",
@@ -2558,7 +2558,7 @@ export const C2_U4_6: Authored[] = [
         ex: ["Bear with me, this connects.", "Bear with me for one minute."],
       },
       {
-        form: "this is the part",
+        form: "this is the part ...",
         claims: [
           "'This is the part that matters' tells the listener where to spend their attention.",
           "Repeated use weakens its ability to mark any one point as the central one.",

@@ -16,7 +16,7 @@ export const A1_U5_8: Authored[] = [
       {
         form: "I love cooking",
         claims: [
-          "After enjoy, the next verb takes -ing. After like, love and hate, the -ing form is very common too: I love cooking.",
+          "After like, love and hate, the -ing form is very common: I love cooking. After enjoy, the next verb always takes -ing.",
           "The strength goes: I hate it, I don't like it, I like it, I love it.",
         ],
         ex: ["I love cooking.", "She enjoys cooking too.", "I hate getting up early."],
@@ -164,8 +164,8 @@ export const A1_U5_8: Authored[] = [
         "A friend has given you a birthday present and is waiting for your reaction.",
         "Say what you think, using it and them.",
         "Go on, open it! What do you think?", "excited"),
-      sc("Nils", "a colleague who made a presentation", "to get honest feedback on his slides",
-        "A colleague shows you the slides he prepared.",
+      sc("Nils", "a colleague who made a presentation", "to get honest feedback on the slides",
+        "A colleague shows you some new slides.",
         "Give your opinion using pronouns.",
         "I made new slides. Do you like them?", "hopeful"),
       sc("Ceyda", "a shop assistant", "to help you decide about the items you tried",
@@ -293,7 +293,7 @@ export const A1_U5_8: Authored[] = [
         ex: ["Can I have a glass of water?", "Could I use your phone?"],
       },
       {
-        form: "Of course / Sorry, I can't",
+        form: "Of course!",
         claims: [
           "Say 'Of course' or 'Sure' to agree, and 'Sorry, I can't' to say no politely.",
           "Give a short reason after saying no: it sounds kinder.",
@@ -353,9 +353,9 @@ export const A1_U5_8: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Maya", "a neighbour with her hands full", "to get through the door with her shopping",
+      sc("Maya", "a neighbour carrying heavy shopping bags", "to get through the door with the shopping",
         "Your neighbour is at the door with heavy bags.",
-        "Offer help and ask her some questions.",
+        "Offer help and ask your neighbour some questions.",
         "Oh, these bags are so heavy! Can you help me?", "grateful"),
       sc("Dan", "a colleague at the next desk", "to keep the office running smoothly",
         "You need a few things from a colleague during a busy morning.",
@@ -442,7 +442,7 @@ export const A1_U5_8: Authored[] = [
     scenes: [
       sc("Rosie", "a friend you meet on Monday", "to hear about your weekend",
         "It is Monday morning and you meet a friend for coffee.",
-        "Talk about your weekend and ask about hers.",
+        "Talk about your weekend and ask about your friend's weekend.",
         "What do you usually do at the weekend?", "cheerful"),
       sc("Tobias", "a colleague at the coffee machine", "to make friendly small talk",
         "You meet a colleague at the coffee machine on Monday.",
@@ -549,7 +549,7 @@ export const A1_U5_8: Authored[] = [
     scenes: [
       sc("Jonas", "a friend who is free tonight", "to make a plan for the evening",
         "You and a friend are texting about the evening.",
-        "Invite him, agree on a place and a time.",
+        "Invite your friend, agree on a place and a time.",
         "I'm free tonight. Do you want to do something?", "cheerful"),
       sc("Claire", "a colleague after work", "to organise something with the team",
         "Some colleagues are going out after work.",
@@ -557,7 +557,7 @@ export const A1_U5_8: Authored[] = [
         "We're going out after work. Do you want to come?", "friendly"),
       sc("Miguel", "a traveller in your hostel", "to find company for the evening",
         "You want to go out and ask a traveller to come along.",
-        "Invite him and make the plan.",
+        "Invite the traveller and make the plan.",
         "There's a festival tonight. Do you want to go?", "relaxed"),
       sc("Ms. Weiss", "your teacher", "to practise invitations",
         "In class you practise inviting and answering.",
@@ -691,7 +691,7 @@ export const A1_U5_8: Authored[] = [
           "Ask 'What does she look like?' about appearance.",
           "This is different from 'What is she like?', which asks about personality.",
         ],
-        ex: ["What does she look like?", "What does your brother look like?"],
+        ex: ["What does she look like?", "What does your brother look like?", "What is she like? She's really friendly."],
       },
     ],
     ex: [],
@@ -730,7 +730,7 @@ export const A1_U5_8: Authored[] = [
       qmcq("Which sentence is correct?", [
         "She has green eyes.",
         "She is green eyes.",
-        "She has got green eyes are.",
+        "She have green eyes.",
       ], 0),
       qfill("My brother ___ very tall, about two metres.", ["is", "'s"]),
       qmcq("Which question asks about appearance?", [
@@ -740,7 +740,7 @@ export const A1_U5_8: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Fiona", "a friend meeting your cousin", "to recognise the person she is meeting",
+      sc("Fiona", "a friend meeting your cousin", "to recognise your cousin at the station",
         "Your cousin is arriving and your friend will meet her at the station.",
         "Describe the person so your friend can find her.",
         "I'm meeting your cousin tomorrow. What does she look like?", "helpful"),
@@ -837,7 +837,7 @@ export const A1_U5_8: Authored[] = [
     scenes: [
       sc("Petra", "a friend calling from another city", "to compare the weather in two cities",
         "A friend calls you from a different city and the weather is very different.",
-        "Describe your weather and ask about hers.",
+        "Describe your weather and ask about the weather where your friend is.",
         "Hi! It's sunny here. What's the weather like where you are?", "chatty"),
       sc("Colin", "a colleague planning an outdoor event", "to decide whether to move the event indoors",
         "Your team is planning an outdoor event and the weather matters.",
@@ -1031,7 +1031,7 @@ export const A1_U5_8: Authored[] = [
     scenes: [
       sc("Dilek", "a friend seeing your home for the first time", "to see the place you always talk about",
         "A friend is visiting your home for the first time.",
-        "Show her around and describe the rooms.",
+        "Show your friend around and describe the rooms.",
         "So this is your home! What is there in this room?", "excited"),
       sc("Frank", "a colleague joining your remote team", "to understand where you work from",
         "A colleague asks about your home office on a video call.",
@@ -1223,7 +1223,7 @@ export const A1_U5_8: Authored[] = [
         "I'm getting coffee for everyone. What would you like?", "friendly"),
       sc("Nadia", "a waiter in a hotel restaurant", "to serve you breakfast",
         "You are having breakfast at your hotel.",
-        "Order what you want and answer her questions.",
+        "Order what you want and answer the waiter's questions.",
         "Good morning! What would you like to drink?", "polite"),
       sc("Mr. Vance", "your teacher", "to practise ordering",
         "In class you role play a cafe.",
@@ -1252,7 +1252,7 @@ export const A1_U5_8: Authored[] = [
           "Ask 'How much is it?' about one thing and 'How much are they?' about more than one.",
           "'How much does it cost?' means exactly the same.",
         ],
-        ex: ["How much is it?", "How much are these?"],
+        ex: ["How much is it?", "How much are they?", "How much does it cost?"],
       },
       {
         form: "That's too expensive",
@@ -1363,10 +1363,10 @@ export const A1_U5_8: Authored[] = [
           "Use 'any' in negative sentences and most questions: we haven't got any milk.",
           "In offers and requests, 'some' is normal: Would you like some tea?",
         ],
-        ex: ["Have we got any milk?", "There isn't any sugar left."],
+        ex: ["Have we got any milk?", "There isn't any sugar left.", "Would you like some tea?"],
       },
       {
-        form: "countable and uncountable",
+        form: "a bottle of water",
         claims: [
           "Words like bread, milk, rice and water have no plural: not 'breads', not 'milks'.",
           "For an amount, use a container or a measure: a bottle of water, a kilo of rice.",
@@ -1464,7 +1464,7 @@ export const A1_U5_8: Authored[] = [
         ex: ["Two kilos of apples, please.", "Can I have six eggs?", "Half a kilo of cheese, please."],
       },
       {
-        form: "how much is",
+        form: "How much is that altogether?",
         claims: [
           "'How much is a kilo?' asks the price for one kilo.",
           "'How much is that altogether?' asks for the total price.",
@@ -1707,7 +1707,7 @@ export const A1_U5_8: Authored[] = [
         "You and a neighbour are talking about getting into the city centre.",
         "Say how you travel and how long it takes.",
         "How do you get into town?", "chatty"),
-      sc("Sergio", "a colleague considering moving house", "to work out how long his commute would be",
+      sc("Sergio", "a colleague considering moving house", "to work out how long the new commute would be",
         "A colleague is thinking about moving and asks about your commute.",
         "Describe your journey and the time.",
         "How do you get to work?", "curious"),
@@ -1828,7 +1828,7 @@ export const A1_U5_8: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "verb + -ed",
+        form: "we watched / she worked",
         claims: [
           "Add -ed to most verbs for the past: watch becomes watched, work becomes worked.",
           "If the verb ends in -e, add only -d: live becomes lived.",
@@ -1894,7 +1894,7 @@ export const A1_U5_8: Authored[] = [
         "You meet a friend the day after a busy day.",
         "Say what you did, in order.",
         "Tell me about yesterday evening. Were you at home?", "curious"),
-      sc("Erik", "a colleague back from holiday", "to catch up on what happened while he was away",
+      sc("Erik", "a colleague back from holiday", "to catch up on what happened during the holiday",
         "A colleague was away and asks what happened last week.",
         "Say what you and the team did.",
         "I was on holiday. Tell me about your week. Was it busy?", "practical"),
@@ -1976,9 +1976,9 @@ export const A1_U5_8: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Ceren", "a friend who stayed at home", "to hear about the trip she missed",
+      sc("Ceren", "a friend who stayed at home", "to hear about the trip",
         "You went on a day trip and your friend did not.",
-        "Tell her where you went and what you saw.",
+        "Tell your friend where you went and what you saw.",
         "I stayed at home all weekend. How about you?", "curious"),
       sc("Anton", "a colleague planning the same trip", "to decide whether to make the same trip",
         "A colleague is thinking about the trip you made.",
@@ -2077,7 +2077,7 @@ export const A1_U5_8: Authored[] = [
         "I'm back from the conference. What do you want to ask me?", "friendly"),
       sc("Anja", "a traveller who did the tour yesterday", "to help you decide about the same tour",
         "Another traveller did a tour you are considering.",
-        "Ask questions about her experience.",
+        "Ask questions about the tour.",
         "I did the city tour yesterday. What do you want to know?", "helpful"),
       sc("Mr. Berman", "your teacher", "to practise past questions",
         "In class you interview each other about the weekend.",
@@ -2110,7 +2110,7 @@ export const A1_U5_8: Authored[] = [
         ex: ["Last weekend I went to the coast.", "On Saturday we visited a market."],
       },
       {
-        form: "and then / it was great",
+        form: "and then",
         claims: [
           "Join the events with 'and then' or 'after that' so the story is easy to follow.",
           "Finish with a short opinion, for example that you enjoyed it or that it was boring.",
@@ -2148,16 +2148,16 @@ export const A1_U5_8: Authored[] = [
     quiz: [
       qmcq("Which phrase starts a past story?", ["Last weekend...", "Next weekend...", "Every weekend..."], 0),
       qfill("We went for a walk ___ then we had coffee.", ["and"]),
-      qmcq("Which sentence is correct?", [
-        "It was a really nice day.",
-        "It was a really nice day tomorrow.",
-        "It is was a really nice day.",
+      qmcq("You had a quiet, nice Sunday. How do you end your story?", [
+        "It was really relaxing.",
+        "It is really relaxing yesterday.",
+        "It were really relaxing.",
       ], 0),
     ],
     scenes: [
       sc("Selin", "a colleague on Monday morning", "to catch up after the weekend",
         "It is Monday morning and you meet a colleague in the kitchen.",
-        "Tell your weekend story and ask about hers.",
+        "Tell your weekend story and ask about your colleague's weekend.",
         "Morning! What did you do last weekend?", "friendly"),
       sc("Owen", "a manager making small talk", "to start the week with a friendly chat",
         "Your manager makes small talk before a meeting.",
@@ -2165,7 +2165,7 @@ export const A1_U5_8: Authored[] = [
         "Before we start, how was your weekend?", "warm"),
       sc("Pia", "a friend from another city", "to hear your news on the phone",
         "You are on the phone with a friend who lives far away.",
-        "Tell her about your weekend in detail.",
+        "Tell your friend about your weekend in detail.",
         "Hi! Tell me about last weekend. Where did you go?", "cheerful"),
       sc("Mrs. Marek", "your teacher", "to hear a longer past story",
         "In class you tell weekend stories.",
@@ -2230,7 +2230,7 @@ export const A1_U5_8: Authored[] = [
     ],
     success: "The learner reports a loss with a description, place, time and contents.",
     quiz: [
-      qmcq("What is the past of 'lose'?", ["lost", "losed", "loosed"], 0),
+      qmcq("What is the past of 'lose'?", ["lost", "losed", "losted"], 0),
       qfill("___ it there was a small wallet and some keys.", ["Inside", "In"]),
       qmcq("Which sentence is correct?", [
         "I lost it this morning.",

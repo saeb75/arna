@@ -53,7 +53,7 @@ export const B2_U1_4: Authored[] = [
         ex: ["Had I known, I would have acted differently.", "Had we booked earlier, it would have been cheaper."],
       },
       {
-        form: "if only I'd",
+        form: "If only I'd known",
         claims: [
           "'If only' plus the past perfect expresses regret on its own, with no result half.",
           "'I'd' here is short for 'I had', not 'I would'.",
@@ -117,7 +117,7 @@ export const B2_U1_4: Authored[] = [
         "Explain what you would have done with better information.",
         "Nobody told you the plan had changed. In a formal report, how would you describe what you would have done differently?", "measured"),
       sc("Astrid", "a fellow traveller who took a different route", "to compare how your journeys went",
-        "You took a slow route while she took a fast one.",
+        "You took the slow bus while your fellow traveller took the fast train.",
         "Say what you would have done with better information.",
         "I took the fast train and you took the slow bus. What would you have done if you had known about the train?", "sympathetic"),
       sc("Dr. Ferreira", "your teacher", "to practise the if-half of the third conditional",
@@ -326,7 +326,7 @@ export const B2_U1_4: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Ilse", "a friend who warned you", "to hear you admit she was right",
+      sc("Ilse", "a friend who warned you", "to hear you admit the warning was right",
         "A friend advised against something and you went ahead anyway.",
         "Admit the mistake and say what you should have done.",
         "I warned you about that trip, but you went anyway. What should you have done?", "gentle"),
@@ -334,7 +334,7 @@ export const B2_U1_4: Authored[] = [
         "A decision was made too quickly and caused problems.",
         "Say what should have been done differently.",
         "Our new colleague sent the client the wrong price without checking. What do you think of what she did?", "even"),
-      sc("Marisol", "a fellow traveller who lost her documents", "to talk through what she could have done",
+      sc("Marisol", "a fellow traveller who left a passport on a train", "to work out what should have been done differently",
         "Someone you met is upset about a mistake while travelling.",
         "Advise gently using should have.",
         "I left my passport on the train this morning. Be honest, what did I do wrong?", "regretful"),
@@ -379,12 +379,12 @@ export const B2_U1_4: Authored[] = [
         ex: ["I'd be fluent by now.", "She'd be much happier today."],
       },
       {
-        form: "we would be now",
+        form: "We would be living abroad now",
         claims: [
           "Words like 'now' and 'today' make the present result explicit.",
           "Use the standard third conditional instead when the result also belongs to the past.",
         ],
-        ex: ["We would be living abroad now.", "They would be finished by now.", "I often wonder where we would be now."],
+        ex: ["I'd be a doctor today.", "They would be finished by now.", "I often wonder where we would be now."],
       },
     ],
     ex: [],
@@ -492,7 +492,7 @@ export const B2_U1_4: Authored[] = [
         ex: ["With hindsight, we moved too fast.", "With hindsight, the warning signs were there."],
       },
       {
-        form: "at the time I",
+        form: "at the time",
         claims: [
           "'At the time' names what you believed then, before the reflection.",
           "Pairing it with 'looking back' shows the contrast between then and now.",
@@ -581,7 +581,7 @@ export const B2_U1_4: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "that's when everything",
+        form: "That's when everything changed",
         claims: [
           "'That's when everything changed' marks the exact turning point in a story.",
           "It usually comes after the event, not before it.",
@@ -597,7 +597,7 @@ export const B2_U1_4: Authored[] = [
         ex: ["It all changed after that conversation.", "After that, it all changed very quickly."],
       },
       {
-        form: "if that hadn't",
+        form: "If that hadn't happened",
         claims: [
           "'If that hadn't happened' looks back at how differently things could have gone.",
           "It takes the past perfect, like any unreal past condition.",
@@ -789,7 +789,7 @@ export const B2_U1_4: Authored[] = [
         "A mentoring conversation after something went wrong.",
         "State the lesson and the plan.",
         "That project went badly. What would you do differently next time?", "supportive"),
-      sc("Diego", "a fellow traveller who lost money", "to help him see what to do next time",
+      sc("Diego", "a fellow traveller who lost money", "to learn from your experience before the next trip",
         "Someone you met made an expensive travel mistake.",
         "Share your own lesson.",
         "I lost my money to a stranger, and I feel so stupid. What's a mistake you would never make again?", "embarrassed"),
@@ -835,7 +835,7 @@ export const B2_U1_4: Authored[] = [
         ex: ["It could have gone badly.", "You could have hurt yourself."],
       },
       {
-        form: "it could've",
+        form: "could've",
         claims: [
           "In speech 'could have' is contracted to 'could've'.",
           "'Could of' is never correct in writing, however it sounds.",
@@ -1287,7 +1287,7 @@ export const B2_U1_4: Authored[] = [
         ex: ["It's just as well we left early.", "Just as well I checked the times."],
       },
       {
-        form: "as luck would have",
+        form: "as luck would have it",
         claims: [
           "'As luck would have it' introduces a coincidence, good or bad.",
           "The phrase is fixed; the words inside it do not change.",
@@ -1384,7 +1384,7 @@ export const B2_U1_4: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "was it worth",
+        form: "Was it worth it?",
         claims: [
           "'Was it worth it?' asks whether the benefits outweighed the costs.",
           "'Worth' is followed by a noun or by a verb with -ing: worth the money, worth doing.",
@@ -1500,7 +1500,7 @@ export const B2_U1_4: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "I might have ended",
+        form: "I might have ended up",
         claims: [
           "'I might have ended up' describes where an alternative path would have led.",
           "'End up' suggests the result was not planned.",
@@ -1508,15 +1508,15 @@ export const B2_U1_4: Authored[] = [
         ex: ["I might have ended up abroad.", "I might have ended up doing something completely different."],
       },
       {
-        form: "who knows where",
+        form: "Who knows where I'd be now",
         claims: [
           "'Who knows where I'd be now' accepts that the alternative cannot be known.",
           "It softens speculation so it does not sound like a claim.",
         ],
-        ex: ["Who knows where I'd be now.", "Who knows what would have happened."],
+        ex: ["Who knows where I'd be living today.", "Who knows what would have happened."],
       },
       {
-        form: "things would be",
+        form: "Things would be very different",
         claims: [
           "'Things would be very different' moves the speculation into the present.",
           "This is the mixed pattern: past cause, present result.",
@@ -2254,7 +2254,7 @@ export const B2_U1_4: Authored[] = [
         "I made the decision already.",
       ], 0),
       qfill("___ is that nobody was consulted. (word)", ["Word"]),
-      qmcq("Which phrase goes at the END of a claim?", ["so I'm told", "rumour has it", "apparently"], 0),
+      qmcq("Which phrase goes at the END of a claim?", ["so I'm told", "rumour has it that", "word is that"], 0),
     ],
     scenes: [
       sc("Ottoline", "a neighbour with local gossip", "to trade unconfirmed news",
@@ -2302,12 +2302,12 @@ export const B2_U1_4: Authored[] = [
         ex: ["What's actually happened is less dramatic than the headline suggests.", "What's actually happened is still unclear."],
       },
       {
-        form: "I'd take that with",
+        form: "I'd take that with a pinch of salt",
         claims: [
           "'I'd take that with a pinch of salt' expresses doubt without calling anyone a liar.",
-          "The phrase is fixed and usually shortened to 'a pinch of salt'.",
+          "'A pinch of salt' never changes, but 'that' can be any claim or source.",
         ],
-        ex: ["I'd take that with a pinch of salt.", "I'd take those numbers with a pinch of salt."],
+        ex: ["Honestly, I'd take that with a pinch of salt.", "I'd take those numbers with a pinch of salt."],
       },
       {
         form: "who's saying this",
@@ -2433,7 +2433,7 @@ export const B2_U1_4: Authored[] = [
         ex: ["I'm having the car serviced on Friday.", "We'll have it cleaned before we leave.", "I got it done last week."],
       },
       {
-        form: "who did it",
+        form: "I had it done by a professional",
         claims: [
           "Add 'by' plus the person only when it matters who did the work.",
           "Most of the time the point is the result, not the worker.",
@@ -2617,9 +2617,9 @@ export const B2_U1_4: Authored[] = [
         "An office repair has dragged on for weeks.",
         "Describe how similar work was arranged.",
         "Three weeks and the office heating still isn't fixed. How did you get yours done?", "impatient"),
-      sc("Ferran", "your host during a stay", "to arrange a repair in the flat",
-        "Something has broken in the flat where you are staying.",
-        "Explain what needs doing.",
+      sc("Ferran", "your host during a stay", "to hear how you dealt with a breakdown on your trip",
+        "Your host is curious how you solved a problem earlier in your trip.",
+        "Describe how you got it fixed.",
         "You said your bike broke last week. How did you get it repaired?", "responsive"),
       sc("Mrs. Iversen", "your teacher", "to practise get something done",
         "The class is describing repairs and services.",
@@ -2646,7 +2646,7 @@ export const B2_U1_4: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "I need this",
+        form: "I need this sorted",
         claims: [
           "'I need this sorted' names the result you want, not the work involved.",
           "The pattern is: need + the thing + the past participle.",
@@ -2992,7 +2992,7 @@ export const B2_U1_4: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "it still isn't",
+        form: "It still isn't working",
         claims: [
           "'It still isn't working' states the current problem plainly.",
           "'Still' is what shows the problem has survived an attempt to fix it.",
@@ -3010,10 +3010,10 @@ export const B2_U1_4: Authored[] = [
       {
         form: "I'd like it redone",
         claims: [
-          "State the outcome you want: redone, refunded or replaced.",
+          "State the outcome you want: redone, replaced or refunded.",
           "A specific request is harder to refuse than a general complaint.",
         ],
-        ex: ["I'd like it redone at no extra cost.", "I'd like someone to come back and finish."],
+        ex: ["I'd like it redone at no extra cost.", "I'd like someone to come back and finish.", "If not, I'd like it replaced or refunded."],
       },
     ],
     ex: [],
@@ -3110,15 +3110,15 @@ export const B2_U1_4: Authored[] = [
       {
         form: "I'm calling about",
         claims: [
-          "Open with the reason for the call before listing the jobs.",
+          "'I'm calling about...' opens with the reason for the call, before you list the jobs.",
           "Naming the property or the job number early saves time.",
         ],
         ex: ["I'm calling about some work on the flat.", "I'm calling about the quote you sent."],
       },
       {
-        form: "we'd like to get",
+        form: "We'd like to get it done",
         claims: [
-          "'We'd like to get the bathroom done' lists the work as a result, not a task.",
+          "'We'd like to get the bathroom redone' lists the work as a result, not a task.",
           "This is the same causative pattern used for single jobs.",
         ],
         ex: ["We'd like to get the bathroom redone.", "We'd like to get the windows replaced."],
@@ -3126,7 +3126,7 @@ export const B2_U1_4: Authored[] = [
       {
         form: "when can you start",
         claims: [
-          "Agree the start date before discussing the details of each job.",
+          "Ask 'When can you start?' to agree the start date before the details of each job.",
           "'What sort of timescale are we looking at?' asks the same thing more formally.",
         ],
         ex: ["When can you start?", "What sort of timescale are we looking at?"],

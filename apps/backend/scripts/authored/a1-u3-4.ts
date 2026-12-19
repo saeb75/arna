@@ -93,7 +93,7 @@ export const A1_U3_4: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "-s and -es",
+        form: "two books, three boxes",
         claims: [
           "Add -s to most words for more than one: book, books.",
           "Add -es after s, sh, ch and x: box, boxes; watch, watches.",
@@ -105,7 +105,6 @@ export const A1_U3_4: Authored[] = [
         form: "children, men, women",
         claims: [
           "Some words change completely: man becomes men, woman becomes women, child becomes children.",
-          "A few words do not change at all: one fish, two fish.",
           "One person, two people. 'Some people' means a few people.",
         ],
         ex: ["Three children are waiting outside.", "Two men and one woman came in.", "There are some people outside."],
@@ -163,7 +162,7 @@ export const A1_U3_4: Authored[] = [
         "Imagine your office. How many boxes have you got?", "busy"),
       sc("Rita", "a tour guide with a group", "to check that everyone in the group is present",
         "The guide is counting people and bags before the bus leaves.",
-        "Help her count the people and things.",
+        "Help the guide count the people and things.",
         "Before we go, how many people are in your group?", "cheerful"),
       sc("Mr. Weber", "your teacher", "to practise plurals with real objects",
         "Your teacher puts several objects on the table.",
@@ -190,7 +189,7 @@ export const A1_U3_4: Authored[] = [
         form: "this / these",
         claims: [
           "Use 'this' for one thing near you and 'these' for more than one near you.",
-          "'Mine' means 'my one' or 'my things': these are mine.",
+          "When the things near you belong to you, say 'these are mine'.",
         ],
         ex: ["This is my seat.", "These are my keys.", "These bags are mine."],
       },
@@ -250,7 +249,7 @@ export const A1_U3_4: Authored[] = [
       qmcq("Which sentence is correct for shoes on your feet?", [
         "These shoes are new.",
         "This shoes are new.",
-        "Those shoes is new.",
+        "Those shoes are new.",
       ], 0),
       qfill("Can you see the birds over there? ___ birds are very big.", ["Those", "those"]),
       qmcq("You want the item next to you, not the far one. What do you say?", [
@@ -614,7 +613,7 @@ export const A1_U3_4: Authored[] = [
           "'Next to' means at the side of something, 'behind' means at the back of it.",
           "Use 'in front of' for the opposite of behind.",
         ],
-        ex: ["The chair is next to the door.", "The car is behind the house."],
+        ex: ["The chair is next to the door.", "The car is behind the house.", "The bus stop is in front of the bank."],
       },
     ],
     ex: [],
@@ -662,11 +661,11 @@ export const A1_U3_4: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Alice", "a flatmate who has lost her phone", "to find her phone before she leaves",
-        "Your flatmate has lost her phone somewhere in the flat.",
-        "Tell her where to look, using place words.",
+      sc("Alice", "a flatmate looking for a lost phone", "to find the phone before going out",
+        "Your flatmate's phone is somewhere in the flat.",
+        "Say where to look, using place words.",
         "I can't find my phone! Where is it?", "worried"),
-      sc("Tom", "a colleague looking for a file", "to find a document he needs for a meeting",
+      sc("Tom", "a colleague looking for a file", "to find a document for a meeting",
         "A colleague cannot find a folder in the office.",
         "Explain where things are in the office.",
         "Where is the blue folder?", "busy"),
@@ -748,9 +747,9 @@ export const A1_U3_4: Authored[] = [
       ], 0),
       qfill("The bus stop is not ___ from my flat.", ["far"]),
       qmcq("Which sentence is correct?", [
-        "There's a good cafe near my house.",
-        "There have a good cafe near my house.",
-        "It's a good cafe there near my house.",
+        "It's ten minutes on foot from here.",
+        "It's ten minutes on feet from here.",
+        "It's ten minutes in foot from here.",
       ], 0),
     ],
     scenes: [
@@ -762,7 +761,7 @@ export const A1_U3_4: Authored[] = [
         "A colleague is moving to your city and asks about your area.",
         "Describe your neighbourhood and the distances.",
         "I want to move to your area. Is there a supermarket near you?", "curious"),
-      sc("Amara", "a guest at your home exchange", "to find her way around a new neighbourhood",
+      sc("Amara", "a guest at your home exchange", "to find the way around a new neighbourhood",
         "Someone is staying in your flat while you are away.",
         "Explain what is nearby and how to get there.",
         "Thanks for the keys! Is there a cafe near here?", "friendly"),
@@ -843,9 +842,9 @@ export const A1_U3_4: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Nina", "a friend comparing routines", "to compare her day with yours",
+      sc("Nina", "a friend comparing routines", "to compare the two daily routines",
         "You and a friend are comparing your daily routines.",
-        "Describe your day and ask about hers.",
+        "Describe your day and ask about your friend's day.",
         "Hi! What time do you wake up?", "chatty"),
       sc("Kemal", "a colleague on a different shift", "to understand when you are available",
         "A colleague works different hours and wants to plan meetings.",
@@ -885,12 +884,12 @@ export const A1_U3_4: Authored[] = [
         ex: ["She works at night.", "He lives near the office.", "It starts at nine."],
       },
       {
-        form: "-es and has",
+        form: "she watches / he goes / she has",
         claims: [
           "Add -es after s, sh, ch, x and o: she watches, he goes, she does.",
           "'Have' is different: it becomes 'has' after he, she and it.",
         ],
-        ex: ["He watches films every evening.", "She has two children."],
+        ex: ["He watches films every evening.", "She has two children.", "He goes to the gym and she does yoga."],
       },
     ],
     ex: [],
@@ -1037,7 +1036,7 @@ export const A1_U3_4: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Hana", "a host offering food and drinks", "to make her guest comfortable",
+      sc("Hana", "a host offering food and drinks", "to make the guest comfortable",
         "You are a guest at someone's home and they offer you food and drink.",
         "Say politely what you do not eat or drink.",
         "Welcome! Is there anything you don't eat or drink?", "warm"),
@@ -1134,13 +1133,13 @@ export const A1_U3_4: Authored[] = [
     scenes: [
       sc("Ruth", "a new neighbour", "to get to know the people in the building",
         "You meet a new neighbour in the entrance of your building.",
-        "Ask her questions about her everyday life.",
+        "Ask your new neighbour questions about everyday life.",
         "Hi! I'm Ruth, your new neighbour. Do you live here?", "friendly"),
       sc("Pavel", "a colleague you rarely see", "to find out how your colleague works",
         "You are working with a colleague from another office for the first time.",
-        "Ask about his working habits.",
+        "Ask about your colleague's working habits.",
         "Hi! Do you work on this floor?", "practical"),
-      sc("Naomi", "a host at a homestay", "to make sure her guest is comfortable",
+      sc("Naomi", "a host at a homestay", "to make sure the guest is comfortable",
         "You are staying with a host family and want to know about their habits.",
         "Ask questions about the household routine.",
         "Welcome! Do you like coffee?", "warm"),
@@ -1166,13 +1165,13 @@ export const A1_U3_4: Authored[] = [
     minutes: 7,
     points: [
       {
-        form: "It's half past six",
+        form: "What time is it?",
         claims: [
           "Ask 'What time is it?' to find out the time.",
           "Say 'o'clock' only for a full hour: it's six o'clock.",
-          "Use 'half past', 'quarter past' and 'quarter to' for the parts of the hour.",
+          "Use 'half past' for thirty minutes after the hour and 'a quarter past' for fifteen minutes after it.",
         ],
-        ex: ["What time is it?", "It's half past six.", "It's a quarter to nine."],
+        ex: ["It's six o'clock.", "It's half past six.", "It's a quarter past nine."],
       },
       {
         form: "at / on / in",
@@ -1192,11 +1191,11 @@ export const A1_U3_4: Authored[] = [
         ["7:00", "seven o'clock"],
         ["7:30", "half past seven"],
         ["7:15", "a quarter past seven"],
-        ["6:45", "a quarter to seven"],
+        ["8:00", "eight o'clock"],
       ]),
       lc("p1", "It's half past eight.", ["It's half past nine.", "It's a quarter past eight."]),
       arr("p1", "What time is it?", ["are"]),
-      spk("p1", "It's a quarter to nine."),
+      spk("p1", "It's a quarter past nine."),
       // p2 — at / on / in
       fc("p2", "The shop opens ___ nine o'clock.", ["at", "on", "in"]),
       fc("p2", "My birthday is ___ July.", ["in", "on", "at"]),
@@ -1356,7 +1355,7 @@ export const A1_U3_4: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "am / is / are + verb-ing",
+        form: "I'm working / she's cooking",
         claims: [
           "For an action happening now, use am, is or are plus the verb with -ing.",
           "Both parts are necessary: 'I am working', not 'I working' and not 'I am work'.",
@@ -1373,12 +1372,12 @@ export const A1_U3_4: Authored[] = [
         ex: ["What are you doing right now?", "What is he doing at the moment?"],
       },
       {
-        form: "now versus every day",
+        form: "I usually walk, but today I'm driving.",
         claims: [
           "Use the -ing form for now, and the plain verb for every day.",
           "Compare: 'I usually work at home' and 'I'm working at the office today'.",
         ],
-        ex: ["I usually walk, but today I'm taking the bus.", "He is not answering because he's driving."],
+        ex: ["I usually work at home, but I'm working at the office today.", "He is not answering because he's driving."],
       },
     ],
     ex: [],
@@ -1429,13 +1428,13 @@ export const A1_U3_4: Authored[] = [
     scenes: [
       sc("Zoe", "a friend calling you", "to find out if you are free to talk",
         "A friend calls you in the middle of your day.",
-        "Say what you are doing and ask what she is doing.",
+        "Say what you are doing and ask what your friend is doing.",
         "Hi! It's Zoe. What are you doing right now?", "cheerful"),
       sc("Robert", "a colleague looking for people", "to find out where everyone is",
         "A colleague calls to ask where the team is and what they are doing.",
         "Say what people are doing right now.",
         "Hi! What are you doing at the moment?", "busy"),
-      sc("Sun", "a friend waiting for you at a cafe", "to find out how long she has to wait",
+      sc("Sun", "a friend waiting for you at a cafe", "to find out how long the wait will be",
         "You are late and your friend calls to ask where you are.",
         "Explain what you are doing right now.",
         "I'm at the cafe. What are you doing?", "patient"),
@@ -1503,19 +1502,19 @@ export const A1_U3_4: Authored[] = [
     quiz: [
       qmcq("Which word shows the next step?", ["after that", "because", "but"], 0),
       qfill("I check my emails ___ work, at about eight.", ["before"]),
-      qmcq("Which sentence is correct?", [
-        "I usually get up at seven.",
-        "I get usually up at seven.",
-        "Usually I am get up at seven.",
+      qmcq("You have a shower. The next step is to get dressed. What do you say?", [
+        "After that I get dressed.",
+        "First I get dressed.",
+        "After I that get dressed.",
       ], 0),
     ],
     scenes: [
-      sc("Kate", "a friend who wants to change her routine", "to get ideas for a better morning",
-        "A friend says her mornings are stressful and asks about yours.",
+      sc("Kate", "a friend who wants a new morning routine", "to get ideas for a better morning",
+        "A friend finds mornings stressful and asks about yours.",
         "Describe your morning step by step.",
         "Hi! What do you usually do in the morning?", "curious"),
-      sc("Ahmed", "a colleague starting a new schedule", "to plan his new working day",
-        "A colleague is changing his hours and asks how you organise your morning.",
+      sc("Ahmed", "a colleague starting a new schedule", "to plan a new working day",
+        "A colleague is changing working hours and asks how you organise your morning.",
         "Describe your morning in order.",
         "What do you do before work?", "practical"),
       sc("Bea", "a host family member", "to plan the household morning",

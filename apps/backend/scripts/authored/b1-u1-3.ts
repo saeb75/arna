@@ -23,7 +23,7 @@ export const B1_U1_3: Authored[] = [
     },
     points: [
       {
-        form: "had + past participle",
+        form: "I had finished",
         claims: [
           "Use 'had' plus the past participle to form the past perfect.",
           "The past perfect shows that one past event happened before another past event.",
@@ -35,7 +35,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "already, never, by then + past perfect",
+        form: "It had already started",
         claims: [
           "Words like 'already', 'never', and 'by then' are often used with the past perfect.",
           "'Already' shows something happened before another past event.",
@@ -130,7 +130,7 @@ export const B1_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "past perfect",
+        form: "the bus had left",
         claims: [
           "Use had + past participle to show one past action happened before another.",
           "The past perfect often comes with time words like by the time, already, and just.",
@@ -152,7 +152,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "already and just",
+        form: "had just left",
         claims: [
           "Already means something happened before another event, often earlier than expected.",
           "Just means something happened a short time before another event.",
@@ -204,7 +204,7 @@ export const B1_U1_3: Authored[] = [
     quiz: [
       qmcq("Which sentence correctly uses the past perfect with already?", [
         "We had already eaten when he arrived.",
-        "We already ate when he arrived.",
+        "We had already eat when he arrived.",
         "We have already eaten when he arrived.",
       ], 0),
       qfill("By the time she called, I ___ already left.", ["had"]),
@@ -213,7 +213,11 @@ export const B1_U1_3: Authored[] = [
         "They just had left when we arrived.",
         "They had left just when we arrived.",
       ], 0),
-      qfill("We ___ finished our homework by the time our friends came.", ["had already"]),
+      qmcq("We ___ finished our homework by the time our friends came.", [
+        "had already",
+        "have already",
+        "has already",
+      ], 0),
     ],
     scenes: [
       sc("Sophie", "neighbour", "to find out what happened with the package delivery",
@@ -252,7 +256,7 @@ export const B1_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "past continuous",
+        form: "I was walking",
         claims: [
           "Use was or were plus verb-ing to show an action in progress in the past.",
           "Use 'was' with I, he, she and it; use 'were' with you, we and they.",
@@ -263,7 +267,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "past simple",
+        form: "She called me",
         claims: [
           "Use the past form of the verb to show a finished action in the past.",
           "The past simple often interrupts the past continuous in a story.",
@@ -274,7 +278,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "using both tenses together",
+        form: "I was walking home when I saw her",
         claims: [
           "Use past continuous for the background action and past simple for the action that interrupts.",
           "'While' usually introduces the longer background action in the past continuous; 'when' often introduces the short action in the past simple.",
@@ -363,7 +367,7 @@ export const B1_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "Had + subject + past participle?",
+        form: "Had they finished?",
         claims: [
           "Use 'had' before the subject to make a question in the past perfect.",
           "The main verb is in the past participle form.",
@@ -377,7 +381,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "subject + had not + past participle",
+        form: "I hadn't heard",
         claims: [
           "Use 'had not' or 'hadn't' before the past participle to make a negative in the past perfect.",
           "Do not add 'did' or change the past participle.",
@@ -436,7 +440,7 @@ export const B1_U1_3: Authored[] = [
     ],
     scenes: [
       sc("Lucy", "friend", "to understand the full story about something surprising that happened",
-        "You are sitting with your friend Lucy in a cafe, telling her about a strange thing that happened at a party.",
+        "You are sitting with your friend Lucy in a cafe, telling Lucy about a strange thing that happened at a party.",
         "Explain the order of events using past perfect in questions and negatives.",
         "You stopped your story at the best part! What had happened before the music stopped?", "curious"),
       sc("Martin", "colleague", "to learn what led up to a problem during a work project",
@@ -573,7 +577,7 @@ export const B1_U1_3: Authored[] = [
         "Describe the series of events during your journey to the hotel using linking expressions.",
         "Welcome! We expected you at four, and now it's nine. What happened on your journey?", "curious"),
       sc("Dr. Patel", "university advisor", "to hear about your experience travelling to a recent academic conference",
-        "You meet Dr. Patel in her office to discuss your recent trip to a conference.",
+        "You meet Dr. Patel in the office to discuss your recent trip to a conference.",
         "Share the main events of your journey to the conference using story-linking expressions.",
         "I heard your trip to the conference had a few surprises. What happened along the way?", "friendly"),
       sc("Mr. Harris", "examiner", "to assess your ability to describe a sequence of events",
@@ -719,7 +723,7 @@ export const B1_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "present perfect with for",
+        form: "I've lived here for years",
         claims: [
           "Use have or has plus past participle to make the present perfect.",
           "Use 'for' to show how long a continuing state or activity has lasted.",
@@ -732,7 +736,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "present perfect with since",
+        form: "I've lived here since 2019",
         claims: [
           "Use since to show the starting point of an action that continues until now.",
           "Since goes before a specific time or event, like '2019' or 'I was a child'.",
@@ -796,11 +800,11 @@ export const B1_U1_3: Authored[] = [
       qfill("I've known him ___ a long time.", ["for"]),
     ],
     scenes: [
-      sc("Sophie", "neighbour", "to learn more about you as her new neighbour",
+      sc("Sophie", "neighbour", "to learn more about you as a new neighbour",
         "You meet your neighbour Sophie in the hallway of your apartment building.",
         "Tell Sophie how long you have lived in the building using present perfect with for and since.",
         "Hi, I don't think we've met. I moved in last week. How long have you lived here?", "curious"),
-      sc("David", "colleague", "to get to know his team members better",
+      sc("David", "colleague", "to get to know the team members better",
         "You are having coffee with a colleague during a break at work.",
         "Tell David how long you have worked at the company using present perfect with for and since.",
         "I've worked here for two months, so I'm still new. How long have you worked here?", "friendly"),
@@ -808,7 +812,7 @@ export const B1_U1_3: Authored[] = [
         "You are checking in at a hotel and chatting with the receptionist.",
         "Tell Linda how long you have been in this city using present perfect with for and since.",
         "Welcome! I've lived in this city since I was a child. How long have you been here?", "curious"),
-      sc("Mr. Carter", "teacher", "to learn more about his students' backgrounds",
+      sc("Mr. Carter", "teacher", "to learn more about the students' backgrounds",
         "Your teacher is asking students about their lives at the beginning of the semester.",
         "Tell Mr. Carter how long you have studied at this school using present perfect with for and since.",
         "I've taught at this school for ten years. How long have you studied here?", "friendly"),
@@ -832,7 +836,7 @@ export const B1_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "present perfect for unfinished time",
+        form: "Have you finished?",
         claims: [
           "Use present perfect for actions in a time period that is not finished (like today, this week, this year).",
           "Do not use a finished past time with present perfect (not 'yesterday', not 'last week').",
@@ -843,7 +847,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "past simple for finished time",
+        form: "I did that yesterday",
         claims: [
           "Use past simple for actions in a finished time period (like yesterday, last week, in 2010).",
           "When you add a finished time to your answer, use the past simple: Yes, I did that yesterday.",
@@ -854,7 +858,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "not yet with present perfect",
+        form: "Not yet",
         claims: [
           "Use 'not yet' with present perfect to say something is still not finished in the current time period.",
           "'Yet' goes at the end of questions and negatives: I haven't finished it yet.",
@@ -913,7 +917,11 @@ export const B1_U1_3: Authored[] = [
         "Not yet.",
         "I did that yesterday.",
       ], 1),
-      qfill("I ___ my report last week.", ["did"]),
+      qmcq("I ___ my report last week.", [
+        "finished",
+        "have finished",
+        "have finish",
+      ], 0),
     ],
     scenes: [
       sc("Sophie", "housemate", "to check if the chores are done",
@@ -958,7 +966,7 @@ export const B1_U1_3: Authored[] = [
     },
     points: [
       {
-        form: "have/has been + verb-ing",
+        form: "I've been working",
         claims: [
           "Use have/has been + verb-ing to talk about actions that started in the past and are still happening now.",
           "Use have for I, you, we, they; use has for he, she, it.",
@@ -1039,8 +1047,8 @@ export const B1_U1_3: Authored[] = [
         "You and your colleague James are having a quick chat during a coffee break at the office.",
         "Describe your ongoing work and what your team has been trying to finish.",
         "I've been working on the new website all week. What have you been working on?", "busy"),
-      sc("Linda", "hotel receptionist", "To make conversation with a guest while checking their booking",
-        "You are at the hotel front desk, talking with Linda as she processes your check-in.",
+      sc("Linda", "hotel receptionist", "To make conversation with a guest who has been out all day",
+        "You come back to your hotel after a long day in the city and chat with Linda at the front desk.",
         "Share what you have been doing during your trip and what you have been trying to see.",
         "Welcome back! You've been out all day. What have you been doing in the city?", "friendly"),
       sc("Dr. Patel", "study group advisor", "To check on your progress and group activities",
@@ -1073,7 +1081,7 @@ export const B1_U1_3: Authored[] = [
     },
     points: [
       {
-        form: "How long have you been + verb-ing?",
+        form: "How long have you been studying?",
         claims: [
           "Start with 'How long have you been' to ask about the duration of an activity.",
           "Use the base verb plus -ing after 'been'.",
@@ -1084,7 +1092,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "Have you been + verb-ing?",
+        form: "Have you been feeling okay?",
         claims: [
           "Use 'Have you been' plus verb-ing to ask if someone has been doing something recently.",
           "This form asks about activity, not duration.",
@@ -1095,7 +1103,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "for a while / since + starting point",
+        form: "for a while / since last year",
         claims: [
           "Use 'since' plus a specific time to say when the activity started.",
           "Use 'for' plus a length of time; 'for a while' means for some time.",
@@ -1161,23 +1169,23 @@ export const B1_U1_3: Authored[] = [
     scenes: [
       sc("Sophie", "neighbour", "find out what you have been doing lately",
         "You meet your neighbour Sophie while taking out the trash in your apartment building.",
-        "Ask Sophie what she has been doing and for how long, using present perfect continuous questions.",
+        "Ask Sophie about the new hobby and how long Sophie has been doing it, using present perfect continuous questions.",
         "Hi! I've started a new hobby, and I really love it. Ask me how long I've been doing it. What's your question?", "curious"),
       sc("David", "colleague", "catch up about recent work activities",
         "You and your colleague David are taking a coffee break in the office kitchen.",
-        "Ask David about his recent work activities and how long he has been working on them.",
+        "Ask David about the secret project and how long David has been working on it.",
         "I've been working on a secret project at night. Ask me how long. What's your question?", "friendly"),
       sc("Linda", "hostel receptionist", "learn about your travel experiences",
         "You are checking in at a hostel and chatting with Linda at the front desk.",
-        "Ask Linda about her experiences and how long she has been working or living in the city.",
+        "Ask Linda how long Linda has been working in the city.",
         "Welcome! I live and work in this city. Ask me how long I've been working here. What's your question?", "curious"),
       sc("Tom", "study group leader", "get to know your study habits",
-        "You join a study group for the first time and Tom introduces himself.",
-        "Ask Tom about his studies and how long he has been leading the group.",
+        "You join a study group for the first time and meet Tom, who leads it.",
+        "Ask Tom how long Tom has been leading the group.",
         "Hi, welcome to the study group! I lead it. Ask me how long I've been leading it. What's your question?", "friendly"),
       sc("Ms. Carter", "examiner", "assess your ability to ask questions about ongoing activities",
         "You are in an English speaking exam with Ms. Carter in a quiet room.",
-        "Ask Ms. Carter what she has been doing and for how long, using present perfect continuous questions.",
+        "Ask Ms. Carter how long Ms. Carter has been playing the piano, using present perfect continuous questions.",
         "In this task, you ask the questions. I play the piano. Ask me how long I've been playing it. What's your question?", "curious"),
     ],
   },
@@ -1290,7 +1298,7 @@ export const B1_U1_3: Authored[] = [
         "You meet your new neighbour Lucy while taking out the trash.",
         "Chat with Lucy about important changes and achievements in your life.",
         "Hi, I moved in next door last week! I've just started a new job here too. What's new in your life?", "curious"),
-      sc("James", "new colleague", "to learn about your background and share his own",
+      sc("James", "new colleague", "to learn about your background and share their own",
         "You are having coffee with James, who just joined your team at work.",
         "Talk with James about your achievements and turning points at work.",
         "Hi, I've just started here. It's my first week! How long has it been since you joined the company?", "friendly"),
@@ -1450,7 +1458,7 @@ export const B1_U1_3: Authored[] = [
     },
     points: [
       {
-        form: "will be + verb-ing",
+        form: "I'll be working",
         claims: [
           "Form the future continuous with will be plus the -ing form of the verb.",
           "Keep the -ing form after 'will be': say 'I'll be working', not 'I'll be work'.",
@@ -1557,7 +1565,7 @@ export const B1_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "will have + past participle",
+        form: "I'll have finished",
         claims: [
           "Use will have + past participle to form the future perfect.",
           "The future perfect shows that something will be completed before a future time.",
@@ -1568,7 +1576,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "by + future time",
+        form: "by next month",
         claims: [
           "Use by + a future time to show the deadline or moment before which the action will be finished.",
           "'By' means 'not later than'; do not use 'until' or 'since' here.",
@@ -1630,23 +1638,23 @@ export const B1_U1_3: Authored[] = [
     scenes: [
       sc("Sophie", "neighbour", "find out your plans for the next month",
         "You are chatting with your neighbour Sophie outside your apartment building.",
-        "Explain what you will have finished and when you will have moved by next month.",
+        "Explain what you will have finished by next month.",
         "You've been so busy with your flat lately! What will you have finished by next month?", "curious"),
       sc("David", "team leader", "check if your tasks will be done before the project deadline",
         "You are having a quick meeting with your team leader David in the office.",
-        "Tell your team leader what you will have finished and if your team will have moved offices by next month.",
+        "Tell your team leader what you will have finished by the end of the month.",
         "The deadline is the end of the month. What will you have finished by then?", "busy"),
-      sc("Maria", "hotel receptionist", "find out your plans for leaving the hotel",
+      sc("Maria", "hotel receptionist", "find out your plans for the rest of your stay",
         "You are talking to Maria at the hotel reception about your stay.",
-        "Explain when you will have finished packing and if you will have moved out by next month.",
+        "Say what you will have done in the city by the end of your stay.",
         "You're staying with us for three weeks. What will you have done in the city by the end of your stay?", "friendly"),
-      sc("Dr. Patel", "advisor", "check your progress on your assignments and moving plans",
+      sc("Dr. Patel", "advisor", "check your progress on your assignments",
         "You are meeting your academic advisor Dr. Patel in their office.",
-        "Say what you will have finished and if you will have moved by next month.",
+        "Say what you will have finished by the end of this month.",
         "Let's plan your term. What will you have finished by the end of this month?", "curious"),
       sc("Mr. Clark", "examiner", "assess your ability to talk about future plans completed before a deadline",
         "You are in a speaking exam room with Mr. Clark, the examiner.",
-        "Describe what you will have finished and whether you will have moved by next month.",
+        "Describe what you will have finished by the end of the year.",
         "Think about a goal you have. What will you have finished by the end of the year?", "friendly"),
     ],
   },
@@ -1676,7 +1684,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "be bound to + verb",
+        form: "it's bound to rain",
         claims: [
           "Use 'be bound to' plus a base verb to say you are almost sure something will happen.",
           "'Mistakes are bound to happen' means they will almost certainly happen.",
@@ -1913,7 +1921,7 @@ export const B1_U1_3: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "it might + base verb",
+        form: "it might rain",
         claims: [
           "'It might' shows that something is possible in the future but not certain.",
           "Use 'it might' before the base form of a verb to talk about a possible action.",
@@ -1924,7 +1932,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "we could always + base verb",
+        form: "we could always",
         claims: [
           "'We could always' is used to suggest an option for the future that is not decided yet.",
           "Use 'we could always' before the base form of a verb to offer a possible idea.",
@@ -1936,7 +1944,7 @@ export const B1_U1_3: Authored[] = [
         ],
       },
       {
-        form: "there may be + noun",
+        form: "there may be",
         claims: [
           "'There may be' is used to say that something could exist or happen in the future.",
           "Use 'there may be' before a noun to talk about possible things or events.",
@@ -2003,19 +2011,19 @@ export const B1_U1_3: Authored[] = [
     scenes: [
       sc("Sophie", "friend", "to make plans for the weekend",
         "You and your friend are sitting in a cafe, talking about what to do this weekend.",
-        "Help Sophie discuss possible plans for the weekend using the target phrases.",
+        "Talk with Sophie about possible plans for the weekend using the target phrases.",
         "I'm free all weekend, but I have no plans yet. What could we do?", "curious"),
       sc("Mark", "colleague", "to decide how to handle an upcoming project deadline",
         "You are in the office break room with a colleague, talking about how to finish a project on time.",
-        "Help Mark discuss different options for meeting the deadline using the target phrases.",
+        "Talk with Mark about different options for meeting the deadline using the target phrases.",
         "The deadline is Friday and we're behind. What could we do?", "busy"),
       sc("Lucas", "fellow traveller", "to decide where to go next on your trip",
         "You are in a hostel lounge with another traveller, talking about where to visit next.",
-        "Help Lucas discuss possible travel destinations using the target phrases.",
+        "Talk with Lucas about possible places to visit next using the target phrases.",
         "We have three days left and no plan. Where might we go next?", "friendly"),
       sc("Priya", "study group member", "to choose a topic for a group presentation",
         "You and your study group are meeting in the library to choose a topic for your presentation.",
-        "Help Priya discuss possible presentation topics using the target phrases.",
+        "Talk with Priya about possible presentation topics using the target phrases.",
         "We still need a topic for our presentation. What ideas do you have?", "curious"),
       sc("Mr. Carter", "examiner", "to hear you discuss possible future plans",
         "You are in a speaking exam and the examiner is asking about your future plans.",
@@ -2143,7 +2151,7 @@ export const B1_U1_3: Authored[] = [
         "Hi! New semester, new goals. What would you really like to achieve this year?", "curious"),
       sc("Mrs. Taylor", "examiner", "to hear you talk about your plans, hopes, and worries for the coming year",
         "You are in a speaking exam room, and Mrs. Taylor is asking you about your future plans.",
-        "Describe your plans, hopes, and worries for the coming year in response to her questions.",
+        "Describe your plans, hopes, and worries for the coming year in response to the examiner's questions.",
         "Let's talk about the year ahead. What are you hoping to do, if all goes well?", "friendly"),
     ],
   },

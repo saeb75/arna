@@ -560,9 +560,9 @@ export const C1_U5_7: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Ingeborg", "a friend who always finds the flaw", "to have her objections answered first",
+      sc("Ingeborg", "a friend who always finds the flaw", "to hear the objections answered before raising them",
         "A friend reliably spots the weakness in any plan.",
-        "Raise the objections before she does.",
+        "Raise the objections before your friend does.",
         "You want to move our book club online, and I always find the flaw. Which objections do you expect from me?", "wry"),
       sc("Rashid", "a decision-maker with limited time", "to hear a proposal with its risks",
         "A proposal must survive scrutiny in one hearing.",
@@ -940,7 +940,7 @@ export const C1_U5_7: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "for weeks nothing",
+        form: "for weeks nothing happened",
         claims: [
           "'For weeks nothing happened' compresses a long stretch into one clause.",
           "Time spent on a dull stretch is time taken from the important part.",
@@ -948,12 +948,12 @@ export const C1_U5_7: Authored[] = [
         ex: ["For weeks nothing happened at all.", "For months nothing changed."],
       },
       {
-        form: "and then out of nowhere",
+        form: "and then, out of nowhere",
         claims: [
           "'And then, out of nowhere' marks a sudden turn; slowing down comes from the detail you add after it.",
           "Expand the moment with immediate actions or sensory detail to make it feel slow.",
         ],
-        ex: ["And then, out of nowhere, the phone rang.", "And then out of nowhere it stopped."],
+        ex: ["And then, out of nowhere, the phone rang.", "And then, out of nowhere, it stopped."],
       },
       {
         form: "then everything shifted",
@@ -981,7 +981,7 @@ export const C1_U5_7: Authored[] = [
         "And then, out of the nowhere, a man grabbed my bag.",
         "And then, out of nowhere, a man grab my bag.",
       ]),
-      lc("p2", "And then out of nowhere it stopped.", ["And then, now and then, it stopped.", "And then it stopped at the end of the road."]),
+      lc("p2", "And then, out of nowhere, it stopped.", ["And then, now and then, it stopped.", "And then it stopped at the end of the road."]),
       // p3 — then everything shifted
       fc("p3", "It was a normal Tuesday. Then everything ___.", ["shifted", "shifting", "shift"]),
       sit("p3", "You want to name the turning point before you describe it. What do you say?", [
@@ -1062,7 +1062,7 @@ export const C1_U5_7: Authored[] = [
         ex: ["What you need to know is that he had the only key.", "What you need to know is the timing."],
       },
       {
-        form: "I'll spare you",
+        form: "I'll spare you the details",
         claims: [
           "'I'll spare you the details' cuts a stretch while acknowledging it existed.",
           "Cutting openly is better than trailing off mid-story.",
@@ -1070,7 +1070,7 @@ export const C1_U5_7: Authored[] = [
         ex: ["I'll spare you the paperwork.", "I'll spare you the three hours in between."],
       },
       {
-        form: "here's the part",
+        form: "here's the part that matters",
         claims: [
           "'Here's the part that matters' focuses attention just before the payoff.",
           "It works best used once; twice, the listener stops believing the first.",
@@ -1396,7 +1396,7 @@ export const C1_U5_7: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "short version is",
+        form: "the short version is",
         claims: [
           "'The short version is...' offers compression before the listener asks for it.",
           "Offering it first signals you know their time is limited.",
@@ -1598,7 +1598,7 @@ export const C1_U5_7: Authored[] = [
         "Your email implied I dropped the ball. Did it not?", "defensive"),
       sc("Aiko", "a tour guide", "to clear up a misreading",
         "A tour guide took your comment about the tour as a complaint.",
-        "Separate your meaning from her reading, tactfully.",
+        "Separate your meaning from the guide's reading, tactfully.",
         "You called my tour 'interesting'. You implied it was boring, didn't you?", "hurt"),
       sc("Professor Novak", "your tutor", "to practise precision",
         "The seminar is examining confused pairs.",

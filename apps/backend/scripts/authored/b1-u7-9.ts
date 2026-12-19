@@ -97,9 +97,9 @@ export const B1_U7_9: Authored[] = [
       ], 0),
     ],
     scenes: [
-      sc("Lucy", "neighbour", "to find someone to water her plants while she's away",
+      sc("Lucy", "neighbour", "to find someone to water the plants during a trip",
         "You are chatting with your neighbour Lucy in the apartment hallway.",
-        "Help Lucy choose a person from the building who can water her plants, using the target phrases.",
+        "Help Lucy choose a person from the building who can water Lucy's plants, using the target phrases.",
         "I'm going away next week, and my plants need water every day. Do you know anyone who could help me?", "friendly"),
       sc("David", "office manager", "to assign a special project to the right team member",
         "You are in the office with David, discussing who should take on a new project.",
@@ -139,7 +139,7 @@ export const B1_U7_9: Authored[] = [
     },
     points: [
       {
-        form: "commas around extra information",
+        form: "my brother, who lives abroad,",
         claims: [
           "Use commas to separate extra information from the main part of the sentence.",
           "The extra information is not necessary to identify the person or thing.",
@@ -153,11 +153,11 @@ export const B1_U7_9: Authored[] = [
         ],
       },
       {
-        form: "who/which + extra detail",
+        form: "who happens to be",
         claims: [
           "Use 'who' for people and 'which' for things when adding extra information.",
           "Do not use 'that' for extra information between commas: say 'The cake, which was lovely,' not 'The cake, that was lovely,'.",
-          "'Who happens to be' adds a fact that is true by chance: My neighbour, who happens to be a nurse, helped me.",
+          "'Who happens to be' adds a fact that is true by chance.",
         ],
         ex: [
           "My friend, who happens to be a doctor, helped me.",
@@ -366,7 +366,7 @@ export const B1_U7_9: Authored[] = [
         "Describe a place from your travels, using 'where we met', 'whose name is', and 'when it happened'.",
         "I'm collecting travel memories for our guest book. Which place will you never forget, and what happened there?", "friendly"),
       sc("Dr. Patel", "university advisor", "to get you to practise complex sentences for your class presentation",
-        "You are meeting with Dr. Patel in his office to discuss how to describe places for your assignment.",
+        "You are meeting with Dr. Patel in the office to discuss how to describe places for your assignment.",
         "Describe a place with a story, using 'where we met', 'whose name is', and 'when it happened'.",
         "For your presentation, think of a place that matters to you. Who did you meet there, and when?", "curious"),
       sc("Mr. Green", "examiner", "to assess how well you can join sentences using relative clauses",
@@ -389,7 +389,7 @@ export const B1_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "adjective order before a noun",
+        form: "a nice old table",
         claims: [
           "When using more than one describing word before a noun, the usual order is opinion, size, age, shape, colour, then material, then the noun.",
           "Say 'nice old', not 'old nice'; say 'big red', not 'red big'.",
@@ -401,10 +401,9 @@ export const B1_U7_9: Authored[] = [
         ],
       },
       {
-        form: "what is it made of",
+        form: "a nice old wooden table",
         claims: [
           "Material words come last, closest to the noun: a wooden table, a leather bag.",
-          "A material word almost never takes 'very' or a comparative form.",
         ],
         ex: [
           "It's a nice old wooden table.",
@@ -738,7 +737,7 @@ export const B1_U7_9: Authored[] = [
         "Describe a person who shaped your life and explain why they matter to you.",
         "I love hearing about inspiring people. Who is someone that really shaped your life?", "curious"),
       sc("Dr. Patel", "study advisor", "to understand your background and influences",
-        "You are meeting with Dr. Patel, your study advisor, in her office.",
+        "You are meeting with Dr. Patel, your study advisor, in the office.",
         "Describe a person who shaped your life and explain why they are important to you.",
         "To help me guide you, can you tell me about someone who had a big influence on you?", "friendly"),
       sc("Mr. Harris", "examiner", "to assess your ability to describe someone important to you",
@@ -761,7 +760,7 @@ export const B1_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "must + be/verb",
+        form: "she must be",
         claims: [
           "Use 'must' plus be or a base verb when the evidence makes you strongly believe something is true.",
           "Do not use to after must.",
@@ -773,7 +772,7 @@ export const B1_U7_9: Authored[] = [
         ],
       },
       {
-        form: "might + be/verb",
+        form: "he might be",
         claims: [
           "Use might plus be or a base verb to say something is possible now, but you are not sure.",
           "Do not use to after might.",
@@ -785,7 +784,7 @@ export const B1_U7_9: Authored[] = [
         ],
       },
       {
-        form: "can't + be/verb",
+        form: "it can't be",
         claims: [
           "Use 'can't' plus be or a base verb when the evidence makes something seem impossible.",
           "Do not use to after can't.",
@@ -850,7 +849,7 @@ export const B1_U7_9: Authored[] = [
       qmcq("Your friend says he saw a unicorn. What do you say?", [
         "It must be true.",
         "It can't be true.",
-        "He might be right.",
+        "It might be true.",
       ], 1),
       qmcq("She looks tired, and she stays at the office until ten every night. You are sure. She ___ be working too hard.", [
         "must",
@@ -876,8 +875,8 @@ export const B1_U7_9: Authored[] = [
         "Use must, might, and can't to guess why the student is not in class.",
         "Tom isn't in class today. Yesterday he was coughing all morning. Why do you think he isn't here?", "curious"),
       sc("Ms. Green", "Examiner", "Test your ability to make logical guesses",
-        "You are in a speaking exam room with Ms. Green. She describes a woman at a train station late at night.",
-        "Use must, might, and can't to guess what is happening to the woman she describes.",
+        "You are in a speaking exam room with Ms. Green, who describes a woman at a train station late at night.",
+        "Use must, might, and can't to guess what is happening to the woman at the station.",
         "Imagine a woman at a train station at midnight. She has three big suitcases and keeps looking at her watch. What do you think is happening?", "friendly"),
     ],
   },
@@ -896,7 +895,7 @@ export const B1_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "must have + past participle",
+        form: "must have forgotten",
         claims: [
           "Use 'must have' plus the past participle to make a strong deduction about a past event.",
           "The structure is: must have + verb-ed (or the third form of the verb).",
@@ -907,7 +906,7 @@ export const B1_U7_9: Authored[] = [
         ],
       },
       {
-        form: "can't have + past participle",
+        form: "can't have left",
         claims: [
           "Use 'can't have' plus the past participle when the evidence makes a past event seem impossible.",
           "The structure is: can't have + verb-ed (or the third form of the verb).",
@@ -918,7 +917,7 @@ export const B1_U7_9: Authored[] = [
         ],
       },
       {
-        form: "might have + past participle",
+        form: "might have gone",
         claims: [
           "Use might have + past participle to show it is possible something happened in the past, but you are not sure.",
           "The structure is: might have + verb-ed (or the third form of the verb).",
@@ -1011,8 +1010,8 @@ export const B1_U7_9: Authored[] = [
         "Guess with Josh why the student didn't turn in their assignment.",
         "Anna didn't hand in her homework today, and she always does it on time. Why do you think that is?", "curious"),
       sc("Mr. Carter", "examiner", "assess your ability to discuss and guess about the past",
-        "You are in a speaking exam room with Mr. Carter, who asks you to discuss what might have happened last night.",
-        "Use past deduction phrases to answer Mr. Carter's questions about a missing classmate.",
+        "You are in a speaking exam room with Mr. Carter, who asks you why a classmate might have missed an exam.",
+        "Use past deduction phrases to answer Mr. Carter's questions about the classmate who missed the exam.",
         "Imagine a classmate didn't come to an important exam yesterday. What do you think might have happened?", "friendly"),
     ],
   },
@@ -1033,11 +1032,12 @@ export const B1_U7_9: Authored[] = [
         form: "it looks like",
         claims: [
           "Use 'it looks like' to make a guess from what you see.",
-          "'It looks like' is followed by a clause or noun: It looks like rain. It looks like it will rain.",
+          "'It looks like' is followed by a clause or a noun.",
         ],
         ex: [
           "It looks like it will rain soon.",
           "It looks like they are having a meeting.",
+          "It looks like rain.",
         ],
       },
       {
@@ -1131,7 +1131,7 @@ export const B1_U7_9: Authored[] = [
     ],
     scenes: [
       sc("Lucy", "neighbour", "to figure out what happened outside with the learner",
-        "Your neighbour Lucy calls you. She tells you what she can see and hear outside her house.",
+        "Your neighbour Lucy calls you and describes what Lucy can see and hear outside.",
         "Help Lucy guess what is going on, using the target phrases.",
         "The sky over my house is almost black, and I can hear thunder far away. Should I bring my washing in?", "curious"),
       sc("David", "colleague", "to quickly understand a problem with the office printer",
@@ -1379,15 +1379,15 @@ export const B1_U7_9: Authored[] = [
         "I heard what the boss is on holiday this week.",
         "I heard about the boss is on holiday this week.",
       ], 0),
-      qmcq("Choose the best option: ___ we have a meeting at 3 pm.", [
-        "It turns out",
-        "Apparently he",
-        "I am",
+      qmcq("You thought the shop opened at nine. This morning you saw it open at eight. What do you say?", [
+        "It turns out the shop opens at eight.",
+        "It turn out the shop opens at eight.",
+        "It turns out the shop open at eight.",
       ], 0),
       qfill("___ got a promotion.", ["Apparently he"]),
     ],
     scenes: [
-      sc("Lucy", "neighbour", "to talk about some news she heard in the neighbourhood",
+      sc("Lucy", "neighbour", "to talk about some news from the neighbourhood",
         "You meet your neighbour Lucy while taking out the rubbish.",
         "Share some news you heard from others in the neighbourhood.",
         "A new family moved in next door last week. Have you heard anything about them?", "curious"),
@@ -1683,7 +1683,7 @@ export const B1_U7_9: Authored[] = [
     },
     points: [
       {
-        form: "'would' + base verb",
+        form: "we'd go camping",
         claims: [
           "Use 'would' plus the base form of a verb to talk about actions that happened again and again in the past.",
           "'Would' for repeated past actions is similar to 'used to', but not for states.",
@@ -1695,7 +1695,7 @@ export const B1_U7_9: Authored[] = [
         ],
       },
       {
-        form: "would for repeated actions, not states",
+        form: "I used to be shy",
         claims: [
           "Use 'would' mainly for repeated actions and events in the past.",
           "Do not use 'would' for past states with verbs like 'be', 'have' (own), 'know' or 'like'. Use 'used to' or the past simple instead.",
@@ -1808,11 +1808,12 @@ export const B1_U7_9: Authored[] = [
           "Use 'be used to' + noun or -ing form to say something is normal for you now.",
           "'Be' changes for the subject: I am used to, he is used to, we are used to.",
           "Do not use the base verb after 'be used to'.",
-          "Do not mix it up with 'used to' + base verb: 'I used to work at night' means I did it before; 'I'm used to working at night' means it is normal for me.",
+          "Do not mix it up with 'used to' + base verb, which means you did something before but not now.",
         ],
         ex: [
           "I'm used to waking up early.",
           "She is used to the cold weather.",
+          "I used to work at night.",
         ],
       },
       {
@@ -1885,10 +1886,10 @@ export const B1_U7_9: Authored[] = [
         "I'm used to get up.",
       ], 0),
       qfill("She grew up in a small town, so she is ___ living in a big city.", ["not used to"]),
-      qmcq("Choose the best option: After a few weeks, I am ___ my new job.", [
+      qmcq("My new job was hard at first. It's still not easy, but every week it feels more normal. I'm ___ it.", [
         "getting used to",
-        "not used to",
-        "used to",
+        "get used to",
+        "getting use to",
       ], 0),
       qmcq("They have lived in the city for years, so the noise is normal for them. They ___ the noise.", [
         "are used to",
@@ -1939,7 +1940,7 @@ export const B1_U7_9: Authored[] = [
     },
     points: [
       {
-        form: "'always' + be + -ing",
+        form: "he's always leaving",
         claims: [
           "Use 'always' with the present continuous (be + -ing) to talk about a repeated action that annoys you.",
           "With the present simple, 'always' is neutral: He always walks to work. With be + -ing, it usually sounds like a complaint.",
@@ -1950,7 +1951,7 @@ export const B1_U7_9: Authored[] = [
         ],
       },
       {
-        form: "'she's forever' + -ing",
+        form: "she's forever losing",
         claims: [
           "You can also use 'forever' or 'constantly' with the -ing form to show irritation.",
           "'She's forever' or 'they're constantly' work the same way as 'always' in this structure.",
@@ -2282,10 +2283,10 @@ export const B1_U7_9: Authored[] = [
         "now I tend to",
         "back in those days",
       ], 0),
-      qmcq("___ since we finished school.", [
-        "So much has changed",
-        "So much have changed",
-        "So many has changed",
+      qmcq("You want to say what you usually do these days. What do you say?", [
+        "Now I tend to stay at home in the evenings.",
+        "Back in those days I stay at home in the evenings.",
+        "So much has changed at home in the evenings.",
       ], 0),
     ],
     scenes: [

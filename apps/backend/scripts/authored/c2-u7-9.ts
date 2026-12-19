@@ -136,7 +136,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["It resists definition, but I'll try.", "The word itself resists definition."],
       },
       {
-        form: "closest I can get",
+        form: "the closest I can get is ...",
         claims: [
           "'The closest I can get is X' offers a definition while admitting it is approximate.",
           "Approximation is honest here, because a confident definition of a contested concept invites easy counter-examples.",
@@ -144,7 +144,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["The closest I can get is 'earned trust'.", "The closest I can get is this."],
       },
       {
-        form: "we'd know it when",
+        form: "we'd know it when we saw it",
         claims: [
           "'We'd know it when we saw it' claims shared recognition where shared definition is missing.",
           "Recognition gives no shared test, and it fails when two people recognise different things.",
@@ -234,7 +234,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["Someone pays either way.", "Someone pays either way — the question is who."],
       },
       {
-        form: "I'd weigh it as",
+        form: "I'd weigh it as ...",
         claims: [
           "'I'd weigh it as X' states how you actually rate an option: the smaller harm, a net gain.",
           "Making your assessment explicit is what lets others challenge it, rather than guess at it.",
@@ -316,7 +316,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["It cuts both ways.", "Automation cuts both ways."],
       },
       {
-        form: "we're already seeing",
+        form: "we're already seeing ...",
         claims: [
           "'We're already seeing X' moves a claim from prediction to observation.",
           "That is a much stronger claim, so it fails badly if the thing is not in fact observable yet.",
@@ -488,7 +488,7 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "for me it comes down",
+        form: "for me it comes down to ...",
         claims: [
           "'For me it comes down to X' reduces a large question to one thing you will actually defend.",
           "'For me' keeps it a report of your view rather than a claim about everyone's.",
@@ -496,7 +496,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["For me it comes down to work I care about.", "For me it comes down to two things."],
       },
       {
-        form: "I used to think",
+        form: "I used to think ...",
         claims: [
           "'I used to think X' reports a change of view, which invites the question of what changed it.",
           "The interesting part is usually what changed it, so the phrase invites that as the next thing you say.",
@@ -504,7 +504,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["I used to think it was freedom.", "I used to think that mattered more."],
       },
       {
-        form: "ask me again in",
+        form: "ask me again in ...",
         claims: [
           "'Ask me again in ten years' concedes the answer is provisional without withdrawing it.",
           "Said instead of answering it is a dodge; said after answering it is honest.",
@@ -531,7 +531,7 @@ export const C2_U7_9: Authored[] = [
       qmcq("What does 'for me' keep the claim from becoming?", [
         "a claim about everyone",
         "a provisional answer",
-        "a generalisation",
+        "a question to the listener",
       ], 0),
       qfill("___ me again in ten years. (ask)", ["Ask"]),
       qmcq("What usually follows 'I used to think X'?", [
@@ -578,7 +578,7 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "we start from different",
+        form: "we start from different ...",
         claims: [
           "'We start from different premises' locates the gap before the argument rather than in it.",
           "Once located, factual evidence alone may not resolve it, because the disagreement is normative rather than factual.",
@@ -586,7 +586,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["We start from different premises.", "We start from different places on this."],
       },
       {
-        form: "I don't expect to",
+        form: "I don't expect to ...",
         claims: [
           "'I don't expect to change your mind' removes the pressure to win.",
           "It also removes your own excuse for pressing, so continuing to push after saying it sounds insincere.",
@@ -669,7 +669,7 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "what I'm asking of",
+        form: "what I'm asking of you is ...",
         claims: [
           "'What I'm asking of you is X' frames a requirement as an ask, which invites a response.",
           "It is not a softer instruction: presenting a decision that is already fixed as open to discussion is misleading.",
@@ -730,8 +730,8 @@ export const C2_U7_9: Authored[] = [
         "Your team is waiting to hear from you.",
         "Give direction and take responsibility.",
         "We heard the date slipped again. What is happening?", "wary"),
-      sc("Ekaterina", "a volunteer group you coordinate", "to know what is being asked",
-        "A volunteer group needs direction and a clear ask.",
+      sc("Ekaterina", "a member of the hiking group you are leading", "to know what is being asked",
+        "After a wrong turn, the hiking group you are leading needs direction and a clear ask.",
         "Frame the requirement as an ask.",
         "What exactly do you need from us?", "willing"),
       sc("Professor Ferrers", "your tutor", "to practise authority register",
@@ -820,10 +820,10 @@ export const C2_U7_9: Authored[] = [
         "A restructure is genuinely undecided and a journalist is calling.",
         "Withhold without implying an outcome.",
         "Are redundancies on the table? Yes or no?", "persistent"),
-      sc("Ekaterina", "a partner organisation asking for certainty", "to plan their own work",
-        "A partner needs certainty you do not have.",
+      sc("Ekaterina", "a tour operator waiting on your hotel's plans", "to plan their own tours",
+        "Your hotel has not decided whether to close for renovation, and a tour operator needs certainty you do not have.",
         "Be vague and honest.",
-        "We need to plan around this. Where are you?", "practical"),
+        "We need to plan our tours around this. Where are you?", "practical"),
       sc("Professor Ferrers", "your tutor", "to practise strategic vagueness",
         "The seminar is examining evasion and its limits.",
         "Withhold without misleading.",
@@ -849,7 +849,7 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "what I'd bring is",
+        form: "what I'd bring is ...",
         claims: [
           "'What I'd bring is X' answers in terms of the role rather than listing your history.",
           "History only matters as evidence for the claim, so the claim has to come first.",
@@ -865,7 +865,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["My track record on retention is good.", "My track record speaks to that."],
       },
       {
-        form: "where I'd start",
+        form: "where I'd start is ...",
         claims: [
           "'Where I'd start is X' names a first action, which is more informative than a philosophy.",
           "It also exposes your judgement, since the wrong first action is visible immediately.",
@@ -910,8 +910,8 @@ export const C2_U7_9: Authored[] = [
         "A senior panel is interviewing you now.",
         "Claim, evidence, first action.",
         "The team has lost three people this year. What would you do?", "exacting"),
-      sc("Ekaterina", "a board member asking about your record", "to test your claims",
-        "A board member is testing your claims.",
+      sc("Ekaterina", "the owner of a tour company interviewing you to lead its guides", "to test your claims",
+        "You are interviewing to lead a tour company's team of guides, and the owner is testing your claims.",
         "Offer a checkable pattern.",
         "You say retention is your strength. Is it?", "sceptical"),
       sc("Professor Ferrers", "your tutor", "to practise senior register",
@@ -939,12 +939,12 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "three things you need",
+        form: "three things you need to know",
         claims: [
           "'Three things you need to know' bounds the briefing before it starts.",
           "The number is a commitment, so a fourth thing suggests the briefing was not prepared.",
         ],
-        ex: ["Three things you need to know.", "Three things you need, then questions."],
+        ex: ["Three things you need to know.", "Three things you need to know, then questions."],
       },
       {
         form: "what's the headline",
@@ -967,7 +967,7 @@ export const C2_U7_9: Authored[] = [
     drills: [
       sit("p1", "You have five minutes to brief a colleague and exactly three points ready. How do you start?", ["Three things you need to know.", "Let me start from the very beginning, last March.", "Three thing you need to know."]),
       chat("p1", ["I've got two minutes. Go.", null], ["Three things you need to know, then questions.", "Three things you needs to know, then questions.", "Three things you need knowing, then questions."]),
-      lc("p1", "Three things you need, then questions.", ["Three people you met, then lunch.", "There's nothing you need, then."]),
+      lc("p1", "Three things you need to know, then questions.", ["Three people you met, then lunch.", "There's nothing you need, then."]),
       sit("p2", "A colleague starts telling you the whole story from the beginning, and you want the conclusion first. What do you say?", ["Before the detail — what's the headline?", "Please start even earlier.", "Before the detail — what the headline is?"]),
       chat("p2", ["So on Monday morning I got in, and the first thing I noticed was...", null], ["Sorry to cut in. What's the headline?", "Sorry to cut in. What's a headline is?", "Sorry to cut in. What headline's the?"]),
       spk("p2", "Before the detail, what's the headline?"),
@@ -1000,8 +1000,8 @@ export const C2_U7_9: Authored[] = [
         "A handover must move dense information both ways.",
         "Brief and be briefed.",
         "I am off tomorrow. Shall we do this properly?", "organised"),
-      sc("Naledi", "a co-organiser catching up", "to catch up fast",
-        "A co-organiser has missed two days.",
+      sc("Naledi", "a co-organiser of a group trip catching up", "to catch up fast",
+        "A co-organiser of a group trip has missed two days of planning.",
         "Brief in three and check for gaps.",
         "I have missed everything. Where are we?", "behind"),
       sc("Professor Ferrers", "your tutor", "to practise briefing structure",
@@ -1029,7 +1029,7 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "thank you for having",
+        form: "thank you for having me",
         claims: [
           "'Thank you for having me' is conventional and brief, which is exactly what an opening should be.",
           "Extending the thanks spends the attention you have just been given.",
@@ -1037,7 +1037,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["Thank you for having me.", "Thank you for having me — I'll be brief."],
       },
       {
-        form: "I want to leave you",
+        form: "I want to leave you with ...",
         claims: [
           "'I want to leave you with one thought' names the single thing you expect to be remembered.",
           "One thought is easier to keep: a room asked to remember three often keeps none of them clearly.",
@@ -1045,7 +1045,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["I want to leave you with one thought.", "I want to leave you with a question."],
       },
       {
-        form: "let me close with",
+        form: "let me close with ...",
         claims: [
           "'Let me close with X' signals the end, which stops the audience wondering how long is left.",
           "Signalling the close and then continuing is a quick way to lose a room.",
@@ -1090,8 +1090,8 @@ export const C2_U7_9: Authored[] = [
         "A conference session is yours for two minutes.",
         "Open briefly and close cleanly.",
         "Two minutes, and the room is yours. How will you open?", "brisk"),
-      sc("Naledi", "an audience member at a small event", "to hear something memorable",
-        "A small room is waiting for you to begin.",
+      sc("Naledi", "a fellow guest at a tour group's farewell dinner", "to hear something memorable",
+        "At the last dinner of a group tour, everyone is waiting for your short speech.",
         "Land one idea.",
         "We are all listening. What would you like to tell us?", "receptive"),
       sc("Professor Ferrers", "your tutor", "to practise address structure",
@@ -1127,7 +1127,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["Good question. Two answers to that.", "Good question, and a fair one."],
       },
       {
-        form: "I'd push back on",
+        form: "I'd push back on ...",
         claims: [
           "'I'd push back on the premise' rejects the question's assumption rather than the questioner.",
           "You must then answer the question the premise was hiding, or it is a dodge with a technical name.",
@@ -1180,8 +1180,8 @@ export const C2_U7_9: Authored[] = [
         "A sceptical room is asking unscripted questions.",
         "Engage and correct the premise.",
         "Three failures in a row. Why you?", "hostile"),
-      sc("Naledi", "a resident at a public meeting", "to hold you accountable",
-        "A public meeting has turned to your record.",
+      sc("Naledi", "a frequent traveller at a public meeting about the airport", "to hold you accountable",
+        "A public meeting about the delayed airport rail link has turned to your record.",
         "Answer without evading.",
         "You promised this last year too, didn't you?", "unimpressed"),
       sc("Professor Ferrers", "your tutor", "to practise handling scrutiny",
@@ -1209,7 +1209,7 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "our position is",
+        form: "our position is ...",
         claims: [
           "'Our position is X' marks the claim as the organisation's, not yours.",
           "It also commits the organisation, so it must be a position that has actually been agreed.",
@@ -1217,7 +1217,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["Our position is unchanged.", "Our position is set out in the letter."],
       },
       {
-        form: "I can't speak to",
+        form: "I can't speak to ...",
         claims: [
           "'I can't speak to that' often declines on grounds of remit rather than of knowledge.",
           "It is honest where the question belongs to someone else, and evasive where it is simply awkward.",
@@ -1225,7 +1225,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["I can't speak to the legal side.", "I can't speak to another team's decision."],
       },
       {
-        form: "what we can say",
+        form: "what we can say is ...",
         claims: [
           "'What we can say is X' offers the part that is available instead of refusing outright.",
           "A refusal with nothing attached reads as concealment even where none is intended.",
@@ -1270,10 +1270,10 @@ export const C2_U7_9: Authored[] = [
         "A journalist is asking on the record.",
         "Give the position and decline the rest.",
         "Was anyone at fault here?", "probing"),
-      sc("Ekaterina", "a partner organisation seeking clarity", "to know where you stand",
-        "A partner needs your organisation's position.",
-        "Speak in the organisation's voice.",
-        "What is your organisation's position on this?", "formal"),
+      sc("Ekaterina", "a traveller whose excursion your tour company cancelled", "to know where the company stands",
+        "A traveller wants your tour company's position on a cancelled excursion.",
+        "Speak in the company's voice.",
+        "What is your company's position on the cancelled trip?", "formal"),
       sc("Professor Ferrers", "your tutor", "to practise representative speech",
         "The seminar is examining speaking for others.",
         "Mark whose voice each claim is in.",
@@ -1300,7 +1300,7 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "how do you know",
+        form: "how do you know ...?",
         claims: [
           "'How do you know X?' asks about the connection between the person and X, which places both of you at once.",
           "It invites an account of that connection, where 'do you know X?' can end in yes or no.",
@@ -1496,7 +1496,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["That's my guilty pleasure.", "My guilty pleasure is worse than that."],
       },
       {
-        form: "I'm not proud of",
+        form: "I'm not proud of ...",
         claims: [
           "'I'm not proud of it' performs shame lightly, so the listener need not supply real reassurance.",
           "Said flatly about something you do defend, it becomes an apology you did not mean to make.",
@@ -1750,7 +1750,7 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "tell me about",
+        form: "tell me about ...",
         claims: [
           "'Tell me about X' hands over the shape of the answer as well as the topic.",
           "It fails where the topic is too broad to start from, so name something specific.",
@@ -1758,7 +1758,7 @@ export const C2_U7_9: Authored[] = [
         ex: ["Tell me about the first one.", "Tell me about that year."],
       },
       {
-        form: "what made you",
+        form: "what made you ...?",
         claims: [
           "'What made you X?' asks what led to the action, which often invites a fuller account.",
           "It can sound leading where it assumes a voluntary choice, or a single cause that has not been established.",
@@ -1848,12 +1848,12 @@ export const C2_U7_9: Authored[] = [
         ex: ["Good of you to ask.", "Good of you to ask — nobody does."],
       },
       {
-        form: "I suppose the honest",
+        form: "I suppose the honest answer is ...",
         claims: [
           "'I suppose the honest answer is X' signals you are about to say the less polished thing.",
           "It raises expectation of candour, so a polished, safe answer afterwards undermines what you promised.",
         ],
-        ex: ["I suppose the honest answer is no.", "I suppose the honest version is messier."],
+        ex: ["I suppose the honest answer is no.", "I suppose the honest answer is that I got lucky."],
       },
       {
         form: "let me think",
@@ -1871,7 +1871,7 @@ export const C2_U7_9: Authored[] = [
       lc("p1", "Good of you to ask.", ["Good luck with the task.", "Good to see you at last."]),
       sit("p2", "Asked about your biggest mistake, you signal that the less polished answer is coming. What do you say?", ["I suppose the honest answer is a hire I made too fast.", "I suppose the honest answer is that I've never made a mistake.", "I suppose the honestly answer is a hire I made too fast."]),
       chat("p2", ["Did you enjoy managing people?", null], ["I suppose the honest answer is no.", "I suppose the honest answer are no.", "I suppose an honest answers is no."]),
-      spk("p2", "I suppose the honest version is messier."),
+      spk("p2", "I suppose the honest answer is that I got lucky."),
       sit("p3", "A question catches you off guard. You ask for a real pause, and then you will answer. What do you say?", ["Let me think for a second.", "Let me thinking for a second.", "Let me to think for a second."]),
       chat("p3", ["What would you change about your education?", null], ["Let me think about how to put that.", "Let me think about how putting that.", "Let me think how about to put that."]),
       sit("p3", "You said 'Let me think', paused, then talked in circles without answering. How does that compare to no pause?", ["It's worse than no pause.", "It's better than any answer.", "It's exactly the same."]),
@@ -1901,10 +1901,10 @@ export const C2_U7_9: Authored[] = [
         "An interviewer has gone off the script.",
         "Buy time honestly and answer.",
         "Nothing prepared for this one — what is your biggest failure?", "watchful"),
-      sc("Yara", "a podcaster recording live", "to get a genuine answer",
-        "A recorded conversation has reached a hard question.",
+      sc("Yara", "a travel podcaster recording live", "to get a genuine answer",
+        "A recorded conversation about your year of travelling has reached a hard question.",
         "Pause honestly and commit.",
-        "No preparation for this. What do you regret most?", "encouraging"),
+        "No preparation for this. What do you regret most about that year?", "encouraging"),
       sc("Dr. Marchesi", "your tutor", "to practise unprepared answering",
         "The seminar is examining unscripted answers.",
         "Buy time and commit.",
@@ -1930,7 +1930,7 @@ export const C2_U7_9: Authored[] = [
     minutes: 8,
     points: [
       {
-        form: "I need to say",
+        form: "there's something I need to say",
         claims: [
           "'There's something I need to say' announces the weight before the content.",
           "The announcement stops the other person answering the first half of a sentence you have not finished.",
@@ -1991,8 +1991,8 @@ export const C2_U7_9: Authored[] = [
         "You must tell your manager something difficult and true.",
         "Announce the weight and say it.",
         "You asked for this meeting. What is on your mind?", "attentive"),
-      sc("Yara", "a friend you are about to disappoint", "to hear it directly",
-        "You are about to let a friend down.",
+      sc("Yara", "a friend you planned a trip with", "to hear it directly",
+        "You have to tell a friend you can no longer come on the trip you planned together.",
         "Say it directly and close well.",
         "You are about to tell me something I will not like, aren't you?", "braced"),
       sc("Dr. Marchesi", "your tutor", "to practise high-stakes conversation",
