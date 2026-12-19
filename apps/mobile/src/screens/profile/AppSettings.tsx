@@ -10,7 +10,8 @@ import { AppearanceRow } from "./AppearanceRow";
 
 /**
  * Uygulama: görünüm + günlük hatırlatma (aç/kapa, saat) + her açılışta tanıtım.
- * Tanıtım anahtarı cihaz tercihi; görünüm satırı gibi store'a doğrudan yazar.
+ * Tanıtım anahtarı cihaz tercihi; görünüm satırı gibi store'a doğrudan yazar. YALNIZ dev
+ * build'de görünür — test aracıdır, canlıda kullanıcıyı her açılışta tanıtıma kilitliyordu.
  */
 export function AppSettings() {
   const reminderOn = useSettingsStore((s) => s.reminderOn);
@@ -29,13 +30,15 @@ export function AppSettings() {
       {reminderOn ? (
         <SettingsRow icon={AlarmClock} label={strings.profile.rows.reminderTime} value={reminderTime} onPress={() => router.push("/settings/reminder")} />
       ) : null}
-      <SettingsSwitchRow
-        icon={RotateCcw}
-        label={strings.profile.rows.alwaysOnboarding}
-        description={strings.profile.rows.alwaysOnboardingBody}
-        value={alwaysOnboarding}
-        onChange={(on) => useSettingsStore.getState().set({ alwaysOnboarding: on })}
-      />
+      {__DEV__ ? (
+        <SettingsSwitchRow
+          icon={RotateCcw}
+          label={strings.profile.rows.alwaysOnboarding}
+          description={strings.profile.rows.alwaysOnboardingBody}
+          value={alwaysOnboarding}
+          onChange={(on) => useSettingsStore.getState().set({ alwaysOnboarding: on })}
+        />
+      ) : null}
     </SettingsGroup>
   );
 }
