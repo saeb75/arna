@@ -15,12 +15,37 @@ function escapeRegex(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
+/**
+ * Unvanlı persona adı ("Mrs. Carter", "Dr Patel", "Professor Novak"): dil paketleri unvanı
+ * çoğu zaman ATAR (unvan cinsiyet taşır, öğretmen başka cinsiyetten olabilir) ve yalnız
+ * soyadını yazar — "…mit Carter…". Soyadı da değiştirilmezse öğrenci Kai'nin yüzünde
+ * "Carter" okur (19 Ara 2026). Unvan listesi İngilizcedir: persona adları çekirdekte,
+ * İngilizce yazılır.
+ */
+const TITLE_RE = /^(?:Mr|Mrs|Ms|Miss|Mx|Dr|Prof|Professor|Sir|Madam)\.?\s+(?=\p{Lu})/u;
+
+/**
+ * Kelime sınırı ADIN YAZI SİSTEMİNE göredir: Latin harfli bir ad, ancak ÖNÜNDE/ARKASINDA
+ * başka bir LATİN harf varsa kelimenin içidir. Arapça paket adı önekle yazar ("لـSophie",
+ * "بـCarter"); eskiden önekteki Arapça harf de "harf" sayıldığı için ad hiç değişmiyordu
+ * (19 Ara 2026). Latin olmayan adlarda eski kural (her harf) geçerli.
+ */
+function wholeWord(text: string, name: string, to: string): string {
+  const latin = /^\p{Script=Latin}/u.test(name);
+  const letter = latin ? "\\p{Script=Latin}" : "\\p{L}";
+  const re = new RegExp(`(?<![${letter}\\p{N}])${escapeRegex(name)}(?![${letter}\\p{N}])`, "gu");
+  return text.replace(re, to);
+}
+
 /** `from` adını `to` ile değiştirir — Unicode harf sınırına saygılı tam kelime */
 export function swapName(text: string, from: string, to: string): string {
   const a = from.trim();
   if (!a || a === to) return text;
-  const re = new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegex(a)}(?![\\p{L}\\p{N}])`, "gu");
-  return text.replace(re, to);
+  let out = wholeWord(text, a, to);
+  // Unvanlı adın çıplak soyadı da — tam ad önce değişti, kalan anmalar unvansız olanlar
+  const bare = a.replace(TITLE_RE, "");
+  if (bare !== a && bare.length > 1) out = wholeWord(out, bare, to);
+  return out;
 }
 
 /** Nesnedeki TÜM metinlerde adı değiştirir (yapı ve anahtarlar aynı kalır) */

@@ -7,6 +7,20 @@ assert.equal(swapName("Marta'ya kendini tanıt", "Marta", "Kai"), "Kai'ya kendin
 assert.equal(swapName("Martha and Marta", "Marta", "Lena"), "Martha and Lena", "tam kelime");
 assert.equal(swapName("Şimdi Ana ile konuş", "Ana", "Theo"), "Şimdi Theo ile konuş");
 assert.equal(swapName("banana", "Ana", "Theo"), "banana", "kelime içi eşleşmez");
+// Unvanlı persona: paket unvanı atıp soyadını yazabilir (19 Ara 2026)
+assert.equal(swapName("Mrs. Carter asks you to describe it.", "Mrs. Carter", "Kai"), "Kai asks you to describe it.");
+assert.equal(swapName("Ein Gespräch mit Carter über Möbel.", "Mrs. Carter", "Kai"), "Ein Gespräch mit Kai über Möbel.");
+assert.equal(swapName("Con la señora Carter y Carter.", "Mrs. Carter", "Lena"), "Con la señora Lena y Lena.");
+assert.equal(swapName("Dr Patel explains", "Dr Patel", "Lena"), "Lena explains");
+assert.equal(swapName("Professor Novak and Novakova", "Professor Novak", "Kai"), "Kai and Novakova", "tam kelime");
+assert.equal(swapName("Mr. Big", "Mr. Big", "Kai"), "Kai");
+assert.equal(swapName("Maria Lopez", "Maria Lopez", "Kai"), "Kai", "unvansız iki kelimelik ad: yalnız tam ad");
+// Arapça önekli Latin ad: önek harfi kelime sınırıdır (19 Ara 2026)
+assert.equal(swapName("سؤال لـSophie عن", "Sophie", "Kai"), "سؤال لـKai عن");
+assert.equal(swapName("بـCarter", "Mrs. Carter", "Lena"), "بـLena");
+assert.equal(swapName("Sophiea", "Sophie", "Kai"), "Sophiea", "Latin harf yine kelime içi");
+assert.equal(swapName("Şimdi Ana ile", "Ana", "Theo"), "Şimdi Theo ile");
+assert.equal(swapName("Anaïs", "Ana", "Theo"), "Anaïs", "aksanlı Latin harf kelime içi");
 
 const scene = { persona: { name: "Priya", role: "a barista", goal: "serve Priya's queue" }, scene: "Priya's cafe", avatarOpening: "Hi there!" };
 const cast = castPersona(scene, "Kai");

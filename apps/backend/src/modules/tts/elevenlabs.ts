@@ -9,7 +9,7 @@ import { joinForSpeech } from "./speakable.js";
  */
 const LANG: Record<string, string> = {
   en: "en", tr: "tr", ar: "ar", "zh-hans": "zh", "zh-hant": "zh", es: "es", de: "de",
-  fr: "fr", it: "it", "pt-br": "pt", "pt-pt": "pt", pl: "pl", hi: "hi", ja: "ja",
+  fr: "fr", it: "it", pt: "pt", "pt-br": "pt", "pt-pt": "pt", pl: "pl", hi: "hi", ja: "ja",
   ko: "ko", nl: "nl", ru: "ru", sv: "sv", id: "id", fil: "fil", uk: "uk", el: "el",
   cs: "cs", fi: "fi", ro: "ro", da: "da", bg: "bg", ms: "ms", sk: "sk", hr: "hr",
   ta: "ta", vi: "vi", no: "no", hu: "hu",

@@ -1,6 +1,11 @@
 import { chromeBundleSchema, type ChromeBundle } from "@glotmate/contracts";
 import { EN_CHROME } from "./en.js";
+import { AR_CHROME } from "./ar.js";
+import { DE_CHROME } from "./de.js";
 import { ES_CHROME } from "./es.js";
+import { FR_CHROME } from "./fr.js";
+import { IT_CHROME } from "./it.js";
+import { PT_CHROME } from "./pt.js";
 import { TR_CHROME } from "./tr.js";
 
 /**
@@ -9,7 +14,7 @@ import { TR_CHROME } from "./tr.js";
  * kullanıcının karşısında değil.
  */
 const BUNDLES: Record<string, ChromeBundle> = Object.fromEntries(
-  [EN_CHROME, TR_CHROME, ES_CHROME].map((b) => [b.language, chromeBundleSchema.parse(b)]),
+  [EN_CHROME, TR_CHROME, ES_CHROME, PT_CHROME, FR_CHROME, IT_CHROME, DE_CHROME, AR_CHROME].map((b) => [b.language, chromeBundleSchema.parse(b)]),
 );
 
 /** İngilizce'ye düşüşleri saymak için — sessiz dil kaybı üründür hatasıdır. */
