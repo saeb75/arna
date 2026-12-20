@@ -25,7 +25,6 @@ import { LessonStart } from "./LessonStart";
 import { LessonTopBar } from "./LessonTopBar";
 import { lessonProgress } from "./lessonProgress";
 import { TaskCard } from "./TaskCard";
-import { TranscriptSheet } from "./TranscriptSheet";
 import { DrillStage } from "./drills/DrillStage";
 import { DevJumpBar } from "./DevJumpBar";
 import { ExamplesTranslate } from "./ExamplesTranslate";
@@ -54,7 +53,6 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
   const scrollRef = useRef<ScrollView>(null);
   // Kullanıcı en alttaysa yeni söz akışı kaydırır; yukarıda geçmişi okurken kaydırmaz
   const atBottomRef = useRef(true);
-  const [transcriptOpen, setTranscriptOpen] = useState(false);
   // Hedef panelinin ölçülen boyu — sohbet onun altından başlar (sığmazsa panel avatardan uzun olabilir)
   const [targetsHeight, setTargetsHeight] = useState<number>(STAGE_SIZE.height);
 
@@ -190,7 +188,6 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
         <LessonTopBar
           progress={lessonProgress(lesson, phase, beatIndex, practiceTurn, drill)}
           onClose={() => LessonSessionController.confirmExit()}
-          onHint={() => LessonSessionController.showHint()}
         />
         {/* Yalnız geliştirme derlemesi: oyun bloğuna / rol yapmaya atla (yayında çizilmez) */}
         <DevJumpBar hasDrills={lesson.lecture.beats.some((b) => b.kind === "drills")} />
@@ -281,14 +278,13 @@ export function LessonScreen({ catalogLessonId }: { catalogLessonId: string }) {
           onSend={(t) => void LessonSessionController.handleUserText(t)}
           onPressMic={() => void LessonSessionController.pressMic()}
           onReleaseMic={() => void LessonSessionController.releaseMic()}
-          onTranscript={() => setTranscriptOpen(true)}
+          onHint={() => LessonSessionController.showHint()}
         />
 
         </>
       )}
 
       <ReviewSheet />
-      <TranscriptSheet visible={transcriptOpen} messages={messages} onClose={() => setTranscriptOpen(false)} />
     </KeyboardAvoidingView>
   );
 }

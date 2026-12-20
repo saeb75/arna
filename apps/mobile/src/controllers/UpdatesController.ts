@@ -1,10 +1,8 @@
 import { AppState } from "react-native";
 import * as Updates from "expo-updates";
-import { useUpdatesStore } from "../stores/useUpdatesStore";
 
 /**
- * OTA (EAS Update) akışı — stateless class, durum useUpdatesStore'da
- * (AuthController deseni). Ekranlar `expo-updates` import ETMEZ.
+ * OTA (EAS Update) akışı — stateless class, durum tutmaz. Ekranlar `expo-updates` import ETMEZ.
  *
  * AÇILIŞTA OTOMATİK (14 Kas 2026, kullanıcı kararı): uygulama açılırken — native
  * splash hâlâ ekrandayken — güncelleme var mı bakılır, varsa indirilip HEMEN
@@ -12,14 +10,14 @@ import { useUpdatesStore } from "../stores/useUpdatesStore";
  * uygulama ikinci kez açılınca görünüyordu. Açılış süre sınırlıdır: ağ yavaşsa
  * mevcut bundle'la açılır, güncelleme arka planda inmeye devam eder.
  *
- * Uygulama AÇIKKEN inen güncelleme için kart çıkar ve yeniden başlatma kararını
- * kullanıcı verir. Ders/test ortasında reload etmemek için kart yalnız sekme
- * kabuğunda render edilir (bkz. app/(tabs)/_layout.tsx).
+ * Uygulama AÇIKKEN (öne gelişte) güncelleme yalnız İNDİRİLİR, uygulanmaz ve kullanıcıya
+ * hiçbir şey gösterilmez: bir sonraki soğuk açılışta devreye girer (19 Ara 2026, kullanıcı
+ * kararı — "Yeni sürüm hazır, yeniden başlat" kartı kaldırıldı).
  */
 
 /** Açılışta "güncelleme var mı" sorusuna ayrılan süre */
 const LAUNCH_CHECK_MS = 2500;
-/** Güncelleme varsa indirmeye ayrılan süre (aşılırsa arka planda sürer, kart çıkar) */
+/** Güncelleme varsa indirmeye ayrılan süre (aşılırsa arka planda sürer, sonraki açılışta uygulanır) */
 const LAUNCH_FETCH_MS = 8000;
 
 function within<T>(work: Promise<T>, ms: number): Promise<T | null> {
@@ -49,16 +47,11 @@ export class UpdatesController {
     }
   }
 
-  /** Açılışta bir kez: bekleyen güncellemeyi dinle + öne gelişte kontrol et. */
+  /** Açılışta bir kez: öne gelişte kontrol et (yalnız indirir — uygulama sonraki soğuk açılışta). */
   static start(): void {
     // Dev client ve Expo Go'da updates kapalıdır; çağrılar orada hata fırlatır.
     if (!Updates.isEnabled || started) return;
     started = true;
-
-    // Otomatik (ON_LOAD) indirmeyi de, aşağıdaki elle fetch'i de tek yerden yakalar.
-    Updates.addUpdatesStateChangeListener((event) => {
-      useUpdatesStore.getState().setPending(event.context.isUpdatePending);
-    });
 
     // Uzun süre açık kalan uygulama açılıştaki tek kontrolle yetinmesin.
     AppState.addEventListener("change", (status) => {
@@ -79,18 +72,6 @@ export class UpdatesController {
       if (isAvailable) await Updates.fetchUpdateAsync();
     } catch {
       // yoksay — bir sonraki öne gelişte tekrar denenir
-    }
-  }
-
-  /** İnen güncellemeyi uygula: süreç yeniden başlar. */
-  static async apply(): Promise<void> {
-    const store = useUpdatesStore.getState();
-    store.setApplying(true);
-    try {
-      await Updates.reloadAsync();
-    } catch {
-      // reload olmadıysa kart geri gelsin, kullanıcı tekrar deneyebilsin
-      store.setApplying(false);
     }
   }
 }

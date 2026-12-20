@@ -3,7 +3,7 @@ import { Pressable, Text, TextInput, View } from "react-native";
 import { hasWordContent } from "@glotmate/contracts";
 import Animated, { FadeIn, ZoomIn, ZoomOut } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { ArrowUp, Keyboard, MessageSquareText, Mic } from "lucide-react-native";
+import { ArrowUp, Keyboard, Lightbulb, Mic } from "lucide-react-native";
 import { MicButton } from "../../components/shared/MicButton";
 import { RoundIconButton } from "../../components/ui/RoundIconButton";
 import { strings } from "../../i18n";
@@ -11,7 +11,8 @@ import { useThemeColors } from "../../theme/useThemeColors";
 
 /**
  * Ders rıhtımı — SESLİ mod varsayılan: ortada büyük bas-konuş, solda klavyeye
- * geçiş, sağda transkript. YAZI modunda metin hapı + gönder. Karar vermez:
+ * geçiş, sağda ipucu (19 Ara 2026, kullanıcı kararı: üst bardan buraya taşındı; transkript
+ * düğmesi ve sheet'i kaldırıldı — konuşmanın tamamı zaten kaydırılabilir akışta). YAZI modunda metin hapı + gönder. Karar vermez:
  * kilit (`locked = busy || grace`), kayıt bayrağı ve eylemler çağırandan gelir.
  * Mikrofon basılıyken ASLA disabled olmaz (MicButton kök kuralı).
  */
@@ -23,7 +24,7 @@ export function LessonDock({
   onSend,
   onPressMic,
   onReleaseMic,
-  onTranscript,
+  onHint,
 }: {
   locked: boolean;
   recording: boolean;
@@ -33,7 +34,7 @@ export function LessonDock({
   onSend: (text: string) => void;
   onPressMic: () => void;
   onReleaseMic: () => void;
-  onTranscript: () => void;
+  onHint: () => void;
 }) {
   const colors = useThemeColors();
   const insets = useSafeAreaInsets();
@@ -99,9 +100,9 @@ export function LessonDock({
             <MicButton size={76} locked={locked} recording={recording} onPressIn={onPressMic} onPressOut={onReleaseMic} />
             <RoundIconButton
               variant="muted"
-              icon={<MessageSquareText color={colors.foreground} size={20} />}
-              label={strings.lesson.transcript}
-              onPress={onTranscript}
+              icon={<Lightbulb color={colors.warning} size={20} />}
+              label={strings.lesson.hint}
+              onPress={onHint}
             />
           </View>
           <Text className={`text-[13px] font-semibold ${recording ? "text-destructive" : "text-muted-foreground"}`}>{caption}</Text>

@@ -83,11 +83,6 @@ export const es: UiStrings = {
     },
   },
 
-  updates: {
-    title: "Hay una nueva versión",
-    body: "Se aplicará cuando reinicies.",
-    restart: "Reiniciar",
-  },
 
   levels: {
     A1: { name: "Inicial", line: "Preséntate y haz preguntas sencillas.", sample: "Hi, I'm Deniz. I live in Izmir." },
@@ -394,9 +389,6 @@ export const es: UiStrings = {
     exitTitle: "¿Salir de la lección?",
     exitBody: "Tu progreso está guardado. Puedes continuar desde aquí más tarde.",
     exitConfirm: "Salir",
-    transcript: "Transcripción",
-    transcriptTitle: "Transcripción de la lección",
-    transcriptEmpty: "Aún no se dijo nada.",
     typeInstead: "Escribir la respuesta",
     voiceInstead: "Responder por voz",
     taskEyebrow: (i: number, n: number) => `EJERCICIO ${i}/${n}`,

@@ -11,6 +11,7 @@ import { FillChoiceDrill } from "./FillChoiceDrill";
 import { FindErrorDrill } from "./FindErrorDrill";
 import { ListenChooseDrill } from "./ListenChooseDrill";
 import { MatchDrill } from "./MatchDrill";
+import { RecallChip } from "./RecallChip";
 import { useDrillHost } from "./DrillHost";
 import { shuffledOrder } from "./shuffle";
 import { SituationDrill } from "./SituationDrill";
@@ -92,6 +93,11 @@ export function DrillCard({ item, itemKey, verdictOk, top }: Props) {
     }
   })();
 
+  // "Anlamı için dokun" rozeti olmayan türler: "Konuyu hatırla" çipi orada rozetin sağında durur
+  // (TapToTranslate); bunlarda aynı hizada, maddenin üstünde tek başına çizilir
+  const standaloneRecall =
+    item.type === "complete_chat" || item.type === "match" || item.type === "listen_choose" || item.type === "listen_arrange";
+
   // Konuşma kartı ve eşleştirme "Kontrol et" istemez — kendi eylemleriyle kapanır
   const showCheck = !checked && item.type !== "speak" && item.type !== "match";
 
@@ -102,6 +108,11 @@ export function DrillCard({ item, itemKey, verdictOk, top }: Props) {
         {/* Kartın kendi yatay payı var (mx-4) — kaydırma alanının payını geri alır */}
         {top ? <View className="-mx-5">{top}</View> : null}
         <Animated.View entering={FadeInDown.delay(60).duration(380)} className="grow">
+          {standaloneRecall ? (
+            <View className="mb-4">
+              <RecallChip />
+            </View>
+          ) : null}
           {body}
         </Animated.View>
       </ScrollView>

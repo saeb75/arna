@@ -48,7 +48,9 @@ girdi, `--clear` ile doğru adres girdi).
 **OTA AÇILIŞTA UYGULANIR** (14 Kas 2026, kullanıcı kararı): `UpdatesController.applyOnLaunch`
 açılış kapısından ÖNCE, splash ekrandayken koşar — güncelleme varsa indirir ve hemen yeniden
 başlatır (kontrol 2,5 sn, indirme 8 sn ile sınırlı; aşılırsa mevcut bundle'la açılır, güncelleme
-arka planda iner ve sekme kabuğunda kart çıkar). Eskiden güncelleme ancak ikinci açılışta görünüyordu.
+arka planda iner ve sonraki soğuk açılışta uygulanır). Eskiden güncelleme ancak ikinci açılışta görünüyordu.
+Uygulama açıkken (öne gelişte) güncelleme YALNIZ indirilir, hiçbir şey gösterilmez — "Yeni sürüm hazır,
+yeniden başlat" kartı (`UpdateBanner`) 19 Ara 2026'da kullanıcı kararıyla kaldırıldı.
 
 **YAPAY ZEKÂ ONAYI** (26 Kas 2026, App Store 5.1.2(i)): ders/rol yapma "Başla"sı
 `AiConsentController.ensure(...)` ile sarılır — onay yoksa `/ai-consent` sheet'i açılır
@@ -536,7 +538,8 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   geçmiş görevler düz söz. Yeni söz yalnız kullanıcı zaten en alttaysa akışı kaydırır.
   Eski "anlatımda büyük görüntülü görüşme + yalnız o anki söz" düzeni emekli: geçmişi
   görmek Transkript sheet'ine dokunmayı gerektiriyordu. Rıhtım aynı (ortada bas-konuş,
-  solda klavye, sağda transkript). `promptMessageId` görev kartının yerini belirler,
+  solda klavye, sağda İPUCU — 19 Ara 2026, kullanıcı kararı: ipucu üst bardan buraya taşındı, transkript
+  düğmesi ve `TranscriptSheet` silindi; üst barda yalnız ✕ + ilerleme). `promptMessageId` görev kartının yerini belirler,
   akış kararı DEĞİLDİR.
 - **İNCELEME ROZETİ + DEFTER SEKMESİ (14 Kas 2026):** rol yapmada ve ders kapanışında öğrencinin sözü arka planda incelenir
   (`NotebookController.review`, contracts `triageAnswer` ön elemesi — "yes/ok" ağa çıkmaz). Balon `components/shared/UserTurn`
@@ -576,6 +579,9 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   Ünite testinde okunmaz: testin oturumsuz `/v1/tts`'i yalnız İngilizce okur.
   Yönerge ("ALIŞTIRMA 1/11 · Boşluğu doldur") köşedeki küçük avatarın SOLUNDA hocanın söz balonudur
   (15 Ara 2026, kullanıcı kararı) — avatar için üstte ayrı boş şerit BIRAKILMAZ.
+  "Konuyu hatırla" çipi (`components/shared/drills/RecallChip`, 19 Ara 2026, kullanıcı kararı — ipucu rıhtıma
+  taşınınca blokta kayboluyordu): "Anlamı için dokun" rozetinin SAĞINDA; rozeti olmayan türlerde (sohbeti tamamla,
+  eşleştir, dinle-seç, dinle-sırala) aynı hizada maddenin üstünde. Testte `recall` yok → çizilmez.
   Geliştirme derlemesinde üst barın altında `DevJumpBar` (oyun bloğuna / rol yapmaya atla; `__DEV__` dışında çizilmez).
 - **Oyun bileşenleri ORTAK** (`components/shared/drills/`, 10 Kas 2026): ders oyun bloğu ve ünite
   testi aynı `DrillCard` + tür bileşenlerini kullanır. Bileşenler G/Ç bilmez; ses, kontrol, ilerleme,

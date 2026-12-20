@@ -80,11 +80,6 @@ export const tr = {
     },
   },
 
-  updates: {
-    title: "Yeni sürüm hazır",
-    body: "Yeniden başlatınca uygulanacak.",
-    restart: "Yeniden başlat",
-  },
 
   levels: {
     A1: { name: "Başlangıç", line: "Kendini tanıtır, basit sorular sorarsın.", sample: "Hi, I'm Deniz. I live in Izmir." },
@@ -405,9 +400,6 @@ export const tr = {
     exitTitle: "Dersten çık?",
     exitBody: "İlerlemen kaydedildi — sonra kaldığın yerden devam edebilirsin.",
     exitConfirm: "Çık",
-    transcript: "Transkript",
-    transcriptTitle: "Ders dökümü",
-    transcriptEmpty: "Henüz konuşma yok.",
     typeInstead: "Yazarak cevapla",
     voiceInstead: "Sesle cevapla",
     taskEyebrow: (i: number, n: number) => `ALIŞTIRMA ${i}/${n}`,
