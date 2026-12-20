@@ -21,6 +21,15 @@ export const NATIVE_LANGUAGES: NativeLanguage[] = [
     autonym: "Español",
     regions: ["ES", "MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO", "DO", "HN", "PY", "SV", "NI", "CR", "PA", "UY", "PR", "GQ"],
   },
+  // pt = Brezilya Portekizcesi (içerik ve arayüz Brezilya yazımıyla; pt-PT ileride ayrı)
+  { code: "pt", autonym: "Português", regions: ["BR", "PT", "AO", "MZ", "CV", "GW", "ST", "TL"] },
+  {
+    code: "fr",
+    autonym: "Français",
+    regions: ["FR", "BE", "LU", "MC", "SN", "CI", "CM", "ML", "BF", "NE", "GN", "BJ", "TG", "GA", "CG", "CD", "MG", "HT"],
+  },
+  { code: "it", autonym: "Italiano", regions: ["IT", "SM", "VA"] },
+  { code: "de", autonym: "Deutsch", regions: ["DE", "AT", "LI"] },
   { code: "en", autonym: "English", regions: [] },
 ];
 

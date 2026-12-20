@@ -17,8 +17,8 @@ const cases: [string, string[], string][] = [
   ["İspanyolca telefon", ["es-ES"], "es"],
   ["İspanyolca (Meksika)", ["es-MX"], "es"],
   ["İngilizce telefon + Meksika", ["en-MX"], "es"],
-  ["Almanca telefon (listede yok)", ["de-DE"], "en"],
-  ["Fransızca telefon + Türkiye bölgesi", ["fr-TR"], "tr"],
+  ["Japonca telefon (listede yok)", ["ja-JP"], "en"],
+  ["Japonca telefon + Türkiye bölgesi", ["ja-TR"], "tr"],
   ["Çince komut dosyası alt etiketiyle", ["zh-Hans-CN"], "en"],
   ["boş liste", [], "en"],
 ];
