@@ -374,6 +374,17 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
   `SKAdNetworkItems`'ta. Derin bağlantı (Airbridge takip linki → ekran) YOK — gerekirse `associatedDomains` + yönlendirme ayrıca.
 - Native değişiklik → sürüm 1.0.3; 1.0.2 ve öncesi bu koddan OTA ALAMAZ.
 
+## Yolculuk olayları (29 Ara 2026, kullanıcı kararı)
+
+- Kendi olay günlüğümüz (admin Funnel/Retention/Events); Airbridge'den AYRIDIR — o reklam ağına,
+  bu bize. Tek giriş `JourneyController` (`track`, `onboardingStep`, `screen`); ekran/bileşen olay
+  adı yazmaz, adlar `domain/journey.ts`'te. Yeni olay → admin `lib/eventCopy.ts`'e İngilizce cümle.
+- Kuyruk diskte (`useEventQueueStore`), gönderim `lib/eventSender.ts` (toplu, tekrar denemeli,
+  sunucuda idempotent). Olay, olduğu andaki hesabın belirteciyle gider; hesap değişse karışmaz.
+- `props`: yalnız kimlik/sayı/seçenek. Öğrencinin adı, sözü, cümlesi YAZILMAZ.
+- Akış buna bağlı değildir: hata ekrana çıkmaz, beklenmez. Geliştirme derlemesinde kapalı
+  (`EXPO_PUBLIC_JOURNEY_IN_DEV=1` ile açılır). Test: `npx tsx scripts/test-journey.ts`.
+
 ## Açılış videosu (17 Kas 2026, kullanıcı kararı)
 
 - Onboarding'in İLK adımı `welcome` (açılış animasyonu `LaunchSplash` söndükten SONRA başlar —
@@ -483,6 +494,7 @@ iki+ ekranda kullanılıyorsa `components/shared/`, tasarım sistemi parçasıys
 | `GET /tutors` | seçilebilir öğretmenler (+ varsayılan); `POST /tutors/:id/sample` sunucuda duruyor, mobil artık çağırmıyor |
 | `GET /avatar` | kullanıcının öğretmeninin yüzü + adı (`{ activeId, tutorName }`) — ders/rol yapma sahnesi |
 | `DELETE /me` | hesabı ve kişisel veriyi sil |
+| `POST /me/events` · `POST /me/attribution` | yolculuk olayları (toplu, idempotent) · kurulum kaynağı (bir kez) |
 | `POST /me/entitlement/refresh` | satın alma sonrası zorla doğrulama |
 | `GET /lessons/:catalogLessonId` | ders içeriği (`{ lessonId, lesson }`) |
 | `POST /lessons/:catalogLessonId/sessions` | ders oturumu aç (script döner) |

@@ -16,6 +16,7 @@ import { Alert } from "react-native";
 import { router } from "expo-router";
 import { api, errorCode } from "../api";
 import { AttributionController } from "./AttributionController";
+import { JourneyController } from "./JourneyController";
 import { NotebookController } from "./NotebookController";
 import { exampleTexts } from "../domain/richText";
 import { tutorOfAvatarResponse } from "../domain/tutors";
@@ -44,6 +45,10 @@ import {
  *  · Aktarım hatası deneme hakkı YEMEZ — sayaçlar geri alınır, öğrenciye SÖYLENİR.
  *  · MCQ cevabı buton: submitOption şık metnini normal akışa verir.
  */
+
+/** Süren ders ziyareti — bitirilmeden çıkılırsa "yarıda bıraktı" (ölçüm; akış buna bakmaz) */
+let visit: { lesson: string; at: number } | null = null;
+const secondsSince = (at: number) => Math.round((Date.now() - at) / 1000);
 
 type ViewBeat = LessonContentV7["lecture"]["beats"][number];
 
@@ -371,7 +376,8 @@ export class LessonSessionController {
     try {
       const res = await api.post(`/v1/sessions/${sessionId}/chat`, { text, ...ctx });
       return res.data as ChatResult;
-    } catch {
+    } catch (err) {
+      JourneyController.track("lesson_error", { lesson: this.store().catalogLessonId, at: "reply", code: errorCode(err) });
       return null; // aktarım hatası — çağıran sayaçları geri alır ve öğrenciye söyler
     } finally {
       this.store().set({ busy: false });
@@ -391,6 +397,7 @@ export class LessonSessionController {
     LessonSync.clearNotice();
     store.reset();
     store.set({ catalogLessonId });
+    JourneyController.track("lesson_opened", { lesson: catalogLessonId });
     await VoiceService.init();
     try {
       const [lessonRes, resumeRes, avatarRes] = await Promise.all([
@@ -405,6 +412,7 @@ export class LessonSessionController {
       const { avatarId, tutorName } = tutorOfAvatarResponse(avatarRes?.data, useMeStore.getState().me?.tutor);
       this.store().set({ lesson, resume, avatarId, tutorName });
     } catch (err) {
+      JourneyController.track("lesson_error", { lesson: catalogLessonId, at: "open", code: errorCode(err) });
       this.store().set({ loadError: errorCode(err) });
     }
   }
@@ -422,12 +430,23 @@ export class LessonSessionController {
         lesson: LessonContentV7;
       };
       this.store().set({ sessionId, script, lesson, resume: null });
+      this.entered(catalogLessonId, false);
       this.enterBeat();
     } catch (err) {
+      JourneyController.track("lesson_error", { lesson: catalogLessonId, at: "start", code: errorCode(err) });
       this.store().set({ loadError: errorCode(err), started: false });
     } finally {
       this.store().set({ busy: false });
     }
+  }
+
+  private static entered(lesson: string, resumed: boolean): void {
+    visit = { lesson, at: Date.now() };
+    JourneyController.track("lesson_started", { lesson, resumed });
+  }
+
+  private static reached(phase: "drills" | "practice" | "wrapup"): void {
+    JourneyController.track("lesson_phase", { lesson: this.store().catalogLessonId, phase });
   }
 
   /** "Baştan başla": açık oturumu TERK EDİLMİŞ kapat (ders tamamlanmaz), yenisini kur. */
@@ -479,6 +498,8 @@ export class LessonSessionController {
       ),
     });
 
+    const { catalogLessonId } = this.store();
+    if (catalogLessonId) this.entered(catalogLessonId, true);
     for (const m of messages) if (m.role === "teacher") this.openExampleGlosses(m);
 
     if (p.phase === "lecture") {
@@ -510,6 +531,15 @@ export class LessonSessionController {
 
   /** Ekrandan çıkış: sesi sustur. Oturumu KAPATMAZ — bitiren yalnız finish(). */
   static leave(): void {
+    if (visit) {
+      const { phase, awaiting } = this.store();
+      JourneyController.track("lesson_left", {
+        lesson: visit.lesson,
+        phase: awaiting === "drills" ? "drills" : phase,
+        seconds: secondsSince(visit.at),
+      });
+      visit = null;
+    }
     // `stopped`: ileri sarma ağ beklemediği için ekran kapandıktan sonra saniyeler
     // süren bir hayalet zincir bırakabilirdi (balon + transkript + imleç yazardı).
     this.store().set({ stopped: true, fastForward: false, pendingInput: null });
@@ -542,6 +572,8 @@ export class LessonSessionController {
   /** TEK BİTİRİCİ — wrapup'taki "Dersi Bitir" butonu (kök kural: ders kendiliğinden bitmez). */
   static async finish(): Promise<void> {
     const { sessionId, catalogLessonId } = this.store();
+    if (visit) JourneyController.track("lesson_completed", { lesson: visit.lesson, seconds: secondsSince(visit.at) });
+    visit = null;
     this.store().set({ phase: "done", awaiting: null, stopped: true, fastForward: false, pendingInput: null });
     this.dropPending();
     VoiceService.stopAll();
@@ -613,6 +645,7 @@ export class LessonSessionController {
         // controller'ında yürür ve bitince afterDrills() ile buraya döner.
         this.store().set({ promptMessageId: null, pendingInput: null });
         this.arrive("drills");
+        this.reached("drills");
         LessonDrillController.begin();
         break;
       }
@@ -673,6 +706,7 @@ export class LessonSessionController {
     const { lesson, script, phase } = this.store();
     if (!lesson || phase === "practice") return; // idempotent
     this.store().set({ phase: "practice", practiceTurn: 0 });
+    this.reached("practice");
     const intro = script?.practiceIntro?.length ? script.practiceIntro : FALLBACK_PRACTICE_INTRO;
     this.pushTeacher(intro);
     LessonSync.logTurn("assistant", runsText(intro), intro);
@@ -695,6 +729,7 @@ export class LessonSessionController {
     if (phase === "wrapup" || phase === "done") return; // idempotent
     // Kapanış kendi sayaçlarıyla başlar (davet/veda tekrarı kapanışa özgü)
     this.store().set({ phase: "wrapup", invites: 0, farewells: 0 });
+    this.reached("wrapup");
     const line = script?.wrapup?.length ? script.wrapup : FALLBACK_WRAPUP;
     this.pushTeacher(line);
     LessonSync.logTurn("assistant", runsText(line), line);

@@ -8,6 +8,7 @@ import { useUserDetailStore } from "@/stores/useUserDetailStore";
 
 let sessionsSeq = 0;
 let memoriesSeq = 0;
+let journeySeq = 0;
 
 /**
  * Kullanıcı detayı: Screen → UserDetailController → AdminUsersService → useUserDetailStore.
@@ -55,6 +56,33 @@ export class UserDetailController {
       if (seq === memoriesSeq) useUserDetailStore.getState().setMemories({ error: errorCode(err) });
     } finally {
       if (seq === memoriesSeq) useUserDetailStore.getState().setMemories({ loading: false });
+    }
+  }
+
+  /** "Journey" sekmesi açılınca */
+  static async loadJourney(id: string): Promise<void> {
+    await this.fetchJourney(id);
+  }
+
+  static async loadOlderEvents(id: string): Promise<void> {
+    const { data, loading } = useUserDetailStore.getState().journey;
+    if (!data?.nextBefore || loading) return;
+    await this.fetchJourney(id, data.nextBefore);
+  }
+
+  private static async fetchJourney(id: string, before?: number): Promise<void> {
+    const seq = ++journeySeq;
+    const { setJourney } = useUserDetailStore.getState();
+    setJourney({ loading: true, error: null });
+    try {
+      const next = await AdminUsersService.fetchJourney(id, before);
+      if (seq !== journeySeq) return;
+      const old = before ? (useUserDetailStore.getState().journey.data?.events ?? []) : [];
+      setJourney({ data: { ...next, events: [...old, ...next.events] } });
+    } catch (err) {
+      if (seq === journeySeq) setJourney({ error: errorCode(err) });
+    } finally {
+      if (seq === journeySeq) setJourney({ loading: false });
     }
   }
 

@@ -1,6 +1,7 @@
 import { router } from "expo-router";
 import { LEGAL } from "../config/legal";
 import { VoiceService } from "../lib/voice";
+import { JourneyController } from "./JourneyController";
 import { BrowserService } from "../services/BrowserService";
 import { HapticsService } from "../services/HapticsService";
 import { useSettingsStore } from "../stores/useSettingsStore";
@@ -31,6 +32,7 @@ export class AiConsentController {
     const s = useSettingsStore.getState();
     const action = s.afterConsent;
     s.set({ aiConsentAt: new Date().toISOString(), afterConsent: null });
+    JourneyController.track("ai_consent", { accepted: true });
     await VoiceService.requestMicPermission();
     if (router.canGoBack()) router.back();
     if (action) setTimeout(action, DISMISS_MS);
@@ -38,6 +40,8 @@ export class AiConsentController {
 
   /** "Şimdi değil" ya da sheet aşağı kaydırıldı: bekleyen eylem düşer, onay yazılmaz. */
   static decline(): void {
+    // Sheet sökülürken de çağrılır: bekleyen eylem yoksa bu bir ret değildir
+    if (useSettingsStore.getState().afterConsent) JourneyController.track("ai_consent", { accepted: false });
     useSettingsStore.getState().set({ afterConsent: null });
   }
 

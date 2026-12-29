@@ -18,6 +18,8 @@ import {
   sessionSummaries,
   unitCheckpoints,
   userEntitlements,
+  userEvents,
+  userInstalls,
   userProfiles,
 } from "../../db/schema.js";
 import { safeTimezone } from "../../lib/timezone.js";
@@ -157,6 +159,8 @@ export async function deleteAccount(userId: string): Promise<void> {
     await tx.delete(programs).where(eq(programs.userId, userId)); // program_lessons cascade
     await tx.delete(lessons).where(eq(lessons.userId, userId));
     await tx.delete(userEntitlements).where(eq(userEntitlements.userId, userId));
+    await tx.delete(userEvents).where(eq(userEvents.userId, userId));
+    await tx.delete(userInstalls).where(eq(userInstalls.userId, userId));
     await tx.delete(userProfiles).where(eq(userProfiles.userId, userId));
     await tx.update(llmCalls).set({ userId: null }).where(eq(llmCalls.userId, userId));
     await tx.update(lessonContents).set({ generatedForUserId: null }).where(eq(lessonContents.generatedForUserId, userId));

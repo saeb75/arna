@@ -4,6 +4,7 @@ import { api, errorCode } from "../api";
 import { useCurriculumStore } from "../stores/useCurriculumStore";
 import { useMeStore } from "../stores/useMeStore";
 import { useProStore } from "../stores/useProStore";
+import { JourneyController } from "./JourneyController";
 import { PaywallController } from "./PaywallController";
 
 /**
@@ -37,6 +38,7 @@ export class CurriculumController {
     const position = this.positionOf(catalogLessonId);
     const pro = useMeStore.getState().me?.entitlement.isPro || useProStore.getState().storeActive;
     if (position !== null && !isFreeLesson(position) && !pro) {
+      JourneyController.track("lesson_locked", { lesson: catalogLessonId });
       PaywallController.open("lesson");
       return;
     }

@@ -1,4 +1,7 @@
-import { Stack } from "expo-router";
+import { useEffect } from "react";
+import { Stack, useSegments } from "expo-router";
+import { JourneyController } from "../../controllers/JourneyController";
+import { screenOf } from "../../domain/journey";
 import { useThemeColors } from "../../theme/useThemeColors";
 
 /** Native formSheet — üst grabber, 28 köşe; içerik yüksekliğine oturur ya da verilen kademelere */
@@ -17,6 +20,8 @@ const sheet = (detents: "fitToContents" | number[] = "fitToContents") =>
  */
 export function RootStack() {
   const colors = useThemeColors();
+  const screen = screenOf(useSegments());
+  useEffect(() => JourneyController.screen(screen), [screen]);
   return (
     <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.canvas } }}>
       <Stack.Screen name="index" options={{ animation: "none" }} />

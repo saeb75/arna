@@ -192,6 +192,24 @@ paths:
       responses:
         "200": { description: "{ ok: true }" }
 
+  /v1/me/events:
+    post:
+      tags: [Hesap]
+      summary: Yolculuk olayları (toplu, idempotent)
+      description: "Gövde `{ device, events[1..100] }` (contracts `journeyBatchSchema`). Aynı olay kimliği bir kez yazılır. 60/dk."
+      responses:
+        "200": { description: "{ ok: true }" }
+        "400": { description: invalid_input }
+
+  /v1/me/attribution:
+    post:
+      tags: [Hesap]
+      summary: Kurulum kaynağı (Airbridge) — ilk bildirim kalıcı
+      description: "Gövde contracts `attributionBodySchema`. 20/dk."
+      responses:
+        "200": { description: "{ ok: true }" }
+        "400": { description: invalid_input }
+
   /v1/me/entitlement/refresh:
     post:
       tags: [Abonelik]
@@ -844,6 +862,27 @@ paths:
         "401": { $ref: "#/components/responses/Unauthorized" }
         "403": { $ref: "#/components/responses/Forbidden" }
         "404": { description: Kullanıcı yok }
+
+  /v1/admin/users/{id}/journey:
+    get:
+      tags: [Admin]
+      summary: Tek kullanıcının yolculuğu + olay zaman çizgisi (`before` imleci)
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+        - { name: before, in: query, schema: { type: string } }
+      responses:
+        "200": { description: "contracts `userJourneySchema`" }
+        "404": { description: not_found }
+
+  /v1/admin/analytics/{view}:
+    get:
+      tags: [Admin]
+      summary: Analiz — facets · funnel · people · retention · events
+      description: "Süzgeç contracts `analyticsFilterSchema` (days, platform, source, country, appVersion). Cevaplar contracts `journey.ts`."
+      parameters:
+        - { name: view, in: path, required: true, schema: { type: string, enum: [facets, funnel, people, retention, events] } }
+      responses:
+        "200": { description: "contracts `analytics*Schema`" }
 
   /v1/admin/sessions:
     get:

@@ -1,6 +1,6 @@
 "use client";
 
-import { AudioLines, Bell, FileAudio, BookOpen, Drama, GraduationCap, LayoutDashboard, MessagesSquare, PersonStanding, Users } from "lucide-react";
+import { Activity, AudioLines, Bell, FileAudio, Filter, BookOpen, CalendarCheck, Drama, GraduationCap, LayoutDashboard, MessagesSquare, PersonStanding, Users } from "lucide-react";
 import { BrandMark } from "@/components/shared/BrandMark";
 import { SidebarNavItem } from "@/components/shared/SidebarNavItem";
 import { ThemeSwitcher } from "@/components/shared/ThemeSwitcher";
@@ -18,6 +18,13 @@ const NAV = [
   { href: "/audio-cache", label: "Audio cache", icon: FileAudio },
 ];
 
+/** Kullanıcı yolculuğu: nerede kaybediyoruz, geri geliyorlar mı, ne oldu */
+const ANALYTICS_NAV = [
+  { href: "/funnel", label: "Funnel", icon: Filter },
+  { href: "/retention", label: "Retention", icon: CalendarCheck },
+  { href: "/events", label: "Events", icon: Activity },
+];
+
 /** Ayarlar ayrı grup: avatar ve ses BİRER sayfa (tek karışık ayar sayfası yerine) */
 const SETTINGS_NAV = [
   { href: "/settings/avatar", label: "Avatar", icon: PersonStanding },
@@ -30,8 +37,12 @@ export function Sidebar() {
       <div className="px-2 pb-6">
         <BrandMark />
       </div>
-      <nav className="flex flex-1 flex-col gap-0.5">
+      <nav className="flex min-h-0 flex-1 flex-col gap-0.5 overflow-y-auto">
         {NAV.map((item) => (
+          <SidebarNavItem key={item.href} {...item} />
+        ))}
+        <p className="mt-5 mb-1 px-3 text-[11px] font-medium tracking-wide text-muted-foreground uppercase">Analytics</p>
+        {ANALYTICS_NAV.map((item) => (
           <SidebarNavItem key={item.href} {...item} />
         ))}
         <p className="mt-5 mb-1 px-3 text-[11px] font-medium tracking-wide text-muted-foreground uppercase">Settings</p>

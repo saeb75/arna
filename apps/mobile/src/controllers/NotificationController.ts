@@ -5,6 +5,7 @@ import { strings } from "../i18n";
 import { useMeStore } from "../stores/useMeStore";
 import { NotificationsService } from "../services/NotificationsService";
 import { useSettingsStore } from "../stores/useSettingsStore";
+import { JourneyController } from "./JourneyController";
 import { PaywallController } from "./PaywallController";
 import { PushController } from "./PushController";
 import { ToastController } from "./ToastController";
@@ -86,6 +87,7 @@ export class NotificationController {
     if ((await NotificationsService.permission()) === "granted") return;
     setTimeout(() => {
       if (PaywallController.showing) return;
+      JourneyController.track("notifications_shown", { reason });
       router.push({ pathname: "/notify-prompt", params: { reason } });
     }, ASK_DELAY_MS);
   }
@@ -105,9 +107,11 @@ export class NotificationController {
   static async accept(): Promise<void> {
     if ((await NotificationsService.permission()) === "denied") {
       useSettingsStore.getState().set({ reminderOn: true });
+      JourneyController.track("notifications_answered", { result: "settings" });
       await Linking.openSettings().catch(() => undefined);
       return;
     }
-    await this.enable();
+    const granted = await this.enable();
+    JourneyController.track("notifications_answered", { result: granted ? "granted" : "denied" });
   }
 }

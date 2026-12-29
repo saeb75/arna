@@ -1,5 +1,7 @@
+import type { CoachEnd } from "../components/shared/coach/types";
 import { useCurriculumStore } from "../stores/useCurriculumStore";
 import { useSettingsStore } from "../stores/useSettingsStore";
+import { JourneyController } from "./JourneyController";
 
 /**
  * İLK GİRİŞ TURU (26 Kas 2026, GlotCast'in ana sayfa turu): onboarding'den sonra ana
@@ -27,7 +29,8 @@ export class TourController {
   }
 
   /** Tur bitti (eylemle, geçilerek ya da sonla) — bir daha gösterilmez */
-  static finished(): void {
+  static finished(how?: CoachEnd): void {
+    if (how) JourneyController.track("tour_done", { how });
     useSettingsStore.getState().set({ journeyTourSeen: true });
   }
 }

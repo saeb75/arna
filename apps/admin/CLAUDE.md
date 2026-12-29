@@ -71,6 +71,8 @@ src/
 │       ├── roleplays/page.tsx · roleplays/new/page.tsx · roleplays/[id]/page.tsx
 │       ├── users/page.tsx · users/[id]/page.tsx     # auth.users + profil + sayaçlar; tek yazma: Pro tanıma
 │       ├── sessions/page.tsx · sessions/[id]/page.tsx # bug avı: transkript + imleç + LLM çağrıları
+│       ├── funnel/page.tsx      # kullanıcı nerede kayboluyor: Journey · Onboarding · Paywall · First lesson · Sources
+│       ├── retention/page.tsx · events/page.tsx     # geri dönüş ızgarası · ham olay günlüğü (sunucu sayfalı)
 │       ├── push/page.tsx        # elle push duyurusu (tek kullanıcı / tüm cihazlar, onaylı) + etkin cihaz sayısı
 │       ├── tutors/page.tsx      # öğretmenler (ad + 2.5D rig + ses); oluştur/düzenle diyalogda, silme yok (gizlenir)
 │       ├── audio-cache/page.tsx # kayıtlı ses (R2): dinle, aynı sesle yeniden üret, sil, kullanılmayan sesi toplu sil; sunucu sayfalı
@@ -152,6 +154,16 @@ akmaz. Animasyon geçişi yumuşatır, dikkat çekmez; `layoutId` yalnız tek ak
   contracts şemaları + sunucunun kuralları (varsayılan gizlenemez, varsayılanın bayrağı doğrudan
   kalkmaz, ilk öğretmen varsayılan) alan altında İNGİLİZCE. "Play sample" cümleyi sunucudan alır
   (`/tutors/sample-line`) ve `components/shared/ClipPlayer` ile çalar.
+
+### Analiz (Funnel · Retention · Events)
+
+- Sekme başına TEK soru; süzgeçler tek satırda (`components/analytics/AnalyticsToolbar`) ve
+  Funnel ile Retention arasında ortak (`useAnalyticsStore`). Sekmenin cevabı en üstte tek cümle
+  (`FunnelInsight` "Biggest loss"); kırmızı yalnız o adımda. Az kişide (`MIN_FOR_INSIGHT`) sonuç söylenmez.
+- Her "Stopped here" sayısı o kişileri açar (`PeopleDialog`), kişi `/users/:id?tab=journey`e götürür.
+  Huni çizimi tektir: `components/analytics/FunnelTable`. Yeni grafik kütüphanesi eklenmez.
+- Ham olay adı ekrana çıkmaz: her olayın İngilizce cümlesi `lib/eventCopy.ts`'te. Mobilde yeni olay
+  → oraya cümle (`scripts/test-analytics.ts` eksikse düşer).
 
 ## Liste ekranı sözleşmesi
 

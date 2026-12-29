@@ -5,6 +5,7 @@ import { ThemeRoot } from "../../components/ui/ThemeRoot";
 import { ToastHost } from "../../components/shared/ToastHost";
 import { AttributionController } from "../../controllers/AttributionController";
 import { AuthController } from "../../controllers/AuthController";
+import { JourneyController } from "../../controllers/JourneyController";
 import { UpdatesController } from "../../controllers/UpdatesController";
 import { deviceNativeLanguage } from "../../i18n/device";
 import { applyUiLanguage } from "../../i18n";
@@ -47,6 +48,8 @@ export function AppRoot() {
       // Güncelleme yeniden başlatmadıysa: native splash'i kaldır, animasyon açılış zinciriyle birlikte koşsun
       void SplashScreen.hideAsync().catch(() => undefined);
       setSplashStarted(true);
+      // Oturumdan ÖNCE: ilk açılışın olayları misafir hesabı açılana kadar telefonda bekler
+      JourneyController.start();
       void AuthController.boot();
       UpdatesController.start();
       // Kurulum ölçümü: oturum okununca başlar (açılışı beklemez, bekletmez)

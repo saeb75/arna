@@ -3,12 +3,14 @@ import {
   adminUserMemoriesPageSchema,
   adminUserSessionsPageSchema,
   adminUsersResponseSchema,
+  userJourneySchema,
   type AdminPageQuery,
   type AdminProGrantBody,
   type AdminUserDetail,
   type AdminUserMemoriesPage,
   type AdminUserSessionsPage,
   type AdminUsersResponse,
+  type UserJourney,
 } from "@glotmate/contracts";
 import { api } from "@/api";
 
@@ -36,6 +38,12 @@ export class AdminUsersService {
   static async fetchMemories(id: string, query: AdminPageQuery): Promise<AdminUserMemoriesPage> {
     const res = await api.get(`/v1/admin/users/${id}/memories`, { params: query });
     return adminUserMemoriesPageSchema.parse(res.data);
+  }
+
+  /** Yolculuk + olaylar; `before` = bu olaydan eskiler */
+  static async fetchJourney(id: string, before?: number): Promise<UserJourney> {
+    const res = await api.get(`/v1/admin/users/${id}/journey`, { params: { before } });
+    return userJourneySchema.parse(res.data);
   }
 
   /** `grant: true, until: null` = süresiz; `grant: false` admin tanımasını kaldırır. Güncel detay döner. */

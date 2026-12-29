@@ -1,6 +1,13 @@
 import axios, { AxiosError } from "axios";
 import { supabase } from "../lib/supabase";
 
+declare module "axios" {
+  interface AxiosRequestConfig {
+    /** Oturum yerine BU belirteçle — ayrılınan hesabın kalan ölçüm olayları (JourneyController) */
+    asUser?: string;
+  }
+}
+
 /**
  * TEK axios instance — CLAUDE.md sözleşmesi:
  *   · Bileşenler bu modülü import EDEMEZ; yalnız controller'lar kullanır.
@@ -13,8 +20,7 @@ export const api = axios.create({
 });
 
 api.interceptors.request.use(async (config) => {
-  const { data } = await supabase.auth.getSession();
-  const token = data.session?.access_token;
+  const token = config.asUser ?? (await supabase.auth.getSession()).data.session?.access_token;
   if (token) config.headers.Authorization = `Bearer ${token}`;
   return config;
 });
@@ -22,7 +28,7 @@ api.interceptors.request.use(async (config) => {
 api.interceptors.response.use(
   (res) => res,
   async (err: AxiosError) => {
-    if (err.response?.status === 401) {
+    if (err.response?.status === 401 && !err.config?.asUser) {
       // Döngüsel import olmasın diye dinamik: controller → api → controller
       const { AuthController } = await import("../controllers/AuthController");
       void AuthController.recover();

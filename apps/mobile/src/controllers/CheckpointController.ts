@@ -2,6 +2,7 @@ import { checkpointSchema } from "@glotmate/contracts";
 import { api, errorCode } from "../api";
 import { VoiceService } from "../lib/voice";
 import { useCheckpointStore } from "../stores/useCheckpointStore";
+import { JourneyController } from "./JourneyController";
 
 /**
  * Ünite sonu testi. Test SAKLANMAZ: sunucu her istekte yayınlı çekirdeklerden
@@ -18,6 +19,7 @@ export class CheckpointController {
     try {
       const res = await api.get(`/v1/checkpoints/${level}/${unitIndex}`);
       store.setCheckpoint(checkpointSchema.parse(res.data));
+      JourneyController.track("checkpoint_started", { level, unit: unitIndex });
     } catch (err) {
       store.setError(errorCode(err));
     } finally {
@@ -53,6 +55,7 @@ export class CheckpointController {
     result: { score: number; total: number; weakLessonIds: string[] },
   ): Promise<void> {
     const store = useCheckpointStore.getState();
+    JourneyController.track("checkpoint_completed", { level, unit: unitIndex, score: result.score, total: result.total });
     try {
       await api.post(`/v1/checkpoints/${level}/${unitIndex}`, result);
       store.setSaveError(null);

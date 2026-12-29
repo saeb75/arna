@@ -1,6 +1,6 @@
 import { curriculumResponseSchema, type Interest } from "@glotmate/contracts";
 import { router } from "expo-router";
-import { api } from "../api";
+import { api, errorCode } from "../api";
 import { deviceTimezone } from "../domain/language";
 import { deviceNativeLanguage } from "../i18n/device";
 import { isSelectableNativeLanguage } from "../domain/nativeLanguages";
@@ -11,6 +11,7 @@ import { useAuthStore } from "../stores/useAuthStore";
 import { useOnboardingStore, type OnboardingStep } from "../stores/useOnboardingStore";
 import { useTutorsStore } from "../stores/useTutorsStore";
 import { AttributionController } from "./AttributionController";
+import { JourneyController } from "./JourneyController";
 import { MeController } from "./MeController";
 import { AuthController, type SignInProvider } from "./AuthController";
 import { PaywallController } from "./PaywallController";
@@ -56,6 +57,27 @@ function skipped(step: OnboardingStep | undefined, tutors: boolean): boolean {
 /** Görünen soru adımları — `hasTutors`: seçilebilir öğretmen var mı (store'dan) */
 export function questionSteps(hasTutors: boolean): OnboardingStep[] {
   return ALL_QUESTION_STEPS.filter((s) => !skipped(s, hasTutors));
+}
+
+/** Sorunun cevabı (ölçüm) — AD hiçbir zaman gönderilmez */
+function answerOf(step: OnboardingStep): string | null {
+  const o = useOnboardingStore.getState();
+  switch (step) {
+    case "language":
+      return draftNativeLanguage();
+    case "track":
+      return o.track;
+    case "level":
+      return o.level;
+    case "interests":
+      return o.interests.join(",");
+    case "teacher":
+      return o.tutorId;
+    case "goal":
+      return o.dailyGoal ? String(o.dailyGoal) : null;
+    default:
+      return null;
+  }
 }
 
 function hasTutors(): boolean {
@@ -116,6 +138,8 @@ export class OnboardingController {
 
   static next(): void {
     const { step } = this.store();
+    const answer = answerOf(step);
+    if (answer) JourneyController.track("onboarding_answer", { step, value: answer });
     // Sıra TAM listeden yürür, öğretmen yoksa "teacher" atlanır — kalıcı taslak "teacher"da
     // kalmışken liste boş gelse bile indeks kaybolmaz
     let i = ORDER.indexOf(step) + 1;
@@ -126,6 +150,7 @@ export class OnboardingController {
 
   static back(): void {
     const { step } = this.store();
+    JourneyController.track("onboarding_back", { from: step });
     let i = ALL_QUESTION_STEPS.indexOf(step) - 1;
     while (i >= 0 && skipped(ALL_QUESTION_STEPS[i], hasTutors())) i--;
     if (i >= 0) this.store().set({ step: ALL_QUESTION_STEPS[i]!, backwards: true });
@@ -173,7 +198,8 @@ export class OnboardingController {
       if (!o.submitted && !hadProfile) AttributionController.onboardingCompleted();
       this.store().set({ submitted: true });
       return true;
-    } catch {
+    } catch (err) {
+      JourneyController.track("onboarding_failed", { code: errorCode(err) });
       return false;
     }
   }
@@ -206,11 +232,14 @@ export class OnboardingController {
   /** Hesap sayfasında "Şimdi değil" — misafir olarak dersler */
   static skipAccount(): void {
     HapticsService.tap();
+    JourneyController.track("account_skipped");
     this.finish();
   }
 
   static finish(): void {
     HapticsService.success();
+    JourneyController.track("onboarding_done");
+    JourneyController.onboardingEnded();
     // Hedef adımında seçilen hatırlatma saati — bildirim izni sonradan verilince bu saate kurulur
     const reminder = this.store().reminderTime;
     if (reminder) void NotificationController.setTime(reminder);

@@ -1,15 +1,20 @@
+import { api } from "../api";
+import { toAttribution } from "../domain/journey";
 import { AB_EVENTS, type PaywallPurchase, purchaseEvent } from "../domain/attribution";
 import { AttributionService } from "../services/AttributionService";
 import { PurchasesService } from "../services/PurchasesService";
 import { TrackingService } from "../services/TrackingService";
+import { useAttributionStore } from "../stores/useAttributionStore";
 import { useAuthStore } from "../stores/useAuthStore";
 import { useMeStore } from "../stores/useMeStore";
+import { JourneyController } from "./JourneyController";
 
 /** Çalışma başına bir kez: izleme sorusu (sürerken aynı söz döner) */
 let trackingAsk: Promise<void> | null = null;
 /** Dersler ekranı göründükten bir an sonra — soru onboarding'in son karesinin değil uygulamanın üstünde çıksın */
 const TRACKING_ASK_DELAY_MS = 800;
 let watching = false;
+let sendingSource = false;
 
 /**
  * KURULUM ÖLÇÜMÜ + İZLEME İZNİ — Airbridge (14 Ara 2026, GlotCast deseni; AppsFlyer emekli).
@@ -25,6 +30,11 @@ export class AttributionController {
   static start(): void {
     if (watching) return;
     watching = true;
+    AttributionService.onAttribution((data) => {
+      if (!useAttributionStore.getState().sent) useAttributionStore.getState().set({ attribution: toAttribution(data) });
+    });
+    useAttributionStore.subscribe(() => void this.sendSource());
+    useAuthStore.subscribe(() => void this.sendSource());
     let begun = false;
     const begin = (userId: string | null) => {
       begun = true;
@@ -46,6 +56,24 @@ export class AttributionController {
   }
 
   /**
+   * Kurulumun kaynağını sunucuya yaz — KURULUM başına bir kez, ilk kullanıcıya. Düşerse sonraki
+   * oturum değişiminde/açılışta yeniden denenir; sunucu ilk yazılanı korur.
+   */
+  private static async sendSource(): Promise<void> {
+    const { attribution, sent, hydrated } = useAttributionStore.getState();
+    if (!attribution || sent || !hydrated || sendingSource || !useAuthStore.getState().session) return;
+    sendingSource = true;
+    try {
+      await api.post("/v1/me/attribution", attribution);
+      useAttributionStore.getState().set({ sent: true });
+    } catch {
+      // yoksay — sonra yeniden
+    } finally {
+      sendingSource = false;
+    }
+  }
+
+  /**
    * iOS'un izleme sorusu — profil varken (onboarding bitti) sekme kabuğu ilk göründüğünde.
    * Cevaplandıysa ya da iOS değilse hiçbir şey yapmaz.
    */
@@ -58,7 +86,7 @@ export class AttributionController {
   private static async askTracking(): Promise<void> {
     if (!(await TrackingService.canAsk())) return;
     await new Promise((resolve) => setTimeout(resolve, TRACKING_ASK_DELAY_MS));
-    await TrackingService.request();
+    JourneyController.track("tracking_prompt", { granted: await TrackingService.request() });
     // İzin varsa RevenueCat reklam kimliğini de okur (satın almalar Airbridge'de eşleşir)
     await this.linkDevice();
   }

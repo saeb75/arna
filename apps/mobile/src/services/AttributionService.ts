@@ -24,7 +24,7 @@ const quiet = () => Platform.OS === "web" || (__DEV__ && process.env.EXPO_PUBLIC
 
 /**
  * Airbridge: kurulum ölçümü (hangi reklam/kanal getirdi) + birkaç hazır huni olayı.
- * Atıf panelde okunur; sunucuya ayrıca yazılmaz (GlotCast'in atıf ucu GlotMate'te yok).
+ * Atıf ayrıca bizim sunucuya bir kez yazılır (AttributionController → `/v1/me/attribution`): admin huni kaynağa göre süzülür.
  * SDK açılışta NATIVE başlar (Expo eklentisi: app.json'daki appName/appToken + `airbridge.json`);
  * burası yalnız dinler ve bildirir. RevenueCat her deneme/satın alma/yenilemeyi Airbridge'e
  * sunucudan sunucuya yollar; paywall'ın kendi satın alması ayrıca telefondan loglanır (Meta için).
@@ -39,6 +39,18 @@ export class AttributionService {
     try {
       if (id) airbridge.setUserID(id);
       else airbridge.clearUserID();
+    } catch {
+      // yoksay
+    }
+  }
+
+  /** Kurulumun kaynağı (reklam/kanal) — Airbridge her açılışta bildirir; ilk cevap izleme sorusunu bekleyebilir */
+  static onAttribution(listener: (data: Record<string, unknown>) => void): void {
+    if (quiet()) return;
+    const airbridge = load();
+    if (!airbridge) return;
+    try {
+      airbridge.setOnAttributionReceived(listener);
     } catch {
       // yoksay
     }

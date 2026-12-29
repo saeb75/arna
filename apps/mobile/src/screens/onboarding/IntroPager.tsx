@@ -1,9 +1,10 @@
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { PanResponder, Pressable, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { StatusBar } from "expo-status-bar";
 import { CtaButton } from "../../components/ui/CtaButton";
 import { ScreenGlow } from "../../components/ui/ScreenGlow";
+import { JourneyController } from "../../controllers/JourneyController";
 import { strings } from "../../i18n";
 import { useScheme } from "../../theme/useScheme";
 import { useThemeColors } from "../../theme/useThemeColors";
@@ -46,6 +47,8 @@ export function IntroPager({
   const scheme = useScheme();
   const insets = useSafeAreaInsets();
   const [index, setIndex] = useState(Math.min(Math.max(startAt, 0), COUNT - 1));
+
+  useEffect(() => JourneyController.onboardingStep(`intro_${PAGES[index]!}`), [index]);
 
   const go = useCallback(
     (to: number) => {

@@ -3,6 +3,7 @@ import type { View } from "react-native";
 import type { CoachEnd, CoachStep, Spot } from "../../../components/shared/coach/types";
 import { AttributionController } from "../../../controllers/AttributionController";
 import { CurriculumController } from "../../../controllers/CurriculumController";
+import { JourneyController } from "../../../controllers/JourneyController";
 import { TourController } from "../../../controllers/TourController";
 import { strings } from "../../../i18n";
 
@@ -43,6 +44,7 @@ export function useJourneyTour({ level, ready, cardRef }: { level: string | null
         started.current = false;
         return;
       }
+      JourneyController.track("tour_shown");
       setSteps([
         {
           key: "first_lesson",
@@ -57,9 +59,9 @@ export function useJourneyTour({ level, ready, cardRef }: { level: string | null
 
   return {
     steps,
-    onDone: (_how: CoachEnd) => {
+    onDone: (how: CoachEnd) => {
       setSteps(null);
-      TourController.finished();
+      TourController.finished(how);
     },
   };
 }

@@ -408,6 +408,7 @@ export * from "./checkpoint.js";
 export * from "./answerReview.js";
 export * from "./notebook.js";
 export * from "./push.js";
+export * from "./journey.js";
 export * from "./roleplay.js";
 export * from "./avatarProtocol.js";
 export * from "./avatars.js";

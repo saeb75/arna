@@ -13,6 +13,7 @@ import { useMeStore } from "../stores/useMeStore";
 import { useOnboardingStore } from "../stores/useOnboardingStore";
 import { useRoleplayStore } from "../stores/useRoleplayStore";
 import { AttributionController } from "./AttributionController";
+import { JourneyController } from "./JourneyController";
 import { MeController } from "./MeController";
 import { NotificationController } from "./NotificationController";
 import { PushController } from "./PushController";
@@ -106,7 +107,9 @@ export class AuthController {
       void PushController.register();
       this.store().set({ ready: true });
     } catch (err) {
-      this.store().set({ bootError: (err as Error).message || "boot_failed" });
+      const message = (err as Error).message || "boot_failed";
+      JourneyController.track("boot_failed", { message });
+      this.store().set({ bootError: message });
     } finally {
       void SplashScreen.hideAsync().catch(() => undefined);
     }
@@ -165,15 +168,23 @@ export class AuthController {
   static async signInWith(provider: SignInProvider, { inSheet = true }: { inSheet?: boolean } = {}): Promise<SignInResult> {
     if (this.store().signingIn) return "cancelled";
     this.store().set({ signingIn: provider });
+    JourneyController.track("sign_in_started", { provider });
+    const cancelled = (): SignInResult => {
+      JourneyController.track("sign_in_cancelled", { provider });
+      return "cancelled";
+    };
+    // Giriş kimliği değiştirirse geride kalan misafir (olayları onun adına gider)
+    const guest = this.store().isAnonymous ? this.store().session : null;
     try {
       const credential = provider === "google" ? await GoogleAuthService.signIn() : await AppleAuthService.signIn();
-      if (!credential) return "cancelled";
+      if (!credential) return cancelled();
       // Apple adı yalnız ilk yetkilendirmede verir; Google'ınki belirteçte (metadata'dan okunur)
       const providerName = "fullName" in credential ? (credential.fullName as string | null) : null;
 
       if (this.store().isAnonymous) {
         const { error } = await supabase.auth.linkIdentity({ provider, token: credential.token });
         if (!error) {
+          JourneyController.track("sign_in_completed", { provider, existing: false });
           AttributionController.signedIn(provider, true);
           await this.rememberName(providerName);
           await this.afterLink(inSheet);
@@ -181,11 +192,14 @@ export class AuthController {
         }
         if (!belongsToAnotherAccount(error)) throw error;
         // Hesap zaten var: misafirin ilerlemesi varsa geride kalacağı sorulur
-        if (useMeStore.getState().me?.profile && !(await confirmSwitch())) return "cancelled";
+        if (useMeStore.getState().me?.profile && !(await confirmSwitch())) return cancelled();
       }
 
       const { data, error } = await supabase.auth.signInWithIdToken({ provider, token: credential.token });
       if (error || !data.session) throw error ?? new Error("no_session");
+      if (guest) JourneyController.leaving({ userId: guest.user.id, accessToken: guest.access_token }, "account_switched");
+      this.store().setSession(data.session);
+      JourneyController.track("sign_in_completed", { provider, existing: true });
       AttributionController.signedIn(provider, false);
       HapticsService.success();
       await this.rememberName(providerName, data.session.user);
@@ -194,6 +208,7 @@ export class AuthController {
       return "switched";
     } catch (err) {
       if (__DEV__) console.warn(`[auth] ${provider} sign-in failed`, err);
+      JourneyController.track("sign_in_failed", { provider, code: String((err as { code?: string } | null)?.code ?? (err as Error | null)?.message ?? "unknown") });
       ToastController.error(strings.auth.failed(PROVIDER_NAME[provider]));
       return "failed";
     } finally {
@@ -254,6 +269,8 @@ export class AuthController {
 
   /** Çıkış: kalıcı hesap kapanır; uygulama yeni bir misafirle onboarding'e döner */
   static async signOut(): Promise<void> {
+    const session = this.store().session;
+    if (session) JourneyController.leaving({ userId: session.user.id, accessToken: session.access_token }, "signed_out");
     await supabase.auth.signOut().catch(() => undefined);
     await GoogleAuthService.signOut();
     await ProController.forget();
@@ -265,7 +282,9 @@ export class AuthController {
   static async deleteAccount(): Promise<void> {
     this.store().set({ busy: true });
     try {
+      const userId = this.store().session?.user.id;
       if (!(await MeController.deleteAccount())) return;
+      if (userId) JourneyController.deleted(userId);
       // Kullanıcı sunucuda silindi — yerel oturumu kapat (sunucuya çağrı yok)
       await supabase.auth.signOut({ scope: "local" }).catch(() => undefined);
       await ProController.forget();

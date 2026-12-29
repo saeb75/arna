@@ -3,6 +3,7 @@ import { BackHandler, View } from "react-native";
 import Animated, { Easing, FadeIn, FadeOut, SlideInRight, SlideOutLeft, useReducedMotion } from "react-native-reanimated";
 import { LanguageStep } from "./LanguageStep";
 import { OnboardingController, questionSteps } from "../../controllers/OnboardingController";
+import { JourneyController } from "../../controllers/JourneyController";
 import { TutorController } from "../../controllers/TutorController";
 import { useAuthStore } from "../../stores/useAuthStore";
 import { useMeStore } from "../../stores/useMeStore";
@@ -42,6 +43,10 @@ export function OnboardingScreen() {
   useEffect(() => {
     OnboardingController.repair(hasProfile);
   }, [hasProfile, isAnonymous]);
+  // Tanıtımın üç sayfasını IntroPager bildirir
+  useEffect(() => {
+    if (step !== "intro") JourneyController.onboardingStep(step);
+  }, [step]);
   // Android geri tuşu: sorularda bir önceki soru (aksi hâlde uygulamadan çıkar)
   useEffect(() => {
     const sub = BackHandler.addEventListener("hardwareBackPress", () => {

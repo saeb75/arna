@@ -15,6 +15,7 @@ import { useMeStore } from "../stores/useMeStore";
 import { VoiceService } from "../lib/voice";
 import { HapticsService } from "../services/HapticsService";
 import { useRoleplaySessionStore } from "../stores/useRoleplaySessionStore";
+import { JourneyController } from "./JourneyController";
 import { MeController } from "./MeController";
 import { NotebookController } from "./NotebookController";
 import { RoleplayController } from "./RoleplayController";
@@ -43,6 +44,10 @@ let noticeTimer: ReturnType<typeof setTimeout> | null = null;
 let seq = 0;
 const nextId = () => `r${++seq}`;
 const runsText = (runs: RichText) => runs.map((r) => r.text).join(" ");
+
+/** Süren sahne — bitirilmeden çıkılırsa "yarıda bıraktı" (ölçüm) */
+let visit: { roleplay: string; at: number } | null = null;
+const secondsSince = (at: number) => Math.round((Date.now() - at) / 1000);
 
 export class RoleplaySessionController {
   private static store() {
@@ -121,12 +126,15 @@ export class RoleplaySessionController {
         phase: "playing",
         done: Object.fromEntries(session.objectives.map((o) => [o.id, false])),
       });
+      visit = { roleplay: slug, at: Date.now() };
+      JourneyController.track("roleplay_started", { roleplay: slug });
       if (!inPlace) router.push(`/roleplay/${slug}/play`);
       const opening: RichText = [{ lang: "en", text: session.opening }];
       this.pushPersona(opening);
       this.speak(opening);
     } catch (err) {
       // GÖRÜNÜR HATA: eskiden "Başla" sessizce eski hâline dönüyordu
+      JourneyController.track("roleplay_error", { roleplay: slug, at: "start", code: errorCode(err) });
       this.store().set({ phase: "idle", error: errorCode(err) });
     } finally {
       this.store().set({ busy: false });
@@ -205,6 +213,8 @@ export class RoleplaySessionController {
     const { session, phase } = this.store();
     if (!session || phase !== "playing") return;
     this.store().set({ phase: "ending", awaiting: false, stopped: true, speaking: false });
+    if (visit) JourneyController.track("roleplay_completed", { roleplay: visit.roleplay, seconds: secondsSince(visit.at) });
+    visit = null;
     VoiceService.stopAll();
     try {
       const res = await api.post(`/v1/sessions/${session.sessionId}/end`, { outcome: "completed" });
@@ -236,6 +246,8 @@ export class RoleplaySessionController {
 
   /** Ekrandan çıkış: ses sus, zincir dursun. Oturum açık kalır — bir sonraki "Başla" kapatır. */
   static leave(): void {
+    if (visit) JourneyController.track("roleplay_left", { roleplay: visit.roleplay, seconds: secondsSince(visit.at) });
+    visit = null;
     this.store().set({ stopped: true, speaking: false, recording: false });
     VoiceService.stopAll();
   }

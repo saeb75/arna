@@ -807,3 +807,53 @@ export const ttsClips = pgTable(
     index("tts_clips_created_idx").on(t.createdAt),
   ],
 );
+
+/**
+ * KULLANICI YOLCULUĞU (29 Ara 2026) — mobilin toplu yolladığı ölçüm olayları (ekran, onboarding
+ * adımı, paywall, satın alma, ders…). Yalnız ÖLÇÜM: hiçbir ürün kararı buradan okunmaz.
+ * `client_event_id` istemcide üretilir → yeniden gönderim ikinci satır açmaz.
+ */
+export const userEvents = pgTable(
+  "user_events",
+  {
+    id: bigserial("id", { mode: "number" }).primaryKey(),
+    clientEventId: uuid("client_event_id").notNull(),
+    userId: uuid("user_id").notNull(),
+    name: text("name").notNull(),
+    /** Uygulama ziyareti (30 dk ara → yeni) — ders oturumu DEĞİL */
+    sessionId: uuid("session_id").notNull(),
+    props: jsonb("props").notNull().default({}),
+    platform: text("platform").notNull(),
+    appVersion: text("app_version"),
+    /** İstemci saati, sunucuda [now-90g, now] aralığına kırpılır */
+    at: timestamp("at", { withTimezone: true }).notNull(),
+    receivedAt: timestamp("received_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    uniqueIndex("user_events_client_idx").on(t.clientEventId),
+    index("user_events_user_idx").on(t.userId, t.at),
+    index("user_events_name_idx").on(t.name, t.at),
+    index("user_events_at_idx").on(t.at),
+  ],
+);
+
+/**
+ * KURULUM — kullanıcı başına bir satır: cihaz + reklam kaynağı. Kaynak İLK dokunuştur:
+ * bir kez yazılır, sonradan gelen bildirim ezmez (`acq_status` null = henüz bildirilmedi).
+ */
+export const userInstalls = pgTable("user_installs", {
+  userId: uuid("user_id").primaryKey(),
+  platform: text("platform"),
+  appVersion: text("app_version"),
+  firstAppVersion: text("first_app_version"),
+  country: text("country"),
+  locale: text("locale"),
+  acqStatus: text("acq_status"), // organic | paid
+  acqSource: text("acq_source"),
+  acqCampaign: text("acq_campaign"),
+  acqAdGroup: text("acq_ad_group"),
+  acqCreative: text("acq_creative"),
+  acqAt: timestamp("acq_at", { withTimezone: true }),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+});
